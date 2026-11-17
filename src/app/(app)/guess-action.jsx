@@ -11,11 +11,13 @@ import { useVerbGame } from "../../hooks/useVerbGame";
 import { ACTION_SECONDS, actionQuestion, illustratedVerbs } from "../../lib/verbGames";
 import { LANGUAGES, freshFirst } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const ROUND = 10;
 
 // Guess the Action: a picture of an action and four ግዕዝ verbs; pick the one it shows.
 export default function GuessAction() {
+  const t = useT();
   const game = useVerbGame("verb_guess_action");
   const [difficulty, setDifficulty] = useState("easy");
   const [round, setRound] = useState(null); // { questions, index, chosen, right, streak, best, score }
@@ -89,12 +91,12 @@ export default function GuessAction() {
   if (result) {
     body = (
       <GameResults
-        title="Round complete"
+        title={t("guess.done")}
         score={result.score}
         isBest={result.isBest}
         stats={[
-          { value: `${result.right}/${result.questions.length}`, label: "right", tone: colors.success },
-          { value: result.best, label: "best streak" },
+          { value: `${result.right}/${result.questions.length}`, label: t("stat.right"), tone: colors.success },
+          { value: result.best, label: t("stat.bestStreak") },
         ]}
         missedIds={game.missedIds()}
         bank={game.bank}
@@ -111,17 +113,17 @@ export default function GuessAction() {
       <View style={styles.play}>
         <View style={styles.hud}>
           <Text style={styles.hudText}>
-            {round.index + 1} of {round.questions.length} · score {round.score}
+            {t("play.position", { i: round.index + 1, n: round.questions.length, score: round.score })}
           </Text>
           {limit ? <Text style={[styles.hudText, left <= 3 && round.chosen == null && { color: colors.accent }]}>{left}s</Text> : null}
         </View>
         <ProgressBar value={(round.index + (round.chosen != null ? 1 : 0)) / round.questions.length} />
 
         <Animated.View key={round.index} entering={ZoomIn.duration(220)} style={[shared.card, styles.picture]}>
-          <Text style={styles.emoji} accessibilityLabel={`Picture of the action ${q.target.meta.concept}`}>
+          <Text style={styles.emoji} accessibilityLabel={t("guess.picture", { name: q.target.meta.concept })}>
             {q.target.meta.picture}
           </Text>
-          <Text style={styles.ask}>Which ግዕዝ verb is this?</Text>
+          <Text style={styles.ask}>{t("guess.ask")}</Text>
         </Animated.View>
 
         <Choices
@@ -135,14 +137,14 @@ export default function GuessAction() {
         {round.chosen != null ? (
           <Animated.View entering={FadeIn.duration(200)} style={[styles.feedback, correct ? styles.feedbackRight : styles.feedbackWrong]}>
             <Text style={[styles.feedbackTitle, { color: correct ? colors.success : colors.accentDark }]}>
-              {correct ? (round.streak > 1 ? `Right · ${round.streak} in a row` : "Right") : round.chosen === -1 ? "Time's up" : "Not quite"}
+              {correct ? (round.streak > 1 ? t("play.rightRun", { n: round.streak }) : t("play.right")) : round.chosen === -1 ? t("play.timesUp") : t("play.notQuite")}
             </Text>
             <Text style={styles.feedbackWord}>
               {q.target.meta.picture} {entry.word}
             </Text>
             <Meanings entry={entry} langs={[game.lang, ...LANGUAGES.map((l) => l.code).filter((c) => c !== game.lang)]} />
             <Button size="sm" onPress={next} style={styles.next}>
-              {round.index + 1 < round.questions.length ? "Next →" : "See results"}
+              {round.index + 1 < round.questions.length ? t("play.next") : t("play.seeResults")}
             </Button>
           </Animated.View>
         ) : null}
@@ -152,16 +154,16 @@ export default function GuessAction() {
     body = (
       <StartCard
         emoji="🎭"
-        lead="See an action, pick the ግዕዝ verb for it."
+        lead={t("guess.lead")}
         rules={[
-          `Easy: no clock · Medium: ${ACTION_SECONDS.medium}s · Hard: ${ACTION_SECONDS.hard}s and look-alike actions`,
-          "Quick answers and streaks score more",
-          `${illustrated.length} verbs have pictures so far`,
+          t("guess.rule1", { m: ACTION_SECONDS.medium, h: ACTION_SECONDS.hard }),
+          t("guess.rule2"),
+          t("guess.rule3", { n: illustrated.length }),
         ]}
         best={game.best}
         onStart={start}
         disabled={illustrated.length < 4}
-        note={illustrated.length < 4 ? "Not enough pictured verbs have a meaning in this language yet." : null}
+        note={illustrated.length < 4 ? t("guess.notEnough") : null}
       >
         <LanguagePicker lang={game.lang} onChange={game.setLang} />
         <FocusPicker game={game} />

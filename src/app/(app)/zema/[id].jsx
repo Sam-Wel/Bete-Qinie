@@ -7,10 +7,12 @@ import { Harag } from "../../../components/manuscript/Harag";
 import { toGeez } from "../../../lib/geezNumerals";
 import { QINE_BY_ID, typeName } from "../../../data/qine";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../../theme";
+import { useT } from "../../../hooks/useAppLanguage";
 
 // One ቅኔ: its text, read along with the recording, and the repeat range to
 // practise a part. Lines that have times get a button that loops just them.
 export default function Qine() {
+  const t = useT();
   const { id } = useLocalSearchParams();
   const qine = QINE_BY_ID[id];
   const [region, setRegion] = useState(null);
@@ -18,9 +20,9 @@ export default function Qine() {
   if (!qine) {
     return (
       <ScreenContainer enter="slide">
-        <EmptyState message="This ቅኔ isn't here." icon="musical-notes-outline" />
+        <EmptyState message={t("zema.missing")} icon="musical-notes-outline" />
         <Pressable onPress={() => router.navigate("/zema")} hitSlop={8}>
-          <Text style={styles.back}>Back to ዜማ</Text>
+          <Text style={styles.back}>{t("zema.back")}</Text>
         </Pressable>
       </ScreenContainer>
     );
@@ -47,7 +49,7 @@ export default function Qine() {
                     style={styles.lineLoop}
                     hitSlop={6}
                   >
-                    <Text style={styles.lineLoopText}>Loop line</Text>
+                    <Text style={styles.lineLoopText}>{t("zema.loopLine")}</Text>
                   </Pressable>
                 ) : null}
               </View>
@@ -58,7 +60,7 @@ export default function Qine() {
 
       {qine.blogId ? (
         <Link href={`/blog/${qine.blogId}`} style={styles.readLink}>
-          Read it in ቅኔ አበው ›
+          {t("zema.read")}
         </Link>
       ) : null}
 

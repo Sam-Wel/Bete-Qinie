@@ -21,6 +21,7 @@ import {
 } from "../../lib/lexicon";
 import { LANGUAGES } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const ROUND = 10;
 const BONUS = { easy: 0, medium: 25, hard: 50 };
@@ -45,6 +46,7 @@ function Pattern({ lexicon, head }) {
 // follows. The heads come from the book's printed class marks (a lexicon "core"
 // release). Practice only: answers don't change ዛሬ or ክለሳ, only the best score.
 export default function Heads() {
+  const t = useT();
   const game = useVerbGame("verb_heads");
   const { lexicon, release, available, loading } = useLexicon();
   const [difficulty, setDifficulty] = useState("easy");
@@ -111,12 +113,12 @@ export default function Heads() {
   } else if (result) {
     body = (
       <GameResults
-        title="Round complete"
+        title={t("guess.done")}
         score={result.score}
         isBest={result.isBest}
         stats={[
-          { value: `${result.right}/${result.questions.length}`, label: "right", tone: colors.success },
-          { value: result.best, label: "best streak" },
+          { value: `${result.right}/${result.questions.length}`, label: t("stat.right"), tone: colors.success },
+          { value: result.best, label: t("stat.bestStreak") },
         ]}
         bank={game.bank}
         lang={game.lang}
@@ -126,7 +128,7 @@ export default function Heads() {
       >
         {result.missed.length ? (
           <View style={styles.missed}>
-            <Text style={styles.missedTitle}>TO LOOK AT AGAIN</Text>
+            <Text style={styles.missedTitle}>{t("heads.again")}</Text>
             {result.missed.map((item) => (
               <Text key={item.key} style={styles.missedLine}>
                 <Text style={styles.missedForm}>{item.form}</Text>
@@ -150,9 +152,9 @@ export default function Heads() {
       <View style={styles.play}>
         <View style={styles.hud}>
           <Text style={styles.hudText}>
-            {round.index + 1} of {round.questions.length} · score {round.score}
+            {t("play.position", { i: round.index + 1, n: round.questions.length, score: round.score })}
           </Text>
-          <Text style={styles.hudText}>{HEAD_DIFFICULTIES.find((d) => d.key === difficulty)?.label}</Text>
+          <Text style={styles.hudText}>{t(`diff.${difficulty}`)}</Text>
         </View>
         <ProgressBar value={(round.index + (answered ? 1 : 0)) / round.questions.length} />
 
@@ -163,7 +165,7 @@ export default function Heads() {
           ) : gloss ? (
             <Text style={styles.gloss}>{gloss}</Text>
           ) : null}
-          <Text style={styles.ask}>Which head (ርእስ) does it follow?</Text>
+          <Text style={styles.ask}>{t("heads.ask")}</Text>
         </Animated.View>
 
         <Choices options={q.options} answerIndex={shown} chosen={round.chosen} onPick={answer} geez />
@@ -171,21 +173,21 @@ export default function Heads() {
         {answered ? (
           <Animated.View entering={FadeIn.duration(200)} style={[styles.feedback, correct ? styles.feedbackRight : styles.feedbackWrong]}>
             <Text style={[styles.feedbackTitle, { color: correct ? colors.success : colors.accentDark }]}>
-              {correct ? (round.streak > 1 ? `Right · ${round.streak} in a row` : "Right") : "Not quite"}
+              {correct ? (round.streak > 1 ? t("play.rightRun", { n: round.streak }) : t("play.right")) : t("play.notQuite")}
             </Text>
             <Text style={styles.feedbackWord}>
               {item.form} → {item.answers.join(" / ")}
               {item.mark ? <Text style={styles.mark}>{`   ${item.mark}`}</Text> : null}
             </Text>
             {item.answers.length > 1 ? (
-              <Text style={shared.hint}>The book prints this spelling under both heads: it is read either way.</Text>
+              <Text style={shared.hint}>{t("heads.both")}</Text>
             ) : null}
             {item.answers.map((head) => (
               <Pattern key={head} lexicon={lexicon} head={head} />
             ))}
             {item.entry ? <Meanings entry={item.entry} langs={langs} /> : null}
             <Button size="sm" onPress={next} style={styles.next}>
-              {round.index + 1 < round.questions.length ? "Next →" : "See results"}
+              {round.index + 1 < round.questions.length ? t("play.next") : t("play.seeResults")}
             </Button>
           </Animated.View>
         ) : null}
@@ -196,22 +198,20 @@ export default function Heads() {
     body = (
       <StartCard
         emoji="📜"
-        lead="See a verb as the book prints it, and pick the head (ርእስ) whose ርባታ it follows."
+        lead={t("heads.lead")}
         rules={[
-          "Easy: four heads · Medium: always with the look-alike (ቀተለ/ቀደሰ, ተንበለ/ማህረከ) · Hard: all eight",
-          "After each answer: the book's mark and the head's pattern (ቀተለ · ይቀትል · ይቅትል · ቀቲል)",
-          "Practice only: ዛሬ and ክለሳ are not changed",
-          ready ? `${items.length} verbs to practise` : null,
+          ...t("heads.rules"),
+          ready ? t("heads.count", { n: items.length }) : null,
         ].filter(Boolean)}
         best={game.best}
         onStart={start}
         disabled={!ready}
-        note={ready ? null : "The book's verb list isn't loaded in the app yet."}
+        note={ready ? null : t("heads.notLoaded")}
       >
         <LanguagePicker lang={game.lang} onChange={game.setLang} />
         <FocusPicker game={game} />
         <DifficultyPicker value={difficulty} onChange={setDifficulty} options={HEAD_DIFFICULTIES} />
-        <Text style={shared.hint}>{HEAD_DIFFICULTIES.find((d) => d.key === difficulty)?.hint}</Text>
+        <Text style={shared.hint}>{t(`heads.diff.${difficulty}`)}</Text>
       </StartCard>
     );
   }

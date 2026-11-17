@@ -7,6 +7,7 @@ import { useVerbGame } from "../../hooks/useVerbGame";
 import { fitsBin, meaningOf, sortingRound } from "../../lib/verbGames";
 import { categoryLabel } from "../../lib/verbMeta";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const TAP_SLOP = 6;
 
@@ -52,6 +53,7 @@ function VerbCard({ card, lang, selected, flash, onTap, onDrop }) {
 
 // Verb Sorting Challenge: put each ግዕዝ verb in the group its meaning belongs to.
 export default function VerbSort() {
+  const t = useT();
   const game = useVerbGame("verb_sort");
   const [difficulty, setDifficulty] = useState("easy");
   const [round, setRound] = useState(null); // { bins, cards, placed: {id: bin}, tries: {id: n}, selected, flash }
@@ -107,12 +109,12 @@ export default function VerbSort() {
   if (result) {
     body = (
       <GameResults
-        title="Sorted"
+        title={t("sort.done")}
         score={result.score}
         isBest={result.isBest}
         stats={[
-          { value: `${result.first}/${result.cards.length}`, label: "right first time", tone: colors.success },
-          { value: result.bins.length, label: "groups" },
+          { value: `${result.first}/${result.cards.length}`, label: t("stat.firstTime"), tone: colors.success },
+          { value: result.bins.length, label: t("stat.groups") },
         ]}
         missedIds={game.missedIds()}
         bank={game.bank}
@@ -145,7 +147,7 @@ export default function VerbSort() {
           <Text style={styles.hudText}>
             {round.cards.length - waiting.length} of {round.cards.length} sorted
           </Text>
-          <Text style={styles.hudText}>{selected ? "Now tap a group" : "Drag a verb to its group, or tap it then a group"}</Text>
+          <Text style={styles.hudText}>{t(selected ? "sort.tapGroup" : "sort.hint")}</Text>
         </View>
         <ProgressBar value={(round.cards.length - waiting.length) / round.cards.length} />
 
@@ -176,7 +178,7 @@ export default function VerbSort() {
                 onLayout={measureBins}
                 onPress={() => selected && placeIn(selected, bin)}
                 accessibilityRole="button"
-                accessibilityLabel={`Group ${categoryLabel(bin, game.lang)}`}
+                accessibilityLabel={t("sort.group", { name: categoryLabel(bin, game.lang) })}
                 style={({ hovered }) => [styles.bin, selected && styles.binReady, hovered && selected && styles.binHover]}
               >
                 <Text style={[styles.binTitle, scriptFont(categoryLabel(bin, game.lang))]}>{categoryLabel(bin, game.lang)}</Text>
@@ -198,8 +200,8 @@ export default function VerbSort() {
     body = (
       <StartCard
         emoji="🗂️"
-        lead="Sort each ግዕዝ verb into the group its meaning belongs to: movement, speech, feelings and more."
-        rules={["Easy: 2 groups · Medium: 3 · Hard: 4", "Drag a card onto a group, or tap the card then the group", "Some verbs fit more than one group; any fitting group counts"]}
+        lead={t("sort.lead")}
+        rules={t("sort.rules")}
         best={game.best}
         onStart={start}
       >

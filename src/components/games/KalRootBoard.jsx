@@ -5,6 +5,7 @@ import Animated, { FadeIn, useAnimatedStyle, useSharedValue, withSequence, withT
 import { MAX_GUESSES, consonantBase, isFidel, rootKeyboardMarks, scoreRoot, splitFidel } from "../../lib/kal";
 import { MARK_COLORS } from "./KalBoard";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const TILE = 60;
 
@@ -15,21 +16,22 @@ const HELP = [
 ];
 
 export function KalRootLegend() {
+  const t = useT();
   return (
     <View style={styles.legend}>
-      {HELP.map(([mark, ch, text]) => (
+      {HELP.map(([mark, ch]) => (
         <View key={mark} style={styles.legendRow}>
           <View style={[styles.legendTile, { backgroundColor: MARK_COLORS[mark] }]}>
             <Text style={styles.legendTileText}>{ch}</Text>
           </View>
-          <Text style={styles.legendText}>{text}</Text>
+          <Text style={styles.legendText}>{t(`kal.rmark.${mark}`)}</Text>
         </View>
       ))}
       <View style={styles.legendRow}>
         <View style={[styles.legendTile, styles.legendFixed]}>
           <Text style={[styles.legendTileText, { color: colors.primaryDark }]}>ለ</Text>
         </View>
-        <Text style={styles.legendText}>given: the ending, or a consonant from a hint</Text>
+        <Text style={styles.legendText}>{t("kal.given")}</Text>
       </View>
     </View>
   );
@@ -66,6 +68,7 @@ function Tile({ consonant, mark, fixed, active, size }) {
 // are filled in for the player. With `choices` (one list per square) each
 // square offers only those consonants (Easy); otherwise the whole keyboard.
 export function KalRootBoard({ target, guesses, fixed = {}, consonants, choices, done, onSubmit, check }) {
+  const t = useT();
   const open = useMemo(() => [0, 1, 2].filter((i) => fixed[i] == null), [fixed]);
   const [typed, setTyped] = useState([]); // consonants for the open squares, in order
   const [message, setMessage] = useState(null);
@@ -97,7 +100,7 @@ export function KalRootBoard({ target, guesses, fixed = {}, consonants, choices,
   const back = () => !done && setTyped((t) => t.slice(0, -1));
   const submit = () => {
     if (done) return;
-    if (current.some((c) => c == null)) return flash("Fill every square.");
+    if (current.some((c) => c == null)) return flash(t("kal.fillAll"));
     const problem = check(current);
     if (problem) return flash(problem);
     setTyped([]);
@@ -155,9 +158,9 @@ export function KalRootBoard({ target, guesses, fixed = {}, consonants, choices,
           <Text style={styles.keyboardHint}>
             {choices
               ? activePos != null
-                ? `Square ${activePos + 1}: pick one of these consonants.`
-                : "Press Guess to check your root."
-              : "Tap the root's consonants. Vowels don't matter."}
+                ? t("kal.pickSquare", { n: activePos + 1 })
+                : t("kal.pressGuess")
+              : t("kal.tapRoot")}
           </Text>
           <View style={[styles.keys, choices && styles.keysEasy, !wide && styles.keysCompact]}>
             {keys.map((c) => {
@@ -182,10 +185,10 @@ export function KalRootBoard({ target, guesses, fixed = {}, consonants, choices,
           </View>
           <View style={styles.actions}>
             <Pressable onPress={back} style={({ hovered }) => [styles.action, hovered && styles.keyHover]}>
-              <Text style={styles.actionText}>⌫ Delete</Text>
+              <Text style={styles.actionText}>{t("kal.delete")}</Text>
             </Pressable>
             <Pressable onPress={submit} style={({ hovered }) => [styles.action, ready && styles.enterReady, hovered && styles.enterHover]}>
-              <Text style={[styles.actionText, ready && styles.enterText]}>Guess ↵</Text>
+              <Text style={[styles.actionText, ready && styles.enterText]}>{t("kal.guess")}</Text>
             </Pressable>
           </View>
         </View>

@@ -7,6 +7,8 @@ import { useAuth } from "../../context/AuthContext";
 import { useBadges } from "../../hooks/useDueCount";
 import { NAV_GROUPS } from "../../lib/navigation";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { LanguageSwitch } from "../../components/nav/LanguageSwitch";
+import { useT } from "../../hooks/useAppLanguage";
 
 function Row({ icon, title, english, badge, last, onPress, latin }) {
   return (
@@ -21,32 +23,33 @@ function Row({ icon, title, english, badge, last, onPress, latin }) {
 // Phones: every section of the app in its group, plus account and appearance.
 export default function More() {
   const { user, profile, canEdit } = useAuth();
+  const t = useT();
   const badges = useBadges();
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
       <View style={styles.list}>
         {user ? (
-          <Row icon="person-circle-outline" title={profile?.display_name || "Account"} english="Account" latin last onPress={() => router.navigate("/account")} />
+          <Row icon="person-circle-outline" title={profile?.display_name || t("nav.account")} english={t("nav.account")} latin last onPress={() => router.navigate("/account")} />
         ) : (
           <>
-            <Row icon="log-in-outline" title="Sign in" english="Keep progress everywhere" latin onPress={() => router.navigate("/auth/sign-in")} />
-            <Row icon="person-add-outline" title="Create an account" latin last onPress={() => router.navigate("/auth/sign-up")} />
+            <Row icon="log-in-outline" title={t("auth.signIn")} english={t("auth.keepEverywhere")} latin onPress={() => router.navigate("/auth/sign-in")} />
+            <Row icon="person-add-outline" title={t("auth.createAccount")} latin last onPress={() => router.navigate("/auth/sign-up")} />
           </>
         )}
       </View>
 
       {NAV_GROUPS.map((group) => (
-        <View key={group.label} style={styles.group}>
-          <Text style={styles.groupLabel}>{group.label}</Text>
+        <View key={group.labelKey} style={styles.group}>
+          <Text style={styles.groupLabel}>{t(group.labelKey)}</Text>
           <View style={styles.list}>
             {group.items.map((item, i) => (
               <Row
                 key={item.route}
                 icon={item.icon}
                 title={item.title}
-                english={item.english}
-                badge={badges[item.badge] ? <DueBadge count={badges[item.badge]} suffix={item.badge === "due" ? " due" : " to do"} calm={item.badge === "today" && !badges.due} /> : null}
+                english={t(item.englishKey)}
+                badge={badges[item.badge] ? <DueBadge count={badges[item.badge]} label={t(item.badge === "due" ? "badge.due" : "badge.toDo", { n: badges[item.badge] > 99 ? "99+" : badges[item.badge] })} calm={item.badge === "today" && !badges.due} /> : null}
                 last={i === group.items.length - 1}
                 onPress={() => router.navigate(item.href)}
               />
@@ -57,14 +60,15 @@ export default function More() {
 
       {canEdit ? (
         <View style={styles.list}>
-          <Row icon="shield-checkmark-outline" title="Admin dashboard" latin last onPress={() => router.navigate("/admin")} />
+          <Row icon="shield-checkmark-outline" title={t("more.admin")} latin last onPress={() => router.navigate("/admin")} />
         </View>
       ) : null}
 
       <View style={styles.list}>
-        <Row icon="information-circle-outline" title="About ቤተ ቅኔ" english="Purpose, version, contact" latin last onPress={() => router.navigate("/about")} />
+        <Row icon="information-circle-outline" title={t("more.aboutTitle")} english={t("more.aboutNote")} latin last onPress={() => router.navigate("/about")} />
       </View>
 
+      <LanguageSwitch large />
       <ThemeSwitch large />
     </ScreenContainer>
   );

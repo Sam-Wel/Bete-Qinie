@@ -24,6 +24,7 @@ import { useVerbGame } from "../../hooks/useVerbGame";
 import { BOSSES, PLAYER_HP, attack, battleState, newBattle, nextBoss, questionFor } from "../../lib/verbGames";
 import { LANGUAGE_LABEL, pickWords, wordsInScope } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // The victory light's size (the lab's light rays behind the cross).
 const RAYS = 200;
@@ -83,6 +84,7 @@ function Lamp({ light, size }) {
 // You play a learner with a lamp, not the cross: the cross only appears over a beaten
 // adversary, because the cross is never the one that loses.
 export default function BossBattle() {
+  const t = useT();
   const game = useVerbGame("verb_boss");
   const [battle, setBattle] = useState(null);
   const [queue, setQueue] = useState([]);
@@ -171,11 +173,11 @@ export default function BossBattle() {
       arrow.value = withTiming(1, { duration: 260 });
       bossFlash.value = withSequence(withTiming(0, { duration: 240 }), withTiming(1, { duration: 80 }), withTiming(0, { duration: 260 }));
       bossShift.value = withSequence(withTiming(0, { duration: 240 }), withTiming(10, { duration: 50 }), withTiming(-10, { duration: 50 }), withTiming(0, { duration: 60 }));
-      setHit({ side: "boss", text: combo ? `COMBO −${damage}` : `−${damage}`, color: combo ? GOLD : GOLD_SOFT, key: Date.now() });
+      setHit({ side: "boss", text: combo ? t("boss.combo", { n: damage }) : `−${damage}`, color: combo ? GOLD : GOLD_SOFT, key: Date.now() });
     } else {
       bossShift.value = withSequence(withTiming(-60, { duration: 160 }), withTiming(0, { duration: 220 }));
       playerShift.value = withSequence(withTiming(0, { duration: 140 }), withTiming(-12, { duration: 50 }), withTiming(10, { duration: 50 }), withTiming(0, { duration: 60 }));
-      setHit({ side: "player", text: `−${damage} light`, color: RED, key: Date.now() });
+      setHit({ side: "player", text: t("boss.lightLoss", { n: damage }), color: RED, key: Date.now() });
     }
 
     const state = battleState(b);
@@ -208,14 +210,14 @@ export default function BossBattle() {
   if (phase === "over" && result) {
     body = (
       <GameResults
-        title={result.won ? "Every adversary overcome" : `Your lamp went out at ${BOSSES[result.level].name}`}
+        title={result.won ? t("boss.allOvercome") : t("boss.lampOut", { name: BOSSES[result.level].name })}
         score={result.xp}
         isBest={result.isBest}
         stats={[
-          { value: result.bossesBeaten, label: "overcome", tone: colors.success },
-          { value: `${result.right}/${result.asked}`, label: "right" },
-          { value: result.bestCombo, label: "best combo" },
-          { value: `${BOSSES[result.level].emoji} ${result.level + 1}`, label: "level reached" },
+          { value: result.bossesBeaten, label: t("stat.overcome"), tone: colors.success },
+          { value: `${result.right}/${result.asked}`, label: t("stat.right") },
+          { value: result.bestCombo, label: t("stat.bestCombo") },
+          { value: `${BOSSES[result.level].emoji} ${result.level + 1}`, label: t("stat.level") },
         ]}
         missedIds={game.missedIds()}
         bank={game.bank}
@@ -228,7 +230,7 @@ export default function BossBattle() {
             <CrossMenuIcon size={64} color={GOLD} ground={NIGHT} />
           </View>
         ) : (
-          <Text style={styles.encourage}>Study the words you missed, then light it again.</Text>
+          <Text style={styles.encourage}>{t("boss.encourage")}</Text>
         )}
       </GameResults>
     );
@@ -239,8 +241,8 @@ export default function BossBattle() {
       <View style={styles.play}>
         <View style={styles.arena}>
           <View style={styles.bars}>
-            <HealthBar value={battle.playerHp} max={PLAYER_HP} color={LIGHT} label="Your lamp" />
-            <HealthBar value={battle.bossHp} max={battle.boss.hp} color={GOLD} label={`${battle.boss.name} · level ${battle.level + 1}`} />
+            <HealthBar value={battle.playerHp} max={PLAYER_HP} color={LIGHT} label={t("boss.yourLamp")} />
+            <HealthBar value={battle.bossHp} max={battle.boss.hp} color={GOLD} label={t("boss.level", { name: battle.boss.name, n: battle.level + 1 })} />
           </View>
           <View style={[styles.fighters, compact && styles.fightersCompact]}>
             <Animated.View style={[styles.fighter, playerStyle]}>
@@ -265,7 +267,7 @@ export default function BossBattle() {
             </Animated.View>
           </View>
           <View style={styles.status}>
-            <Text style={styles.statusText}>{battle.combo > 1 ? `🔥 ${battle.combo} in a row · every 5th is a combo strike` : `XP ${battle.xp}`}</Text>
+            <Text style={styles.statusText}>{battle.combo > 1 ? t("boss.comboNote", { n: battle.combo }) : `XP ${battle.xp}`}</Text>
             {phase === "fight" ? <Text style={[styles.statusText, left <= 3 && { color: RED }]}>{left}s</Text> : null}
           </View>
 
@@ -273,9 +275,9 @@ export default function BossBattle() {
 
         {phase === "victory" ? (
           <Animated.View entering={FadeIn.duration(300)} style={styles.victory}>
-            <Text style={styles.victoryTitle}>Victory!</Text>
+            <Text style={styles.victoryTitle}>{t("boss.victory")}</Text>
             <Text style={styles.victoryText}>
-              {battle.boss.name} ({battle.boss.english}) is overcome. Next: {BOSSES[battle.level + 1].emoji} {BOSSES[battle.level + 1].name}
+              {t("boss.overcomeNext", { name: battle.boss.name, english: battle.boss.english, next: `${BOSSES[battle.level + 1].emoji} ${BOSSES[battle.level + 1].name}` })}
             </Text>
             <Button onPress={fightOn} style={styles.victoryButton}>
               Go on
@@ -287,7 +289,7 @@ export default function BossBattle() {
           <>
             <Animated.View key={turn.index} entering={FadeIn.duration(180)} style={styles.prompt}>
               <Text style={styles.ask}>
-                {q.dir === "toGeez" ? "Which ግዕዝ verb means" : `What does it mean in ${LANGUAGE_LABEL[game.lang]}?`}
+                {q.dir === "toGeez" ? t("boss.whichVerb") : t("play.whatMeansIn", { lang: LANGUAGE_LABEL[game.lang] })}
               </Text>
               <Text
                 style={[
@@ -315,11 +317,11 @@ export default function BossBattle() {
     body = (
       <StartCard
         emoji="🕯️"
-        lead="Carry your lamp against four adversaries. Answer about ግዕዝ verbs to strike with its light; miss, or take too long, and your lamp dims. Overcome each one and the cross shines over it."
+        lead={t("boss.lead")}
         rules={[
-          `${BOSSES.map((b) => `${b.emoji} ${b.name}`).join(" → ")}: each tougher and faster`,
-          "Every fifth right answer in a row is a combo strike",
-          "Verbs you've missed before come first",
+          t("boss.rule1", { list: BOSSES.map((b) => `${b.emoji} ${b.name}`).join(" → ") }),
+          t("boss.rule2"),
+          t("boss.rule3"),
         ]}
         best={game.best}
         startLabel="Enter the battle"

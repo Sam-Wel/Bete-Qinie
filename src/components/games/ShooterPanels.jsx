@@ -5,6 +5,7 @@ import { rankFor } from "../../lib/shooter";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { Meanings, useSavedToReview } from "../verbQuiz/QuizPlay";
 import { Chip, shared } from "../verbQuiz/shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 function Stat({ value, label, tone }) {
   return (
@@ -17,6 +18,7 @@ function Stat({ value, label, tone }) {
 
 // The rank a best score earns, and how far it is to the next one.
 function RankCard({ best, rankedUp }) {
+  const t = useT();
   const rank = rankFor(best ?? 0);
   const span = rank.next ? rank.next.min - rank.min : 1;
   const into = rank.next ? (best ?? 0) - rank.min : 1;
@@ -24,7 +26,7 @@ function RankCard({ best, rankedUp }) {
     <View style={styles.rank}>
       <View style={styles.rankRow}>
         <View style={{ flex: 1 }}>
-          <Text style={styles.rankKicker}>{rankedUp ? "NEW RANK" : "YOUR RANK"}</Text>
+          <Text style={styles.rankKicker}>{t(rankedUp ? "shoot.newRank" : "shoot.yourRank")}</Text>
           <Text style={styles.rankTitle}>{rank.title}</Text>
         </View>
         <Text style={styles.rankStep}>{rank.index + 1} / 6</Text>
@@ -34,51 +36,54 @@ function RankCard({ best, rankedUp }) {
       </View>
       <Text style={styles.rankHint}>
         {rank.next
-          ? `${rank.next.min - (best ?? 0)} more points on your best to reach ${rank.next.title}`
-          : "The highest rank. Keep your best climbing."}
+          ? t("shoot.toNext", { n: rank.next.min - (best ?? 0), title: rank.next.title })
+          : t("shoot.top")}
       </Text>
     </View>
   );
 }
 
 export function ShooterStart({ lang, onLang, available, best, last, onPlay, children }) {
+  const t = useT();
   return (
     <View style={[shared.card, styles.card]}>
       <Text style={styles.lead}>
-        Shoot the ግዕዝ verb that means the word under the bow before it gets past. The wrong ones end in the same
-        letter, so they look alike.
+        {t("shoot.lead")}
       </Text>
 
       <View style={styles.rules}>
-        <Text style={shared.hint}>• Hit it early for more points; hits in a row multiply them, up to ×5.</Text>
-        <Text style={shared.hint}>• A wrong shot pulls every verb closer and breaks your run.</Text>
-        <Text style={shared.hint}>• Three crosses. Ten hits in a row wins a lost one back.</Text>
+        {t("shoot.rules").map((rule) => (
+          <Text key={rule} style={shared.hint}>
+            {rule}
+          </Text>
+        ))}
       </View>
 
       <RankCard best={best} />
 
       <View style={styles.statsRow}>
-        <Stat label="Best" value={best} />
-        <Stat label="Last game" value={last} />
+        <Stat label={t("shoot.best")} value={best} />
+        <Stat label={t("shoot.last")} value={last} />
       </View>
 
-      <Text style={styles.sectionLabel}>MEANINGS IN</Text>
+      <Text style={styles.sectionLabel}>{t("frame.meaningsIn")}</Text>
       <View style={shared.row}>
         {LANGUAGES.map((l) => (
           <Chip key={l.code} label={l.label} active={lang === l.code} onPress={() => onLang(l.code)} />
         ))}
       </View>
       {children}
-      <Text style={shared.muted}>{available} verbs to play with. Your weakest come first.</Text>
+      <Text style={shared.muted}>{t("shoot.available", { n: available })}</Text>
 
       <Button onPress={onPlay} disabled={!available} style={styles.play}>
-        Play
+        {t("games.play")}
       </Button>
     </View>
   );
 }
 
 export function ShooterOver({ game, bank, isBest, previousBest, nowKnown, signedIn, onAgain, onPractise }) {
+  const t = useT();
   const review = useSavedToReview();
   const missed = game.missed.map((id) => bank.byId[id]).filter(Boolean);
   const unsaved = missed.filter((e) => !review.saved(e.id)).map((e) => e.id);
@@ -91,21 +96,21 @@ export function ShooterOver({ game, bank, isBest, previousBest, nowKnown, signed
         <Text style={styles.kicker}>{isBest ? "New best!" : "Game over"}</Text>
         <Text style={styles.bigScore}>{game.score}</Text>
         <View style={styles.statsRow}>
-          <Stat label="verbs practised" value={game.practised.length} />
-          <Stat label="right first time" value={game.firstTry} tone={colors.success} />
-          <Stat label="now known" value={nowKnown} tone={colors.primaryDark} />
-          <Stat label="best run" value={game.bestCombo} />
+          <Stat label={t("shoot.practised")} value={game.practised.length} />
+          <Stat label={t("stat.firstTime")} value={game.firstTry} tone={colors.success} />
+          <Stat label={t("shoot.nowKnown")} value={nowKnown} tone={colors.primaryDark} />
+          <Stat label={t("shoot.bestRun")} value={game.bestCombo} />
         </View>
         <Text style={[shared.muted, { textAlign: "center" }]}>
-          Saved to your ግሲ ፈተና progress{signedIn ? "" : " on this device"}.
+          {t(signedIn ? "shoot.savedAccount" : "shoot.savedDevice")}
         </Text>
         <View style={styles.actions}>
           <Button size="sm" onPress={onAgain}>
-            Play again
+            {t("results.playAgain")}
           </Button>
           {missed.length ? (
             <Button size="sm" variant="secondary" onPress={() => onPractise(missed.map((e) => e.id))}>
-              {`Practise the ${missed.length} missed in ግሲ ፈተና`}
+              {t("shoot.practiseMissed", { n: missed.length })}
             </Button>
           ) : null}
         </View>
@@ -118,9 +123,9 @@ export function ShooterOver({ game, bank, isBest, previousBest, nowKnown, signed
       {missed.length ? (
         <View style={styles.missed}>
           <View style={styles.missedHeader}>
-            <Text style={styles.sectionLabel}>WORDS THAT GOT AWAY</Text>
+            <Text style={styles.sectionLabel}>{t("shoot.gotAway")}</Text>
             <Button size="sm" variant="ghost" disabled={!unsaved.length} onPress={() => review.save(unsaved)}>
-              {unsaved.length ? `Add ${unsaved.length} to ክለሳ` : "All in ክለሳ ✓"}
+              {unsaved.length ? t("results.addToReview", { n: unsaved.length }) : t("results.allInReview")}
             </Button>
           </View>
           {missed.map((entry) => (

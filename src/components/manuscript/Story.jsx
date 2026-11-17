@@ -18,6 +18,7 @@ import { useWindowDimensions } from "../../hooks/useWindowDimensions";
 import { toGeez } from "../../lib/geezNumerals";
 import { useReducedMotion } from "../../lib/motion";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // A page told in chapters, like a manuscript. Each chapter opens with its ግዕዝ numeral,
 // its title and a ሐረግ, with a painting beside the text, never under it. The camera
@@ -127,6 +128,7 @@ export function Story({ chapters, footer }) {
 }
 
 function Chapter({ n, chapter, first, onLayout, top, height, plain, wide, scrollY, vh }) {
+  const t = useT();
   const { title, english, art, motion = "parallax", sweep = false, lead, body } = chapter;
   // The camera, never the figures.
   const camera = useAnimatedStyle(() => {
@@ -141,7 +143,7 @@ function Chapter({ n, chapter, first, onLayout, top, height, plain, wide, scroll
   return (
     <View onLayout={onLayout} style={[styles.chapter, wide && !plain && art && { minHeight: vh * 0.8 }]}>
       <View style={styles.head}>
-        <Numeral n={n} label={`Chapter ${n}`} style={styles.numeral} />
+        <Numeral n={n} label={t("story.chapter", { n })} style={styles.numeral} />
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.english}>{english}</Text>
       </View>
@@ -164,6 +166,7 @@ function Chapter({ n, chapter, first, onLayout, top, height, plain, wide, scroll
 
 // ፩ ፪ ፫ …: across the top on phones, down the left edge on wide screens.
 function Rail({ vertical = false, chapters, active, onGo }) {
+  const t = useT();
   return (
     <View style={vertical ? styles.railVertical : styles.railRow}>
       {chapters.map((c, i) => (
@@ -171,7 +174,7 @@ function Rail({ vertical = false, chapters, active, onGo }) {
           key={c.key}
           onPress={() => onGo(i)}
           accessibilityRole="link"
-          accessibilityLabel={`Chapter ${i + 1}: ${c.english}`}
+          accessibilityLabel={t("story.chapterNamed", { n: i + 1, name: c.english })}
           accessibilityState={{ selected: active === i }}
           hitSlop={4}
           style={({ hovered }) => [styles.railItem, hovered && styles.railHover]}
@@ -184,9 +187,10 @@ function Rail({ vertical = false, chapters, active, onGo }) {
 }
 
 function PageSwitch({ on, onChange }) {
+  const t = useT();
   return (
     <Pressable onPress={onChange} accessibilityRole="switch" accessibilityState={{ checked: on }} hitSlop={6} style={styles.switchRow}>
-      <Text style={styles.switchText}>Read as a page</Text>
+      <Text style={styles.switchText}>{t("story.readAsPage")}</Text>
       <View style={[styles.switchTrack, on && styles.switchTrackOn]}>
         <View style={[styles.switchKnob, on && styles.switchKnobOn]} />
       </View>

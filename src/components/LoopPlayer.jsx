@@ -3,6 +3,7 @@ import { PanResponder, Platform, Pressable, StyleSheet, Text, View } from "react
 import { useAudioPlayer, useAudioPlayerStatus } from "expo-audio";
 import { Card } from "./ui";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../theme";
+import { useT } from "../hooks/useAppLanguage";
 
 // Tight enough that the loop turns over without an audible overshoot.
 const POLL_MS = 50;
@@ -27,6 +28,7 @@ function Nudge({ label, onPress, disabled }) {
 }
 
 function Boundary({ title, value, onNudge, onSetHere, disabled }) {
+  const t = useT();
   return (
     <View style={styles.boundary}>
       <View style={styles.boundaryHead}>
@@ -39,7 +41,7 @@ function Boundary({ title, value, onNudge, onSetHere, disabled }) {
         <Nudge label="+.1" onPress={() => onNudge(0.1)} disabled={disabled} />
         <Nudge label="+1" onPress={() => onNudge(1)} disabled={disabled} />
         <Pressable onPress={onSetHere} disabled={disabled} style={[styles.here, disabled && styles.nudgeDisabled]}>
-          <Text style={styles.hereText}>Now</Text>
+          <Text style={styles.hereText}>{t("loop.now")}</Text>
         </Pressable>
       </View>
     </View>
@@ -51,6 +53,7 @@ function Boundary({ title, value, onNudge, onSetHere, disabled }) {
 // ({ start, end, key }) sets the range from outside, e.g. one line of a ቅኔ;
 // a new key applies it and jumps to its start.
 export function LoopPlayer({ source, region }) {
+  const t = useT();
   const [looping, setLooping] = useState(true);
   const [startRaw, setStartRaw] = useState(0);
   const [endRaw, setEndRaw] = useState(null);
@@ -74,7 +77,7 @@ export function LoopPlayer({ source, region }) {
   const ready = duration > 0;
   const shown = scrub ?? position;
   // The player reports a real decode failure; the timeout only covers a silent stall.
-  const loadError = status?.error ?? (!ready && slow ? "Still no audio after 8 seconds." : null);
+  const loadError = status?.error ?? (!ready && slow ? t("loop.noAudio") : null);
 
   // Turn the loop over at the B edge. seekTo is async, so guard against stacking seeks.
   useEffect(() => {
@@ -233,7 +236,7 @@ export function LoopPlayer({ source, region }) {
 
               <View
                 {...handles.playhead.panHandlers}
-                accessibilityLabel="Drag to move the playhead within the range"
+                accessibilityLabel={t("loop.drag")}
                 style={[styles.scrubHandle, { left: pct(shown) }, dragging === "playhead" && styles.handleOn]}
               >
                 <View style={[styles.scrubKnob, dragging === "playhead" && styles.scrubKnobOn]} />
@@ -255,40 +258,40 @@ export function LoopPlayer({ source, region }) {
 
             <View style={styles.transport}>
               <Pressable onPress={() => seek(start)} disabled={!ready} style={styles.secondaryButton}>
-                <Text style={styles.secondaryText}>To start</Text>
+                <Text style={styles.secondaryText}>{t("loop.toStart")}</Text>
               </Pressable>
 
               <Pressable onPress={toggle} disabled={!ready} style={[styles.playButton, !ready && styles.nudgeDisabled]}>
-                <Text style={styles.playText}>{status?.playing ? "Pause" : "Play"}</Text>
+                <Text style={styles.playText}>{t(status?.playing ? "loop.pause" : "loop.play")}</Text>
               </Pressable>
 
               <Pressable
                 onPress={() => setLooping((on) => !on)}
                 style={[styles.secondaryButton, looping && styles.secondaryOn]}
               >
-                <Text style={[styles.secondaryText, looping && styles.secondaryTextOn]}>Loop</Text>
+                <Text style={[styles.secondaryText, looping && styles.secondaryTextOn]}>{t("loop.loop")}</Text>
               </Pressable>
             </View>
 
-            {!ready && !loadError ? <Text style={styles.loading}>Loading audio…</Text> : null}
+            {!ready && !loadError ? <Text style={styles.loading}>{t("loop.loading")}</Text> : null}
             {loadError ? <Text style={styles.failedText}>{loadError}</Text> : null}
           </Card>
 
           <Card style={styles.rangeCard}>
             <View style={styles.rangeHead}>
-              <Text style={styles.rangeTitle}>Loop range</Text>
+              <Text style={styles.rangeTitle}>{t("loop.range")}</Text>
               <Text style={styles.rangeSpan}>{formatTime(Math.max(0, end - start))}</Text>
             </View>
 
             <Boundary
-              title="Start"
+              title={t("loop.start")}
               value={start}
               disabled={!ready}
               onNudge={nudgeStart}
               onSetHere={() => setStartRaw(Math.min(position, end - MIN_SPAN))}
             />
             <Boundary
-              title="End"
+              title={t("loop.end")}
               value={end}
               disabled={!ready}
               onNudge={nudgeEnd}
@@ -296,12 +299,12 @@ export function LoopPlayer({ source, region }) {
             />
 
             <Pressable onPress={wholeTrack} disabled={!ready} style={styles.whole}>
-              <Text style={styles.wholeText}>Whole recording</Text>
+              <Text style={styles.wholeText}>{t("loop.whole")}</Text>
             </Pressable>
           </Card>
 
           <Card style={styles.speedCard}>
-            <Text style={styles.rangeTitle}>Speed</Text>
+            <Text style={styles.rangeTitle}>{t("loop.speed")}</Text>
             <View style={styles.speedRow}>
               {SPEEDS.map((rate) => (
                 <Pressable

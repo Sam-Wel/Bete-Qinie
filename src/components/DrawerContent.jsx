@@ -8,8 +8,11 @@ import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { ThemeSwitch } from "./nav/ThemeSwitch";
 import { CrossMenuIcon } from "./ui/CrossMenuIcon";
 import { Icon } from "./ui/Icon";
+import { LanguageSwitch } from "./nav/LanguageSwitch";
+import { useT } from "../hooks/useAppLanguage";
 
 export function Brand({ compact = false }) {
+  const t = useT();
   return (
     <View style={styles.brand}>
       <View style={[styles.brandTile, compact && styles.brandTileCompact]}>
@@ -18,7 +21,7 @@ export function Brand({ compact = false }) {
       {compact ? null : (
         <View>
           <Text style={styles.brandName}>ቤተ ቅኔ</Text>
-          <Text style={styles.brandSub}>Ge'ez · Qine</Text>
+          <Text style={styles.brandSub}>{t("brand.sub")}</Text>
         </View>
       )}
     </View>
@@ -26,19 +29,19 @@ export function Brand({ compact = false }) {
 }
 
 // calm: only new words to learn (gold); otherwise reviews are waiting (red).
-export function DueBadge({ count, suffix = "", calm = false }) {
+export function DueBadge({ count, suffix = "", label, calm = false }) {
   if (!count) return null;
   return (
     <View style={[styles.badge, calm && styles.badgeCalm]}>
       <Text style={[styles.badgeText, calm && styles.badgeTextCalm]}>
-        {count > 99 ? "99+" : count}
-        {suffix}
+        {label ?? `${count > 99 ? "99+" : count}${suffix}`}
       </Text>
     </View>
   );
 }
 
 function NavItem({ item, active, badges, onPress }) {
+  const t = useT();
   return (
     <Pressable
       onPress={onPress}
@@ -52,7 +55,7 @@ function NavItem({ item, active, badges, onPress }) {
         {badges[item.badge] ? (
           <DueBadge count={badges[item.badge]} calm={item.badge === "today" && !badges.due} />
         ) : (
-          <Text style={[styles.itemEnglish, active && styles.itemEnglishActive]}>{item.english}</Text>
+          <Text style={[styles.itemEnglish, active && styles.itemEnglishActive]}>{t(item.englishKey)}</Text>
         )}
       </View>
     </Pressable>
@@ -63,6 +66,7 @@ function NavItem({ item, active, badges, onPress }) {
 // highlighted, appearance and account at the bottom.
 export function DrawerContent({ state, navigation }) {
   const { user, profile, canEdit } = useAuth();
+  const t = useT();
   const badges = useBadges();
   const current = sectionOf(state.routes[state.index]?.name);
 
@@ -76,8 +80,8 @@ export function DrawerContent({ state, navigation }) {
       <ScrollView contentContainerStyle={styles.scroll}>
         <Brand />
         {NAV_GROUPS.map((group) => (
-          <View key={group.label} style={styles.group}>
-            <Text style={styles.groupLabel}>{group.label}</Text>
+          <View key={group.labelKey} style={styles.group}>
+            <Text style={styles.groupLabel}>{t(group.labelKey)}</Text>
             {group.items.map((item) => (
               <NavItem key={item.route} item={item} active={current === item.route} badges={badges} onPress={() => go(item.href)} />
             ))}
@@ -85,6 +89,7 @@ export function DrawerContent({ state, navigation }) {
         ))}
 
         <View style={styles.footer}>
+          <LanguageSwitch />
           <ThemeSwitch />
           {user ? (
             <Pressable
@@ -96,10 +101,10 @@ export function DrawerContent({ state, navigation }) {
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={styles.accountName} numberOfLines={1}>
-                  {profile?.display_name || "Account"}
+                  {profile?.display_name || t("nav.account")}
                 </Text>
                 <Text style={styles.accountSub} numberOfLines={1}>
-                  Progress synced
+                  {t("auth.synced")}
                 </Text>
               </View>
             </Pressable>
@@ -107,8 +112,8 @@ export function DrawerContent({ state, navigation }) {
             <Pressable onPress={() => go("/auth/sign-in")} style={({ hovered }) => [styles.account, hovered && styles.itemHover]}>
               <Icon name="log-in-outline" size={18} color={colors.primaryDark} />
               <View style={{ flex: 1 }}>
-                <Text style={styles.accountName}>Sign in</Text>
-                <Text style={styles.accountSub}>Keep progress on every device</Text>
+                <Text style={styles.accountName}>{t("auth.signIn")}</Text>
+                <Text style={styles.accountSub}>{t("auth.keepEverywhere")}</Text>
               </View>
             </Pressable>
           )}
@@ -118,12 +123,12 @@ export function DrawerContent({ state, navigation }) {
             style={({ hovered }) => [styles.adminLink, (hovered || current === "about") && styles.itemHover]}
           >
             <Icon name="information-circle-outline" size={16} color={colors.textSecondary} />
-            <Text style={styles.adminText}>About ቤተ ቅኔ</Text>
+            <Text style={styles.adminText}>{t("more.aboutTitle")}</Text>
           </Pressable>
           {canEdit ? (
             <Pressable onPress={() => go("/admin")} style={({ hovered }) => [styles.adminLink, hovered && styles.itemHover]}>
               <Icon name="shield-checkmark-outline" size={16} color={colors.textSecondary} />
-              <Text style={styles.adminText}>Admin dashboard</Text>
+              <Text style={styles.adminText}>{t("more.admin")}</Text>
             </Pressable>
           ) : null}
         </View>

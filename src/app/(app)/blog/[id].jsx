@@ -7,8 +7,10 @@ import { BlogContent } from "../../../components/BlogContent";
 import { useAuth } from "../../../context/AuthContext";
 import { ScreenContainer, Button, Badge, ScreenHeader, EmptyState } from "../../../components/ui";
 import { colors, fontFamily, spacing, typography } from "../../../theme";
+import { useT } from "../../../hooks/useAppLanguage";
 
 export default function BlogPostDetail() {
+  const t = useT();
   const { id } = useLocalSearchParams();
   const { canEdit } = useAuth();
   const [post, setPost] = useState(null);
@@ -72,8 +74,8 @@ export default function BlogPostDetail() {
   if (notFound || !post) {
     return (
       <ScreenContainer enter="slide" center>
-        <Stack.Screen options={{ title: "Not found" }} />
-        <EmptyState message="Post not found." icon="alert-circle-outline" />
+        <Stack.Screen options={{ title: t("blog.notFoundTitle") }} />
+        <EmptyState message={t("blog.notFound")} icon="alert-circle-outline" />
       </ScreenContainer>
     );
   }
@@ -87,7 +89,7 @@ export default function BlogPostDetail() {
       <ScreenHeader title={post.title} titleEthiopic rubric />
 
       {post.is_published === false && (
-        <Badge label="Draft (only visible to you)" tone="warning" />
+        <Badge label={t("blog.draft")} tone="warning" />
       )}
       <Text style={styles.meta}>
         {[
@@ -99,7 +101,7 @@ export default function BlogPostDetail() {
       </Text>
       {chanted ? (
         <Link href={`/zema/${chanted.id}`} style={styles.listen}>
-          ♪ Listen to it chanted in ዜማ ›
+          {t("blog.listen")}
         </Link>
       ) : null}
       <BlogContent content={post.content} baseStyle={styles.content} />
@@ -109,10 +111,10 @@ export default function BlogPostDetail() {
           {confirmingDelete ? (
             <>
               <Button variant="dangerConfirm" size="sm" pill onPress={handleDelete} loading={deleting}>
-                Confirm delete
+                {t("blog.confirmDelete")}
               </Button>
               <Button variant="secondary" size="sm" pill onPress={() => setConfirmingDelete(false)}>
-                Cancel
+                {t("blog.cancel")}
               </Button>
             </>
           ) : (
@@ -123,10 +125,10 @@ export default function BlogPostDetail() {
                 pill
                 onPress={() => router.push(`/admin/update-blog/${post.id}`)}
               >
-                Edit
+                {t("blog.edit")}
               </Button>
               <Button variant="danger" size="sm" pill onPress={() => setConfirmingDelete(true)}>
-                Delete
+                {t("blog.delete")}
               </Button>
             </>
           )}

@@ -22,10 +22,12 @@ import {
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
 import { FamilyGrid } from "./FamilyGrid";
 import { Chip, Legend, Section, shared } from "./shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 const COUNTS = [10, 20, 50, "all"];
 
 function PartPicker({ bank, stats, familyId, pick, lang, onPick, onRemove }) {
+  const t = useT();
   const parts = partsOf(bank, familyId);
   const family = FAMILY_BY_ID[familyId];
   const chosen = pick === "all" ? bank.byFamily[familyId] : parts[pick] || [];
@@ -35,7 +37,7 @@ function PartPicker({ bank, stats, familyId, pick, lang, onPick, onRemove }) {
     <View style={styles.partRow}>
       <Text style={styles.partLetter}>{family.label}</Text>
       <View style={styles.partChips}>
-        <Chip label="Whole group" active={pick === "all"} onPress={() => onPick("all")} />
+        <Chip label={t("quiz.wholeGroup")} active={pick === "all"} onPress={() => onPick("all")} />
         {parts.length > 1
           ? parts.map((part, index) => {
               const known = partProgress(stats, part);
@@ -63,6 +65,7 @@ function PartPicker({ bank, stats, familyId, pick, lang, onPick, onRemove }) {
 }
 
 export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paused, onResume, onDiscard, storageNote }) {
+  const t = useT();
   const { lang, scope, filter, count, direction, alsoShow } = settings;
   const picks = scope.mode === "choose" ? scope.picks : {};
   const pickedIds = Object.keys(picks);
@@ -102,37 +105,37 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
 
   const scopeLabel =
     scope.mode === "all"
-      ? "all groups"
+      ? t("quiz.allGroups")
       : pickedIds.length === 0
-        ? "no groups yet"
+        ? t("quiz.noGroups")
         : pickedIds
-            .map((id) => `${FAMILY_BY_ID[id].label}${picks[id] === "all" ? "" : ` part ${picks[id] + 1}`}`)
+            .map((id) => `${FAMILY_BY_ID[id].label}${picks[id] === "all" ? "" : t("quiz.part", { n: picks[id] + 1 })}`)
             .join(", ");
-  const filterLabel = FILTERS.find((f) => f.key === filter)?.label;
-  const directionLabel = DIRECTIONS.find((d) => d.key === direction)?.label;
+  const filterLabel = t(`quiz.filter.${filter}.label`);
+  const directionLabel = t(`quiz.dir.${direction}`);
 
-  const startLabel = asked === 0 ? "Nothing to ask" : `Start · ${asked} question${asked === 1 ? "" : "s"}`;
+  const startLabel = asked === 0 ? t("quiz.nothing") : t("quiz.start", { n: asked });
 
   return (
     <View>
       {paused ? (
         <View style={[shared.card, styles.resume]}>
           <View style={{ flex: 1, minWidth: 180 }}>
-            <Text style={styles.resumeTitle}>Pick up where you left off</Text>
+            <Text style={styles.resumeTitle}>{t("quiz.pickUp")}</Text>
             <Text style={shared.hint}>
               {paused.retry
-                ? `Second-chance round · ${paused.retry.answers.length} of ${paused.retry.questions.length} done`
-                : `${paused.answers.length} of ${paused.questions.length} answered`}
+                ? t("quiz.secondRound", { done: paused.retry.answers.length, n: paused.retry.questions.length })
+                : t("quiz.answered", { done: paused.answers.length, n: paused.questions.length })}
               {" · "}
-              {paused.answers.filter((a) => a.correct).length} right
+              {t("quiz.rightCount", { n: paused.answers.filter((a) => a.correct).length })}
             </Text>
           </View>
           <View style={shared.row}>
             <Button variant="secondary" size="sm" onPress={onDiscard}>
-              Discard
+              {t("quiz.discard")}
             </Button>
             <Button size="sm" onPress={onResume}>
-              Resume
+              {t("quiz.resume")}
             </Button>
           </View>
         </View>
@@ -144,15 +147,15 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
         <View style={styles.tally}>
           <View style={styles.tallyItem}>
             <Text style={[styles.tallyValue, { color: colors.accent }]}>{tally.review}</Text>
-            <Text style={styles.tallyLabel}>due for review</Text>
+            <Text style={styles.tallyLabel}>{t("quiz.due")}</Text>
           </View>
           <View style={styles.tallyItem}>
             <Text style={styles.tallyValue}>{tally.today}</Text>
-            <Text style={styles.tallyLabel}>today's words</Text>
+            <Text style={styles.tallyLabel}>{t("quiz.todayWords")}</Text>
           </View>
           <View style={styles.tallyItem}>
             <Text style={[styles.tallyValue, { color: colors.success }]}>{tally.known}</Text>
-            <Text style={styles.tallyLabel}>known</Text>
+            <Text style={styles.tallyLabel}>{t("quiz.known")}</Text>
           </View>
         </View>
 
@@ -162,7 +165,7 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
         {tally.review ? (
           <Pressable onPress={() => router.push("/review")}>
             <Text style={styles.reviewLink}>
-              Or review the due words as flashcards in ክለሳ ›
+              {t("quiz.reviewLink")}
             </Text>
           </Pressable>
         ) : null}
@@ -172,13 +175,13 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
             <Text style={styles.summaryEthiopic}>{LANGUAGE_LABEL[lang]}</Text>
             {` · ${scopeLabel} · ${directionLabel}`}
           </Text>
-          <Text style={styles.summaryToggle}>{open ? "Hide settings ▴" : "Change ▾"}</Text>
+          <Text style={styles.summaryToggle}>{t(open ? "quiz.hideSettings" : "quiz.change")}</Text>
         </Pressable>
       </View>
 
       {open ? (
         <View style={styles.settings}>
-          <Section title="Answer in">
+          <Section title={t("quiz.answerIn")}>
             <View style={shared.row}>
               {LANGUAGES.map((l) => (
                 <Chip
@@ -194,18 +197,18 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
           </Section>
 
           <Section
-            title="Groups · by ending letter"
+            title={t("quiz.groups")}
             right={
               <View style={shared.row}>
-                <Chip label="All groups" active={scope.mode === "all"} onPress={() => onChange({ scope: { mode: "all", picks } })} />
-                <Chip label="Choose" active={scope.mode === "choose"} onPress={() => setPicks(picks)} />
+                <Chip label={t("quiz.allGroupsChip")} active={scope.mode === "all"} onPress={() => onChange({ scope: { mode: "all", picks } })} />
+                <Chip label={t("quiz.choose")} active={scope.mode === "choose"} onPress={() => setPicks(picks)} />
               </View>
             }
           >
             <Text style={shared.hint}>
               {scope.mode === "all"
-                ? "Every group is in. Tap a letter to study just that group."
-                : "Tap the groups you want; split a big group into parts of 20."}
+                ? t("quiz.everyGroup")
+                : t("quiz.tapGroups")}
             </Text>
 
             <FamilyGrid
@@ -229,10 +232,10 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
                       )
                     }
                   >
-                    <Text style={styles.link}>Select all</Text>
+                    <Text style={styles.link}>{t("quiz.selectAll")}</Text>
                   </Pressable>
                   <Pressable onPress={() => setPicks({})}>
-                    <Text style={styles.link}>Clear</Text>
+                    <Text style={styles.link}>{t("quiz.clear")}</Text>
                   </Pressable>
                 </View>
               ) : null}
@@ -256,44 +259,44 @@ export function QuizSetup({ bank, stats, best, settings, onChange, onStart, paus
                     }}
                   />
                 ))}
-                <Text style={shared.muted}>Parts follow the order the words were entered in the dictionary.</Text>
+                <Text style={shared.muted}>{t("quiz.partsOrder")}</Text>
               </View>
             ) : null}
           </Section>
 
-          <Section title="Words to include">
+          <Section title={t("quiz.include")}>
             <View style={shared.row}>
               {FILTERS.map((f) => (
-                <Chip key={f.key} label={f.label} active={filter === f.key} onPress={() => onChange({ filter: f.key })} />
+                <Chip key={f.key} label={t(`quiz.filter.${f.key}.label`)} active={filter === f.key} onPress={() => onChange({ filter: f.key })} />
               ))}
             </View>
-            <Text style={shared.hint}>{FILTERS.find((f) => f.key === filter)?.hint}</Text>
+            <Text style={shared.hint}>{t(`quiz.filter.${filter}.hint`)}</Text>
           </Section>
 
-          <Section title="Questions">
+          <Section title={t("quiz.questions")}>
             <View style={shared.row}>
               {COUNTS.map((n) => (
-                <Chip key={n} label={n === "all" ? "All" : String(n)} active={count === n} onPress={() => onChange({ count: n })} />
+                <Chip key={n} label={n === "all" ? t("quiz.all") : String(n)} active={count === n} onPress={() => onChange({ count: n })} />
               ))}
             </View>
             <Text style={[shared.hint, count !== "all" && matching < count && { color: colors.accent }]}>
               {matching === 0
-                ? "No words match. Pick other groups or another filter."
+                ? t("quiz.noMatch")
                 : count !== "all" && matching < count
-                  ? `Only ${matching} words match, so the quiz will have ${matching}.`
-                  : `${matching} words match.`}
+                  ? t("quiz.onlyMatch", { n: matching })
+                  : t("quiz.match", { n: matching })}
             </Text>
           </Section>
 
-          <Section title="Question type">
+          <Section title={t("quiz.type")}>
             <View style={shared.row}>
               {DIRECTIONS.map((d) => (
-                <Chip key={d.key} label={d.label} active={direction === d.key} onPress={() => onChange({ direction: d.key })} />
+                <Chip key={d.key} label={t(`quiz.dir.${d.key}`)} active={direction === d.key} onPress={() => onChange({ direction: d.key })} />
               ))}
             </View>
           </Section>
 
-          <Section title="Also show in answers">
+          <Section title={t("quiz.alsoShow")}>
             <View style={shared.row}>
               {LANGUAGES.filter((l) => l.code !== lang).map((l) => {
                 const on = alsoShow.includes(l.code);

@@ -10,6 +10,7 @@ import { learnStep, requeue } from "../../lib/daily";
 import { Harag } from "../manuscript/Harag";
 import { CardEnter } from "../manuscript/FolioTurn";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // ዛሬ's learn session: meet each new word, then answer about it until it is
 // learned (right LEARN_RIGHT times, both directions). A word is never asked
@@ -18,6 +19,7 @@ import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 // question instead.
 const MEET_GAP = 3;
 export function LearnSession({ bank, lang, ids, progress, onDone }) {
+  const t = useT();
   const [queue, setQueue] = useState(ids);
   const [met, setMet] = useState(() => new Set(ids.filter((id) => progress.stats[id]?.seen > 0)));
   const [card, setCard] = useState(null); // { id, mode: "meet" | "ask" | "check", question, chosen }
@@ -55,11 +57,11 @@ export function LearnSession({ bank, lang, ids, progress, onDone }) {
       <View style={styles.top}>
         <Text style={styles.counter}>
           {current.mode === "meet"
-            ? `New word · ${done} of ${startCount} learned`
-            : `${done} of ${startCount} learned · ${LEARN_RIGHT - Math.min(LEARN_RIGHT, stat?.study?.right || 0)} more right for this one`}
+            ? t("learn.counterMeet", { done, total: startCount })
+            : t("learn.counterQuiz", { done, total: startCount, more: LEARN_RIGHT - Math.min(LEARN_RIGHT, stat?.study?.right || 0) })}
         </Text>
         <Pressable onPress={() => onDone(tally)} hitSlop={8}>
-          <Text style={styles.link}>Stop</Text>
+          <Text style={styles.link}>{t("learn.stop")}</Text>
         </Pressable>
       </View>
       <ProgressBar value={startCount ? done / startCount : 0} />
@@ -73,7 +75,7 @@ export function LearnSession({ bank, lang, ids, progress, onDone }) {
         <View style={styles.stage}>
         <CardEnter key={turn} style={[shared.card, styles.card]}>
           <Harag thickness={12} />
-          <Text style={styles.eyebrow}>NEW WORD</Text>
+          <Text style={styles.eyebrow}>{t("learn.newWord")}</Text>
           <Text style={styles.word}>{entry.word}</Text>
           <Meanings entry={entry} lang={lang} />
           <Button
@@ -86,7 +88,7 @@ export function LearnSession({ bank, lang, ids, progress, onDone }) {
               setTurn((n) => n + 1);
             }}
           >
-            Got it
+            {t("common.gotIt")}
           </Button>
           <Pressable
             onPress={() =>
@@ -94,7 +96,7 @@ export function LearnSession({ bank, lang, ids, progress, onDone }) {
             }
             hitSlop={8}
           >
-            <Text style={styles.link}>I already know this</Text>
+            <Text style={styles.link}>{t("learn.knowIt")}</Text>
           </Pressable>
         </CardEnter>
         </View>
@@ -139,7 +141,7 @@ export function LearnSession({ bank, lang, ids, progress, onDone }) {
       <CardEnter key={turn} style={[shared.card, styles.card]}>
         <Harag thickness={12} />
         <Text style={styles.eyebrow}>
-          {current.mode === "check" ? "PROVE IT: WHICH VERB MEANS" : q.dir === "toGeez" ? `WHICH VERB MEANS (${LANGUAGE_LABEL[lang]})` : "WHAT DOES IT MEAN?"}
+          {current.mode === "check" ? t("learn.prove") : q.dir === "toGeez" ? t("learn.whichVerb", { lang: LANGUAGE_LABEL[lang] }) : t("learn.whatMeans")}
         </Text>
         <Text style={q.dir === "toGeez" ? [styles.prompt, scriptFont(q.prompt)] : styles.word}>{q.prompt}</Text>
         <View style={styles.wide}>
@@ -150,18 +152,18 @@ export function LearnSession({ bank, lang, ids, progress, onDone }) {
             <Text style={[styles.verdict, { color: right ? colors.success : colors.accentDark }]}>
               {current.mode === "check"
                 ? right
-                  ? "You know it. It moves straight to a 3-week review, and a new word takes its place."
-                  : "Not quite, so let's learn it."
+                  ? t("learn.provedRight")
+                  : t("learn.provedWrong")
                 : right
                   ? isLearning(progress.stats[current.id])
-                    ? "Right."
-                    : "Learned! It comes back tomorrow in ክለሳ."
-                  : "Not this time. It will come back in a moment."}
+                    ? t("learn.right")
+                    : t("learn.learned")
+                  : t("learn.notThisTime")}
             </Text>
             <Text style={styles.answerWord}>{entry.word}</Text>
             <Meanings entry={entry} lang={lang} />
             <Button style={styles.wide} onPress={goOn}>
-              Next
+              {t("learn.next")}
             </Button>
             <ReportMistake wordId={entry.id} word={entry.word} />
           </View>

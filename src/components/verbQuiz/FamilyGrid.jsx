@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { FAMILIES, familyProgress, hasLanguage } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { StackedBar, percent } from "./shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 const MIN = 76;
 const MAX = 100;
@@ -13,6 +14,7 @@ const GAP = spacing.sm;
 // many are known. Either way the bar underneath is that group's progress.
 // `best` (pick mode): the best quiz score per family, shown as the test result to beat.
 export function FamilyGrid({ bank, stats, mode, lang, selected = [], onPress, best = {} }) {
+  const t = useT();
   const [width, setWidth] = useState(0);
   const perRow = Math.max(1, Math.floor((width + GAP) / (MIN + GAP)));
   const tileWidth = width ? Math.min(MAX, (width - GAP * (perRow - 1)) / perRow) : MAX;
@@ -47,16 +49,16 @@ export function FamilyGrid({ bank, stats, mode, lang, selected = [], onPress, be
             <Text style={styles.count}>
               {mode === "pick"
                 ? empty
-                  ? "none"
+                  ? t("fam.none")
                   : available
                 : `${progress.counts.known + progress.counts.mastered}/${progress.total}`}
             </Text>
             <StackedBar counts={progress.counts} total={progress.total} height={4} style={styles.bar} />
             {mode === "progress" ? (
-              <Text style={styles.accuracy}>{progress.accuracy != null ? `${percent(progress.accuracy)} right` : " "}</Text>
+              <Text style={styles.accuracy}>{progress.accuracy != null ? t("fam.right", { p: percent(progress.accuracy) }) : " "}</Text>
             ) : null}
             {mode === "pick" ? (
-              <Text style={[styles.accuracy, best[family.id] && styles.best]}>{best[family.id] ? `best ${percent(best[family.id].score)}` : " "}</Text>
+              <Text style={[styles.accuracy, best[family.id] && styles.best]}>{best[family.id] ? t("fam.best", { p: percent(best[family.id].score) }) : " "}</Text>
             ) : null}
           </Pressable>
         );

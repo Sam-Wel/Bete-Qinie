@@ -4,6 +4,7 @@ import { useWindowDimensions } from "../hooks/useWindowDimensions";
 import Animated, { FadeInDown, FadeOutDown } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { fontFamily, radii, spacing, typography } from "../theme";
+import { tNow } from "../hooks/useAppLanguage";
 
 // Short messages that slide up above the tab bar and go away by themselves, with an
 // optional action ("Undo"). Callable from anywhere:
@@ -62,7 +63,7 @@ export function ToastHost() {
           accessibilityLiveRegion="polite"
           accessibilityRole="alert"
         >
-          <Pressable onPress={dismiss} style={styles.textWrap} accessibilityLabel={`${item.text}. Tap to dismiss.`}>
+          <Pressable onPress={dismiss} style={styles.textWrap} accessibilityLabel={tNow("common.tapToDismiss", { text: item.text })}>
             <Text style={styles.text}>{item.text}</Text>
           </Pressable>
           {item.action ? (

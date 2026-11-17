@@ -8,13 +8,21 @@ import { Icon } from "./ui/Icon";
 import { TextField } from "./ui/TextField";
 import { Sheet } from "./ui/Sheet";
 import { toast } from "./Toast";
+import { useT } from "../hooks/useAppLanguage";
 
-const KINDS = ["Wrong meaning", "Spelling", "Missing meaning", "Other"];
+// What is wrong. The English goes to the editors; the label is in the app's language.
+const KINDS = [
+  { key: "wrong", en: "Wrong meaning" },
+  { key: "spelling", en: "Spelling" },
+  { key: "missing", en: "Missing meaning" },
+  { key: "other", en: "Other" },
+];
 
 // "Report a mistake" under a word card: a short sheet that sends the word and what's
 // wrong to the editors' queue (supabase/admin_tools.sql report_word). Guests can
 // report too; nothing else about them is kept.
 export function ReportMistake({ wordId, word }) {
+  const t = useT();
   const { height } = useWindowDimensions();
   const [open, setOpen] = useState(false);
   const [kind, setKind] = useState(null);
@@ -34,12 +42,12 @@ export function ReportMistake({ wordId, word }) {
       setKind(null);
       setText("");
       setState("idle");
-      toast("Report sent. Thank you! An editor will look at it.");
+      toast(t("report.sent"));
       return;
     }
     setState("idle");
     setError(
-      e.code === "PGRST202" ? "Reporting isn't available yet. Please try again later." : e.message || "Couldn't send it. Please try again."
+      e.code === "PGRST202" ? t("report.unavailable") : t("report.failed")
     );
   };
 
@@ -47,36 +55,36 @@ export function ReportMistake({ wordId, word }) {
     <>
       <Pressable onPress={() => setOpen(true)} hitSlop={8} accessibilityRole="button" style={styles.link}>
         <Icon name="flag" size={14} color={colors.textMuted} />
-        <Text style={styles.linkText}>Report a mistake</Text>
+        <Text style={styles.linkText}>{t("report.link")}</Text>
       </Pressable>
 
-      <Sheet visible={open} onClose={close} label={`Report a mistake in ${word}`}>
+      <Sheet visible={open} onClose={close} label={t("report.in", { word })}>
         <View style={styles.head}>
-          <Text style={styles.kicker}>REPORT A MISTAKE</Text>
-          <Pressable onPress={close} hitSlop={10} accessibilityRole="button" accessibilityLabel="Close">
+          <Text style={styles.kicker}>{t("report.kicker")}</Text>
+          <Pressable onPress={close} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.close")}>
             <Icon name="close" size={20} color={colors.textSecondary} />
           </Pressable>
         </View>
         <Text style={styles.word}>{word}</Text>
         <ScrollView style={{ maxHeight: Math.max(260, height * 0.6) }} contentContainerStyle={styles.form} keyboardShouldPersistTaps="handled">
-          <Text style={styles.body}>What's wrong?</Text>
+          <Text style={styles.body}>{t("report.what")}</Text>
           <View style={styles.kinds}>
-            {KINDS.map((k) => (
+            {KINDS.map(({ key, en: k }) => (
               <Pressable
-                key={k}
+                key={key}
                 onPress={() => setKind(kind === k ? null : k)}
                 accessibilityRole="button"
                 accessibilityState={{ selected: kind === k }}
                 style={({ hovered, pressed }) => [styles.kind, kind === k && styles.kindOn, kind !== k && (hovered || pressed) && styles.kindHover]}
               >
-                <Text style={[styles.kindText, kind === k && styles.kindTextOn]}>{k}</Text>
+                <Text style={[styles.kindText, kind === k && styles.kindTextOn]}>{t(`report.kind.${key}`)}</Text>
               </Pressable>
             ))}
           </View>
-          <TextField value={text} onChangeText={setText} placeholder="What should it be? (optional)" multiline maxLength={400} />
+          <TextField value={text} onChangeText={setText} placeholder={t("report.placeholder")} multiline maxLength={400} />
           {error ? <Text style={styles.error}>{error}</Text> : null}
           <Button onPress={send} loading={state === "sending"} disabled={!message} style={styles.full}>
-            Send
+            {t("report.send")}
           </Button>
         </ScrollView>
       </Sheet>

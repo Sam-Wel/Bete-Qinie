@@ -9,6 +9,7 @@ import { WordProgressProvider } from "../context/WordProgressContext";
 import { ToastHost, toast } from "../components/Toast";
 import { DesignLab } from "../components/DesignLab";
 import { BookOpening } from "../components/manuscript/BookOpening";
+import { tNow } from "../hooks/useAppLanguage";
 
 SplashScreen.preventAutoHideAsync();
 
@@ -22,8 +23,8 @@ const NATIVE_FONTS = WEB ? {} : { Menbere_400Regular, Menbere_600SemiBold, Menbe
 function ConnectionToasts() {
   useEffect(() => {
     if (Platform.OS !== "web" || typeof window === "undefined") return undefined;
-    const offline = () => toast("You're offline. Your answers are saved on this device.", { duration: 4500 });
-    const online = () => toast("Back online.");
+    const offline = () => toast(tNow("net.offline"), { duration: 4500 });
+    const online = () => toast(tNow("net.online"));
     window.addEventListener("offline", offline);
     window.addEventListener("online", online);
     return () => {

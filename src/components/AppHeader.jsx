@@ -8,11 +8,12 @@ import { Brand } from "./DrawerContent";
 import { HelpButton } from "./HelpButton";
 import { Icon } from "./ui/Icon";
 import { InkReveal } from "./manuscript/InkReveal";
+import { useT } from "../hooks/useAppLanguage";
 
 // Sections with pages inside them (a blog post, a chanted ቅኔ): Back returns to the list.
 const NESTED = {
-  blog: { back: "/blog", section: "ቅኔ አበው", english: "Blog" },
-  zema: { back: "/zema", section: "ዜማ", english: "Chant" },
+  blog: { back: "/blog", section: "ቅኔ አበው", englishKey: "nav.blog" },
+  zema: { back: "/zema", section: "ዜማ", englishKey: "nav.chant" },
 };
 
 // Matches ScreenContainer's content column, so the title lines up with the page.
@@ -23,19 +24,20 @@ const COLUMN = 760;
 export function AppHeader({ route }) {
   const wide = useIsWide();
   const pathname = usePathname();
-  const info = pageInfo(route.name);
+  const t = useT();
+  const info = pageInfo(route.name, t);
   const nest = NESTED[route.name];
   const inPost = Boolean(nest) && pathname.startsWith(`${nest.back}/`);
   const backTo = inPost ? nest.back : info.backTo;
   const section = inPost ? nest.section : info.section;
-  const english = inPost ? nest.english : info.english;
+  const english = inPost ? t(nest.englishKey) : info.english;
   const titleFont = isEthiopic(info.title) ? styles.titleEthiopic : styles.titleLatin;
 
   const back = backTo ? (
     <Pressable
       onPress={() => router.navigate(backTo)}
       accessibilityRole="link"
-      accessibilityLabel={`Back to ${section || "previous page"}`}
+      accessibilityLabel={t("nav.backTo", { page: section || t("nav.previousPage") })}
       hitSlop={6}
       style={({ hovered }) => [styles.back, hovered && styles.backHover]}
     >

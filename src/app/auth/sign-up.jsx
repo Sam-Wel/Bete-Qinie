@@ -4,8 +4,10 @@ import { Link, router } from "expo-router";
 import { supabase } from "../../lib/supabaseClient";
 import { ScreenContainer, Card, TextField, Button, ScreenHeader } from "../../components/ui";
 import { colors, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 export default function SignUp() {
+  const t = useT();
   const [displayName, setDisplayName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -38,7 +40,7 @@ export default function SignUp() {
     if (data.session) {
       router.replace("/");
     } else {
-      setMessage("Check your email to confirm your account, then sign in.");
+      setMessage(t("auth.checkEmail"));
     }
   };
 
@@ -46,7 +48,7 @@ export default function SignUp() {
     <ScreenContainer scroll keyboardAvoiding center>
       <Card style={{ width: "100%", maxWidth: 420, gap: spacing.md }}>
         <ScreenHeader
-          title="Sign Up"
+          title={t("auth.signUpTitle")}
           onBack={() => (router.canGoBack() ? router.back() : router.replace("/"))}
         />
 
@@ -62,14 +64,14 @@ export default function SignUp() {
         ) : null}
 
         <TextField
-          label="Display Name"
+          label={t("auth.displayName")}
           value={displayName}
           onChangeText={setDisplayName}
-          placeholder="What should we call you?"
+          placeholder={t("auth.nameHint")}
         />
 
         <TextField
-          label="Email"
+          label={t("auth.email")}
           value={email}
           onChangeText={setEmail}
           autoCapitalize="none"
@@ -78,7 +80,7 @@ export default function SignUp() {
         />
 
         <TextField
-          label="Password"
+          label={t("auth.password")}
           value={password}
           onChangeText={setPassword}
           secureTextEntry
@@ -86,12 +88,12 @@ export default function SignUp() {
         />
 
         <Button variant="primary" loading={loading} onPress={handleSubmit} style={{ marginTop: spacing.sm }}>
-          Create Account
+          {t("auth.create")}
         </Button>
 
         <Link href="/auth/sign-in" style={{ alignSelf: "center", marginTop: spacing.xs }}>
           <Text style={[typography.body, { color: colors.primary }]}>
-            Already have an account? Sign in
+            {t("auth.haveAccount")}
           </Text>
         </Link>
       </Card>

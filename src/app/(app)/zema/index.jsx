@@ -5,14 +5,16 @@ import { QINE, QINE_TYPES } from "../../../data/qine";
 import { Harag } from "../../../components/manuscript/Harag";
 import { toGeez } from "../../../lib/geezNumerals";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../../theme";
+import { useT } from "../../../hooks/useAppLanguage";
 
 // ዜማ: ቅኔ to listen to, grouped by type. Each opens with its text and audio.
 export default function ZemaList() {
+  const t = useT();
   const groups = QINE_TYPES.map((t) => ({ ...t, items: QINE.filter((q) => q.type === t.key) })).filter((g) => g.items.length);
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
-      <Text style={styles.lead}>Listen to each ቅኔ as it is chanted, read along, and repeat any part until you have it.</Text>
+      <Text style={styles.lead}>{t("zema.lead")}</Text>
       {groups.map((g) => (
         <View key={g.key} style={styles.group}>
           <Text style={styles.groupTitle}>{g.name}</Text>

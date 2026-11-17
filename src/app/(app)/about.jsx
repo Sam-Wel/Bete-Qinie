@@ -8,27 +8,31 @@ import { Harag } from "../../components/manuscript/Harag";
 import { Story } from "../../components/manuscript/Story";
 import { useLexicon } from "../../hooks/useLexicon";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const CONTACT_EMAIL = "samuel.fessehaye477@gmail.com";
 
 // Each part of the app, told in the chapter where a learner meets it.
 const PART = {
-  dictionary: { href: "/", title: "መዝገበ ቃላት", english: "Dictionary", line: "Look up a word in ግዕዝ, ትግርኛ, አማርኛ or English." },
-  verbs: { href: "/verb-roots", title: "ግሲ", english: "Verbs", line: "Every verb by its ending, with its head (ርእስ) and its ርባታ." },
-  today: { href: "/today", title: "ዛሬ", english: "Today", line: "A small set of new words each day, learned step by step." },
-  review: { href: "/review", title: "ክለሳ", english: "Review", line: "Words come back just before you would forget them." },
-  quiz: { href: "/verb-quiz", title: "ግሲ ፈተና", english: "Quiz", line: "Test yourself family by family and watch your progress." },
-  games: { href: "/game", title: "ጨዋታዎች", english: "Games", line: "ቃል, ርእስ, ቀስት and more, played on the words you are learning." },
-  meters: { href: "/meaqeni", title: "መዐቀኒ", english: "Meters", line: "Measure a line of ቅኔ against the meters of each kind." },
-  zema: { href: "/zema", title: "ዜማ", english: "Chant", line: "Listen to ቅኔ chanted, and loop a line to learn it." },
-  blog: { href: "/blog", title: "ቅኔ አበው", english: "Classical ቅኔ", line: "Classical ቅኔ of the fathers, to read and study." },
+  dictionary: { href: "/", title: "መዝገበ ቃላት", nameKey: "nav.dictionary" },
+  verbs: { href: "/verb-roots", title: "ግሲ", nameKey: "nav.verbs" },
+  today: { href: "/today", title: "ዛሬ", nameKey: "nav.today" },
+  review: { href: "/review", title: "ክለሳ", nameKey: "nav.review" },
+  quiz: { href: "/verb-quiz", title: "ግሲ ፈተና", nameKey: "nav.quiz" },
+  games: { href: "/game", title: "ጨዋታዎች", nameKey: "nav.games" },
+  meters: { href: "/meaqeni", title: "መዐቀኒ", nameKey: "nav.meters" },
+  zema: { href: "/zema", title: "ዜማ", nameKey: "nav.chant" },
+  blog: { href: "/blog", title: "ቅኔ አበው", nameKey: "about.classical" },
 };
+
+const keyOf = (part) => Object.keys(PART).find((k) => PART[k] === part);
 
 const SEBERE = { ti: ["ሰበረ"], am: ["ሰበረ"], en: ["break", "shatter"] };
 // The paintings on this page, credited again in the colophon.
 const PAINTINGS = [ART.ewostatewos, ART.luke];
 
 function Parts({ items }) {
+  const t = useT();
   return (
     <View style={styles.parts}>
       {items.map((part, i) => (
@@ -40,9 +44,9 @@ function Parts({ items }) {
         >
           <View style={styles.partText}>
             <Text style={styles.partTitle}>
-              {part.title} <Text style={styles.partEnglish}>{part.english}</Text>
+              {part.title} <Text style={styles.partEnglish}>{t(part.nameKey)}</Text>
             </Text>
-            <Text style={styles.partLine2}>{part.line}</Text>
+            <Text style={styles.partLine2}>{t(`about.part.${keyOf(part)}`)}</Text>
           </View>
           <Icon name="chevron-forward" size={16} color={colors.textSecondary} />
         </Pressable>
@@ -56,43 +60,44 @@ function Parts({ items }) {
 export default function About() {
   const { release } = useLexicon();
   const appVersion = Constants.expoConfig?.version;
+  const t = useT();
 
   const chapters = [
     {
       key: "school",
       title: "ቅኔ ቤት",
-      english: "The school",
+      english: t("about.ch.school"),
       art: ART.ewostatewos,
       motion: "pushin",
       lead: (
         <View>
           <Text style={styles.opening}>ቤተ ቅኔ</Text>
-          <Text style={styles.openingLine}>Learn ግዕዝ the way the ቅኔ ቤት teaches it.</Text>
+          <Text style={styles.openingLine}>{t("about.lead")}</Text>
         </View>
       ),
       body: (
         <Text style={styles.body}>
-          ቤተ ቅኔ is for anyone learning ግዕዝ, the language of the church's books, prayers and ቅኔ. It starts where the church
-          schools start: the verbs (ግሲ), what they mean in ትግርኛ, አማርኛ and English, and how each one is conjugated (ርባታ)
-          after its head verb (ርእስ).
+          {t("about.school")}
         </Text>
       ),
     },
     {
       key: "books",
       title: "መጻሕፍት",
-      english: "The books",
+      english: t("about.ch.books"),
       art: ART.luke,
       sweep: true,
       body: (
         <>
           <Text style={styles.body}>
-            For centuries these books were copied by hand on parchment, with holy names and openings written in red and each
-            chapter opened by a woven ሐረግ.
+            {t("about.books1")}
           </Text>
           <Text style={styles.body}>
-            ቤተ ቅኔ's words come from two of them: <Text style={styles.rubric}>መጽሐፈ ግስ ወሰዋስው</Text> and{" "}
-            <Text style={styles.rubric}>ፈለገ ግስ</Text>.
+            {t("about.booksFrom")}
+            <Text style={styles.rubric}>መጽሐፈ ግስ ወሰዋስው</Text>
+            {t("about.and")}
+            <Text style={styles.rubric}>ፈለገ ግስ</Text>
+            {t("about.end")}
           </Text>
         </>
       ),
@@ -100,12 +105,11 @@ export default function About() {
     {
       key: "words",
       title: "ቃላት",
-      english: "The words",
+      english: t("about.ch.words"),
       body: (
         <>
           <Text style={styles.body}>
-            Look a word up in ግዕዝ, ትግርኛ, አማርኛ or English. Every verb comes with its ending, its head (ርእስ) and its ርባታ, set
-            under an arch like the canon tables at the front of a Gospel book.
+            {t("about.words")}
           </Text>
           <WordCard word="ሰበረ" meanings={SEBERE} formsOpen />
           <Parts items={[PART.dictionary, PART.verbs]} />
@@ -115,12 +119,11 @@ export default function About() {
     {
       key: "day",
       title: "ዕለት",
-      english: "The daily practice",
+      english: t("about.ch.day"),
       body: (
         <>
           <Text style={styles.body}>
-            Learn a few new words every day, review them just before you would forget them, and test yourself as you go. Your
-            progress stays on this device, or in your account if you sign in.
+            {t("about.day")}
           </Text>
           <Parts items={[PART.today, PART.review, PART.quiz]} />
         </>
@@ -129,12 +132,11 @@ export default function About() {
     {
       key: "qine",
       title: "ቅኔ ወዜማ",
-      english: "ቅኔ and ዜማ",
+      english: t("about.ch.qine"),
       body: (
         <>
           <Text style={styles.body}>
-            From the verbs it goes on to ቅኔ itself: the meters each kind is measured by, ቅኔ chanted aloud to learn line by
-            line, and the classical ቅኔ of the fathers to read and study.
+            {t("about.qine")}
           </Text>
           <Parts items={[PART.meters, PART.zema, PART.blog]} />
         </>
@@ -143,12 +145,11 @@ export default function About() {
     {
       key: "games",
       title: "ጨዋታ",
-      english: "The games",
+      english: t("about.ch.games"),
       body: (
         <>
           <Text style={styles.body}>
-            Practise with games played on the words you are learning: ቃል, the daily puzzle; quick rounds against the clock;
-            and Boss Battle, where your lamp carries you past four adversaries.
+            {t("about.games")}
           </Text>
           <Parts items={[PART.games]} />
         </>
@@ -157,12 +158,12 @@ export default function About() {
     {
       key: "begin",
       title: "ዛሬ",
-      english: "Begin today",
+      english: t("about.ch.begin"),
       body: (
         <>
-          <Text style={styles.body}>Start with today's words. A few minutes a day is enough.</Text>
+          <Text style={styles.body}>{t("about.begin")}</Text>
           <Button onPress={() => router.navigate("/today")} style={styles.begin}>
-            Start ዛሬ
+            {t("about.beginButton")}
           </Button>
         </>
       ),
@@ -172,28 +173,28 @@ export default function About() {
   const colophon = (
     <View style={styles.colophon}>
       <Harag pattern="checker" thickness={13} />
-      <Text style={styles.colophonTitle}>Colophon</Text>
-      <Text style={styles.body}>ቤተ ቅኔ is still being developed. More features are coming soon.</Text>
+      <Text style={styles.colophonTitle}>{t("colophon.title")}</Text>
+      <Text style={styles.body}>{t("colophon.dev")}</Text>
       <View style={styles.versions}>
         <View style={styles.versionRow}>
-          <Text style={styles.versionLabel}>App</Text>
+          <Text style={styles.versionLabel}>{t("colophon.app")}</Text>
           <Text style={styles.versionValue}>{appVersion || "—"}</Text>
         </View>
         <View style={styles.versionRow}>
-          <Text style={styles.versionLabel}>Dictionary data</Text>
-          <Text style={styles.versionValue}>{release ? `${release.tag.replace(/^data-/, "")} · released ${release.released_on}` : "—"}</Text>
+          <Text style={styles.versionLabel}>{t("colophon.data")}</Text>
+          <Text style={styles.versionValue}>{release ? t("colophon.released", { v: release.tag.replace(/^data-/, ""), date: release.released_on }) : "—"}</Text>
         </View>
       </View>
-      <Text style={styles.label}>Reference books</Text>
+      <Text style={styles.label}>{t("colophon.books")}</Text>
       <Text style={styles.body}>መጽሐፈ ግስ ወሰዋስው · ፈለገ ግስ</Text>
-      <Text style={styles.label}>Paintings</Text>
+      <Text style={styles.label}>{t("colophon.paintings")}</Text>
       {PAINTINGS.map((art) => (
         <Text key={art.base} style={styles.credit}>
           {art.credit}
         </Text>
       ))}
-      <Text style={styles.label}>Contact</Text>
-      <Text style={styles.body}>Questions, corrections, or ideas for ቤተ ቅኔ? Write to:</Text>
+      <Text style={styles.label}>{t("colophon.contact")}</Text>
+      <Text style={styles.body}>{t("colophon.write")}</Text>
       <Pressable
         onPress={() => Linking.openURL(`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("ቤተ ቅኔ")}`)}
         accessibilityRole="link"

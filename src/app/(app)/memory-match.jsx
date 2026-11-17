@@ -8,11 +8,13 @@ import { scriptFont, scriptFontBold } from "../../components/verbQuiz/shared";
 import { useVerbGame } from "../../hooks/useVerbGame";
 import { MEMORY_PAIRS, closeMisses, flipCard, memoryDeck, memoryDone, memoryScore, newMemory } from "../../lib/verbGames";
 import { colors, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const MISS_MS = 850;
 const GAP = 8;
 
 function Card({ card, up, matched, size, onPress }) {
+  const t = useT();
   const turn = useSharedValue(0);
   useEffect(() => {
     turn.value = withTiming(up ? 1 : 0, { duration: 260 });
@@ -31,7 +33,7 @@ function Card({ card, up, matched, size, onPress }) {
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityLabel={up ? card.text : "Hidden card"}
+      accessibilityLabel={up ? card.text : t("memory.hidden")}
       style={{ width: size, height: size * 1.15 }}
     >
       <Animated.View style={[styles.face, styles.back, back]}>
@@ -51,6 +53,7 @@ function Card({ card, up, matched, size, onPress }) {
 
 // Verb Memory Match: turn cards two at a time to pair each ግዕዝ verb with its meaning.
 export default function MemoryMatch() {
+  const t = useT();
   const game = useVerbGame("verb_memory");
   const [difficulty, setDifficulty] = useState("easy");
   const [memory, setMemory] = useState(null);
@@ -105,14 +108,14 @@ export default function MemoryMatch() {
   if (result) {
     body = (
       <GameResults
-        title="All matched"
+        title={t("memory.done")}
         score={result.score}
         isBest={result.isBest}
         stats={[
-          { value: result.pairs, label: "pairs" },
-          { value: result.moves, label: "moves" },
-          { value: `${Math.round(result.accuracy * 100)}%`, label: "accuracy", tone: colors.success },
-          { value: `${result.seconds}s`, label: "time" },
+          { value: result.pairs, label: t("stat.pairs") },
+          { value: result.moves, label: t("stat.moves") },
+          { value: `${Math.round(result.accuracy * 100)}%`, label: t("stat.accuracy"), tone: colors.success },
+          { value: `${result.seconds}s`, label: t("stat.time") },
         ]}
         missedIds={game.missedIds()}
         bank={game.bank}
@@ -129,7 +132,7 @@ export default function MemoryMatch() {
             {memory.matched.size} / {pairs} pairs
           </Text>
           <Text style={styles.hudText}>
-            {memory.moves} moves · {seconds}s
+            {t("memory.hud", { moves: memory.moves, s: seconds })}
           </Text>
         </View>
         <View onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>
@@ -148,15 +151,15 @@ export default function MemoryMatch() {
             : null}
         </View>
         </View>
-        <Text style={styles.footer}>Pair each ግዕዝ verb (gold) with its meaning (white). Fewer moves score more.</Text>
+        <Text style={styles.footer}>{t("memory.footer")}</Text>
       </View>
     );
   } else {
     body = (
       <StartCard
         emoji="🃏"
-        lead="Turn two cards at a time. Pair every ግዕዝ verb with its meaning."
-        rules={["Easy 4 pairs · Medium 8 · Hard 12", "Fewer moves and less time score more", "Verbs you've missed before come up first"]}
+        lead={t("memory.lead")}
+        rules={t("memory.rules")}
         best={game.best}
         onStart={start}
       >

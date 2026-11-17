@@ -3,27 +3,27 @@
 
 export const NAV_GROUPS = [
   {
-    label: "LEARN",
+    labelKey: "nav.group.learn",
     items: [
-      { route: "index", href: "/", title: "መዝገበ ቃላት", english: "Dictionary", icon: "book-outline" },
-      { route: "verb-roots", href: "/verb-roots", title: "ግሲ", english: "Verbs", icon: "list-outline" },
-      { route: "meaqeni", href: "/meaqeni", title: "መዐቀኒ", english: "Meters", icon: "grid-outline" },
-      { route: "zema", href: "/zema", title: "ዜማ", english: "Chant", icon: "musical-notes-outline" },
+      { route: "index", href: "/", title: "መዝገበ ቃላት", englishKey: "nav.dictionary", icon: "book-outline" },
+      { route: "verb-roots", href: "/verb-roots", title: "ግሲ", englishKey: "nav.verbs", icon: "list-outline" },
+      { route: "meaqeni", href: "/meaqeni", title: "መዐቀኒ", englishKey: "nav.meters", icon: "grid-outline" },
+      { route: "zema", href: "/zema", title: "ዜማ", englishKey: "nav.chant", icon: "musical-notes-outline" },
     ],
   },
   {
-    label: "PRACTISE",
+    labelKey: "nav.group.practise",
     items: [
-      { route: "today", href: "/today", title: "ዛሬ", english: "Today", icon: "today-outline", badge: "today" },
-      { route: "review", href: "/review", title: "ክለሳ", english: "Review", icon: "refresh-outline" },
-      { route: "progress", href: "/progress", title: "እድገት", english: "Progress", icon: "stats-chart-outline" },
-      { route: "verb-quiz", href: "/verb-quiz", title: "ግሲ ፈተና", english: "Quiz", icon: "quiz-outline" },
-      { route: "game", href: "/game", title: "ጨዋታዎች", english: "Games", icon: "game-controller-outline" },
+      { route: "today", href: "/today", title: "ዛሬ", englishKey: "nav.today", icon: "today-outline", badge: "today" },
+      { route: "review", href: "/review", title: "ክለሳ", englishKey: "nav.review", icon: "refresh-outline" },
+      { route: "progress", href: "/progress", title: "እድገት", englishKey: "nav.progress", icon: "stats-chart-outline" },
+      { route: "verb-quiz", href: "/verb-quiz", title: "ግሲ ፈተና", englishKey: "nav.quiz", icon: "quiz-outline" },
+      { route: "game", href: "/game", title: "ጨዋታዎች", englishKey: "nav.games", icon: "game-controller-outline" },
     ],
   },
   {
-    label: "READ",
-    items: [{ route: "blog", href: "/blog", title: "ቅኔ አበው", english: "Blog", icon: "newspaper-outline" }],
+    labelKey: "nav.group.read",
+    items: [{ route: "blog", href: "/blog", title: "ቅኔ አበው", englishKey: "nav.blog", icon: "newspaper-outline" }],
   },
 ];
 
@@ -33,38 +33,44 @@ export const TABS = [
   { route: "verb-roots", href: "/verb-roots", label: "ግሲ", icon: "list-outline" },
   { route: "today", href: "/today", label: "ዛሬ", icon: "today-outline", badge: "today" },
   { route: "game", href: "/game", label: "ጨዋታ", icon: "game-controller-outline" },
-  { route: "more", href: "/more", label: "More", icon: "more-horizontal", latin: true },
+  { route: "more", href: "/more", labelKey: "nav.more", icon: "more-horizontal", latin: true },
 ];
 
-const GAME = (title, english) => ({ title, english, parent: "game", backTo: "/game" });
+// title: a ግዕዝ name, or titleKey for a name that is translated.
+const GAME = (title, englishKey) => ({ title, englishKey, parent: "game", backTo: "/game" });
+const GAME_T = (titleKey) => ({ titleKey, parent: "game", backTo: "/game" });
 
 // Pages that aren't sections themselves: games open from the Games hub.
 const EXTRA_PAGES = {
   shooter: GAME("ቀስት"),
   kal: GAME("ቃል"),
-  "memory-match": GAME("Memory Match"),
-  "guess-action": GAME("Guess the Action"),
-  unscramble: GAME("Unscramble the Verb"),
-  lightning: GAME("Lightning Round"),
-  "verb-sort": GAME("Sorting Challenge"),
-  "boss-battle": GAME("Boss Battle"),
-  heads: GAME("ርእስ", "Heads"),
-  account: { title: "Account" },
-  about: { title: "ስለ ቤተ ቅኔ", english: "About" },
-  more: { title: "ቤተ ቅኔ", english: "Everything in the app" },
+  "memory-match": GAME_T("game.memory"),
+  "guess-action": GAME_T("game.guess"),
+  unscramble: GAME_T("game.unscramble"),
+  lightning: GAME_T("game.lightning"),
+  "verb-sort": GAME_T("game.sort"),
+  "boss-battle": GAME_T("game.boss"),
+  heads: GAME("ርእስ", "game.heads"),
+  account: { titleKey: "nav.account" },
+  about: { title: "ስለ ቤተ ቅኔ", englishKey: "nav.about" },
+  more: { title: "ቤተ ቅኔ", englishKey: "nav.everything" },
 };
 
-const SECTIONS = Object.fromEntries(
-  NAV_GROUPS.flatMap((g) => g.items.map((item) => [item.route, { ...item, section: g.label }]))
-);
+const SECTIONS = Object.fromEntries(NAV_GROUPS.flatMap((g) => g.items.map((item) => [item.route, { ...item, sectionKey: g.labelKey }])));
 
-// Header details for a drawer route: title, English name, section label, back target.
-export function pageInfo(route) {
-  if (SECTIONS[route]) return SECTIONS[route];
-  const extra = EXTRA_PAGES[route];
-  if (!extra) return { title: "" };
-  const parent = extra.parent && SECTIONS[extra.parent];
-  return { ...extra, section: parent ? parent.title : undefined };
+// Header details for a drawer route: title, its name in the app's language, section
+// label and back target. t (from useT) turns the keys into words; without it the keys
+// come back as they are.
+export function pageInfo(route, t = (key) => key) {
+  const item = SECTIONS[route] || EXTRA_PAGES[route];
+  if (!item) return { title: "" };
+  const parent = item.parent && SECTIONS[item.parent];
+  return {
+    ...item,
+    title: item.title ?? t(item.titleKey),
+    english: item.englishKey ? t(item.englishKey) : undefined,
+    section: parent ? parent.title : item.sectionKey ? t(item.sectionKey) : undefined,
+  };
 }
 
 // Which section a route belongs to, for highlighting the sidebar and tabs.

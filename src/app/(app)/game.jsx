@@ -11,26 +11,27 @@ import { useKalHistory } from "../../hooks/useKalHistory";
 import { useLexicon } from "../../hooks/useLexicon";
 import { dateKey, stats as kalStats } from "../../lib/kal";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // Game art sits on the same dark tile in both themes, like the games themselves.
 const ART_BG = "#17110a";
 const ART_GOLD = "#e0a52a";
 
 const ARCADE = [
-  { route: "/shooter", type: "verb_shooter", title: "ቀስት", line: "Shoot the right verb in time", icon: "bow-arrow" },
-  { route: "/lightning", type: "verb_lightning_60", title: "Lightning Round", line: "Beat the clock, build combos", icon: "zap" },
-  { route: "/boss-battle", type: "verb_boss", title: "Boss Battle", line: "Four bosses, rising difficulty", icon: "swords" },
+  { route: "/shooter", type: "verb_shooter", title: "ቀስት", lineKey: "games.line.shooter", icon: "bow-arrow" },
+  { route: "/lightning", type: "verb_lightning_60", titleKey: "game.lightning", lineKey: "games.line.lightning", icon: "zap" },
+  { route: "/boss-battle", type: "verb_boss", titleKey: "game.boss", lineKey: "games.line.boss", icon: "swords" },
 ];
 
 const CALM = [
-  { route: "/memory-match", type: "verb_memory", title: "Memory Match", line: "Pair each verb with its meaning", icon: "layers" },
-  { route: "/guess-action", type: "verb_guess_action", title: "Guess the Action", line: "See it, name the verb", icon: "eye" },
-  { route: "/unscramble", type: "verb_unscramble", title: "Unscramble", line: "Put the letters back in order", icon: "shuffle" },
-  { route: "/verb-sort", type: "verb_sort", title: "Sorting", line: "Group verbs by what they mean", icon: "folders" },
+  { route: "/memory-match", type: "verb_memory", titleKey: "game.memory", lineKey: "games.line.memory", icon: "layers" },
+  { route: "/guess-action", type: "verb_guess_action", titleKey: "game.guess", lineKey: "games.line.guess", icon: "eye" },
+  { route: "/unscramble", type: "verb_unscramble", titleKey: "game.unscrambleShort", lineKey: "games.line.unscramble", icon: "shuffle" },
+  { route: "/verb-sort", type: "verb_sort", titleKey: "game.sortShort", lineKey: "games.line.sort", icon: "folders" },
 ];
 
 // Needs the book's verb list (a lexicon release) in the database; hidden until then.
-const HEADS = { route: "/heads", type: "verb_heads", title: "ርእስ", line: "Which head (ርእስ) does the verb follow?", icon: "network" };
+const HEADS = { route: "/heads", type: "verb_heads", title: "ርእስ", lineKey: "games.line.heads", icon: "network" };
 
 function Art({ game, size = 52 }) {
   return (
@@ -45,8 +46,10 @@ function Art({ game, size = 52 }) {
 }
 
 function GameTile({ game, basis }) {
+  const t = useT();
   const scores = useGameScores(game.type);
-  const best = scores.ready && scores.best != null ? `Best ${scores.best}` : null;
+  const best = scores.ready && scores.best != null ? t("games.best", { n: scores.best }) : null;
+  const title = game.title ?? t(game.titleKey);
   return (
     <Pressable
       onPress={() => router.push(game.route)}
@@ -55,11 +58,11 @@ function GameTile({ game, basis }) {
     >
       <Art game={game} />
       <View style={{ flex: 1, minWidth: 0, gap: 2 }}>
-        <Text style={/[ሀ-፿]/.test(game.title) ? styles.tileTitleEthiopic : styles.tileTitle} numberOfLines={1}>
-          {game.title}
+        <Text style={/[ሀ-፿]/.test(title) ? styles.tileTitleEthiopic : styles.tileTitle} numberOfLines={1}>
+          {title}
         </Text>
         <Text style={styles.tileLine} numberOfLines={2}>
-          {game.line}
+          {t(game.lineKey)}
         </Text>
         {best ? <Text style={styles.best}>{best}</Text> : null}
       </View>
@@ -90,6 +93,7 @@ function Section({ label, children }) {
 // ጨዋታዎች: small games on the dictionary's Ge'ez verbs. Every answer counts
 // toward the same word progress as ግሲ ፈተና and ክለሳ.
 export default function Games() {
+  const t = useT();
   const kal = useKalHistory();
   const { available: lexiconReady } = useLexicon();
   const calm = lexiconReady ? [...CALM, HEADS] : CALM;
@@ -99,10 +103,10 @@ export default function Games() {
   const kalDone = kal.ready && kal.history.some((h) => h.date === dateKey());
   const streak = kal.ready ? kalStats(kal.history).current : 0;
   const kalLine = kalDone
-    ? `Today's done · ${streak}-day streak`
+    ? t("games.kalDone", { n: streak })
     : streak
-      ? `Keep your ${streak}-day streak going`
-      : "Guess today's three-letter verb";
+      ? t("games.kalKeep", { n: streak })
+      : t("games.kalNew");
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
@@ -115,12 +119,12 @@ export default function Games() {
         >
           <KalPreview />
           <View style={{ flex: 1, minWidth: 0, gap: 2 }}>
-            <Text style={styles.eyebrow}>TODAY'S PUZZLE</Text>
+            <Text style={styles.eyebrow}>{t("games.puzzle")}</Text>
             <Text style={styles.featureTitle}>ቃል</Text>
             <Text style={styles.tileLine}>{kalLine}</Text>
           </View>
           <View style={styles.play}>
-            <Text style={styles.playText}>{kalDone ? "Open" : "Play"}</Text>
+            <Text style={styles.playText}>{t(kalDone ? "games.open" : "games.play")}</Text>
           </View>
         </Pressable>
 
@@ -129,24 +133,24 @@ export default function Games() {
           accessibilityRole="link"
           style={({ hovered, pressed }) => [styles.side, (hovered || pressed) && styles.tileHover]}
         >
-          <Text style={styles.eyebrow}>ዛሬ · TODAY'S WORDS</Text>
+          <Text style={styles.eyebrow}>{t("games.todayWords")}</Text>
           <Text style={styles.dueCount}>
             {today.learned + today.skipped}/{today.total}
           </Text>
           <Text style={styles.tileLine}>
-            {badges.due ? `${badges.due} due in ክለሳ · ` : ""}
-            {today.total && !today.left ? "All learned ›" : "Learn them, then play ›"}
+            {badges.due ? t("games.dueInReview", { n: badges.due }) : ""}
+            {t(today.total && !today.left ? "games.allLearned" : "games.learnThenPlay")}
           </Text>
         </Pressable>
       </View>
 
-      <Section label="ARCADE · FAST">
+      <Section label={t("games.arcade")}>
         {ARCADE.map((g) => (
           <GameTile key={g.route} game={g} basis={200} />
         ))}
       </Section>
 
-      <Section label="CALM · NO TIMER">
+      <Section label={t("games.calm")}>
         {calm.map((g) => (
           <GameTile key={g.route} game={g} basis={300} />
         ))}

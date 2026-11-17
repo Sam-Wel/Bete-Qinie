@@ -5,6 +5,7 @@ import { MeterPicker, lastMeter } from "./MeterPicker";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { LINE_TYPES, ORDINALS, buildMeasureTable, haregRows, meterTables } from "../lib/keneMeters";
 import { useKeneMeters } from "../hooks/useKeneMeters";
+import { useT } from "../hooks/useAppLanguage";
 
 const countSlots = (line) => line.parts.reduce((n, part) => n + (part.kind === "hareg" ? 1 : 2), 0);
 
@@ -46,6 +47,7 @@ function HaregTable({ rows, title, note }) {
 // on the meter last used there. A table's own name is shown only when a meter has more
 // than one, so a single table isn't headed by the meter's name a second time.
 export function MeterTables() {
+  const t = useT();
   const { meters } = useKeneMeters();
   const [meterId, setMeterId] = useState(() => lastMeter() ?? meters[0].id);
   const meter = meters.find((m) => m.id === meterId) ?? meters[0];
@@ -62,7 +64,7 @@ export function MeterTables() {
         meters={meters}
         meterId={meter.id}
         onPick={(next) => setMeterId(next.id)}
-        note={`${meter.lines.length} lines · ${segments} segments`}
+        note={t("meter.linesSegments", { lines: meter.lines.length, segments })}
       />
 
       <View style={styles.tables}>
@@ -71,12 +73,12 @@ export function MeterTables() {
           return <KeneMeasureTable key={table.id} {...built} title={tables.length > 1 ? built.title : null} />;
         })}
 
-        {hareg.length ? <HaregTable rows={hareg} title="ሐረግ" note="Optional in every line." /> : null}
+        {hareg.length ? <HaregTable rows={hareg} title="ሐረግ" note={t("meter.optionalEvery")} /> : null}
         {named.length ? (
           <HaregTable
             rows={named}
             title={[...new Set(named.map((row) => row.label))].join(" · ")}
-            note="Measured on their own, not in a pair."
+            note={t("meter.ownMeasure")}
           />
         ) : null}
       </View>

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { bank } from "./helpers.mjs";
 import { addDays, bestByFamily, startOfDay } from "../src/lib/verbQuiz.js";
 import { learnedPerWeek, reviewForecast, stageCounts } from "../src/lib/progress.js";
-import { HELP } from "../src/lib/help.js";
+import { HELP, helpFor } from "../src/lib/help.js";
 import { NAV_GROUPS } from "../src/lib/navigation.js";
 
 const NOW = new Date(2026, 10, 13, 10).getTime();
@@ -43,5 +43,5 @@ test("the review forecast puts overdue words today", () => {
 });
 
 test("every section in the menu has a guide", () => {
-  for (const item of NAV_GROUPS.flatMap((g) => g.items)) assert.ok(HELP[item.route], `no guide for ${item.route}`);
+  for (const item of NAV_GROUPS.flatMap((g) => g.items)) assert.ok(helpFor(item.route), `no guide for ${item.route}`);
 });

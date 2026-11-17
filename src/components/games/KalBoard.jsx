@@ -20,6 +20,7 @@ import {
   splitFidel,
 } from "../../lib/kal";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 export const MARK_COLORS = {
   exact: "#4a7a3a",
@@ -61,16 +62,17 @@ function Tile({ ch, mark, active, size }) {
 }
 
 export function KalLegend() {
+  const t = useT();
   return (
     <View style={styles.legend}>
-      {MARK_HELP.map(([mark, ch, text]) => (
+      {MARK_HELP.map(([mark, ch]) => (
         <View key={mark} style={styles.legendRow}>
           <View
             style={[styles.legendTile, { backgroundColor: MARK_COLORS[mark] }]}
           >
             <Text style={styles.legendTileText}>{ch}</Text>
           </View>
-          <Text style={styles.legendText}>{text}</Text>
+          <Text style={styles.legendText}>{t(`kal.mark.${mark}`)}</Text>
         </View>
       ))}
     </View>
@@ -88,6 +90,7 @@ export function KalBoard({
   onSubmit,
   check,
 }) {
+  const t = useT();
   const [current, setCurrent] = useState([]);
   const [open, setOpen] = useState(null); // consonant whose orders are showing
   const [message, setMessage] = useState(null);
@@ -224,7 +227,7 @@ export function KalBoard({
             </View>
           ) : (
             <Text style={[styles.keyboardHint, c.keyboardHint]}>
-              Tap a consonant, then pick its form.
+              {t("kal.tapConsonant")}
             </Text>
           )}
 
@@ -262,7 +265,7 @@ export function KalBoard({
                 hovered && styles.keyHover,
               ]}
             >
-              <Text style={styles.actionText}>⌫ Delete</Text>
+              <Text style={styles.actionText}>{t("kal.delete")}</Text>
             </Pressable>
             <Pressable
               onPress={submit}
@@ -280,7 +283,7 @@ export function KalBoard({
                   current.length === WORD_LENGTH && styles.enterText,
                 ]}
               >
-                Guess ↵
+                {t("kal.guess")}
               </Text>
             </Pressable>
           </View>

@@ -6,6 +6,7 @@ import { LANGUAGES } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { Meanings, useSavedToReview } from "../verbQuiz/QuizPlay";
 import { shared } from "../verbQuiz/shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 function Stat({ value, label, tone }) {
   return (
@@ -22,6 +23,7 @@ function Stat({ value, label, tone }) {
 // `progressNote` replaces the line about word progress (null hides it), for games
 // that don't change study records.
 export function GameResults({ title, score, isBest, stats = [], missedIds = [], bank, lang, signedIn, onAgain, children, progressNote }) {
+  const t = useT();
   const review = useSavedToReview();
   const missed = missedIds.map((id) => bank.byId[id]).filter(Boolean);
   const unsaved = missed.filter((e) => !review.saved(e.id)).map((e) => e.id);
@@ -30,7 +32,7 @@ export function GameResults({ title, score, isBest, stats = [], missedIds = [], 
   return (
     <Animated.View entering={FadeIn.duration(250)}>
       <View style={[shared.card, styles.card]}>
-        <Text style={[styles.kicker, isBest && { color: colors.success }]}>{isBest ? "New best!" : title}</Text>
+        <Text style={[styles.kicker, isBest && { color: colors.success }]}>{isBest ? t("results.newBest") : title}</Text>
         <Text style={styles.score}>{score}</Text>
         {stats.length ? (
           <View style={styles.stats}>
@@ -41,7 +43,7 @@ export function GameResults({ title, score, isBest, stats = [], missedIds = [], 
         ) : null}
         {progressNote === undefined ? (
           <Text style={[shared.muted, { textAlign: "center" }]}>
-            Saved to your word progress{signedIn ? "" : " on this device"}. Missed verbs come back in ክለሳ.
+            {t(signedIn ? "results.savedAccount" : "results.savedDevice")}
           </Text>
         ) : progressNote ? (
           <Text style={[shared.muted, { textAlign: "center" }]}>{progressNote}</Text>
@@ -49,7 +51,7 @@ export function GameResults({ title, score, isBest, stats = [], missedIds = [], 
         {children}
         <View style={styles.actions}>
           <Button size="sm" onPress={onAgain}>
-            Play again
+            {t("results.playAgain")}
           </Button>
           {missed.length ? (
             <Button
@@ -57,7 +59,7 @@ export function GameResults({ title, score, isBest, stats = [], missedIds = [], 
               variant="secondary"
               onPress={() => router.push({ pathname: "/verb-quiz", params: { words: missed.map((e) => e.id).join(",") } })}
             >
-              {`Practise the ${missed.length} missed`}
+              {t("results.practiseMissed", { n: missed.length })}
             </Button>
           ) : null}
         </View>
@@ -66,9 +68,9 @@ export function GameResults({ title, score, isBest, stats = [], missedIds = [], 
       {missed.length ? (
         <View style={styles.missed}>
           <View style={styles.missedHeader}>
-            <Text style={styles.sectionLabel}>TO LEARN</Text>
+            <Text style={styles.sectionLabel}>{t("results.toLearn")}</Text>
             <Button size="sm" variant="ghost" disabled={!unsaved.length} onPress={() => review.save(unsaved)}>
-              {unsaved.length ? `Add ${unsaved.length} to ክለሳ` : "All in ክለሳ ✓"}
+              {unsaved.length ? t("results.addToReview", { n: unsaved.length }) : t("results.allInReview")}
             </Button>
           </View>
           {missed.map((entry) => (

@@ -2,12 +2,14 @@ import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Icon } from "./ui/Icon";
 import { colors, fontFamily, spacing } from "../theme";
+import { useT } from "../hooks/useAppLanguage";
 
 // The meter the page works on, written like a measured segment: its name on a gold line
 // and a small caption beneath. Tapping it opens the list of meters; picking one folds the
 // list again (like ግሲ's word list). `note` replaces the caption's "Meter"; `right` sits
 // at the far end of the row (the progress count, say).
-export function MeterPicker({ meters, meterId, onPick, note = "Meter", right = null }) {
+export function MeterPicker({ meters, meterId, onPick, note, right = null }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const meter = meters.find((m) => m.id === meterId) ?? meters[0];
 
@@ -18,7 +20,7 @@ export function MeterPicker({ meters, meterId, onPick, note = "Meter", right = n
           onPress={() => setOpen((v) => !v)}
           accessibilityRole="button"
           accessibilityState={{ expanded: open }}
-          accessibilityLabel={`${meter.title}: choose another meter`}
+          accessibilityLabel={t("meter.chooseAnother", { meter: meter.title })}
           style={({ hovered, focused }) => [styles.current, (hovered || focused) && styles.currentHover]}
         >
           <View style={styles.currentLine}>
@@ -26,8 +28,8 @@ export function MeterPicker({ meters, meterId, onPick, note = "Meter", right = n
             <Icon name={open ? "chevron-up" : "chevron-down"} size={15} color={colors.textMuted} />
           </View>
           <Text style={styles.caption}>
-            {`${note}  ·  `}
-            <Text style={styles.captionAction}>{open ? "close" : "change"}</Text>
+            {`${note ?? t("meter.picker")}  ·  `}
+            <Text style={styles.captionAction}>{t(open ? "meter.close" : "meter.change")}</Text>
           </Text>
         </Pressable>
         {right}

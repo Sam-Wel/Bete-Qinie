@@ -25,6 +25,7 @@ import { useKeneMeters } from "../hooks/useKeneMeters";
 import { useAuth } from "../context/AuthContext";
 import { supabase } from "../lib/supabaseClient";
 import { clearDraft, draftFits, hasContent, loadDraft, saveDraft } from "../lib/meaqeniDraft";
+import { useT } from "../hooks/useAppLanguage";
 
 const SPRING = { damping: 15, stiffness: 300 };
 const EMPTY = { type: null, count: null, text: "", skipped: false };
@@ -131,6 +132,7 @@ function Toggle({ hint, options, activeKey, onSelect }) {
 const LINE_HEIGHT = 28;
 
 function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onChangeText, onLayout }) {
+  const t = useT();
   const measured = !unused && Boolean(value.type) && value.count != null && !value.skipped;
   const result = unused ? null : value.skipped ? "none" : measured ? `${TYPE_LABEL[value.type]} ${value.count}` : null;
 
@@ -163,7 +165,7 @@ function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onC
         onPress={onMeasure}
         hitSlop={8}
         accessibilityRole="button"
-        accessibilityLabel={`${slot.label}: measure`}
+        accessibilityLabel={t("meter.measureLabel", { slot: slot.label })}
         style={({ hovered, focused }) => [styles.caption, (hovered || focused) && styles.captionHover]}
       >
         <Text style={styles.captionName} numberOfLines={1}>
@@ -179,7 +181,7 @@ function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onC
           ) : active && !unused ? (
             <>
               {"  ·  "}
-              <Text style={styles.captionAction}>measure</Text>
+              <Text style={styles.captionAction}>{t("meter.measure")}</Text>
             </>
           ) : null}
         </Text>
@@ -189,6 +191,7 @@ function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onC
 }
 
 export function MeterChecker() {
+  const t = useT();
   const { meters } = useKeneMeters();
   const [meterId, setMeterId] = useState(METERS[0].id);
   // Saved edits only change what the tables contain, never the slot layout, so state
@@ -381,7 +384,7 @@ export function MeterChecker() {
       setSaved({ tone: "error", text: saveError.message });
       return;
     }
-    setSaved({ tone: "ok", text: "Saved." });
+    setSaved({ tone: "ok", text: t("meter.saved") });
     setRestored(false);
     clearDraft();
   };
@@ -425,11 +428,11 @@ export function MeterChecker() {
       />
 
       <Text style={styles.meterSubtitle}>
-        Write each segment on its line, then tap measure beneath it.
-        {optionalCount ? ` ${optionalCount} optional.` : ""}
+        {t("meter.subtitle")}
+        {optionalCount ? t("meter.optional", { n: optionalCount }) : ""}
       </Text>
 
-      {restored ? <Text style={styles.restored}>Your unfinished work is back.</Text> : null}
+      {restored ? <Text style={styles.restored}>{t("meter.restored")}</Text> : null}
 
       {slotsByLine.map((slots, lineIndex) => {
         const cells = slots.map((slot) => {
@@ -484,8 +487,8 @@ export function MeterChecker() {
       {complete ? (
         <Animated.View entering={FadeIn.duration(320)} style={styles.finale}>
           <Harag thickness={14} />
-          <Text style={styles.finaleTitle}>It fits</Text>
-          <Text style={styles.finaleSubtitle}>All lines fit {meter.title}.</Text>
+          <Text style={styles.finaleTitle}>{t("meter.fits")}</Text>
+          <Text style={styles.finaleSubtitle}>{t("meter.allFit", { meter: meter.title })}</Text>
 
           {slotsByLine.map((slots, index) => {
             const used = slots.filter((slot) => state[index].slots[slot.key].type && neededOf(index, slot));
@@ -512,7 +515,7 @@ export function MeterChecker() {
               <TextInput
                 value={title}
                 onChangeText={setTitle}
-                placeholder="Title"
+                placeholder={t("meter.title")}
                 placeholderTextColor={colors.textMuted}
                 style={styles.saveTitle}
               />
@@ -524,15 +527,15 @@ export function MeterChecker() {
                   (saving || !title.trim() || !poemText()) && styles.saveButtonOff,
                 ]}
               >
-                <Text style={styles.saveButtonText}>{saving ? "..." : "Save"}</Text>
+                <Text style={styles.saveButtonText}>{saving ? "..." : t("meter.save")}</Text>
               </Pressable>
             </View>
           ) : (
-            <Text style={styles.saveHint}>Sign in to save this ቅኔ.</Text>
+            <Text style={styles.saveHint}>{t("meter.signIn")}</Text>
           )}
 
           {!poemText() && user ? (
-            <Text style={styles.saveHint}>Type the words into the cells to save this one.</Text>
+            <Text style={styles.saveHint}>{t("meter.typeWords")}</Text>
           ) : null}
           {saved ? (
             <Text style={saved.tone === "error" ? styles.saveError : styles.saveOk}>{saved.text}</Text>
@@ -542,7 +545,7 @@ export function MeterChecker() {
 
       {touched ? (
         <Pressable onPress={reset} style={styles.resetButton}>
-          <Text style={styles.resetText}>Start over</Text>
+          <Text style={styles.resetText}>{t("meter.startOver")}</Text>
         </Pressable>
       ) : null}
 
@@ -575,7 +578,7 @@ export function MeterChecker() {
 
                 {sheet.part.kind === "medeb" && sheet.part.sourceChoice && !sheet.measure.fixed ? (
                   <Toggle
-                    hint="Measure by"
+                    hint={t("meter.measureBy")}
                     options={MEASURE_SOURCES}
                     activeKey={sheet.measure.source}
                     onSelect={(source) => patchPart(measuring.line, sheet.slot.part, { source })}
@@ -584,7 +587,7 @@ export function MeterChecker() {
 
                 {sheet.part.kind !== "hareg" && sheet.part.tables.length > 1 ? (
                   <Toggle
-                    hint="Measure by"
+                    hint={t("meter.measureBy")}
                     options={sheet.part.tables.map((table, i) => ({ key: i, label: table.name }))}
                     activeKey={sheet.config.table}
                     onSelect={(table) => patchPart(measuring.line, sheet.slot.part, { table })}
@@ -593,20 +596,20 @@ export function MeterChecker() {
 
                 {!sheet.needed ? (
                   <Text style={styles.waitingText}>
-                    Nothing is measured here — the {sheet.leadLabel} stands on its own or was left out.
+                    {t("meter.standsAlone", { lead: sheet.leadLabel })}
                   </Text>
                 ) : sheet.options ? (
                   <OptionMatrix
                     options={sheet.options}
                     value={sheet.value}
                     optional={Boolean(sheet.slot.optional)}
-                    skipLabel={sheet.slot.kind === "hareg" ? "No ሐረግ" : "None"}
+                    skipLabel={t(sheet.slot.kind === "hareg" ? "meter.noHareg" : "meter.none")}
                     onPick={(type, count) => pick(measuring.line, sheet.slot.key, type, count)}
                     onSkip={() => skip(measuring.line, sheet.slot.key, sheet.value.skipped)}
                   />
                 ) : (
                   <Text style={styles.waitingText}>
-                    Measure {sheet.leadLabel} first — it decides what can go here.
+                    {t("meter.measureFirst", { lead: sheet.leadLabel })}
                   </Text>
                 )}
               </>

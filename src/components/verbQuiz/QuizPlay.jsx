@@ -9,6 +9,7 @@ import { useWordProgress } from "../../context/WordProgressContext";
 import { FAMILY_BY_ID, LANGUAGE_LABEL, buildQuestion } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { scriptFont, scriptFontBold, shared } from "./shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 const AUTO_NEXT_MS = 900;
 // From this width the four options sit two by two, so the feedback stays in view.
@@ -36,6 +37,7 @@ export function useSavedToReview() {
 }
 
 export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit }) {
+  const t = useT();
   const timer = useRef(null);
   const grid = useWindowDimensions().width >= GRID_AT;
   const review = useSavedToReview();
@@ -108,8 +110,8 @@ export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit
     <View style={styles.wrap}>
       <View style={styles.topRow}>
         <Text style={styles.counter}>
-          {inRetry ? "Second chance · " : ""}
-          {round.index + 1} of {round.questions.length}
+          {inRetry ? t("quiz.secondChance") : ""}
+          {t("quiz.position", { i: round.index + 1, n: round.questions.length })}
         </Text>
         <View style={shared.row}>
           <Text style={styles.family}>{FAMILY_BY_ID[question.family]?.label}</Text>
@@ -127,12 +129,12 @@ export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit
       </View>
 
       {inRetry && round.index === 0 && chosen == null ? (
-        <Text style={styles.retryNote}>You missed these. One more try each; this round doesn't change your score.</Text>
+        <Text style={styles.retryNote}>{t("quiz.retryNote")}</Text>
       ) : null}
 
       <Animated.View key={`${inRetry}-${round.index}`} entering={FadeIn.duration(220)} style={[shared.card, styles.promptCard]}>
         <Text style={styles.ask}>
-          {toGeez ? "Which ግዕዝ verb means" : `What does it mean in ${LANGUAGE_LABEL[lang]}?`}
+          {toGeez ? t("boss.whichVerb") : t("play.whatMeansIn", { lang: LANGUAGE_LABEL[lang] })}
         </Text>
         <Text style={[toGeez ? styles.promptMeaning : styles.promptGeez, scriptFontBold(question.prompt)]}>
           {question.prompt}
@@ -172,7 +174,7 @@ export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit
       {chosen != null ? (
         <Animated.View entering={FadeIn.duration(200)} style={[styles.feedback, answer.correct ? styles.feedbackRight : styles.feedbackWrong]}>
           <Text style={[styles.feedbackTitle, { color: answer.correct ? colors.success : colors.accentDark }]}>
-            {answer.correct ? "Right" : "Not quite"}
+            {answer.correct ? t("play.right") : t("play.notQuite")}
           </Text>
           <Text style={styles.feedbackWord}>
             <Text style={scriptFontBold(entry.word)}>{entry.word}</Text>
@@ -181,9 +183,9 @@ export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit
           {chosenEntry ? (
             <View style={styles.youChose}>
               <Text style={shared.hint}>
-                {toGeez ? "You chose " : "That one is "}
+                {t(toGeez ? "quiz.youChose" : "quiz.thatOne")}
                 <Text style={scriptFontBold(chosenEntry.word)}>{chosenEntry.word}</Text>
-                {toGeez ? ", which means:" : ":"}
+                {toGeez ? t("quiz.whichMeans") : ":"}
               </Text>
               <Meanings entry={chosenEntry} langs={[lang]} />
             </View>
@@ -191,10 +193,10 @@ export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit
 
           <View style={styles.feedbackActions}>
             <Button variant="ghost" size="sm" disabled={review.saved(entry.id)} onPress={() => review.save([entry.id])}>
-              {review.saved(entry.id) ? "In ክለሳ ✓" : "Save to ክለሳ"}
+              {review.saved(entry.id) ? t("kal.inReview") : t("card.saveToReview")}
             </Button>
             <Button size="sm" onPress={advance}>
-              {isLast && (inRetry || quiz.answers.every((a) => a.correct)) ? "See results" : "Next →"}
+              {isLast && (inRetry || quiz.answers.every((a) => a.correct)) ? t("play.seeResults") : t("play.next")}
             </Button>
           </View>
           <ReportMistake wordId={entry.id} word={entry.word} />
@@ -203,9 +205,9 @@ export function QuizPlay({ quiz, bank, onChange, onFirstAnswer, onFinish, onQuit
 
       <View style={styles.bottomRow}>
         <Pressable onPress={onQuit} hitSlop={8}>
-          <Text style={styles.quit}>Pause and leave</Text>
+          <Text style={styles.quit}>{t("quiz.pause")}</Text>
         </Pressable>
-        {Platform.OS === "web" ? <Text style={shared.muted}>Keys 1–4 to answer · Enter for next</Text> : null}
+        {Platform.OS === "web" ? <Text style={shared.muted}>{t("quiz.keys")}</Text> : null}
       </View>
     </View>
   );

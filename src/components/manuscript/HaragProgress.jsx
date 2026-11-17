@@ -3,11 +3,13 @@ import { View } from "react-native";
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from "react-native-reanimated";
 import { Harag } from "./Harag";
 import { useReducedMotion } from "../../lib/motion";
+import { useT } from "../../hooks/useAppLanguage";
 
 // A day's progress as a ሐረግ that weaves itself: the whole band is there faintly, and
 // it is painted in, link by link, as words are learned. When the day is done it turns
 // to gold. Read by screen readers as a progress bar.
-export function HaragProgress({ value, total, thickness = 18, label = "Today's words" }) {
+export function HaragProgress({ value, total, thickness = 18, label }) {
+  const t = useT();
   const reduced = useReducedMotion();
   const [width, setWidth] = useState(0);
   const fraction = total ? Math.min(1, value / total) : 0;
@@ -28,7 +30,7 @@ export function HaragProgress({ value, total, thickness = 18, label = "Today's w
       onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
       style={{ height: thickness, alignSelf: "stretch" }}
       accessibilityRole="progressbar"
-      accessibilityLabel={label}
+      accessibilityLabel={label ?? t("focus.today.label")}
       accessibilityValue={{ min: 0, max: total, now: value, text: `${value} of ${total}` }}
     >
       <Harag thickness={thickness} style={{ position: "absolute", left: 0, right: 0, opacity: 0.2 }} />

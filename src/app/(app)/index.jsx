@@ -10,12 +10,14 @@ import { LANGUAGE_ORDER, WordCard, languageName } from "../../components/WordCar
 import { AnnouncementBanner } from "../../components/AnnouncementBanner";
 import { useVerbBank } from "../../hooks/useVerbBank";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const ETHIOPIC = /[ሀ-፿]/;
 const ORDER = LANGUAGE_ORDER;
 const rank = (code) => (ORDER.includes(code) ? ORDER.indexOf(code) : ORDER.length);
 
 function LanguageChips({ languages, value, onChange }) {
+  const t = useT();
   if (languages.length > 6) {
     return (
       <Select
@@ -26,7 +28,7 @@ function LanguageChips({ languages, value, onChange }) {
     );
   }
   return (
-    <View style={styles.chips} accessibilityRole="radiogroup" accessibilityLabel="Search in">
+    <View style={styles.chips} accessibilityRole="radiogroup" accessibilityLabel={t("dict.searchIn")}>
       {[...languages].sort((a, b) => rank(a.language_code) - rank(b.language_code)).map((l) => {
         const on = l.language_code === value;
         const label = languageName(l.language_code, l.language_name);
@@ -48,6 +50,7 @@ function LanguageChips({ languages, value, onChange }) {
 
 // መዝገበ ቃላት: search a word in any language and see it in the others.
 export default function Dictionary() {
+  const t = useT();
   const {
     query,
     onQueryChange,
@@ -107,16 +110,16 @@ export default function Dictionary() {
               onChangeText={onQueryChange}
               onSubmitEditing={() => runSearch()}
               returnKeyType="search"
-              placeholder={current ? `Search in ${languageName(current.language_code, current.language_name)}…` : "Search a word…"}
+              placeholder={current ? t("dict.searchInLang", { lang: languageName(current.language_code, current.language_name) }) : t("dict.searchWordHint")}
               placeholderTextColor={colors.textMuted}
-              accessibilityLabel="Search a word"
+              accessibilityLabel={t("dict.searchWord")}
               style={styles.input}
             />
             {compact ? (
               <Pressable
                 onPress={() => runSearch()}
                 accessibilityRole="button"
-                accessibilityLabel="Search"
+                accessibilityLabel={t("dict.search")}
                 hitSlop={6}
                 style={({ pressed }) => [styles.goButton, pressed && styles.goButtonPressed]}
               >
@@ -126,7 +129,7 @@ export default function Dictionary() {
           </View>
           {compact ? null : (
             <Button onPress={() => runSearch()} style={styles.searchButton}>
-              Search
+              {t("dict.search")}
             </Button>
           )}
         </View>
@@ -148,7 +151,7 @@ export default function Dictionary() {
 
         {recentSearches.length > 0 ? (
           <View style={styles.recent}>
-            <Text style={styles.recentLabel}>Recent</Text>
+            <Text style={styles.recentLabel}>{t("dict.recent")}</Text>
             {recentSearches.map((item, index) => (
               <Pressable
                 key={`${item.language}-${item.query}-${index}`}
@@ -168,8 +171,8 @@ export default function Dictionary() {
 
       {results.length > 0 && (selectedLanguage !== "gz" || movedTo) && results[0].geez ? (
         <Text style={styles.foundLine}>
-          {movedTo ? `Found in ${languageName(movedTo, languageMap[movedTo])}: ` : ""}
-          {searched} · {results.length === 1 ? "1 ግዕዝ word" : `${results.length} ግዕዝ words`}
+          {movedTo ? t("dict.foundIn", { lang: languageName(movedTo, languageMap[movedTo]) }) : ""}
+          {searched} · {t("dict.geezWords", { n: results.length })}
         </Text>
       ) : null}
 
@@ -186,12 +189,12 @@ export default function Dictionary() {
       ))}
 
       {!loading && !results.length && searched && query.trim() === searched ? (
-        <EmptyState message="No results found." icon="search-outline" />
+        <EmptyState message={t("dict.noResults")} icon="search-outline" />
       ) : null}
 
       {!loading && !results.length && !searched && wordOfDay ? (
         <View style={styles.dayWord}>
-          <Text style={styles.dayWordLabel}>WORD OF THE DAY</Text>
+          <Text style={styles.dayWordLabel}>{t("dict.wordOfDay")}</Text>
           <WordCard word={wordOfDay.word} geezId={wordOfDay.id} meanings={wordOfDay.tr} languageMap={languageMap} />
         </View>
       ) : null}
@@ -206,9 +209,9 @@ export default function Dictionary() {
             <Text style={styles.reviewCountText}>{badges.today}</Text>
           </View>
           <View style={{ flex: 1 }}>
-            <Text style={styles.reviewTitle}>ዛሬ: today's study</Text>
+            <Text style={styles.reviewTitle}>{t("dict.todayStudy")}</Text>
             <Text style={styles.reviewLine}>
-              {[due ? `${due} due for review` : null, toLearn ? `${toLearn} new word${toLearn === 1 ? "" : "s"} to learn` : null]
+              {[due ? t("dict.dueForReview", { n: due }) : null, toLearn ? t("dict.newToLearn", { n: toLearn }) : null]
                 .filter(Boolean)
                 .join(" · ")}
             </Text>

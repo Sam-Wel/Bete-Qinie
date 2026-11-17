@@ -4,6 +4,7 @@ import { FAMILIES } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { Meanings, useSavedToReview } from "./QuizPlay";
 import { Section, percent, scriptFont, scriptFontBold, shared } from "./shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 const duration = (ms) => {
   const seconds = Math.round(ms / 1000);
@@ -11,6 +12,7 @@ const duration = (ms) => {
 };
 
 export function QuizResults({ run, quiz, bank, onRetryMissed, onNewQuiz, onProgress }) {
+  const t = useT();
   const review = useSavedToReview();
   const { lang, alsoShow } = quiz.settings;
   const accuracy = run.total ? run.correct / run.total : 0;
@@ -19,7 +21,7 @@ export function QuizResults({ run, quiz, bank, onRetryMissed, onNewQuiz, onProgr
   const unsaved = missedIds.filter((id) => !review.saved(id));
 
   const verdict =
-    accuracy === 1 ? "Perfect round." : accuracy >= 0.8 ? "Strong work." : accuracy >= 0.5 ? "Getting there." : "Keep at it.";
+    t(accuracy === 1 ? "quiz.perfect" : accuracy >= 0.8 ? "quiz.strong" : accuracy >= 0.5 ? "quiz.gettingThere" : "quiz.keepAtIt");
 
   return (
     <View>
@@ -30,30 +32,30 @@ export function QuizResults({ run, quiz, bank, onRetryMissed, onNewQuiz, onProgr
           <Text style={styles.bigOf}> / {run.total}</Text>
         </Text>
         <Text style={shared.hint}>
-          {percent(accuracy)} right on the first try · {duration(run.durationMs)}
-          {quiz.retry ? ` · ${fixed} of ${quiz.retry.questions.length} fixed on the second try` : ""}
+          {t("quiz.firstTry", { p: percent(accuracy), time: duration(run.durationMs) })}
+          {quiz.retry ? t("quiz.fixed", { n: fixed, total: quiz.retry.questions.length }) : ""}
         </Text>
         <View style={styles.actions}>
           {run.missed.length ? (
             <Button size="sm" onPress={onRetryMissed}>
-              {`Practise the ${run.missed.length} missed`}
+              {t("results.practiseMissed", { n: run.missed.length })}
             </Button>
           ) : null}
           <Button size="sm" variant="secondary" onPress={onNewQuiz}>
-            New quiz
+            {t("quiz.newQuiz")}
           </Button>
           <Button size="sm" variant="ghost" onPress={onProgress}>
-            See my progress
+            {t("quiz.myProgress")}
           </Button>
         </View>
         {missedIds.length ? (
           <Button size="sm" variant="ghost" disabled={!unsaved.length} onPress={() => review.save(unsaved)}>
-            {unsaved.length ? `Add ${unsaved.length} missed to ክለሳ` : "Missed words are in ክለሳ ✓"}
+            {unsaved.length ? t("quiz.addMissed", { n: unsaved.length }) : t("quiz.missedIn")}
           </Button>
         ) : null}
       </View>
 
-      <Section title="By group">
+      <Section title={t("quiz.byGroup")}>
         <View style={styles.groups}>
           {FAMILIES.filter((f) => run.families[f.id]).map((f) => {
             const { n, c } = run.families[f.id];
@@ -69,7 +71,7 @@ export function QuizResults({ run, quiz, bank, onRetryMissed, onNewQuiz, onProgr
         </View>
       </Section>
 
-      <Section title="Every question">
+      <Section title={t("quiz.every")}>
         <View style={styles.list}>
           {quiz.questions.map((q, i) => {
             const a = quiz.answers[i];
@@ -88,8 +90,8 @@ export function QuizResults({ run, quiz, bank, onRetryMissed, onNewQuiz, onProgr
                   <Meanings entry={entry} langs={[lang, ...alsoShow]} />
                   {!a.correct ? (
                     <Text style={shared.hint}>
-                      You answered <Text style={[scriptFont(q.options[a.chosen]), { color: colors.accentDark }]}>{q.options[a.chosen]}</Text>
-                      {second ? (second.correct ? " · right on the second try" : " · missed again") : ""}
+                      {t("quiz.youAnswered")}<Text style={[scriptFont(q.options[a.chosen]), { color: colors.accentDark }]}>{q.options[a.chosen]}</Text>
+                      {second ? t(second.correct ? "quiz.secondRight" : "quiz.missedAgain") : ""}
                     </Text>
                   ) : null}
                 </View>

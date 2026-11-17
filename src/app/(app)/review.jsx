@@ -17,17 +17,18 @@ import { Harag } from "../../components/manuscript/Harag";
 import { FolioTurn } from "../../components/manuscript/FolioTurn";
 import { useLabPiece } from "../../hooks/useLab";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
+import { dateLocale } from "../../i18n";
+import { appLanguageNow, tNow, useT } from "../../hooks/useAppLanguage";
 
 const DAY = 24 * 3600 * 1000;
-const STATE_LABEL = { new: "New", learning: "Learning", shaky: "Missed last time", known: "Known", mastered: "Mastered" };
 
 function whenLabel(time, now = Date.now()) {
   if (time == null) return "—";
-  if (time <= now) return "today";
+  if (time <= now) return tNow("when.today");
   const days = Math.round((startOfDay(time) - startOfDay(now)) / DAY);
-  if (days <= 1) return "tomorrow";
-  if (days < 7) return `in ${days} days`;
-  return new Date(time).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+  if (days <= 1) return tNow("when.tomorrow");
+  if (days < 7) return tNow("when.inDays", { n: days });
+  return new Date(time).toLocaleDateString(dateLocale(appLanguageNow()), { month: "short", day: "numeric" });
 }
 
 // Words that aren't verbs (saved from the Dictionary) aren't in the verb bank,
@@ -58,6 +59,7 @@ function useWordTexts(ids, bank) {
 }
 
 function Card({ wordId, word, onAnswer, stat }) {
+  const t = useT();
   const pageTurn = useLabPiece("pageTurn");
   const [shown, setShown] = useState(false);
   const [translations, setTranslations] = useState(null);
@@ -112,9 +114,9 @@ function Card({ wordId, word, onAnswer, stat }) {
       <Text style={styles.cardWord}>{word}</Text>
       {!shown ? (
         <>
-          <Text style={shared.hint}>Say what it means, then check.</Text>
+          <Text style={shared.hint}>{t("review.say")}</Text>
           <Button onPress={() => setShown(true)} style={styles.wide}>
-            Show answer
+            {t("review.show")}
           </Button>
         </>
       ) : translations == null ? (
@@ -130,7 +132,7 @@ function Card({ wordId, word, onAnswer, stat }) {
                 </Text>
               ))
             ) : (
-              <Text style={shared.hint}>No translations in the dictionary yet.</Text>
+              <Text style={shared.hint}>{t("review.noTranslations")}</Text>
             )}
             {examples.slice(0, 2).map((e) => (
               <Text key={e.sewasew_id} style={styles.example}>
@@ -140,16 +142,16 @@ function Card({ wordId, word, onAnswer, stat }) {
           </View>
           <View style={styles.answerButtons}>
             <Pressable style={[styles.choice, styles.choiceWrong]} onPress={() => onAnswer(false)}>
-              <Text style={[styles.choiceTitle, { color: colors.accentDark }]}>Didn't know</Text>
-              <Text style={styles.choiceSub}>again {ifWrong}</Text>
+              <Text style={[styles.choiceTitle, { color: colors.accentDark }]}>{t("review.didntKnow")}</Text>
+              <Text style={styles.choiceSub}>{t("review.again", { when: ifWrong })}</Text>
             </Pressable>
             <Pressable style={[styles.choice, styles.choiceRight]} onPress={() => onAnswer(true)}>
-              <Text style={[styles.choiceTitle, { color: colors.success }]}>Got it</Text>
-              <Text style={styles.choiceSub}>next {ifRight}</Text>
+              <Text style={[styles.choiceTitle, { color: colors.success }]}>{t("review.gotIt")}</Text>
+              <Text style={styles.choiceSub}>{t("review.nextAt", { when: ifRight })}</Text>
             </Pressable>
             <Pressable style={[styles.choice, styles.choiceEasy]} onPress={() => onAnswer(true, true)}>
-              <Text style={[styles.choiceTitle, { color: colors.primaryDark }]}>Easy</Text>
-              <Text style={styles.choiceSub}>next {ifEasy}</Text>
+              <Text style={[styles.choiceTitle, { color: colors.primaryDark }]}>{t("review.easy")}</Text>
+              <Text style={styles.choiceSub}>{t("review.nextAt", { when: ifEasy })}</Text>
             </Pressable>
           </View>
           {wordId ? <ReportMistake wordId={wordId} word={word} /> : null}
@@ -162,6 +164,7 @@ function Card({ wordId, word, onAnswer, stat }) {
 // ክለሳ: the daily review. Whatever is due today, from the games, ግሲ ፈተና and
 // words saved by hand, as recall cards; every answer moves the same record.
 export default function Review() {
+  const t = useT();
   const progress = useWordProgress();
   const { bank } = useVerbBank();
   const [session, setSession] = useState(null); // { queue, index, right }
@@ -218,10 +221,10 @@ export default function Review() {
       <ScreenContainer scroll>
         <View style={styles.sessionTop}>
           <Text style={styles.counter}>
-            {session.index + 1} of {session.queue.length}
+            {t("review.position", { i: session.index + 1, n: session.queue.length })}
           </Text>
           <Pressable onPress={() => setSession(null)} hitSlop={8}>
-            <Text style={styles.link}>Stop</Text>
+            <Text style={styles.link}>{t("learn.stop")}</Text>
           </Pressable>
         </View>
         <View style={styles.track}>
@@ -245,46 +248,46 @@ export default function Review() {
       <View style={[shared.card, styles.hero]}>
         {done ? (
           <Text style={styles.doneLine}>
-            Reviewed {done.total} · {done.right} got it · {done.total - done.right} back tomorrow
+            {t("review.done", { total: done.total, right: done.right, wrong: done.total - done.right })}
           </Text>
         ) : null}
         <View style={styles.heroRow}>
           <View>
             <Text style={styles.heroNumber}>{plan.left || summary.due}</Text>
-            <Text style={styles.heroLabel}>{plan.left ? (plan.later ? `for today · ${plan.later} later` : "due today") : summary.due ? "more, if you want" : "due today"}</Text>
+            <Text style={styles.heroLabel}>{plan.left ? (plan.later ? t("review.forToday", { later: plan.later }) : t("review.dueToday")) : summary.due ? t("review.moreIfYouWant") : t("review.dueToday")}</Text>
           </View>
           <View>
             <Text style={[styles.heroNumber, styles.heroSmall]}>{summary.week}</Text>
-            <Text style={styles.heroLabel}>coming this week</Text>
+            <Text style={styles.heroLabel}>{t("review.thisWeek")}</Text>
           </View>
           <View>
             <Text style={[styles.heroNumber, styles.heroSmall]}>{summary.saved}</Text>
-            <Text style={styles.heroLabel}>saved by you</Text>
+            <Text style={styles.heroLabel}>{t("review.savedByYou")}</Text>
           </View>
         </View>
         {summary.due ? (
           <Button onPress={start} style={styles.wide}>
-            {plan.left ? `Review ${queueNow.length}${plan.left > queueNow.length ? ` of ${plan.left}` : ""}` : `Review ${queueNow.length} more`}
+            {plan.left ? t("review.button", { n: queueNow.length, of: plan.left > queueNow.length ? plan.left : null }) : t("review.more", { n: queueNow.length })}
           </Button>
         ) : (
           <View style={{ gap: spacing.sm }}>
             <Text style={styles.caughtUp}>
-              {Number.isFinite(nextDue) ? `All caught up. Next review ${whenLabel(nextDue)}.` : "Nothing to review yet."}
+              {Number.isFinite(nextDue) ? t("review.caughtUp", { when: whenLabel(nextDue) }) : t("review.nothing")}
             </Text>
             <View style={shared.row}>
               <Button size="sm" onPress={() => router.push("/today")}>
-                Go to ዛሬ
+                {t("review.goToday")}
               </Button>
               <Button size="sm" variant="secondary" onPress={() => router.push("/game")}>
-                Play a game
+                {t("review.playGame")}
               </Button>
             </View>
           </View>
         )}
-        {progress.mode === "account" ? null : <Text style={shared.muted}>Kept on this device until you sign in.</Text>}
+        {progress.mode === "account" ? null : <Text style={shared.muted}>{t("review.onDevice")}</Text>}
       </View>
 
-      <Text style={styles.sectionTitle}>SAVED BY YOU</Text>
+      <Text style={styles.sectionTitle}>{t("review.savedTitle")}</Text>
       {savedIds.length ? (
         <View style={styles.list}>
           {savedIds.map((id) => {
@@ -294,17 +297,17 @@ export default function Review() {
               <View key={id} style={styles.row}>
                 <View style={[styles.dot, { backgroundColor: STATE_COLORS[state] }]} />
                 <Text style={styles.rowWord}>{textOf(id) ?? "…"}</Text>
-                <Text style={styles.rowState}>{STATE_LABEL[state]}</Text>
+                <Text style={styles.rowState}>{t(`state.${state}`)}</Text>
                 <Text style={styles.rowDue}>{whenLabel(s.due)}</Text>
                 <Pressable onPress={() => progress.unsave(id)} hitSlop={8}>
-                  <Text style={styles.remove}>Remove</Text>
+                  <Text style={styles.remove}>{t("review.remove")}</Text>
                 </Pressable>
               </View>
             );
           })}
         </View>
       ) : (
-        <Text style={shared.hint}>Save words from the Dictionary, ግሲ or after a game, and they'll be listed here.</Text>
+        <Text style={shared.hint}>{t("review.savedEmpty")}</Text>
       )}
     </ScreenContainer>
   );

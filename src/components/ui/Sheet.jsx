@@ -4,6 +4,7 @@ import { useWindowDimensions } from "../../hooks/useWindowDimensions";
 import Animated, { Easing, runOnJS, useAnimatedStyle, useSharedValue, withSpring, withTiming } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { colors, radii, spacing } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const OUT = 640; // how far below the screen a closed sheet sits
 
@@ -13,6 +14,7 @@ const OUT = 640; // how far below the screen a closed sheet sits
 export function Sheet({ visible, onClose, label, children, maxWidth = 520 }) {
   const { width, height } = useWindowDimensions();
   const insets = useSafeAreaInsets();
+  const t = useT();
   const phone = width < 600;
   const [mounted, setMounted] = useState(visible);
   const [keyboard, setKeyboard] = useState(0);
@@ -76,7 +78,7 @@ export function Sheet({ visible, onClose, label, children, maxWidth = 520 }) {
     <Modal visible transparent animationType="none" onRequestClose={onClose}>
       <View style={[styles.root, phone ? styles.rootPhone : styles.rootWide]}>
         <Animated.View style={[StyleSheet.absoluteFill, styles.backdrop, backdropStyle]}>
-          <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel="Close" />
+          <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel={t("common.close")} />
         </Animated.View>
         <Animated.View
           accessibilityViewIsModal
@@ -89,7 +91,7 @@ export function Sheet({ visible, onClose, label, children, maxWidth = 520 }) {
           ]}
         >
           {phone ? (
-            <View {...drag.panHandlers} style={styles.handleArea} accessibilityLabel="Drag down to close">
+            <View {...drag.panHandlers} style={styles.handleArea} accessibilityLabel={t("common.dragToClose")}>
               <View style={styles.handle} />
             </View>
           ) : null}

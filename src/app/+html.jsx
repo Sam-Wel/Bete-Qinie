@@ -1,6 +1,7 @@
 import { ScrollViewStyleReset } from "expo-router/html";
 import { themeBootScript, themeCss } from "../theme/palettes";
 import { SPLASH_LINKS } from "../lib/splashLinks";
+import { APP_LANGUAGE_KEY } from "../hooks/useAppLanguage";
 
 // Installed on a phone's home screen, the app should feel native: no browser bars,
 // no page bounce, no double-tap zoom. The page itself never scrolls; each screen
@@ -33,7 +34,11 @@ const fontCss = [
 // Every page is pre-built in its phone layout, so a phone shows it before the script
 // arrives. A wide screen (sidebar layout) keeps it hidden until the app has drawn the real
 // layout (data-ready, set in _layout.jsx), so nothing jumps; after 4 s it shows regardless.
-const wideCss = `@media (min-width: 900px){html:not([data-ready]) #root{visibility:hidden;animation:show-root 0s 4s forwards}}@keyframes show-root{to{visibility:visible}}`;
+const wideCss = `@media (min-width: 900px){html:not([data-ready]) #root{visibility:hidden;animation:show-root 0s 4s forwards}}html[data-lang-wait]:not([data-ready]) #root{visibility:hidden;animation:show-root 0s 4s forwards}@keyframes show-root{to{visibility:visible}}`;
+
+// Pages are pre-built in English. On a device set to ትግርኛ or አማርኛ, mark the page so
+// it stays hidden until the app has redrawn it in that language (no English flash).
+const langBootScript = `(function(){try{var l=localStorage.getItem(${JSON.stringify(APP_LANGUAGE_KEY)});if(l==="ti"||l==="am"){document.documentElement.lang=l;document.documentElement.setAttribute("data-lang-wait","")}}catch(e){}})();`;
 
 // Web page shell. The theme script runs before the app so dark mode doesn't flash light.
 export default function Root({ children }) {
@@ -61,6 +66,7 @@ export default function Root({ children }) {
         <style id="theme-colors" dangerouslySetInnerHTML={{ __html: themeCss() }} />
         <style id="fonts" dangerouslySetInnerHTML={{ __html: fontCss + wideCss }} />
         <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+        <script dangerouslySetInnerHTML={{ __html: langBootScript }} />
       </head>
       <body>{children}</body>
     </html>

@@ -18,22 +18,24 @@ import { useToday } from "../../hooks/useToday";
 import { DAILY_SIZES, BACKLOG_PAUSE, hasStudied, masteredCount, nextMilestone, reviewPlan, studyStreak, upcoming } from "../../lib/daily";
 import { FAMILIES, LEARN_RIGHT, isLearning, startOfDay, stateOf } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // Today's words shown before "+N more": about two rows on a phone.
 const FOLDED_WORDS = 6;
 
 const PLAY = [
-  { route: "/memory-match", title: "Memory Match", line: "Easy start: pair each word with its meaning" },
-  { route: "/lightning", title: "Lightning Round", line: "Quick recall against the clock" },
-  { route: "/shooter", title: "ቀስት", line: "Meaning → ግዕዝ, look-alike options" },
+  { route: "/memory-match", titleKey: "game.memory", lineKey: "play.memory" },
+  { route: "/lightning", titleKey: "game.lightning", lineKey: "play.lightning" },
+  { route: "/shooter", title: "ቀስት", lineKey: "play.shooter" },
 ];
 
 function Step({ n, title, done, children }) {
+  const t = useT();
   return (
     <View style={[shared.card, styles.step, done && styles.stepDone]}>
       <View style={styles.stepHead}>
         <View style={[styles.stepNumber, done && styles.stepNumberDone]}>
-          <Text style={[styles.stepNumberText, done && { color: colors.onPrimary }]} accessibilityLabel={done ? `Step ${n}, done` : `Step ${n}`}>
+          <Text style={[styles.stepNumberText, done && { color: colors.onPrimary }]} accessibilityLabel={t(done ? "today.stepDone" : "today.step", { n })}>
             {done ? "✓" : toGeez(n)}
           </Text>
         </View>
@@ -48,6 +50,7 @@ function Step({ n, title, done, children }) {
 // words, ③ play games on them. Only today's words enter study, so ክለሳ grows
 // by at most the daily size.
 export default function Today() {
+  const t = useT();
   const today = useToday();
   const { ready, error, bank, lang, plan, setPlan, info, counts, now, stats, progress } = today;
   const [learning, setLearning] = useState(null); // ids in the current session
@@ -103,7 +106,7 @@ export default function Today() {
   const prevMilestone = [0, 25, 100, 250, 500, 1000, 2000].filter((m) => m <= mastered).pop();
   const ahead = upcoming(bank, stats, lang, plan, 5);
   const finished = counts.total > 0 && counts.left === 0;
-  const familyItems = [{ label: "In order (ሀ first)", value: "auto" }, ...FAMILIES.map((f) => ({ label: `Words ending in ${f.label}`, value: f.id }))];
+  const familyItems = [{ label: t("today.inOrder"), value: "auto" }, ...FAMILIES.map((f) => ({ label: t("verbs.endingIn", { letter: f.label }), value: f.id }))];
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
@@ -129,34 +132,33 @@ export default function Today() {
               <CountUp value={counts.learned + counts.skipped} id="today-learned" />
               <Text style={styles.heroOf}> / {counts.total || plan.size}</Text>
             </Text>
-            <Text style={styles.heroLabel}>{finished ? "learned today, all done 🎉" : "learned today"}</Text>
+            <Text style={styles.heroLabel}>{t(finished ? "today.learnedAllDone" : "today.learned")}</Text>
           </View>
           <View style={styles.heroStat}>
             <Text style={styles.heroSmall}>{streak ? `🔥 ${streak}` : "0"}</Text>
-            <Text style={styles.heroLabel}>day streak</Text>
+            <Text style={styles.heroLabel}>{t("today.dayStreak")}</Text>
           </View>
           <View style={styles.heroStat}>
             <Text style={styles.heroSmall}>{mastered}</Text>
-            <Text style={styles.heroLabel}>mastered</Text>
+            <Text style={styles.heroLabel}>{t("today.mastered")}</Text>
           </View>
         </View>
-        <HaragProgress value={counts.learned + counts.skipped} total={counts.total || plan.size} label="Learned today" />
+        <HaragProgress value={counts.learned + counts.skipped} total={counts.total || plan.size} label={t("today.learnedLabel")} />
         <Pressable onPress={() => setSettingsOpen((o) => !o)} hitSlop={8}>
-          <Text style={styles.link}>{settingsOpen ? "Hide settings" : `${plan.size} new words a day · change`}</Text>
+          <Text style={styles.link}>{settingsOpen ? t("today.hideSettings") : t("today.perDay", { n: plan.size })}</Text>
         </Pressable>
         {settingsOpen ? (
           <View style={{ gap: spacing.sm }}>
-            <Text style={styles.label}>NEW WORDS A DAY</Text>
+            <Text style={styles.label}>{t("today.perDayLabel")}</Text>
             <View style={shared.row}>
               {DAILY_SIZES.map((n) => (
                 <Chip key={n} label={String(n)} active={plan.size === n} onPress={() => setPlan({ size: n })} />
               ))}
             </View>
-            <Text style={styles.label}>LEARN FIRST</Text>
+            <Text style={styles.label}>{t("today.learnFirst")}</Text>
             <Select value={plan.family} onValueChange={(family) => setPlan({ family })} items={familyItems} />
             <Text style={shared.hint}>
-              Changes apply now to the words you haven't started yet. Words you've started stay, and ones you don't
-              finish carry over to tomorrow and count toward its number.
+              {t("today.changesNote")}
             </Text>
           </View>
         ) : null}
@@ -164,51 +166,50 @@ export default function Today() {
 
       <CleanupCard progress={progress} />
 
-      <Step n={1} title="ክለሳ: words due for review" done={reviews.left === 0 && studied}>
+      <Step n={1} title={t("today.step1")} done={reviews.left === 0 && studied}>
         {reviews.left ? (
           <>
             <Text style={shared.hint}>
               {reviews.later
-                ? `Today: ${reviews.left} reviews · ${reviews.later} more on the coming days.`
-                : `${reviews.left} due today.`}
+                ? t("today.reviewsLater", { n: reviews.left, later: reviews.later })
+                : t("today.dueToday", { n: reviews.left })}
             </Text>
             <Button style={styles.wide} onPress={() => router.push("/review")}>
-              {`Review ${Math.min(reviews.left, 20)}${reviews.left > 20 ? ` of ${reviews.left}` : ""}`}
+              {t("review.button", { n: Math.min(reviews.left, 20), of: reviews.left > 20 ? reviews.left : null })}
             </Button>
           </>
         ) : (
           <Text style={shared.hint}>
             {!studied
-              ? "Nothing to review yet. Words you learn come back here."
+              ? t("today.nothingYet")
               : reviews.later
-                ? `Today's reviews are done. ${reviews.later} more are waiting for the coming days.`
-                : "Nothing due. Well kept."}
+                ? t("today.reviewsDone", { n: reviews.later })
+                : t("today.nothingDue")}
           </Text>
         )}
       </Step>
 
-      <Step n={2} title={`Learn today's ${counts.total ? counts.total - counts.skipped : plan.size} words`} done={finished}>
+      <Step n={2} title={t("today.step2", { n: counts.total ? counts.total - counts.skipped : plan.size })} done={finished}>
         {info.paused && !counts.total ? (
           <View style={{ gap: spacing.sm }}>
             <Text style={shared.hint}>
-              New words are paused: {due} reviews are due (more than {BACKLOG_PAUSE}). Clear some ክለሳ first and new words
-              come back on their own.
+              {t("today.paused", { due, limit: BACKLOG_PAUSE })}
             </Text>
             <Button size="sm" variant="secondary" onPress={() => setPlan({ override: startOfDay(Date.now()) })}>
-              Add today's words anyway
+              {t("today.addAnyway")}
             </Button>
           </View>
         ) : !counts.total ? (
-          <Text style={shared.hint}>You've studied every verb with a meaning in this language. 🎉</Text>
+          <Text style={shared.hint}>{t("today.allStudied")}</Text>
         ) : (
           <>
             {/* The main action first; the words fold to two rows so it stays in view. */}
             {learnIds.length ? (
               <Button style={styles.wide} onPress={() => setLearning(learnIds)}>
-                {learnIds.length === counts.total ? "Start learning" : `Keep learning (${learnIds.length} left)`}
+                {learnIds.length === counts.total ? t("today.start") : t("today.keepLearning", { n: learnIds.length })}
               </Button>
             ) : (
-              <Text style={styles.doneLine}>All of today's words are learned. They come back tomorrow in ክለሳ.</Text>
+              <Text style={styles.doneLine}>{t("today.allLearned")}</Text>
             )}
             <View style={styles.words}>
               {(allWords ? todayIds : todayIds.slice(0, FOLDED_WORDS)).map((id) => (
@@ -226,7 +227,7 @@ export default function Today() {
                   accessibilityRole="button"
                   style={({ hovered, pressed }) => [styles.moreChip, (hovered || pressed) && styles.moreChipOn]}
                 >
-                  <Text style={styles.moreChipText}>{allWords ? "Show fewer" : `+${todayIds.length - FOLDED_WORDS} more`}</Text>
+                  <Text style={styles.moreChipText}>{allWords ? t("today.showFewer") : t("today.more", { n: todayIds.length - FOLDED_WORDS })}</Text>
                 </Pressable>
               ) : null}
             </View>
@@ -234,8 +235,8 @@ export default function Today() {
         )}
       </Step>
 
-      <Step n={3} title="Play with today's words">
-        <Text style={shared.hint}>Games start on today's words; switch any game to Free play for anything else.</Text>
+      <Step n={3} title={t("today.step3")}>
+        <Text style={shared.hint}>{t("today.playNote")}</Text>
         <View style={styles.playList}>
           {PLAY.map((g) => (
             <Pressable
@@ -246,8 +247,8 @@ export default function Today() {
               }}
               style={({ hovered, pressed }) => [styles.playRow, (hovered || pressed) && styles.playHover]}
             >
-              <Text style={/[ሀ-፿]/.test(g.title) ? styles.playTitleEthiopic : styles.playTitle}>{g.title}</Text>
-              <Text style={styles.playLine}>{g.line} ›</Text>
+              <Text style={/[ሀ-፿]/.test(g.title ?? t(g.titleKey)) ? styles.playTitleEthiopic : styles.playTitle}>{g.title ?? t(g.titleKey)}</Text>
+              <Text style={styles.playLine}>{t(g.lineKey)} ›</Text>
             </Pressable>
           ))}
           {todayIds.length ? (
@@ -256,31 +257,31 @@ export default function Today() {
               style={({ hovered, pressed }) => [styles.playRow, (hovered || pressed) && styles.playHover]}
             >
               <Text style={styles.playTitleEthiopic}>ግሲ ፈተና</Text>
-              <Text style={styles.playLine}>A quiz on just today's words ›</Text>
+              <Text style={styles.playLine}>{t("today.quizToday")}</Text>
             </Pressable>
           ) : null}
           <Pressable onPress={() => router.push("/game")} hitSlop={8}>
-            <Text style={styles.link}>All games</Text>
+            <Text style={styles.link}>{t("today.allGames")}</Text>
           </Pressable>
         </View>
       </Step>
 
       <View style={[shared.card, styles.goals]}>
-        <Text style={styles.label}>MASTERED</Text>
+        <Text style={styles.label}>{t("today.masteredLabel")}</Text>
         <Text style={shared.hint}>
           {!milestone
-            ? `${mastered} mastered. Every milestone reached!`
+            ? t("today.allMilestones", { n: mastered })
             : mastered
-              ? `${mastered} mastered, ${milestone - mastered} more to reach ${milestone}.`
-              : `Master ${milestone} words to reach your first milestone.`}
+              ? t("today.toMilestone", { n: mastered, more: milestone - mastered, goal: milestone })
+              : t("today.firstMilestone", { goal: milestone })}
         </Text>
         {milestone ? <ProgressBar value={(mastered - prevMilestone) / (milestone - prevMilestone)} color={colors.mastered} /> : null}
         <Pressable onPress={() => router.push("/progress")} accessibilityRole="link" hitSlop={6}>
-          <Text style={styles.link}>See your progress ›</Text>
+          <Text style={styles.link}>{t("today.seeProgress")}</Text>
         </Pressable>
         {ahead.length ? (
           <>
-            <Text style={[styles.label, { marginTop: spacing.sm }]}>COMING NEXT</Text>
+            <Text style={[styles.label, { marginTop: spacing.sm }]}>{t("today.comingNext")}</Text>
             <View style={styles.words}>
               {ahead.map((e) => (
                 <View key={e.id} style={[styles.wordChip, styles.wordChipAhead]}>

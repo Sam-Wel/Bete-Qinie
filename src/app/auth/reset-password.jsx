@@ -5,12 +5,14 @@ import { supabase } from "../../lib/supabaseClient";
 import { useAuth } from "../../context/AuthContext";
 import { ScreenContainer, Card, TextField, Button, ScreenHeader } from "../../components/ui";
 import { colors, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const MIN_LENGTH = 6; // Supabase's default minimum
 
 // Where the "set a new password" email leads. On the web, supabase-js reads the link and
 // signs the person in for this; without that (an old or reused link) there is no session.
 export default function ResetPassword() {
+  const t = useT();
   const { session, loading, clearPasswordRecovery } = useAuth();
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
@@ -24,7 +26,7 @@ export default function ResetPassword() {
 
   const handleSubmit = async () => {
     if (password.length < MIN_LENGTH) {
-      setError(`Use at least ${MIN_LENGTH} characters.`);
+      setError(t("auth.minLength", { n: MIN_LENGTH }));
       return;
     }
     if (password !== confirm) {
@@ -45,9 +47,9 @@ export default function ResetPassword() {
   } else if (done) {
     body = (
       <>
-        <Text style={[typography.body, { color: colors.textPrimary }]}>Your password is changed, and you're signed in.</Text>
+        <Text style={[typography.body, { color: colors.textPrimary }]}>{t("auth.changed")}</Text>
         <Button variant="primary" onPress={() => router.replace("/")}>
-          Continue
+          {t("auth.continue")}
         </Button>
       </>
     );
@@ -55,10 +57,10 @@ export default function ResetPassword() {
     body = (
       <>
         <Text style={[typography.body, { color: colors.textPrimary }]}>
-          This link has expired or was already used. Ask for a new one.
+          {t("auth.expired")}
         </Text>
         <Link href="/auth/forgot-password" style={{ alignSelf: "center" }}>
-          <Text style={[typography.body, { color: colors.primary }]}>Send a new link</Text>
+          <Text style={[typography.body, { color: colors.primary }]}>{t("auth.newLink")}</Text>
         </Link>
       </>
     );
@@ -66,10 +68,10 @@ export default function ResetPassword() {
     body = (
       <>
         {error ? <Text style={[typography.body, { color: colors.dangerDark, textAlign: "center" }]}>{error}</Text> : null}
-        <TextField label="New password" value={password} onChangeText={setPassword} secureTextEntry autoComplete="new-password" />
-        <TextField label="Type it again" value={confirm} onChangeText={setConfirm} secureTextEntry autoComplete="new-password" />
+        <TextField label={t("auth.newPassword")} value={password} onChangeText={setPassword} secureTextEntry autoComplete="new-password" />
+        <TextField label={t("auth.typeAgain")} value={confirm} onChangeText={setConfirm} secureTextEntry autoComplete="new-password" />
         <Button variant="primary" loading={busy} onPress={handleSubmit} style={{ marginTop: spacing.sm }}>
-          Set new password
+          {t("auth.setNew")}
         </Button>
       </>
     );
@@ -78,7 +80,7 @@ export default function ResetPassword() {
   return (
     <ScreenContainer scroll keyboardAvoiding center>
       <Card style={{ width: "100%", maxWidth: 420, gap: spacing.md }}>
-        <ScreenHeader title="Set a new password" onBack={() => router.replace("/")} />
+        <ScreenHeader title={t("auth.setNewTitle")} onBack={() => router.replace("/")} />
         {body}
       </Card>
     </ScreenContainer>

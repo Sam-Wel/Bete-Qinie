@@ -35,6 +35,7 @@ import {
 } from "../../lib/kal";
 import { LANGUAGES, LANGUAGE_LABEL } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const LEVELS = [
   { key: "easy", label: "Easy", line: "Six consonants to choose from in each square" },
@@ -92,17 +93,18 @@ function otherLanguage(target, lang) {
 }
 
 function HintLadder({ target, lang, playing, rungs, done, possibleWords, onTake }) {
+  const t = useT();
   const used = playing.hints;
   const next = rungs[used];
   const other = otherLanguage(target, lang);
   const content = (kind) => {
-    if (kind === "english") return { label: "English", text: target.tr.en.slice(0, 3).join(", ") };
+    if (kind === "english") return { label: t("kal.rung.english"), text: target.tr.en.slice(0, 3).join(", ") };
     if (kind === "other") return { label: LANGUAGE_LABEL[other], text: target.tr[other].slice(0, 3).join("፣ ") };
     if (kind === "letter") {
       const pos = playing.reveal;
-      return { label: "Consonant", text: pos == null ? "You already have them all." : `Square ${pos + 1} is ${consonantBase(rootOf(target.word)[pos])}` };
+      return { label: t("kal.consonant"), text: pos == null ? t("kal.haveAll") : t("kal.squareIs", { n: pos + 1, c: consonantBase(rootOf(target.word)[pos]) }) };
     }
-    return { label: "Verbs that fit", text: possibleWords.slice(0, 40).join("  ·  ") };
+    return { label: t("kal.fits"), text: possibleWords.slice(0, 40).join("  ·  ") };
   };
 
   return (
@@ -120,12 +122,12 @@ function HintLadder({ target, lang, playing, rungs, done, possibleWords, onTake 
         playing.guesses.length >= next.after ? (
           <Pressable onPress={onTake} style={({ hovered }) => [styles.hintButton, hovered && styles.hintButtonHover]}>
             <Text style={styles.hintButtonText}>
-              Hint {used + 1} of {rungs.length}: {next.label}
+              {t("kal.hintTake", { i: used + 1, n: rungs.length, label: t(`kal.rung.${next.kind}`) })}
             </Text>
           </Pressable>
         ) : (
           <Text style={styles.hintMuted}>
-            Hint {used + 1} ({next.label}) opens after {next.after} {next.after === 1 ? "guess" : "guesses"}
+            {t("kal.hintAfter", { i: used + 1, label: t(`kal.rung.${next.kind}`), after: next.after })}
           </Text>
         )
       ) : null}
@@ -137,6 +139,7 @@ function HintLadder({ target, lang, playing, rungs, done, possibleWords, onTake 
 // ending is given, a ladder of hints helps, and Practice has Easy, Root and
 // the original full-spelling game.
 export default function Kal() {
+  const t = useT();
   const { bank, loading, error } = useVerbBank();
   const progress = useWordProgress();
   const kal = useKalHistory();
@@ -239,8 +242,8 @@ export default function Kal() {
       <Tabs
         center
         tabs={[
-          { key: "daily", label: "Today's ቃል" },
-          { key: "practice", label: "Practice" },
+          { key: "daily", label: t("kal.daily") },
+          { key: "practice", label: t("kal.practice") },
         ]}
         value={mode}
         onChange={(key) => {
@@ -260,7 +263,7 @@ export default function Kal() {
               accessibilityState={{ selected: level === l.key }}
               style={({ hovered }) => [styles.level, level === l.key && styles.levelOn, hovered && level !== l.key && styles.levelHover]}
             >
-              <Text style={[styles.levelText, level === l.key && styles.levelTextOn]}>{l.label}</Text>
+              <Text style={[styles.levelText, level === l.key && styles.levelTextOn]}>{t(`kal.level.${l.key}`)}</Text>
             </Pressable>
           ))}
         </View>
@@ -269,16 +272,16 @@ export default function Kal() {
       <Text style={styles.lead}>
         {byRoot ? (
           <>
-            A three-letter ግዕዝ verb ending in <Text style={styles.leadLetter}>{ending}</Text>. Find its root: the consonants, not the vowels.
+            {t("kal.leadRoot1")}<Text style={styles.leadLetter}>{ending}</Text>{t("kal.leadRoot2")}
           </>
         ) : (
-          "A three-letter ግዕዝ verb. Guess every letter, vowels included."
+          t("kal.leadFull")
         )}
       </Text>
 
       {byRoot && !done && playing.guesses.length ? (
         <Text style={styles.possible}>
-          {possible.length === 1 ? "1 verb still fits" : `${possible.length} verbs still fit`}
+          {t("kal.stillFit", { n: possible.length })}
         </Text>
       ) : null}
 
@@ -291,7 +294,7 @@ export default function Kal() {
           choices={choices}
           done={done}
           onSubmit={submit}
-          check={(root) => (roots.has(rootKey(root)) ? null : "No verb in the dictionary has this root.")}
+          check={(root) => (roots.has(rootKey(root)) ? null : t("kal.noRoot"))}
         />
       ) : (
         <KalBoard
@@ -300,7 +303,10 @@ export default function Kal() {
           allowedConsonants={consonants}
           done={done}
           onSubmit={submit}
-          check={(guess) => checkGuess(guess, allowed)}
+          check={(guess) => {
+            const problem = checkGuess(guess, allowed);
+            return problem ? t(problem.startsWith("Three") ? "kal.threeLetters" : "kal.notInDict") : null;
+          }}
         />
       )}
 
@@ -317,28 +323,28 @@ export default function Kal() {
       {done ? (
         <View style={[shared.card, styles.result]}>
           <Text style={[styles.resultKicker, { color: won ? MARK_COLORS.exact : colors.accent }]}>
-            {won ? ["Brilliant!", "Excellent!", "Very good!", "Good!", "Well done!", "Just made it!"][playing.guesses.length - 1] : "Not this time"}
+            {won ? t("kal.wins")[playing.guesses.length - 1] : t("kal.notThisTime")}
           </Text>
           {won ? <Stars count={stars(playing.hints)} /> : null}
           <Text style={styles.resultWord}>{target.word}</Text>
           {byRoot ? (
             <Text style={styles.resultRoot}>
-              root {targetRoot.map(consonantBase).join(" · ")}
+              {t("kal.root", { r: targetRoot.map(consonantBase).join(" · ") })}
             </Text>
           ) : null}
           <Meanings entry={target} langs={[lang, ...LANGUAGES.map((l) => l.code).filter((c) => c !== lang)]} />
           <View style={styles.resultActions}>
             {mode === "daily" ? (
               <Button size="sm" onPress={share}>
-                {copied ? "Copied ✓" : "Share result"}
+                {t(copied ? "kal.copied" : "kal.share")}
               </Button>
             ) : (
               <Button size="sm" onPress={() => setPractice(newPractice(level))}>
-                Another word
+                {t("kal.another")}
               </Button>
             )}
             <Button size="sm" variant="secondary" disabled={saved} onPress={() => progress.save([target.id])}>
-              {saved ? "In ክለሳ ✓" : "Save to ክለሳ"}
+              {saved ? t("kal.inReview") : t("card.saveToReview")}
             </Button>
             {mode === "daily" ? (
               <Button
@@ -349,21 +355,21 @@ export default function Kal() {
                   setPractice(newPractice());
                 }}
               >
-                Play a practice word
+                {t("kal.playPractice")}
               </Button>
             ) : null}
           </View>
-          {mode === "daily" ? <Text style={shared.muted}>Next ቃል in {untilTomorrow()}.</Text> : null}
+          {mode === "daily" ? <Text style={shared.muted}>{t("kal.next", { time: untilTomorrow() })}</Text> : null}
         </View>
       ) : null}
 
       {mode === "daily" && (done || st.played) ? (
         <View style={[shared.card, styles.statsCard]}>
           <View style={styles.statsRow}>
-            <Stat value={st.played} label="played" />
-            <Stat value={st.winRate == null ? "—" : `${Math.round(st.winRate * 100)}%`} label="won" />
-            <Stat value={st.current} label="streak" />
-            <Stat value={st.best} label="best streak" />
+            <Stat value={st.played} label={t("kal.played")} />
+            <Stat value={st.winRate == null ? "—" : `${Math.round(st.winRate * 100)}%`} label={t("kal.won")} />
+            <Stat value={st.current} label={t("kal.streak")} />
+            <Stat value={st.best} label={t("stat.bestStreak")} />
           </View>
           {st.wins ? <Distribution distribution={st.distribution} highlight={won ? playing.guesses.length : null} /> : null}
         </View>

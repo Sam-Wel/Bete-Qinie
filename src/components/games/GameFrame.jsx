@@ -9,6 +9,7 @@ import { FOCUSES } from "../../lib/daily";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { Chip, shared } from "../verbQuiz/shared";
 import { BoneCard } from "../ui/Skeleton";
+import { useT } from "../../hooks/useAppLanguage";
 
 // Always the hub: router.back() in the drawer goes to the first screen (Dictionary).
 export const backToGames = () => router.navigate("/game");
@@ -27,9 +28,10 @@ export function GameFrame({ title, game, children, scroll = true }) {
 }
 
 export function LanguagePicker({ lang, onChange }) {
+  const t = useT();
   return (
     <View style={styles.pickerRow}>
-      <Text style={styles.pickerLabel}>MEANINGS IN</Text>
+      <Text style={styles.pickerLabel}>{t("frame.meaningsIn")}</Text>
       <View style={shared.row}>
         {LANGUAGES.map((l) => (
           <Chip key={l.code} label={l.label} active={lang === l.code} onPress={() => onChange(l.code)} />
@@ -41,20 +43,21 @@ export function LanguagePicker({ lang, onChange }) {
 
 // Which words the game asks: today's, today's plus due reviews, or any (practice).
 export function FocusPicker({ game }) {
+  const t = useT();
   const { focus, todayCounts: c } = game;
-  const hint = FOCUSES.find((f) => f.key === focus)?.hint;
+  const hint = FOCUSES.some((f) => f.key === focus) ? t(`focus.${focus}.hint`) : null;
   const status =
     focus === "free"
       ? null
       : c.total
-        ? `Today: ${c.learned + c.skipped} of ${c.total} learned${c.left ? `, ${c.left} to go` : " · all done"}`
-        : "No words for today yet. Open ዛሬ to see why.";
+        ? t("frame.todayStatus", { done: c.learned + c.skipped, total: c.total }) + (c.left ? t("frame.toGo", { n: c.left }) : t("frame.allDone"))
+        : t("frame.noWordsToday");
   return (
     <View style={styles.pickerRow}>
-      <Text style={styles.pickerLabel}>WORDS</Text>
+      <Text style={styles.pickerLabel}>{t("frame.words")}</Text>
       <View style={shared.row}>
         {FOCUSES.map((f) => (
-          <Chip key={f.key} label={f.label} active={focus === f.key} onPress={() => game.setFocus(f.key)} />
+          <Chip key={f.key} label={t(`focus.${f.key}.label`)} active={focus === f.key} onPress={() => game.setFocus(f.key)} />
         ))}
       </View>
       <Text style={shared.hint}>{hint}</Text>
@@ -63,13 +66,14 @@ export function FocusPicker({ game }) {
   );
 }
 
-export function DifficultyPicker({ value, onChange, options = DIFFICULTIES, label = "DIFFICULTY" }) {
+export function DifficultyPicker({ value, onChange, options = DIFFICULTIES, label }) {
+  const t = useT();
   return (
     <View style={styles.pickerRow}>
-      <Text style={styles.pickerLabel}>{label}</Text>
+      <Text style={styles.pickerLabel}>{label ?? t("frame.difficulty")}</Text>
       <View style={shared.row}>
         {options.map((d) => (
-          <Chip key={d.key} label={d.label} active={value === d.key} onPress={() => onChange(d.key)} />
+          <Chip key={d.key} label={t(`diff.${d.key}`)} active={value === d.key} onPress={() => onChange(d.key)} />
         ))}
       </View>
     </View>
@@ -78,7 +82,8 @@ export function DifficultyPicker({ value, onChange, options = DIFFICULTIES, labe
 
 // The start card every game shows before play: what to do, the pickers, the
 // player's best, and a big start button.
-export function StartCard({ emoji, lead, rules = [], best, children, onStart, startLabel = "Start", disabled, note }) {
+export function StartCard({ emoji, lead, rules = [], best, children, onStart, startLabel, disabled, note }) {
+  const t = useT();
   return (
     <View style={[shared.card, styles.start]}>
       <View style={styles.startHead}>
@@ -97,9 +102,9 @@ export function StartCard({ emoji, lead, rules = [], best, children, onStart, st
         </View>
       ) : null}
       {children}
-      {best != null ? <Text style={styles.best}>Your best: {best}</Text> : null}
+      {best != null ? <Text style={styles.best}>{t("frame.yourBest", { best })}</Text> : null}
       <Button onPress={onStart} disabled={disabled} style={styles.startButton}>
-        {startLabel}
+        {startLabel ?? t("frame.start")}
       </Button>
       {note ? <Text style={shared.muted}>{note}</Text> : null}
     </View>

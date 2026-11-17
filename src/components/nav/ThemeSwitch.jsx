@@ -1,14 +1,16 @@
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { THEME_CHOICES, useColorTheme } from "../../hooks/useColorTheme";
 import { colors, fontFamily, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // System / Light / Dark. Web only, so it renders nothing in a native build.
 export function ThemeSwitch({ large = false }) {
   const { choice, setChoice, available } = useColorTheme();
+  const t = useT();
   if (!available) return null;
   return (
     <View style={styles.wrap}>
-      <Text style={styles.label}>APPEARANCE</Text>
+      <Text style={styles.label}>{t("theme.label")}</Text>
       <View style={styles.row} accessibilityRole="radiogroup">
         {THEME_CHOICES.map((c) => {
           const on = c.key === choice;
@@ -20,7 +22,7 @@ export function ThemeSwitch({ large = false }) {
               accessibilityState={{ checked: on }}
               style={({ hovered }) => [styles.option, large && styles.optionLarge, hovered && !on && styles.hover, on && styles.on]}
             >
-              <Text style={[styles.text, on && styles.textOn]}>{c.label}</Text>
+              <Text style={[styles.text, on && styles.textOn]}>{t(`theme.${c.key}`)}</Text>
             </Pressable>
           );
         })}

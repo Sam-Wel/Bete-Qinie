@@ -6,13 +6,15 @@ import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Button } from "./ui/Button";
 import { Icon } from "./ui/Icon";
 import { Sheet } from "./ui/Sheet";
+import { useT } from "../hooks/useAppLanguage";
 
 // The "?" in a page's header: opens a short guide to that page (src/lib/help.js).
 // Pages without a guide show no button.
 export function HelpButton({ route }) {
   const [open, setOpen] = useState(false);
+  const t = useT();
   const { height } = useWindowDimensions();
-  const guide = helpFor(route);
+  const guide = helpFor(route, t);
   if (!guide) return null;
 
   return (
@@ -20,17 +22,17 @@ export function HelpButton({ route }) {
       <Pressable
         onPress={() => setOpen(true)}
         accessibilityRole="button"
-        accessibilityLabel={`How to use ${guide.title}`}
+        accessibilityLabel={t("help.howPage", { page: guide.title })}
         hitSlop={8}
         style={({ hovered }) => [styles.button, hovered && styles.buttonHover]}
       >
         <Icon name="help-circle-outline" size={22} color={colors.primaryDark} strokeWidth={2} />
       </Pressable>
 
-      <Sheet visible={open} onClose={() => setOpen(false)} label={`How to use ${guide.title}`}>
+      <Sheet visible={open} onClose={() => setOpen(false)} label={t("help.howPage", { page: guide.title })}>
         <View style={styles.head}>
-          <Text style={styles.kicker}>HOW TO USE</Text>
-          <Pressable onPress={() => setOpen(false)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Close">
+          <Text style={styles.kicker}>{t("help.how")}</Text>
+          <Pressable onPress={() => setOpen(false)} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.close")}>
             <Icon name="close" size={20} color={colors.textSecondary} />
           </Pressable>
         </View>
@@ -45,7 +47,7 @@ export function HelpButton({ route }) {
           ))}
         </ScrollView>
         <Button onPress={() => setOpen(false)} style={styles.gotIt}>
-          Got it
+          {t("common.gotIt")}
         </Button>
       </Sheet>
     </>

@@ -4,12 +4,14 @@ import { useAnnouncement } from "../hooks/useAnnouncement";
 import { isInternal, safeLink } from "../lib/announcement";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
+import { useT } from "../hooks/useAppLanguage";
 
 const ETHIOPIC = /[ሀ-፿]/;
 
 // The banner itself, also used as the preview on the admin Announcement page.
 export function AnnouncementCard({ announcement, onClose }) {
   const link = safeLink(announcement.link);
+  const t = useT();
   const open = () => {
     if (!link) return;
     if (isInternal(link)) router.push(link);
@@ -22,12 +24,12 @@ export function AnnouncementCard({ announcement, onClose }) {
         <Text style={[styles.text, ETHIOPIC.test(announcement.text) && styles.textEthiopic]}>{announcement.text}</Text>
         {link ? (
           <Pressable onPress={open} accessibilityRole="link" hitSlop={6}>
-            <Text style={styles.link}>{isInternal(link) ? "Open ›" : "Read more ›"}</Text>
+            <Text style={styles.link}>{isInternal(link) ? t("common.open") : t("common.readMore")}</Text>
           </Pressable>
         ) : null}
       </View>
       {onClose ? (
-        <Pressable onPress={onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel="Close the announcement">
+        <Pressable onPress={onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.closeAnnouncement")}>
           <Icon name="close" size={18} color={colors.textSecondary} />
         </Pressable>
       ) : null}

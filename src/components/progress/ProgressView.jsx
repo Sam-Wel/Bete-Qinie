@@ -10,21 +10,18 @@ import { studyStreak } from "../../lib/daily";
 import { learnedPerWeek, reviewForecast, stageCounts } from "../../lib/progress";
 import { hardestWords, isKnownState, stateOf } from "../../lib/verbQuiz";
 import { colors, fontFamily, spacing, typography } from "../../theme";
+import { dateLocale } from "../../i18n";
+import { appLanguageNow, tNow, useT } from "../../hooks/useAppLanguage";
 
-const STAGES = [
-  { key: "mastered", label: "Mastered" },
-  { key: "known", label: "Known" },
-  { key: "learning", label: "Learning" },
-  { key: "shaky", label: "Missed last time" },
-  { key: "new", label: "New" },
-];
+const STAGES = ["mastered", "known", "learning", "shaky", "new"];
 
-const weekday = (time, i) => (i === 0 ? "Today" : new Date(time).toLocaleDateString(undefined, { weekday: "short" }));
+const weekday = (time, i) => (i === 0 ? tNow("prog.today") : new Date(time).toLocaleDateString(dateLocale(appLanguageNow()), { weekday: "short" }));
 
 // How much ግዕዝ a learner knows, from every way of studying (ዛሬ, ክለሳ, games, quizzes).
 // The learner's own እድገት page, and (readOnly, without the practice buttons) the
 // admin's view of one learner.
 export function ProgressView({ bank, stats, lang, readOnly = false }) {
+  const t = useT();
   const stages = stageCounts(bank, stats);
   const streak = studyStreak(stats);
   const weeks = learnedPerWeek(stats, 8);
@@ -50,50 +47,50 @@ export function ProgressView({ bank, stats, lang, readOnly = false }) {
               {readOnly ? stages.mastered + stages.known : <CountUp value={stages.mastered + stages.known} id="progress-known" />}
               <Text style={styles.heroOf}> / {stages.total}</Text>
             </Text>
-            <Text style={styles.heroLabel}>{readOnly ? "verbs known" : "verbs you know"}</Text>
+            <Text style={styles.heroLabel}>{t(readOnly ? "prog.verbsKnown" : "prog.verbsYouKnow")}</Text>
           </View>
           <View style={{ alignItems: "flex-end" }}>
-            <Text style={styles.heroSide}>{`${streak} day${streak === 1 ? "" : "s"}`}</Text>
-            <Text style={styles.heroLabel}>study streak</Text>
+            <Text style={styles.heroSide}>{t("prog.days", { n: streak })}</Text>
+            <Text style={styles.heroLabel}>{t("prog.streak")}</Text>
           </View>
         </View>
         <StackedBar counts={stages} total={stages.total} height={8} />
         <View style={styles.stageRow}>
-          {STAGES.map((s) => (
-            <View key={s.key} style={styles.stage}>
-              <View style={[styles.dot, { backgroundColor: STATE_COLORS[s.key] }]} />
+          {STAGES.map((key) => (
+            <View key={key} style={styles.stage}>
+              <View style={[styles.dot, { backgroundColor: STATE_COLORS[key] }]} />
               <Text style={styles.stageText}>
-                <Text style={styles.stageCount}>{stages[s.key]}</Text> {s.label}
+                <Text style={styles.stageCount}>{stages[key]}</Text> {t(`state.${key}`)}
               </Text>
             </View>
           ))}
         </View>
       </View>
 
-      <Section title="Words learned · last 8 weeks">
+      <Section title={t("prog.learnedWeeks")}>
         <Bars
           items={weeks}
           label={(w) => shortDate(w.start)}
           highlightLast
-          empty={readOnly ? "No words learned in ዛሬ yet." : "Words you learn in ዛሬ will show here, week by week."}
+          empty={t(readOnly ? "prog.noneLearned" : "prog.learnedEmpty")}
         />
       </Section>
 
-      <Section title="Reviews coming up">
+      <Section title={t("prog.coming")}>
         <Bars
           items={forecast}
           label={(d, i) => weekday(d.day, i)}
-          empty={readOnly ? "No reviews this week." : "No reviews this week yet. Words come here once you've learned them."}
+          empty={t(readOnly ? "prog.noReviews" : "prog.noReviewsYet")}
         />
       </Section>
 
       {hardest.length ? (
         <Section
-          title={readOnly ? "Words missed most" : "Words you miss most"}
+          title={t(readOnly ? "prog.missedMost" : "prog.youMissMost")}
           right={
             readOnly ? null : (
               <Button size="sm" variant="secondary" onPress={() => practise(hardest.map((h) => h.entry.id))}>
-                Practise these
+                {t("prog.practise")}
               </Button>
             )
           }
@@ -108,7 +105,7 @@ export function ProgressView({ bank, stats, lang, readOnly = false }) {
                     {meaning}
                   </Text>
                   <Text style={styles.hardMiss}>
-                    missed {wrong}× of {stat.seen}
+                    {t("prog.missed", { wrong, seen: stat.seen })}
                   </Text>
                 </View>
               );
@@ -117,7 +114,7 @@ export function ProgressView({ bank, stats, lang, readOnly = false }) {
         </Section>
       ) : null}
 
-      <Section title="By ending" right={<Legend />}>
+      <Section title={t("prog.byEnding")} right={<Legend />}>
         <FamilyGrid bank={bank} stats={stats} mode="progress" onPress={readOnly ? () => {} : practiseFamily} />
       </Section>
     </View>

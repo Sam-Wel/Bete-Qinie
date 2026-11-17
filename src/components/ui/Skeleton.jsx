@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { StyleSheet, View } from "react-native";
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming } from "react-native-reanimated";
 import { colors, radii, spacing } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // Grey shapes where content is about to appear, gently pulsing, so a page keeps its
 // shape while it loads instead of showing a lone spinner and then jumping.
@@ -16,8 +17,9 @@ export function Bone({ width = "100%", height = 14, radius = 6, style }) {
 
 // A card-shaped placeholder: a title bar and some lines.
 export function BoneCard({ lines = 2, tall = false, children }) {
+  const t = useT();
   return (
-    <View style={styles.card} accessibilityLabel="Loading">
+    <View style={styles.card} accessibilityLabel={t("common.loading")}>
       {children ?? (
         <>
           <Bone width={tall ? 120 : "45%"} height={tall ? 44 : 18} />

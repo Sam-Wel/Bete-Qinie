@@ -10,6 +10,7 @@ import { Icon } from "../ui/Icon";
 import { Harag } from "../manuscript/Harag";
 import { LinearGradient } from "expo-linear-gradient";
 import { useLabPiece } from "../../hooks/useLab";
+import { useT } from "../../hooks/useAppLanguage";
 
 const IN_TABS = new Set(TABS.map((t) => t.route));
 const SECTION_ROUTES = new Set(NAV_GROUPS.flatMap((g) => g.items.map((i) => i.route)));
@@ -18,6 +19,7 @@ const SECTION_ROUTES = new Set(NAV_GROUPS.flatMap((g) => g.items.map((i) => i.ro
 // a tab of their own (መዐቀኒ, ዜማ, ...) light up More, where they live.
 export function BottomTabs({ section }) {
   const goldTab = useLabPiece("goldTab");
+  const t = useT();
   const badges = useBadges();
   const active = IN_TABS.has(section) ? section : SECTION_ROUTES.has(section) || section === "account" || section === "about" ? "more" : section;
 
@@ -57,7 +59,7 @@ export function BottomTabs({ section }) {
               onPress={() => router.navigate(tab.href)}
               accessibilityRole="tab"
               accessibilityState={{ selected: on }}
-              accessibilityLabel={badges[tab.badge] ? `${tab.label}, ${badges[tab.badge]} to do` : tab.label}
+              accessibilityLabel={badges[tab.badge] ? `${tab.label ?? t(tab.labelKey)}, ${t("badge.toDo", { n: badges[tab.badge] })}` : tab.label ?? t(tab.labelKey)}
               style={styles.tab}
             >
               <View style={styles.pill} onLayout={i === 0 ? (e) => setPillY(e.nativeEvent.layout.y) : undefined}>
@@ -70,7 +72,7 @@ export function BottomTabs({ section }) {
                   </View>
                 ) : null}
               </View>
-              <Text style={[tab.latin ? styles.labelLatin : styles.label, on && styles.labelOn]}>{tab.label}</Text>
+              <Text style={[tab.latin ? styles.labelLatin : styles.label, on && styles.labelOn]}>{tab.label ?? t(tab.labelKey)}</Text>
             </Pressable>
           );
         })}

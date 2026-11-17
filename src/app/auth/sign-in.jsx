@@ -4,8 +4,10 @@ import { Link, router } from "expo-router";
 import { supabase } from "../../lib/supabaseClient";
 import { ScreenContainer, Card, TextField, Button, ScreenHeader } from "../../components/ui";
 import { colors, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 export default function SignIn() {
+  const t = useT();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -29,7 +31,7 @@ export default function SignIn() {
     <ScreenContainer scroll keyboardAvoiding center>
       <Card style={{ width: "100%", maxWidth: 420, gap: spacing.md }}>
         <ScreenHeader
-          title="Sign In"
+          title={t("auth.signInTitle")}
           onBack={() => (router.canGoBack() ? router.back() : router.replace("/"))}
         />
 
@@ -40,7 +42,7 @@ export default function SignIn() {
         ) : null}
 
         <TextField
-          label="Email"
+          label={t("auth.email")}
           value={email}
           onChangeText={setEmail}
           autoCapitalize="none"
@@ -49,7 +51,7 @@ export default function SignIn() {
         />
 
         <TextField
-          label="Password"
+          label={t("auth.password")}
           value={password}
           onChangeText={setPassword}
           secureTextEntry
@@ -57,16 +59,16 @@ export default function SignIn() {
         />
 
         <Link href="/auth/forgot-password" style={{ alignSelf: "flex-end", marginTop: -spacing.xs }}>
-          <Text style={[typography.caption, { color: colors.primaryDark }]}>Forgot password?</Text>
+          <Text style={[typography.caption, { color: colors.primaryDark }]}>{t("auth.forgot")}</Text>
         </Link>
 
         <Button variant="primary" loading={loading} onPress={handleSubmit} style={{ marginTop: spacing.sm }}>
-          Sign in
+          {t("auth.signIn")}
         </Button>
 
         <Link href="/auth/sign-up" style={{ alignSelf: "center", marginTop: spacing.xs }}>
           <Text style={[typography.body, { color: colors.primary }]}>
-            Don't have an account? Sign up
+            {t("auth.noAccount")}
           </Text>
         </Link>
       </Card>

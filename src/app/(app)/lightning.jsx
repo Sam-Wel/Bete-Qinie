@@ -9,13 +9,14 @@ import { useVerbGame } from "../../hooks/useVerbGame";
 import { LIGHTNING_MODES, lightningMultiplier, lightningPoints, questionFor } from "../../lib/verbGames";
 import { LANGUAGE_LABEL } from "../../lib/verbQuiz";
 import { colors, fontFamily, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const RIGHT_PAUSE = 320;
 const WRONG_PAUSE = 900; // long enough to see the right answer
-const MODE_OPTIONS = LIGHTNING_MODES.map((s) => ({ key: s, label: `${s} seconds` }));
 
 // Verb Lightning Round: as many ግዕዝ verbs as you can before the clock runs out.
 export default function Lightning() {
+  const t = useT();
   const [mode, setMode] = useState(60);
   const game = useVerbGame(`verb_lightning_${mode}`);
   const [run, setRun] = useState(null); // { queue, index, question, chosen, score, combo, best, right, asked, endsAt }
@@ -84,14 +85,14 @@ export default function Lightning() {
   if (result) {
     body = (
       <GameResults
-        title={`${mode}-second round`}
+        title={t("light.round", { n: mode })}
         score={result.score}
         isBest={result.isBest}
         stats={[
-          { value: result.right, label: "right", tone: colors.success },
-          { value: result.asked - result.right, label: "missed" },
-          { value: result.best, label: "best combo" },
-          { value: result.asked ? `${Math.round((result.right / result.asked) * 100)}%` : "—", label: "accuracy" },
+          { value: result.right, label: t("stat.right"), tone: colors.success },
+          { value: result.asked - result.right, label: t("stat.missed") },
+          { value: result.best, label: t("stat.bestCombo") },
+          { value: result.asked ? `${Math.round((result.right / result.asked) * 100)}%` : "—", label: t("stat.accuracy") },
         ]}
         missedIds={game.missedIds()}
         bank={game.bank}
@@ -110,13 +111,13 @@ export default function Lightning() {
           <Text style={[styles.clock, secs <= 5 && { color: colors.accent }]}>{secs}s</Text>
           <View style={{ alignItems: "flex-end" }}>
             <Text style={styles.score}>{run.score}</Text>
-            <Text style={styles.combo}>{mult > 1 ? `×${mult} · ${run.combo} in a row` : run.combo ? `${run.combo} in a row` : " "}</Text>
+            <Text style={styles.combo}>{mult > 1 ? t("play.multInRow", { m: mult, n: run.combo }) : run.combo ? t("play.inRow", { n: run.combo }) : " "}</Text>
           </View>
         </View>
         <ProgressBar value={left / (mode * 1000)} color={secs <= 5 ? colors.accent : colors.primary} />
 
         <Animated.View key={run.index} entering={ZoomIn.duration(160)} style={[shared.card, styles.prompt]}>
-          <Text style={styles.ask}>What does it mean in {LANGUAGE_LABEL[game.lang]}?</Text>
+          <Text style={styles.ask}>{t("play.whatMeansIn", { lang: LANGUAGE_LABEL[game.lang] })}</Text>
           <Text style={styles.word}>{q.prompt}</Text>
         </Animated.View>
 
@@ -134,14 +135,14 @@ export default function Lightning() {
     body = (
       <StartCard
         emoji="⚡"
-        lead="A ግዕዝ verb appears; tap its meaning. Go as fast as you can."
-        rules={["3 in a row doubles points, 6 triples, 10 quadruples", "A miss resets the multiplier and shows the right meaning", "Separate best scores for 30, 60 and 90 seconds"]}
+        lead={t("light.lead")}
+        rules={t("light.rules")}
         best={game.best}
         onStart={start}
       >
         <LanguagePicker lang={game.lang} onChange={game.setLang} />
         <FocusPicker game={game} />
-        <DifficultyPicker value={mode} onChange={setMode} options={MODE_OPTIONS} label="ROUND LENGTH" />
+        <DifficultyPicker value={mode} onChange={setMode} options={LIGHTNING_MODES.map((s) => ({ key: s, label: t("light.seconds", { n: s }) }))} label={t("light.length")} />
       </StartCard>
     );
   }

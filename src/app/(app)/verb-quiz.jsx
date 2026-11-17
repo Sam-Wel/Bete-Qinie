@@ -13,6 +13,7 @@ import { useVerbBank } from "../../hooks/useVerbBank";
 import { useWordProgress } from "../../context/WordProgressContext";
 import { bestByFamily, buildQuiz, hasLanguage, pickWords, summarizeRun, wordsInScope } from "../../lib/verbQuiz";
 import { colors, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const SETTINGS_KEY = "bete-qinie:verb-quiz-settings:v1";
 
@@ -35,6 +36,7 @@ const newQuiz = (questions, settings) => ({
 });
 
 export default function VerbQuiz() {
+  const t = useT();
   const { bank, loading, error } = useVerbBank();
   const progress = useWordProgress();
   useToday(); // fills today's set, which the default filter asks from
@@ -178,8 +180,8 @@ export default function VerbQuiz() {
           progress.mode === "account"
             ? null
             : progress.signedIn
-              ? "Progress is kept on this device for now."
-              : "Progress is kept on this device. Sign in to keep it on your account and see it everywhere."
+              ? t("quiz.keptHere")
+              : t("quiz.keptSignIn")
         }
       />
     );

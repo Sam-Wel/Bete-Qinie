@@ -7,6 +7,7 @@ import { LANGUAGE_LABEL } from "../../lib/verbQuiz";
 import { BOTTOM, COUNTDOWN, EVENT_MS, LANES, LIVES, levelOf, liveEvents, multiplier, shoot, step } from "../../lib/shooter";
 import { colors, fontFamily, radii, spacing } from "../../theme";
 import { scriptFont, scriptFontBold } from "../verbQuiz/shared";
+import { useT } from "../../hooks/useAppLanguage";
 
 // The field is drawn like the gold-on-black cross: a night ground, gold verbs.
 const NIGHT = "#17110a";
@@ -57,6 +58,7 @@ const fade = (age) => Math.max(0, 1 - age / EVENT_MS);
 
 // One game of ቀስት, from the countdown until the last cross is lost.
 export function Shooter({ initialGame, bank, onAnswer, onOver }) {
+  const t = useT();
   const game = useRef(initialGame);
   const [, redraw] = useReducer((n) => n + 1, 0);
   const [paused, setPaused] = useState(false);
@@ -138,7 +140,7 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
         <View>
           <Text style={styles.score}>{g.score}</Text>
           <Text style={styles.hudLabel}>
-            level {levelOf(wave.number)} · wave {wave.number}
+            {t("shoot.hud", { l: levelOf(wave.number), w: wave.number })}
           </Text>
         </View>
         <Lives lives={g.lives} />
@@ -257,10 +259,10 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
           <View pointerEvents="none" style={[styles.banner, { opacity: fade(g.t - banner.at) }]}>
             <Text style={styles.bannerText}>
               {banner.type === "level"
-                ? `Level ${banner.level} · faster`
+                ? t("shoot.levelUp", { n: banner.level })
                 : banner.type === "life"
-                  ? "10 in a row · a cross back"
-                  : "10 in a row · +50"}
+                  ? t("shoot.lifeBack")
+                  : t("shoot.bonus")}
             </Text>
           </View>
         ) : null}
@@ -268,7 +270,7 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
         {g.combo > 1 && !counting ? (
           <View pointerEvents="none" style={[styles.combo, { top: bowY - 34 }]}>
             <Text style={styles.comboText}>{`×${multiplier(g.combo)}`}</Text>
-            <Text style={styles.comboSub}>{g.combo} in a row</Text>
+            <Text style={styles.comboSub}>{t("play.inRow", { n: g.combo })}</Text>
           </View>
         ) : null}
 
@@ -280,7 +282,7 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
             </Text>
           ) : (
             <>
-              <Text style={styles.promptLang}>{LANGUAGE_LABEL[g.lang]} · which verb means</Text>
+              <Text style={styles.promptLang}>{t("shoot.whichVerb", { lang: LANGUAGE_LABEL[g.lang] })}</Text>
               <Text style={[styles.prompt, scriptFontBold(wave.question.prompt)]} numberOfLines={2}>
                 {wave.question.prompt}
               </Text>
@@ -291,14 +293,14 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
         {counting ? (
           <View pointerEvents="none" style={styles.countdown}>
             <Text style={styles.countdownNumber}>{Math.ceil(-g.t / (COUNTDOWN / 3))}</Text>
-            <Text style={styles.countdownHint}>Read the meaning below</Text>
+            <Text style={styles.countdownHint}>{t("shoot.readBelow")}</Text>
           </View>
         ) : null}
 
         {paused ? (
           <Pressable style={styles.pauseCover} onPress={() => setPaused(false)}>
-            <Text style={styles.pauseTitle}>Paused</Text>
-            <Text style={styles.pauseHint}>Tap to carry on</Text>
+            <Text style={styles.pauseTitle}>{t("shoot.paused")}</Text>
+            <Text style={styles.pauseHint}>{t("shoot.carryOn")}</Text>
           </Pressable>
         ) : null}
       </View>
@@ -307,7 +309,7 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
         <Pressable onPress={() => setPaused((p) => !p)} hitSlop={8}>
           <Text style={styles.footerLink}>{paused ? "Resume" : "Pause"}</Text>
         </Pressable>
-        {Platform.OS === "web" ? <Text style={styles.footerHint}>Tap a verb, or keys 1–4 · P to pause</Text> : null}
+        {Platform.OS === "web" ? <Text style={styles.footerHint}>{t("shoot.keys")}</Text> : null}
       </View>
     </View>
   );

@@ -4,10 +4,12 @@ import { Link, router } from "expo-router";
 import { supabase } from "../../lib/supabaseClient";
 import { ScreenContainer, Card, TextField, Button, ScreenHeader } from "../../components/ui";
 import { colors, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // Asks Supabase to email a link for setting a new password. The reply is the same whether
 // or not the address has an account, so the page can't be used to find out who does.
 export default function ForgotPassword() {
+  const t = useT();
   const [email, setEmail] = useState("");
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
@@ -33,30 +35,29 @@ export default function ForgotPassword() {
     <ScreenContainer scroll keyboardAvoiding center>
       <Card style={{ width: "100%", maxWidth: 420, gap: spacing.md }}>
         <ScreenHeader
-          title="Forgot password"
+          title={t("auth.forgotTitle")}
           onBack={() => (router.canGoBack() ? router.back() : router.replace("/auth/sign-in"))}
         />
 
         {sent ? (
           <>
             <Text style={[typography.body, { color: colors.textPrimary }]}>
-              If an account uses {email.trim()}, a link to set a new password is on its way. It can take a minute; check
-              the spam folder too.
+              {t("auth.linkSent", { email: email.trim() })}
             </Text>
             <Link href="/auth/sign-in" style={{ alignSelf: "center", marginTop: spacing.xs }}>
-              <Text style={[typography.body, { color: colors.primary }]}>Back to sign in</Text>
+              <Text style={[typography.body, { color: colors.primary }]}>{t("auth.backToSignIn")}</Text>
             </Link>
           </>
         ) : (
           <>
             <Text style={[typography.caption, { color: colors.textSecondary }]}>
-              Enter your email and we'll send you a link to set a new password.
+              {t("auth.forgotLead")}
             </Text>
 
             {error ? <Text style={[typography.body, { color: colors.dangerDark, textAlign: "center" }]}>{error}</Text> : null}
 
             <TextField
-              label="Email"
+              label={t("auth.email")}
               value={email}
               onChangeText={setEmail}
               autoCapitalize="none"
@@ -65,7 +66,7 @@ export default function ForgotPassword() {
             />
 
             <Button variant="primary" loading={loading} onPress={handleSubmit} style={{ marginTop: spacing.sm }}>
-              Send the link
+              {t("auth.sendLink")}
             </Button>
           </>
         )}

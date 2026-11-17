@@ -7,11 +7,13 @@ import { FAMILIES } from "../../lib/verbQuiz";
 import { ScreenContainer, EmptyState, Icon } from "../../components/ui";
 import { WordCard } from "../../components/WordCard";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 // ግሲ: browse the dictionary's Ge'ez verbs by their last letter. The letters fold down to
 // the chosen one, the list shows each verb's meaning and can be filtered, and the word
 // card steps to the previous or next verb.
 export default function VerbRoots() {
+  const t = useT();
   const {
     languageMap,
     endingLetters,
@@ -72,7 +74,7 @@ export default function VerbRoots() {
     <ScreenContainer scroll contentContainerStyle={styles.page}>
       {lettersOpen || !selectedLetter ? (
         <View style={styles.card}>
-          <Text style={styles.lead}>Browse Ge'ez verbs by their last letter.</Text>
+          <Text style={styles.lead}>{t("verbs.browse")}</Text>
           <View style={styles.letters}>
             {endingLetters.map((letter) => {
               const on = selectedLetter === letter;
@@ -82,7 +84,7 @@ export default function VerbRoots() {
                   onPress={() => pickLetter(letter)}
                   accessibilityRole="button"
                   accessibilityState={{ selected: on }}
-                  accessibilityLabel={`Words ending with ${letter}`}
+                  accessibilityLabel={t("verbs.endingWith", { letter })}
                   style={({ hovered }) => [styles.letter, hovered && !on && styles.hover, on && styles.letterOn]}
                 >
                   <Text style={[styles.letterText, on && styles.letterTextOn]}>{letter}</Text>
@@ -95,18 +97,18 @@ export default function VerbRoots() {
         <Pressable
           onPress={() => setLettersOpen(true)}
           accessibilityRole="button"
-          accessibilityLabel={`Words ending in ${selectedLetter}: choose another letter`}
+          accessibilityLabel={t("verbs.chooseAnother", { letter: selectedLetter })}
           style={({ hovered }) => [styles.folded, hovered && styles.hover]}
         >
           <View style={[styles.letter, styles.letterOn]}>
             <Text style={[styles.letterText, styles.letterTextOn]}>{selectedLetter}</Text>
           </View>
           <View style={{ flex: 1, gap: 2 }}>
-            <Text style={styles.foldedTitle}>Words ending in {selectedLetter}</Text>
+            <Text style={styles.foldedTitle}>{t("verbs.endingIn", { letter: selectedLetter })}</Text>
             <Text style={styles.foldedCaption}>
-              {wordsLoading ? "…" : `${endingWords.length} words`}
+              {wordsLoading ? "…" : t("verbs.count", { n: endingWords.length })}
               {"  ·  "}
-              <Text style={styles.foldedAction}>change letter</Text>
+              <Text style={styles.foldedAction}>{t("verbs.changeLetter")}</Text>
             </Text>
           </View>
         </Pressable>
@@ -118,8 +120,8 @@ export default function VerbRoots() {
         <View style={styles.card}>
           <View style={styles.listHead}>
             <Text style={styles.listTitle}>
-              Ending in <Text style={styles.listLetter}>{selectedLetter}</Text>
-              {!wordsLoading && endingWords.length ? <Text style={styles.count}>  ·  {endingWords.length} words</Text> : null}
+              {t("verbs.endingLabel")}<Text style={styles.listLetter}>{selectedLetter}</Text>
+              {!wordsLoading && endingWords.length ? <Text style={styles.count}>  ·  {t("verbs.count", { n: endingWords.length })}</Text> : null}
             </Text>
             {selectedWord && !wordsLoading ? (
               <Pressable
@@ -128,7 +130,7 @@ export default function VerbRoots() {
                 hitSlop={6}
                 style={({ hovered }) => [styles.toggle, hovered && styles.hover]}
               >
-                <Text style={styles.toggleText}>{collapsed ? "Show all" : "Hide list"}</Text>
+                <Text style={styles.toggleText}>{collapsed ? t("verbs.showAll") : t("verbs.hideList")}</Text>
                 <Icon name={collapsed ? "chevron-down" : "chevron-up"} size={16} color={colors.primaryDark} />
               </Pressable>
             ) : null}
@@ -136,16 +138,16 @@ export default function VerbRoots() {
 
           {family && family.letters.length > 1 ? (
             <Text style={styles.familyNote}>
-              In ዛሬ, ግሲ ፈተና and the games, words ending in {family.label} are learned together as one family.
+              {t("verbs.family", { letter: family.label })}
             </Text>
           ) : null}
 
           {wordsLoading ? (
             <ActivityIndicator color={colors.primary} />
           ) : endingWords.length === 0 ? (
-            <EmptyState message={`No words found ending with "${selectedLetter}".`} icon="search-outline" />
+            <EmptyState message={t("verbs.noneEnding", { letter: selectedLetter })} icon="search-outline" />
           ) : collapsed ? (
-            <Pressable onPress={() => setShowAll(true)} style={styles.words} accessibilityLabel="Show all words">
+            <Pressable onPress={() => setShowAll(true)} style={styles.words} accessibilityLabel={t("verbs.showAllWords")}>
               <View style={[styles.wordChip, styles.wordChipOn]}>
                 <Text style={[styles.wordChipText, styles.wordChipTextOn]}>{selectedWord}</Text>
               </View>
@@ -157,9 +159,9 @@ export default function VerbRoots() {
                 <TextInput
                   value={filter}
                   onChangeText={setFilter}
-                  placeholder="Filter by word or meaning"
+                  placeholder={t("verbs.filterHint")}
                   placeholderTextColor={colors.textMuted}
-                  accessibilityLabel="Filter the words"
+                  accessibilityLabel={t("verbs.filter")}
                   style={styles.filterInput}
                 />
               </View>
@@ -185,13 +187,13 @@ export default function VerbRoots() {
                   })}
                 </View>
               ) : (
-                <Text style={styles.familyNote}>No word or meaning matches "{filter.trim()}".</Text>
+                <Text style={styles.familyNote}>{t("verbs.noMatch", { q: filter.trim() })}</Text>
               )}
             </>
           )}
         </View>
       ) : (
-        <EmptyState message="Pick a letter to see the verbs that end with it." icon="search-outline" />
+        <EmptyState message={t("verbs.pickLetter")} icon="search-outline" />
       )}
 
       {selectedWord && at >= 0 ? (
@@ -200,7 +202,7 @@ export default function VerbRoots() {
             onPress={() => prev && pickWord(prev)}
             disabled={!prev}
             accessibilityRole="button"
-            accessibilityLabel={prev ? `Previous: ${prev}` : "No previous word"}
+            accessibilityLabel={prev ? t("verbs.previous", { word: prev }) : t("verbs.noPrevious")}
             style={({ hovered }) => [styles.step, !prev && styles.stepOff, hovered && prev && styles.hover]}
           >
             <Text style={styles.stepText}>‹ {prev ?? ""}</Text>
@@ -212,7 +214,7 @@ export default function VerbRoots() {
             onPress={() => next && pickWord(next)}
             disabled={!next}
             accessibilityRole="button"
-            accessibilityLabel={next ? `Next: ${next}` : "No next word"}
+            accessibilityLabel={next ? t("verbs.next", { word: next }) : t("verbs.noNext")}
             style={({ hovered }) => [styles.step, styles.stepRight, !next && styles.stepOff, hovered && next && styles.hover]}
           >
             <Text style={styles.stepText}>{next ?? ""} ›</Text>

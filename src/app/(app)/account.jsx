@@ -5,13 +5,14 @@ import { useAuth } from "../../context/AuthContext";
 import { supabase } from "../../lib/supabaseClient";
 import { ScreenContainer, Card, Button, EmptyState } from "../../components/ui";
 import { colors, spacing, typography } from "../../theme";
-
-const GAME_TYPE_LABELS = {
-  dictionary_quiz: "Dictionary Quiz",
-};
+import { gameName } from "../../lib/gameNames";
+import { dateLocale } from "../../i18n";
+import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 
 export default function Account() {
   const { user, profile, canEdit, loading: authLoading, signOut } = useAuth();
+  const { lang } = useAppLanguage();
+  const t = useT();
   const [scores, setScores] = useState([]);
   const [scoresLoading, setScoresLoading] = useState(true);
 
@@ -66,40 +67,40 @@ export default function Account() {
     <ScreenContainer scroll contentContainerStyle={styles.container}>
 
       <Card style={styles.card}>
-        <Text style={styles.label}>Signed in as</Text>
+        <Text style={styles.label}>{t("account.signedInAs")}</Text>
         <Text style={styles.value}>{profile?.display_name || user.email}</Text>
         <Text style={styles.email}>{user.email}</Text>
 
         {canEdit && (
           <Button variant="secondary" onPress={() => router.push("/admin")} style={styles.button}>
-            Admin Dashboard
+            {t("more.admin")}
           </Button>
         )}
 
         <Button variant="danger" onPress={handleSignOut} style={styles.button}>
-          Sign Out
+          {t("auth.signOut")}
         </Button>
       </Card>
 
-      <Text style={styles.sectionTitle}>Your Recent Scores</Text>
+      <Text style={styles.sectionTitle}>{t("account.recentScores")}</Text>
 
       {scoresLoading ? (
         <ActivityIndicator color={colors.primary} style={{ marginTop: spacing.md }} />
       ) : scores.length === 0 ? (
-        <EmptyState message="No completed games yet -- play a game to see your scores here." icon="trophy-outline" />
+        <EmptyState message={t("account.noScores")} icon="trophy-outline" />
       ) : (
         <View style={{ gap: spacing.sm }}>
           {scores.map((session) => (
             <Card key={session.id} style={styles.scoreCard}>
               <Text style={styles.scoreGame}>
-                {GAME_TYPE_LABELS[session.game_type] || session.game_type}
+                {gameName(session.game_type, t)}
               </Text>
               <Text style={styles.scoreValue}>
                 {session.score}
                 {session.total_questions ? ` / ${session.total_questions}` : ""}
               </Text>
               <Text style={styles.scoreDate}>
-                {new Date(session.created_at).toLocaleDateString()}
+                {new Date(session.created_at).toLocaleDateString(dateLocale(lang))}
               </Text>
             </Card>
           ))}

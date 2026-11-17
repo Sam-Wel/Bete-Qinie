@@ -7,11 +7,13 @@ import { DrawerContent } from "../../components/DrawerContent";
 import { BottomTabs } from "../../components/nav/BottomTabs";
 import { useIsWide } from "../../hooks/useIsWide";
 import { pageInfo, sectionOf } from "../../lib/navigation";
+import { useT } from "../../hooks/useAppLanguage";
 
 // Wide screens: a permanent sidebar. Phones: bottom tabs, hidden inside a game
 // (pages with a Back to a hub) so nothing gets tapped by accident.
 export default function AppLayout() {
   const wide = useIsWide();
+  const t = useT();
   const route = useSegments()[1] || "index";
   const showTabs = !wide && !pageInfo(route).backTo;
 
@@ -43,16 +45,16 @@ export default function AppLayout() {
         <Drawer.Screen name="game" options={{ title: "ጨዋታዎች" }} />
         <Drawer.Screen name="shooter" options={{ title: "ቀስት" }} />
         <Drawer.Screen name="kal" options={{ title: "ቃል" }} />
-        <Drawer.Screen name="memory-match" options={{ title: "Memory Match" }} />
-        <Drawer.Screen name="guess-action" options={{ title: "Guess the Action" }} />
-        <Drawer.Screen name="unscramble" options={{ title: "Unscramble the Verb" }} />
-        <Drawer.Screen name="lightning" options={{ title: "Lightning Round" }} />
-        <Drawer.Screen name="verb-sort" options={{ title: "Sorting Challenge" }} />
-        <Drawer.Screen name="boss-battle" options={{ title: "Boss Battle" }} />
+        <Drawer.Screen name="memory-match" options={{ title: t("game.memory") }} />
+        <Drawer.Screen name="guess-action" options={{ title: t("game.guess") }} />
+        <Drawer.Screen name="unscramble" options={{ title: t("game.unscramble") }} />
+        <Drawer.Screen name="lightning" options={{ title: t("game.lightning") }} />
+        <Drawer.Screen name="verb-sort" options={{ title: t("game.sort") }} />
+        <Drawer.Screen name="boss-battle" options={{ title: t("game.boss") }} />
         <Drawer.Screen name="heads" options={{ title: "ርእስ" }} />
         <Drawer.Screen name="verb-quiz" options={{ title: "ግሲ ፈተና" }} />
         <Drawer.Screen name="blog" options={{ title: "ቅኔ አበው" }} />
-        <Drawer.Screen name="account" options={{ title: "Account" }} />
+        <Drawer.Screen name="account" options={{ title: t("nav.account") }} />
         <Drawer.Screen name="about" options={{ title: "ስለ ቤተ ቅኔ" }} />
         <Drawer.Screen name="more" options={{ title: "ቤተ ቅኔ" }} />
       </Drawer>

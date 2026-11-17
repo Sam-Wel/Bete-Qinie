@@ -4,6 +4,7 @@ import { supabase } from "../lib/supabaseClient";
 import { fetchAll } from "../lib/fetchAll";
 import { buildBank, VERB_ENDINGS } from "../lib/verbQuiz";
 import { HOUR, onResume } from "../lib/appResume";
+import { tNow } from "./useAppLanguage";
 
 const CACHE_KEY = "bete-qinie:verb-bank:v6"; // v6: ሃልሀ and ሀልሀ fixed (2026-11-13)
 const CACHE_MS = 24 * 3600 * 1000; // only until supabase/admin_tools.sql adds the dictionary version
@@ -95,7 +96,7 @@ function ensureLoaded() {
   if (memory || pending) return;
   pending = load()
     .then((bank) => publish({ bank, error: null }))
-    .catch(() => publish({ bank: null, error: "Couldn't load the verbs. Check your connection and try again." }))
+    .catch(() => publish({ bank: null, error: tNow("err.loadVerbs") }))
     .finally(() => {
       pending = null;
     });

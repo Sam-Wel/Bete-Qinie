@@ -9,6 +9,7 @@ import { toast } from "./Toast";
 import { Icon } from "./ui/Icon";
 import { Harag } from "./manuscript/Harag";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
+import { useT } from "../hooks/useAppLanguage";
 
 const ETHIOPIC = /[ሀ-፿]/;
 export const LANGUAGE_ORDER = ["gz", "ti", "am", "en"];
@@ -28,10 +29,11 @@ export const languageName = (code, name) => LANGUAGE_NAMES[code] ?? shortName(na
 // as shown by the Dictionary and ግሲ. `meanings` maps a language code to a list.
 // For editors and admins, in place of "Report a mistake": straight to the word's editor.
 function EditLink({ id }) {
+  const t = useT();
   return (
     <Pressable onPress={() => router.push(`/admin/dictionary/${id}`)} hitSlop={8} accessibilityRole="link" style={styles.footerLink}>
       <Icon name="create-outline" size={14} color={colors.primaryDark} />
-      <Text style={styles.editText}>Edit in admin</Text>
+      <Text style={styles.editText}>{t("card.editInAdmin")}</Text>
     </Pressable>
   );
 }
@@ -39,6 +41,7 @@ function EditLink({ id }) {
 // A ሐረግ opens the entry and the ርባታ stands under a canon arch (look "manuscript", the
 // default; "plain" leaves both out). formsOpen shows the ርባታ already open.
 export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples = [], languageMap = {}, look = "manuscript", formsOpen = false }) {
+  const t = useT();
   const progress = useWordProgress();
   const { canEdit } = useAuth();
   const saved = Boolean(geezId && progress.stats[geezId]?.saved);
@@ -58,21 +61,21 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
             onPress={() => {
               if (saved) {
                 progress.unsave(geezId);
-                toast(`${word} removed from ክለሳ`, { action: { label: "Undo", onPress: () => progress.save([geezId]) } });
+                toast(t("card.removed", { word }), { action: { label: t("common.undo"), onPress: () => progress.save([geezId]) } });
               } else {
                 progress.save([geezId]);
-                toast(`${word} saved to ክለሳ`, { action: { label: "Undo", onPress: () => progress.unsave(geezId) } });
+                toast(t("card.saved", { word }), { action: { label: t("common.undo"), onPress: () => progress.unsave(geezId) } });
               }
             }}
             accessibilityRole="button"
-            accessibilityLabel={saved ? "In ክለሳ. Tap to remove." : "Save to ክለሳ"}
+            accessibilityLabel={saved ? t("card.inReviewTap") : t("card.saveToReview")}
             accessibilityState={{ checked: saved }}
             style={({ hovered, pressed }) => [styles.save, compact && styles.saveCompact, saved && styles.saveOn, (hovered || pressed) && !saved && styles.saveHover]}
           >
             <Icon name="bookmark-outline" size={16} color={saved ? colors.success : colors.primaryDark} />
             {/* Phones: a short label, so the button stays beside the word. */}
             <Text style={[styles.saveText, saved && { color: colors.success }]}>
-              {compact ? (saved ? "Saved" : "Save") : saved ? "In ክለሳ" : "Save to ክለሳ"}
+              {compact ? (saved ? t("card.savedShort") : t("card.save")) : saved ? t("card.inReview") : t("card.saveToReview")}
             </Text>
           </Pressable>
         ) : null}
@@ -99,7 +102,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
           ))}
         </View>
       ) : (
-        <Text style={styles.none}>No translations yet.</Text>
+        <Text style={styles.none}>{t("card.noTranslations")}</Text>
       )}
 
       {tag === "ግዕዝ" ? <LexiconSection word={word} look={look} formsOpen={formsOpen} /> : null}

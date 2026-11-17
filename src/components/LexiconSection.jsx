@@ -6,14 +6,16 @@ import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
 import { CanonArch } from "./manuscript/CanonArch";
+import { useT } from "../hooks/useAppLanguage";
 
 // The book's ርባታ of one lexicon word: its printed forms grouped by name, loaded on open.
 function Forms({ lexId }) {
+  const t = useT();
   const { forms, error, loading } = useLexiconForms(lexId);
   if (loading) return <ActivityIndicator color={colors.primary} style={{ alignSelf: "flex-start" }} />;
   if (error) return <Text style={styles.note}>{error}</Text>;
   const groups = formsByName(forms);
-  if (!groups.length) return <Text style={styles.note}>No forms printed for this word.</Text>;
+  if (!groups.length) return <Text style={styles.note}>{t("lex.noForms")}</Text>;
   return (
     <View style={styles.groups}>
       {groups.map((g) => (
@@ -27,6 +29,7 @@ function Forms({ lexId }) {
 }
 
 function LexiconWord({ word, showGloss, look, formsOpen = false }) {
+  const t = useT();
   const [open, setOpen] = useState(formsOpen);
   const heads = headsOf(word);
   return (
@@ -50,7 +53,7 @@ function LexiconWord({ word, showGloss, look, formsOpen = false }) {
           <Icon name={open ? "chevron-up" : "chevron-down"} size={16} color={colors.primaryDark} />
         </Pressable>
       </View>
-      {word.openQuestions.length ? <Text style={styles.note}>Some of this entry is still being checked.</Text> : null}
+      {word.openQuestions.length ? <Text style={styles.note}>{t("lex.checking")}</Text> : null}
       {open ? (
         look === "manuscript" ? (
           <CanonArch>

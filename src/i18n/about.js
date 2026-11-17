@@ -1,0 +1,68 @@
+// ስለ ቤተ ቅኔ: the seven chapters and the colophon.
+export const ABOUT = {
+  "about.part.dictionary": { en: "Look up a word in ግዕዝ, ትግርኛ, አማርኛ or English.", ti: "ቃል ብግዕዝ፡ ብትግርኛ፡ ብኣምሓርኛ ወይ ብእንግሊዝኛ ድለዩ።", am: "ቃልን በግዕዝ፣ በትግርኛ፣ በአማርኛ ወይም በእንግሊዝኛ ይፈልጉ።" },
+  "about.part.verbs": { en: "Every verb by its ending, with its head (ርእስ) and its ርባታ.", ti: "ነፍሲ ወከፍ ግሲ ብመወዳእታኡ፡ ምስ ርእሱን ርባታኡን።", am: "እያንዳንዱ ግስ በመጨረሻው፣ ከርእሱና ከርባታው ጋር።" },
+  "about.part.today": { en: "A small set of new words each day, learned step by step.", ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት፡ ደረጃ ብደረጃ ዝጽንዑ።", am: "በየቀኑ ጥቂት አዳዲስ ቃላት፣ በደረጃ የሚጠኑ።" },
+  "about.part.review": { en: "Words come back just before you would forget them.", ti: "ቃላት ቅድሚ ምርሳዕኩምዎም ይምለሱ።", am: "ቃላት ከመርሳትዎ በፊት ይመለሳሉ።" },
+  "about.part.quiz": { en: "Test yourself family by family and watch your progress.", ti: "ስድራ ብስድራ ተፈተኑ፡ ምዕባለኹም ተኸታተሉ።", am: "ቤተሰብ በቤተሰብ ይፈተኑ፣ ሂደትዎን ይከታተሉ።" },
+  "about.part.games": { en: "ቃል, ርእስ, ቀስት and more, played on the words you are learning.", ti: "ቃል፡ ርእስ፡ ቀስትን ካልኦትን፡ ብእትመሃርዎም ቃላት ዝጽወቱ።", am: "ቃል፣ ርእስ፣ ቀስት እና ሌሎችም፣ በሚማሯቸው ቃላት የሚጫወቱ።" },
+  "about.part.meters": { en: "Measure a line of ቅኔ against the meters of each kind.", ti: "መስመር ቅኔ ምስ መዐቀኒ ነፍሲ ወከፍ ዓይነት ለክዑ።", am: "የቅኔ መስመርን ከእያንዳንዱ ዓይነት መለኪያ ጋር ይለኩ።" },
+  "about.part.zema": { en: "Listen to ቅኔ chanted, and loop a line to learn it.", ti: "ብዜማ ዝተዘመረ ቅኔ ስምዑ፡ ንምምሃር መስመር ደጋግሙ።", am: "በዜማ የተዜመ ቅኔን ያዳምጡ፣ ለመማር መስመሩን ይድገሙ።" },
+  "about.part.blog": { en: "Classical ቅኔ of the fathers, to read and study.", ti: "ዝንበብን ዝጽናዕን ጥንታዊ ቅኔ ኣበው።", am: "የሚነበብና የሚጠና የአበው የጥንት ቅኔ።" },
+  "about.classical": { en: "Classical ቅኔ", ti: "ጥንታዊ ቅኔ", am: "የጥንት ቅኔ" },
+
+  "about.ch.school": { en: "The school", ti: "ቤት ትምህርቲ", am: "ትምህርት ቤቱ" },
+  "about.ch.books": { en: "The books", ti: "መጻሕፍቲ", am: "መጻሕፍቱ" },
+  "about.ch.words": { en: "The words", ti: "ቃላት", am: "ቃላቱ" },
+  "about.ch.day": { en: "The daily practice", ti: "መዓልታዊ ልምምድ", am: "የዕለት ልምምድ" },
+  "about.ch.qine": { en: "ቅኔ and ዜማ", ti: "ቅኔን ዜማን", am: "ቅኔና ዜማ" },
+  "about.ch.games": { en: "The games", ti: "ጸወታታት", am: "ጨዋታዎቹ" },
+  "about.ch.begin": { en: "Begin today", ti: "ሎሚ ጀምሩ", am: "ዛሬ ይጀምሩ" },
+
+  "about.lead": { en: "Learn ግዕዝ the way the ቅኔ ቤት teaches it.", ti: "ከምቲ ቅኔ ቤት ዝምህሮ ግዕዝ ተማሃሩ።", am: "ቅኔ ቤት እንደሚያስተምረው ግዕዝን ይማሩ።" },
+  "about.school": {
+    en: "ቤተ ቅኔ is for anyone learning ግዕዝ, the language of the church's books, prayers and ቅኔ. It starts where the church schools start: the verbs (ግሲ), what they mean in ትግርኛ, አማርኛ and English, and how each one is conjugated (ርባታ) after its head verb (ርእስ).",
+    ti: "ቤተ ቅኔ ንዝኾነ ግዕዝ ዝመሃር እዩ፤ ግዕዝ ቋንቋ መጻሕፍቲ፡ ጸሎታትን ቅኔን ቤተ ክርስቲያን እዩ። ከምቲ ኣብያተ ትምህርቲ ቤተ ክርስቲያን ዝጅምርዎ ይጅምር፦ ግሲታት (ግሲ)፡ ትርጉሞም ብትግርኛ፡ ብኣምሓርኛን ብእንግሊዝኛን፡ ነፍሲ ወከፍ ድማ ብርእሱ ከመይ ከም ዝርባሕ (ርባታ)።",
+    am: "ቤተ ቅኔ ግዕዝን ለሚማር ሁሉ ነው፤ ግዕዝ የቤተ ክርስቲያን መጻሕፍት፣ ጸሎቶችና ቅኔ ቋንቋ ነው። የቤተ ክርስቲያን ትምህርት ቤቶች ከሚጀምሩበት ይጀምራል፤ ግሶቹ (ግሲ)፣ በትግርኛ፣ በአማርኛና በእንግሊዝኛ ትርጉማቸው፣ እያንዳንዱም በርእሱ እንዴት እንደሚረባ (ርባታ)።",
+  },
+  "about.books1": {
+    en: "For centuries these books were copied by hand on parchment, with holy names and openings written in red and each chapter opened by a woven ሐረግ.",
+    ti: "ንዘመናት እዞም መጻሕፍቲ ኣብ ብራና ብኢድ ተቐዲሖም፤ ቅዱሳት ኣስማትን መእተዊታትን ብቐይሕ ተጻሒፎም፡ ነፍሲ ወከፍ ምዕራፍ ድማ ብዝተኣልመ ሐረግ ይኽፈት።",
+    am: "ለዘመናት እነዚህ መጻሕፍት በብራና ላይ በእጅ ተገልብጠዋል፤ ቅዱሳት ስሞችና መክፈቻዎች በቀይ ተጽፈዋል፣ እያንዳንዱ ምዕራፍም በተሸመነ ሐረግ ይከፈታል።",
+  },
+  "about.booksFrom": { en: "ቤተ ቅኔ's words come from two of them: ", ti: "ቃላት ቤተ ቅኔ ካብ ክልተ ካብኣቶም እዮም፦ ", am: "የቤተ ቅኔ ቃላት ከእነሱ ከሁለቱ የተወሰዱ ናቸው፤ " },
+  "about.and": { en: " and ", ti: " ከምኡ'ውን ", am: " እና " },
+  "about.end": { en: ".", ti: "።", am: "።" },
+  "about.words": {
+    en: "Look a word up in ግዕዝ, ትግርኛ, አማርኛ or English. Every verb comes with its ending, its head (ርእስ) and its ርባታ, set under an arch like the canon tables at the front of a Gospel book.",
+    ti: "ቃል ብግዕዝ፡ ብትግርኛ፡ ብኣምሓርኛ ወይ ብእንግሊዝኛ ድለዩ። ነፍሲ ወከፍ ግሲ ምስ መወዳእታኡ፡ ርእሱን ርባታኡን ይመጽእ፤ ከምቲ ኣብ መጀመርታ ወንጌል ዘሎ ሰንጠረዥ ኣብ ትሕቲ ቀስቲ ተቐሚጡ።",
+    am: "ቃልን በግዕዝ፣ በትግርኛ፣ በአማርኛ ወይም በእንግሊዝኛ ይፈልጉ። እያንዳንዱ ግስ ከመጨረሻው፣ ከርእሱና ከርባታው ጋር ይመጣል፤ በወንጌል መጀመሪያ እንዳሉት ሰንጠረዦች በቀስት ሥር ተቀምጧል።",
+  },
+  "about.day": {
+    en: "Learn a few new words every day, review them just before you would forget them, and test yourself as you go. Your progress stays on this device, or in your account if you sign in.",
+    ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት ተማሃሩ፡ ቅድሚ ምርሳዕኩምዎም ደግምዎም፡ እናኸድኩም ድማ ተፈተኑ። ምዕባለኹም ኣብዚ መሳርሒ፡ ወይ እንተኣቲኹም ኣብ ኣካውንትኩም ይዕቀብ።",
+    am: "በየቀኑ ጥቂት አዳዲስ ቃላትን ይማሩ፣ ከመርሳትዎ በፊት ይከልሷቸው፣ እየሄዱም ራስዎን ይፈትኑ። ሂደትዎ በዚህ መሣሪያ፣ ወይም ከገቡ በመለያዎ ይቀመጣል።",
+  },
+  "about.qine": {
+    en: "From the verbs it goes on to ቅኔ itself: the meters each kind is measured by, ቅኔ chanted aloud to learn line by line, and the classical ቅኔ of the fathers to read and study.",
+    ti: "ካብ ግሲታት ናብ ቅኔ ባዕሉ ይቕጽል፦ ነፍሲ ወከፍ ዓይነት ዝልካዓሉ መዐቀኒ፡ መስመር ብመስመር ንምምሃር ብዜማ ዝዝመር ቅኔ፡ ከምኡ'ውን ዝንበብን ዝጽናዕን ጥንታዊ ቅኔ ኣበው።",
+    am: "ከግሶቹ ወደ ቅኔው ራሱ ይቀጥላል፤ እያንዳንዱ ዓይነት የሚለካበት መለኪያ፣ መስመር በመስመር ለመማር በዜማ የሚዜም ቅኔ፣ እንዲሁም የሚነበብና የሚጠና የአበው የጥንት ቅኔ።",
+  },
+  "about.games": {
+    en: "Practise with games played on the words you are learning: ቃል, the daily puzzle; quick rounds against the clock; and Boss Battle, where your lamp carries you past four adversaries.",
+    ti: "ብእትመሃርዎም ቃላት ብዝጽወቱ ጸወታታት ተለማመዱ፦ ቃል፡ መዓልታዊ ሕንቅልሕንቅሊተይ፤ ምስ ሰዓት ዝግበሩ ቅልጡፋት ዙርያታት፤ ከምኡ'ውን ዓቢ ውግእ፡ መብራህትኹም ንኣርባዕተ ጸላእቲ ዘሕልፈኩም።",
+    am: "በሚማሯቸው ቃላት በሚጫወቱ ጨዋታዎች ይለማመዱ፤ ቃል፣ የዕለቱ እንቆቅልሽ፤ ከሰዓት ጋር የሚደረጉ ፈጣን ዙሮች፤ እንዲሁም ታላቁ ውጊያ፣ መብራትዎ አራት ጠላቶችን የሚያሳልፍዎት።",
+  },
+  "about.begin": { en: "Start with today's words. A few minutes a day is enough.", ti: "ብናይ ሎሚ ቃላት ጀምሩ። መዓልታዊ ቁሩብ ደቓይቕ ይኣኽል።", am: "በዛሬ ቃላት ይጀምሩ። በቀን ጥቂት ደቂቃዎች ይበቃሉ።" },
+  "about.beginButton": { en: "Start ዛሬ", ti: "ዛሬ ጀምሩ", am: "ዛሬን ይጀምሩ" },
+
+  "colophon.title": { en: "Colophon", ti: "መዛዘሚ", am: "ማጠቃለያ" },
+  "colophon.dev": { en: "ቤተ ቅኔ is still being developed. More features are coming soon.", ti: "ቤተ ቅኔ ገና ይስራሕ ኣሎ። ተወሳኺ ክፍልታት ኣብ ቀረባ ግዜ ይመጹ።", am: "ቤተ ቅኔ ገና እየተሠራ ነው። ተጨማሪ ክፍሎች በቅርቡ ይመጣሉ።" },
+  "colophon.app": { en: "App", ti: "መተግበሪ", am: "መተግበሪያ" },
+  "colophon.data": { en: "Dictionary data", ti: "ሓበሬታ መዝገበ ቃላት", am: "የመዝገበ ቃላት መረጃ" },
+  "colophon.released": { en: "{v} · released {date}", ti: "{v} · ዝወጸሉ {date}", am: "{v} · የወጣበት {date}" },
+  "colophon.books": { en: "Reference books", ti: "መወከሲ መጻሕፍቲ", am: "የማጣቀሻ መጻሕፍት" },
+  "colophon.paintings": { en: "Paintings", ti: "ስእልታት", am: "ሥዕሎች" },
+  "colophon.contact": { en: "Contact", ti: "ርክብ", am: "አድራሻ" },
+  "colophon.write": { en: "Questions, corrections, or ideas for ቤተ ቅኔ? Write to:", ti: "ንቤተ ቅኔ ሕቶ፡ መእረምታ ወይ ሓሳብ ኣለኩም? ናብዚ ጽሓፉ፦", am: "ለቤተ ቅኔ ጥያቄ፣ እርማት ወይም ሐሳብ አለዎት? ወደዚህ ይጻፉ፤" },
+};

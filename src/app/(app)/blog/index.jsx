@@ -6,12 +6,13 @@ import { BLOG_CONTENT_TYPES } from "../../../util/blogContentTypes";
 import { toVerseLines } from "../../../util/renderBlogContent";
 import { ScreenContainer, Card, TextField, Button, EmptyState, Select } from "../../../components/ui";
 import { colors, fontFamily, spacing, typography } from "../../../theme";
+import { useT } from "../../../hooks/useAppLanguage";
 
 // A ቅኔ is short; four verses is enough to recognise one in a list.
 const PREVIEW_LINES = 4;
-const CONTENT_TYPE_ITEMS = [{ label: "All Content Types", value: "" }, ...BLOG_CONTENT_TYPES];
 
 export default function BlogList() {
+  const t = useT();
   const [searchText, setSearchText] = useState("");
   const {
     paginatedPosts,
@@ -44,12 +45,12 @@ export default function BlogList() {
             setSearchText(value);
             handleSearch(value);
           }}
-          placeholder="Search posts..."
+          placeholder={t("blog.search")}
         />
         <Select
           value={filterContentType}
           onValueChange={handleFilterContentType}
-          items={CONTENT_TYPE_ITEMS}
+          items={[{ label: t("blog.allTypes"), value: "" }, ...BLOG_CONTENT_TYPES]}
         />
       </View>
 
@@ -62,7 +63,7 @@ export default function BlogList() {
         ListEmptyComponent={
           !fetchError && (
             <EmptyState
-              message="No blog posts match your search or filter criteria."
+              message={t("blog.none")}
               icon="document-text-outline"
             />
           )
@@ -100,10 +101,10 @@ export default function BlogList() {
                 onPress={prevPage}
                 disabled={page === 1}
               >
-                Previous
+                {t("blog.previous")}
               </Button>
               <Text style={styles.pageLabel}>
-                Page {page} of {totalPages}
+                {t("blog.page", { page, total: totalPages })}
               </Text>
               <Button
                 variant="secondary"
@@ -111,7 +112,7 @@ export default function BlogList() {
                 onPress={nextPage}
                 disabled={page === totalPages}
               >
-                Next
+                {t("blog.next")}
               </Button>
             </View>
           )

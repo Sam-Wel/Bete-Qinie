@@ -10,6 +10,7 @@ import { useVerbGame } from "../../hooks/useVerbGame";
 import { graphemes, hintTile, isUnscrambled, scramble, unscramblePoints, unscrambleWords } from "../../lib/verbGames";
 import { LANGUAGES, LANGUAGE_LABEL } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const ROUND = 8;
 const TILE = 54;
@@ -20,6 +21,7 @@ function newWord(entry) {
 
 // Unscramble the Verb: the meaning is shown; put the shuffled letters of the ግዕዝ verb back in order.
 export default function Unscramble() {
+  const t = useT();
   const game = useVerbGame("verb_unscramble");
   const [difficulty, setDifficulty] = useState("easy");
   const [round, setRound] = useState(null); // { words, index, current, score, streak, best, solved }
@@ -119,12 +121,12 @@ export default function Unscramble() {
   if (result) {
     body = (
       <GameResults
-        title="Round complete"
+        title={t("guess.done")}
         score={result.score}
         isBest={result.isBest}
         stats={[
-          { value: `${result.solved}/${result.words.length}`, label: "solved", tone: colors.success },
-          { value: result.best, label: "best streak" },
+          { value: `${result.solved}/${result.words.length}`, label: t("stat.solved"), tone: colors.success },
+          { value: result.best, label: t("stat.bestStreak") },
         ]}
         missedIds={game.missedIds()}
         bank={game.bank}
@@ -142,9 +144,9 @@ export default function Unscramble() {
       <View style={styles.play}>
         <View style={styles.hud}>
           <Text style={styles.hudText}>
-            {round.index + 1} of {round.words.length} · score {round.score}
+            {t("play.position", { i: round.index + 1, n: round.words.length, score: round.score })}
           </Text>
-          <Text style={styles.hudText}>{round.streak > 1 ? `🔥 ${round.streak} in a row` : ""}</Text>
+          <Text style={styles.hudText}>{round.streak > 1 ? t("play.streakFire", { n: round.streak }) : ""}</Text>
         </View>
         <ProgressBar value={(round.index + (done ? 1 : 0)) / round.words.length} />
 
@@ -160,7 +162,7 @@ export default function Unscramble() {
               <Pressable
                 key={i}
                 onPress={() => tile && !done && unplace(i)}
-                accessibilityLabel={tile ? `Remove ${tile.ch}` : `Empty slot ${i + 1}`}
+                accessibilityLabel={tile ? t("uns.remove", { ch: tile.ch }) : t("uns.empty", { n: i + 1 })}
                 style={[styles.slot, tile && styles.slotFilled, w.solved && styles.slotSolved, w.revealed && styles.slotRevealed]}
               >
                 {tile ? (
@@ -182,7 +184,7 @@ export default function Unscramble() {
                   key={tile.id}
                   onPress={() => place(tile)}
                   disabled={used}
-                  accessibilityLabel={`Letter ${tile.ch}`}
+                  accessibilityLabel={t("uns.letter", { ch: tile.ch })}
                   style={({ hovered }) => [styles.tile, hovered && !used && styles.tileHover, used && styles.tileUsed]}
                 >
                   <Text style={[styles.tileText, used && { opacity: 0 }]}>{tile.ch}</Text>
@@ -195,39 +197,39 @@ export default function Unscramble() {
         {!done ? (
           <View style={styles.tools}>
             <Button size="sm" variant="secondary" onPress={undo} disabled={!w.placed.length}>
-              Undo
+              {t("uns.undo")}
             </Button>
             <Button size="sm" variant="secondary" onPress={reset} disabled={!w.placed.length}>
-              Reset
+              {t("uns.reset")}
             </Button>
             <Button size="sm" variant="ghost" onPress={hint}>
-              Hint (−15)
+              {t("uns.hint")}
             </Button>
             <Button size="sm" variant="ghost" onPress={reveal}>
-              Show answer
+              {t("uns.show")}
             </Button>
           </View>
         ) : (
           <Animated.View entering={FadeIn.duration(200)} style={[styles.feedback, w.solved ? styles.feedbackRight : styles.feedbackWrong]}>
             <Text style={[styles.feedbackTitle, { color: w.solved ? colors.success : colors.accentDark }]}>
-              {w.solved ? (w.hints ? "Solved with a hint" : w.misses ? "Solved" : "Perfect") : "The answer"}
+              {w.solved ? t(w.hints ? "uns.solvedHint" : w.misses ? "uns.solved" : "uns.perfect") : t("uns.answer")}
             </Text>
             <Text style={styles.feedbackWord}>{w.entry.word}</Text>
             <Meanings entry={w.entry} langs={[game.lang, ...LANGUAGES.map((l) => l.code).filter((c) => c !== game.lang)]} />
             <Button size="sm" onPress={next} style={styles.next}>
-              {round.index + 1 < round.words.length ? "Next →" : "See results"}
+              {round.index + 1 < round.words.length ? t("play.next") : t("play.seeResults")}
             </Button>
           </Animated.View>
         )}
-        {Platform.OS === "web" && !done ? <Text style={styles.footer}>Tap letters in order, or type them · Backspace undoes</Text> : null}
+        {Platform.OS === "web" && !done ? <Text style={styles.footer}>{t("uns.footer")}</Text> : null}
       </View>
     );
   } else {
     body = (
       <StartCard
         emoji="🔀"
-        lead="Read the meaning, then put the ግዕዝ verb's letters back in order."
-        rules={["Easy: 3 letters · Medium: 4 · Hard: 5 or more", "Hints cost points; clean solves build a streak", `${pool.length} verbs at this level`]}
+        lead={t("uns.lead")}
+        rules={[t("uns.rule1"), t("uns.rule2"), t("uns.rule3", { n: pool.length })]}
         best={game.best}
         onStart={start}
         disabled={pool.length < 1}

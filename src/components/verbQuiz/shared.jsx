@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from "react-native-reanimated";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const ETHIOPIC = /[ሀ-᎟ⶀ-⷟]/;
 
@@ -83,18 +84,13 @@ export function StackedBar({ counts, total, height = 6, style }) {
 }
 
 export function Legend() {
+  const t = useT();
   return (
     <View style={styles.legend}>
-      {[
-        ["mastered", "Mastered"],
-        ["known", "Known"],
-        ["learning", "Learning"],
-        ["shaky", "Missed last time"],
-        ["new", "New"],
-      ].map(([key, label]) => (
+      {["mastered", "known", "learning", "shaky", "new"].map((key) => (
         <View key={key} style={styles.legendItem}>
           <View style={[styles.legendDot, { backgroundColor: STATE_COLORS[key] }]} />
-          <Text style={styles.legendText}>{label}</Text>
+          <Text style={styles.legendText}>{t(`state.${key}`)}</Text>
         </View>
       ))}
     </View>

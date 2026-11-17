@@ -6,6 +6,7 @@ import { Harag } from "./Harag";
 import { useLabPiece } from "../../hooks/useLab";
 import { useReducedMotion } from "../../lib/motion";
 import { colors, fontFamily, spacing, typography } from "../../theme";
+import { useT } from "../../hooks/useAppLanguage";
 
 const SEEN_KEY = "bete-qinie:opened:v1";
 const LEATHER = "#5A3520";
@@ -56,6 +57,7 @@ export function BookOpening() {
 }
 
 function Opening({ onDone }) {
+  const t = useT();
   const open = useSharedValue(0);
   const shown = useSharedValue(1);
 
@@ -80,8 +82,8 @@ function Opening({ onDone }) {
   const page = useAnimatedStyle(() => ({ opacity: shown.value }));
 
   return (
-    <Animated.View style={[styles.overlay, page]} accessibilityViewIsModal accessibilityLabel="Opening ቤተ ቅኔ">
-      <Pressable style={StyleSheet.absoluteFill} onPress={skip} accessibilityRole="button" accessibilityLabel="Skip the opening" />
+    <Animated.View style={[styles.overlay, page]} accessibilityViewIsModal accessibilityLabel={t("opening.label")}>
+      <Pressable style={StyleSheet.absoluteFill} onPress={skip} accessibilityRole="button" accessibilityLabel={t("opening.skipLabel")} />
       <View style={styles.book} pointerEvents="none">
         <View style={styles.page}>
           <Harag pattern="checker" thickness={13} />
@@ -106,7 +108,7 @@ function Opening({ onDone }) {
         </Animated.View>
       </View>
       <Pressable onPress={skip} style={styles.skip} accessibilityRole="button" hitSlop={10}>
-        <Text style={styles.skipText}>Skip</Text>
+        <Text style={styles.skipText}>{t("opening.skip")}</Text>
       </Pressable>
     </Animated.View>
   );
