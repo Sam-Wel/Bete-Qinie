@@ -40,7 +40,7 @@ export const ABOUT = {
   },
   "about.day": {
     en: "Learn a few new words every day, review them just before you would forget them, and test yourself as you go. Your progress stays on this device, or in your account if you sign in.",
-    ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት ተማሃሩ፡ ቅድሚ ምርሳዕኩምዎም ደግምዎም፡ እናኸድኩም ድማ ተፈተኑ። ምዕባለኹም ኣብዚ መሳርሒ፡ ወይ እንተኣቲኹም ኣብ ኣካውንትኩም ይዕቀብ።",
+    ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት ተማሃሩ፡ ቅድሚ ምርሳዕኩምዎም ድገምዎም፡ እናኸድኩም ድማ ተፈተኑ። ምዕባለኹም ኣብዚ መሳርሒ፡ ወይ እንተኣቲኹም ኣብ ኣካውንትኩም ይዕቀብ።",
     am: "በየቀኑ ጥቂት አዳዲስ ቃላትን ይማሩ፣ ከመርሳትዎ በፊት ይከልሷቸው፣ እየሄዱም ራስዎን ይፈትኑ። ሂደትዎ በዚህ መሣሪያ፣ ወይም ከገቡ በመለያዎ ይቀመጣል።",
   },
   "about.qine": {

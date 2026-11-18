@@ -37,7 +37,7 @@ export const QUIZ = {
   "quiz.due": { en: "due for review", ti: "ንምድጋም ዝበጽሑ", am: "ለመከለስ የደረሱ" },
   "quiz.todayWords": { en: "today's words", ti: "ናይ ሎሚ ቃላት", am: "የዛሬ ቃላት" },
   "quiz.known": { en: "known", ti: "ዝተፈልጡ", am: "የታወቁ" },
-  "quiz.reviewLink": { en: "Or review the due words as flashcards in ቀጸላ ›", ti: "ወይ ዝበጽሑ ቃላት ኣብ ቀጸላ ብካርድ ደግምዎም ›", am: "ወይም የደረሱትን ቃላት በቀጸላ በካርድ ይከልሷቸው ›" },
+  "quiz.reviewLink": { en: "Or review the due words as flashcards in ቀጸላ ›", ti: "ወይ ዝበጽሑ ቃላት ኣብ ቀጸላ ብካርድ ድገምዎም ›", am: "ወይም የደረሱትን ቃላት በቀጸላ በካርድ ይከልሷቸው ›" },
   "quiz.hideSettings": { en: "Hide settings ▴", ti: "ምርጫታት ሕብኡ ▴", am: "ቅንብሮችን ይደብቁ ▴" },
   "quiz.change": { en: "Change ▾", ti: "ቀይሩ ▾", am: "ይቀይሩ ▾" },
   "quiz.answerIn": { en: "Answer in", ti: "መልሲ ብ", am: "መልስ በ" },

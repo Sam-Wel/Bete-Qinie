@@ -35,12 +35,12 @@ export const READING = {
 
   "zema.lead": {
     en: "Listen to each ቅኔ as it is chanted, read along, and repeat any part until you have it.",
-    ti: "ነፍሲ ወከፍ ቅኔ ብዜማ ክዝመር ከሎ ስምዑ፡ ምስኡ ኣንብቡ፡ ዝኾነ ክፋል ክሳዕ ዝሕዘልኩም ደግሙ።",
+    ti: "ነፍሲ ወከፍ ቅኔ ብዜማ ክዝመር ከሎ ስምዑ፡ ምስኡ ኣንብቡ፡ ዝኾነ ክፋል ክሳዕ ዝሕዘልኩም ድገሙ።",
     am: "እያንዳንዱን ቅኔ በዜማ ሲዜም ያዳምጡ፣ አብረው ያንብቡ፣ እስኪይዙትም ማንኛውንም ክፍል ይድገሙ።",
   },
   "zema.missing": { en: "This ቅኔ isn't here.", ti: "እዚ ቅኔ ኣብዚ የለን።", am: "ይህ ቅኔ እዚህ የለም።" },
   "zema.back": { en: "Back to ዜማ", ti: "ናብ ዜማ ተመለሱ", am: "ወደ ዜማ ይመለሱ" },
-  "zema.loopLine": { en: "Loop line", ti: "መስመር ደግሙ", am: "መስመሩን ይድገሙ" },
+  "zema.loopLine": { en: "Loop line", ti: "መስመር ድገሙ", am: "መስመሩን ይድገሙ" },
   "zema.read": { en: "Read it in ቅኔ አበው ›", ti: "ኣብ ቅኔ አበው ኣንብብዎ ›", am: "በቅኔ አበው ያንብቡት ›" },
   "loop.now": { en: "Now", ti: "ሕጂ", am: "አሁን" },
   "loop.noAudio": { en: "Still no audio after 8 seconds.", ti: "ድሕሪ 8 ሰከንድ'ውን ድምጺ የለን።", am: "ከ8 ሰከንድ በኋላም ድምፅ የለም።" },
