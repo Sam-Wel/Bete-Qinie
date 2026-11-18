@@ -7,6 +7,7 @@ import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { Meanings, useSavedToReview } from "../verbQuiz/QuizPlay";
 import { shared } from "../verbQuiz/shared";
 import { useT } from "../../hooks/useAppLanguage";
+import { VictoryBurst } from "./VictoryBurst";
 
 function Stat({ value, label, tone }) {
   return (
@@ -22,7 +23,8 @@ function Stat({ value, label, tone }) {
 // so the round ends on learning. Missed verbs can go to ክለሳ or ግሲ ፈተና.
 // `progressNote` replaces the line about word progress (null hides it), for games
 // that don't change study records.
-export function GameResults({ title, score, isBest, stats = [], missedIds = [], bank, lang, signedIn, onAgain, children, progressNote }) {
+// `won` (a perfect round, every pair found…) or a new best brings on the victory burst.
+export function GameResults({ title, score, isBest, won = false, stats = [], missedIds = [], bank, lang, signedIn, onAgain, children, progressNote }) {
   const t = useT();
   const review = useSavedToReview();
   const missed = missedIds.map((id) => bank.byId[id]).filter(Boolean);
@@ -32,6 +34,7 @@ export function GameResults({ title, score, isBest, stats = [], missedIds = [], 
   return (
     <Animated.View entering={FadeIn.duration(250)}>
       <View style={[shared.card, styles.card]}>
+        {won || isBest ? <VictoryBurst /> : null}
         <Text style={[styles.kicker, isBest && { color: colors.success }]}>{isBest ? t("results.newBest") : title}</Text>
         <Text style={styles.score}>{score}</Text>
         {stats.length ? (

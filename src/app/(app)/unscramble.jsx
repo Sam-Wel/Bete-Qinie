@@ -124,6 +124,7 @@ export default function Unscramble() {
         title={t("guess.done")}
         score={result.score}
         isBest={result.isBest}
+        won={result.solved === result.words.length}
         stats={[
           { value: `${result.solved}/${result.words.length}`, label: t("stat.solved"), tone: colors.success },
           { value: result.best, label: t("stat.bestStreak") },

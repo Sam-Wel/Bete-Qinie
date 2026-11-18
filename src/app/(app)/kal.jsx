@@ -36,6 +36,7 @@ import {
 import { LANGUAGES, LANGUAGE_LABEL } from "../../lib/verbQuiz";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { useT } from "../../hooks/useAppLanguage";
+import { VictoryBurst } from "../../components/games/VictoryBurst";
 
 const LEVELS = [
   { key: "easy", label: "Easy", line: "Six consonants to choose from in each square" },
@@ -322,6 +323,7 @@ export default function Kal() {
 
       {done ? (
         <View style={[shared.card, styles.result]}>
+          {won ? <VictoryBurst size={48} /> : null}
           <Text style={[styles.resultKicker, { color: won ? MARK_COLORS.exact : colors.accent }]}>
             {won ? t("kal.wins")[playing.guesses.length - 1] : t("kal.notThisTime")}
           </Text>

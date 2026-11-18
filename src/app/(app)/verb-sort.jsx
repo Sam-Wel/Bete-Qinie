@@ -112,6 +112,7 @@ export default function VerbSort() {
         title={t("sort.done")}
         score={result.score}
         isBest={result.isBest}
+        won={result.first === result.cards.length}
         stats={[
           { value: `${result.first}/${result.cards.length}`, label: t("stat.firstTime"), tone: colors.success },
           { value: result.bins.length, label: t("stat.groups") },

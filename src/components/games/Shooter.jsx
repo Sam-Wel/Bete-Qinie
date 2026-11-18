@@ -307,7 +307,7 @@ export function Shooter({ initialGame, bank, onAnswer, onOver }) {
 
       <View style={styles.footer}>
         <Pressable onPress={() => setPaused((p) => !p)} hitSlop={8}>
-          <Text style={styles.footerLink}>{paused ? "Resume" : "Pause"}</Text>
+          <Text style={styles.footerLink}>{t(paused ? "shoot.resume" : "shoot.pause")}</Text>
         </Pressable>
         {Platform.OS === "web" ? <Text style={styles.footerHint}>{t("shoot.keys")}</Text> : null}
       </View>

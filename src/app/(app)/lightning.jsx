@@ -88,6 +88,7 @@ export default function Lightning() {
         title={t("light.round", { n: mode })}
         score={result.score}
         isBest={result.isBest}
+        won={result.asked > 0 && result.right === result.asked}
         stats={[
           { value: result.right, label: t("stat.right"), tone: colors.success },
           { value: result.asked - result.right, label: t("stat.missed") },

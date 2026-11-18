@@ -111,6 +111,7 @@ export default function MemoryMatch() {
         title={t("memory.done")}
         score={result.score}
         isBest={result.isBest}
+        won={true}
         stats={[
           { value: result.pairs, label: t("stat.pairs") },
           { value: result.moves, label: t("stat.moves") },

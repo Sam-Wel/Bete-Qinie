@@ -8,17 +8,32 @@ import { useReducedMotion } from "../../lib/motion";
 import { colors, fontFamily, spacing, typography } from "../../theme";
 import { useT } from "../../hooks/useAppLanguage";
 
-const SEEN_KEY = "bete-qinie:opened:v1";
 const LEATHER = "#5A3520";
 const TOOLING = "#C99A2E";
 
 let replay = null;
+// Played once each time the app loads (opening it, or refreshing the page).
+let playedThisLoad = false;
+
+// Whether the book is open on screen now, for things that should wait until it has
+// gone (a page title being written in under the cover would be missed).
+let opening = false;
+const openingListeners = new Set();
+function setOpening(value) {
+  opening = value;
+  openingListeners.forEach((l) => l(value));
+}
+export const isOpening = () => opening;
+export function onOpeningChange(listener) {
+  openingListeners.add(listener);
+  return () => openingListeners.delete(listener);
+}
 // The lab's "Play the opening now".
 export function playOpening() {
   replay?.();
 }
 
-// The lab's "opening the book": on a first visit, a tooled-leather cover with its cross
+// "Opening the book": each time the app is opened or refreshed, a tooled-leather cover with its cross
 // swings open onto a frontispiece (ቤተ ቅኔ in red inside a ሐረግ frame), then the page
 // fades to the app. About two seconds; a tap anywhere skips it. Never with Reduce Motion.
 export function BookOpening() {
@@ -34,25 +49,17 @@ export function BookOpening() {
   }, []);
 
   useEffect(() => {
-    if (!on || reduced) return;
-    let seen = false;
-    try {
-      seen = globalThis.localStorage?.getItem(SEEN_KEY) === "1";
-    } catch {
-      seen = false;
-    }
-    if (!seen) setShow(true);
+    if (!on || reduced || playedThisLoad) return;
+    playedThisLoad = true;
+    setShow(true);
   }, [on, reduced]);
 
+  useEffect(() => {
+    setOpening(show);
+  }, [show]);
+
   if (!show) return null;
-  const done = () => {
-    try {
-      globalThis.localStorage?.setItem(SEEN_KEY, "1");
-    } catch {
-      // Without storage it may open again next visit; harmless.
-    }
-    setShow(false);
-  };
+  const done = () => setShow(false);
   return <Opening onDone={done} />;
 }
 

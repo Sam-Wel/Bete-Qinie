@@ -124,7 +124,8 @@ export default function Heads() {
         lang={game.lang}
         signedIn={game.signedIn}
         onAgain={start}
-        progressNote="Practice only: ርእስ doesn't change ዛሬ or ክለሳ."
+        progressNote={t("heads.practiceNote")}
+        won={result.right === result.questions.length}
       >
         {result.missed.length ? (
           <View style={styles.missed}>

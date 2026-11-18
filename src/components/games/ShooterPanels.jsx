@@ -6,6 +6,7 @@ import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { Meanings, useSavedToReview } from "../verbQuiz/QuizPlay";
 import { Chip, shared } from "../verbQuiz/shared";
 import { useT } from "../../hooks/useAppLanguage";
+import { VictoryBurst } from "./VictoryBurst";
 
 function Stat({ value, label, tone }) {
   return (
@@ -93,7 +94,8 @@ export function ShooterOver({ game, bank, isBest, previousBest, nowKnown, signed
   return (
     <View>
       <View style={[shared.card, styles.card, styles.overCard]}>
-        <Text style={styles.kicker}>{isBest ? "New best!" : "Game over"}</Text>
+        {isBest ? <VictoryBurst size={48} /> : null}
+        <Text style={styles.kicker}>{t(isBest ? "results.newBest" : "shoot.gameOver")}</Text>
         <Text style={styles.bigScore}>{game.score}</Text>
         <View style={styles.statsRow}>
           <Stat label={t("shoot.practised")} value={game.practised.length} />

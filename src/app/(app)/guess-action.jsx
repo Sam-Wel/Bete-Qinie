@@ -94,6 +94,7 @@ export default function GuessAction() {
         title={t("guess.done")}
         score={result.score}
         isBest={result.isBest}
+        won={result.right === result.questions.length}
         stats={[
           { value: `${result.right}/${result.questions.length}`, label: t("stat.right"), tone: colors.success },
           { value: result.best, label: t("stat.bestStreak") },

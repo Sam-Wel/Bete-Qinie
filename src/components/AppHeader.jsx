@@ -52,11 +52,7 @@ export function AppHeader({ route }) {
           {back || <Brand compact />}
           <View style={{ flex: 1, minWidth: 0 }}>
             {backTo && section ? <Text style={styles.phoneSection}>{section}</Text> : null}
-            <InkReveal key={route.name} id={route.name}>
-              <Text style={[titleFont, styles.phoneTitle]} numberOfLines={1}>
-                {inPost ? nest.section : info.title}
-              </Text>
-            </InkReveal>
+            <InkReveal key={route.name} text={inPost ? nest.section : info.title} style={[titleFont, styles.phoneTitle]} />
             {!backTo && english ? <Text style={styles.phoneEnglish}>{english}</Text> : null}
           </View>
           <HelpButton route={route.name} />
@@ -72,11 +68,7 @@ export function AppHeader({ route }) {
         <View style={{ flex: 1, minWidth: 0 }}>
           {section ? <Text style={styles.section}>{isEthiopic(section) ? section : section.toUpperCase()}</Text> : null}
           <View style={styles.titleRow}>
-            <InkReveal key={route.name} id={route.name}>
-              <Text style={[titleFont, styles.title]} numberOfLines={1}>
-                {inPost ? nest.section : info.title}
-              </Text>
-            </InkReveal>
+            <InkReveal key={route.name} text={inPost ? nest.section : info.title} style={[titleFont, styles.title]} />
             {english && !inPost ? <Text style={styles.english}>{english}</Text> : null}
           </View>
         </View>
