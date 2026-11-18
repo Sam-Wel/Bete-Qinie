@@ -96,7 +96,7 @@ export function QuizResults({ run, quiz, bank, onRetryMissed, onNewQuiz, onProgr
                   ) : null}
                 </View>
                 <Button size="sm" variant="ghost" disabled={review.saved(entry.id)} onPress={() => review.save([entry.id])}>
-                  {review.saved(entry.id) ? "✓" : "＋ ክለሳ"}
+                  {review.saved(entry.id) ? "✓" : "＋ ቀጸላ"}
                 </Button>
               </View>
             );

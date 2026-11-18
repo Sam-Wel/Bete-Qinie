@@ -4,7 +4,7 @@ import Animated, { useAnimatedStyle, useSharedValue, withSpring } from "react-na
 import { router } from "expo-router";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useBadges } from "../../hooks/useDueCount";
-import { NAV_GROUPS, TABS } from "../../lib/navigation";
+import { NAV_GROUPS, TABS, isEthiopic } from "../../lib/navigation";
 import { colors, fontFamily, radii } from "../../theme";
 import { Icon } from "../ui/Icon";
 import { Harag } from "../manuscript/Harag";
@@ -59,7 +59,7 @@ export function BottomTabs({ section }) {
               onPress={() => router.navigate(tab.href)}
               accessibilityRole="tab"
               accessibilityState={{ selected: on }}
-              accessibilityLabel={badges[tab.badge] ? `${tab.label ?? t(tab.labelKey)}, ${t("badge.toDo", { n: badges[tab.badge] })}` : tab.label ?? t(tab.labelKey)}
+              accessibilityLabel={badges[tab.badge] ? `${t(tab.labelKey)}, ${t("badge.toDo", { n: badges[tab.badge] })}` : t(tab.labelKey)}
               style={styles.tab}
             >
               <View style={styles.pill} onLayout={i === 0 ? (e) => setPillY(e.nativeEvent.layout.y) : undefined}>
@@ -72,7 +72,7 @@ export function BottomTabs({ section }) {
                   </View>
                 ) : null}
               </View>
-              <Text style={[tab.latin ? styles.labelLatin : styles.label, on && styles.labelOn]}>{tab.label ?? t(tab.labelKey)}</Text>
+              <Text style={[isEthiopic(t(tab.labelKey)) ? styles.label : styles.labelLatin, on && styles.labelOn]} numberOfLines={1}>{t(tab.labelKey)}</Text>
             </Pressable>
           );
         })}

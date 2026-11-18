@@ -39,10 +39,10 @@ export default function AppLayout() {
         <Drawer.Screen name="verb-roots" options={{ title: "ግሲ" }} />
         <Drawer.Screen name="meaqeni" options={{ title: "መዐቀኒ" }} />
         <Drawer.Screen name="zema" options={{ title: "ዜማ" }} />
-        <Drawer.Screen name="today" options={{ title: "ዛሬ" }} />
-        <Drawer.Screen name="review" options={{ title: "ክለሳ" }} />
-        <Drawer.Screen name="progress" options={{ title: "እድገት" }} />
-        <Drawer.Screen name="game" options={{ title: "ጨዋታዎች" }} />
+        <Drawer.Screen name="today" options={{ title: "ዮም" }} />
+        <Drawer.Screen name="review" options={{ title: "ቀጸላ" }} />
+        <Drawer.Screen name="progress" options={{ title: "ልህቀት" }} />
+        <Drawer.Screen name="game" options={{ title: "ተውኔት" }} />
         <Drawer.Screen name="shooter" options={{ title: "ቀስት" }} />
         <Drawer.Screen name="kal" options={{ title: "ቃል" }} />
         <Drawer.Screen name="memory-match" options={{ title: t("game.memory") }} />
@@ -55,7 +55,7 @@ export default function AppLayout() {
         <Drawer.Screen name="verb-quiz" options={{ title: "ግሲ ፈተና" }} />
         <Drawer.Screen name="blog" options={{ title: "ቅኔ አበው" }} />
         <Drawer.Screen name="account" options={{ title: t("nav.account") }} />
-        <Drawer.Screen name="about" options={{ title: "ስለ ቤተ ቅኔ" }} />
+        <Drawer.Screen name="about" options={{ title: "በእንተ ቤተ ቅኔ" }} />
         <Drawer.Screen name="more" options={{ title: "ቤተ ቅኔ" }} />
       </Drawer>
       {showTabs ? <BottomTabs section={sectionOf(route)} /> : null}

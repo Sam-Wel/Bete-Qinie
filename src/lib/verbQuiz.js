@@ -332,8 +332,8 @@ export const STATES = [
 // ---------------------------------------------------------------------
 
 export const FILTERS = [
-  { key: "today", label: "Today's words", hint: "Only the words you're learning today (ዛሬ)." },
-  { key: "studying", label: "Today's + ክለሳ", hint: "Today's words and the ones due for review." },
+  { key: "today", label: "Today's words", hint: "Only the words you're learning today (ዮም)." },
+  { key: "studying", label: "Today's + ቀጸላ", hint: "Today's words and the ones due for review." },
   { key: "smart", label: "Smart mix", hint: "Words that are due (misses first), then new ones. Words not due yet wait their turn." },
   { key: "all", label: "All words", hint: "Every word in what you picked, in random order." },
   { key: "missed", label: "Words I've missed", hint: "Words you've answered wrong and don't know yet." },

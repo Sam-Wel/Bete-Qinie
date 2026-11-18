@@ -31,8 +31,8 @@ export const CATCHUP_SHARE = 5;
 
 export const FOCUSES = [
   { key: "today", label: "Today's words", hint: "Only the words you're learning today." },
-  { key: "studying", label: "Today's + ክለሳ", hint: "Today's words and the ones due for review." },
-  { key: "free", label: "Free play", hint: "Any word. Practice only: new words aren't added to ክለሳ." },
+  { key: "studying", label: "Today's + ቀጸላ", hint: "Today's words and the ones due for review." },
+  { key: "free", label: "Free play", hint: "Any word. Practice only: new words aren't added to ቀጸላ." },
 ];
 
 const DAY = 24 * 3600 * 1000;

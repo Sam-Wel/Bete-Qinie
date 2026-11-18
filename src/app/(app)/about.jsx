@@ -16,10 +16,10 @@ const CONTACT_EMAIL = "samuel.fessehaye477@gmail.com";
 const PART = {
   dictionary: { href: "/", title: "መዝገበ ቃላት", nameKey: "nav.dictionary" },
   verbs: { href: "/verb-roots", title: "ግሲ", nameKey: "nav.verbs" },
-  today: { href: "/today", title: "ዛሬ", nameKey: "nav.today" },
-  review: { href: "/review", title: "ክለሳ", nameKey: "nav.review" },
+  today: { href: "/today", title: "ዮም", nameKey: "nav.today" },
+  review: { href: "/review", title: "ቀጸላ", nameKey: "nav.review" },
   quiz: { href: "/verb-quiz", title: "ግሲ ፈተና", nameKey: "nav.quiz" },
-  games: { href: "/game", title: "ጨዋታዎች", nameKey: "nav.games" },
+  games: { href: "/game", title: "ተውኔት", nameKey: "nav.games" },
   meters: { href: "/meaqeni", title: "መዐቀኒ", nameKey: "nav.meters" },
   zema: { href: "/zema", title: "ዜማ", nameKey: "nav.chant" },
   blog: { href: "/blog", title: "ቅኔ አበው", nameKey: "about.classical" },
@@ -144,7 +144,7 @@ export default function About() {
     },
     {
       key: "games",
-      title: "ጨዋታ",
+      title: "ተውኔት",
       english: t("about.ch.games"),
       body: (
         <>
@@ -157,7 +157,7 @@ export default function About() {
     },
     {
       key: "begin",
-      title: "ዛሬ",
+      title: "ዮም",
       english: t("about.ch.begin"),
       body: (
         <>

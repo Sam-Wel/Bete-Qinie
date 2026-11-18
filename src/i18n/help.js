@@ -2,9 +2,9 @@
 // English in src/lib/help.js). help.<route>.title and help.<route>.points.
 
 const FOCUS = {
-  en: "WORDS: Today's words (what you're learning), Today's + ክለሳ, or Free play (any word, practice only).",
-  ti: "ቃላት፦ ናይ ሎሚ ቃላት (እትመሃርዎም)፡ ናይ ሎሚ + ክለሳ፡ ወይ ናጻ ጸወታ (ዝኾነ ቃል፡ ንልምምድ ጥራይ)።",
-  am: "ቃላት፤ የዛሬ ቃላት (የሚማሯቸው)፣ የዛሬ + ክለሳ፣ ወይም ነጻ ጨዋታ (ማንኛውም ቃል፣ ለልምምድ ብቻ)።",
+  en: "WORDS: Today's words (what you're learning), Today's + ቀጸላ, or Free play (any word, practice only).",
+  ti: "ቃላት፦ ናይ ሎሚ ቃላት (እትመሃርዎም)፡ ናይ ሎሚ + ቀጸላ፡ ወይ ናጻ ጸወታ (ዝኾነ ቃል፡ ንልምምድ ጥራይ)።",
+  am: "ቃላት፤ የዛሬ ቃላት (የሚማሯቸው)፣ የዛሬ + ቀጸላ፣ ወይም ነጻ ጨዋታ (ማንኛውም ቃል፣ ለልምምድ ብቻ)።",
 };
 
 // One guide: its title and points in each language; withFocus adds the line about
@@ -19,17 +19,17 @@ export const HELP_TEXT = {
     en: [
       "Type a word in ግዕዝ, ትግርኛ, አማርኛ or English to find the ግዕዝ word and its meanings.",
       "For a verb, the card shows its head (ርእስ) and a ርባታ button that opens its forms.",
-      "Save to ክለሳ puts a word into your reviews.",
+      "Save to ቀጸላ puts a word into your reviews.",
     ],
     ti: [
       "ናይ ግዕዝ ቃልን ትርጉማቱን ንምርካብ፡ ቃል ብግዕዝ፡ ብትግርኛ፡ ብኣምሓርኛ ወይ ብእንግሊዝኛ ጽሓፉ።",
       "ግሲ እንተኾይኑ፡ እታ ካርድ ርእሱን ኣገባብ ርባታኡ ዝኸፍት መጠወቒ «ርባታ»ን ተርኢ።",
-      "«ናብ ክለሳ ኣቐምጡ» ነቲ ቃል ናብ ምድጋምኩም የእትዎ።",
+      "«ናብ ቀጸላ ኣቐምጡ» ነቲ ቃል ናብ ምድጋምኩም የእትዎ።",
     ],
     am: [
       "የግዕዝ ቃሉንና ትርጉሞቹን ለማግኘት ቃሉን በግዕዝ፣ በትግርኛ፣ በአማርኛ ወይም በእንግሊዝኛ ይጻፉ።",
       "ግስ ከሆነ ካርዱ ርእሱን እና ርባታውን የሚከፍት «ርባታ» ቁልፍ ያሳያል።",
-      "«በክለሳ ያስቀምጡ» ቃሉን ወደ መከለሻዎ ያስገባል።",
+      "«በቀጸላ ያስቀምጡ» ቃሉን ወደ መከለሻዎ ያስገባል።",
     ],
   }),
   ...guide("verb-roots", { en: "ግሲ · Verbs", ti: "ግሲ · ግሲታት", am: "ግሲ · ግሶች" }, {
@@ -37,9 +37,9 @@ export const HELP_TEXT = {
     ti: ["ኩሎም ግሲታት ብናይ መወዳእታ ፊደሎም ተጠርኒፎም ኣለዉ። ካርዱ ንምኽፋት ፊደል፡ ድሕሪኡ ግሲ ምረጹ።", "ግሲ ቀልጢፍኩም ንምርካብ እቲ መጻረዪ ተጠቐሙ።"],
     am: ["ሁሉም ግሶች በመጨረሻ ፊደላቸው ተመድበዋል። ካርዱን ለመክፈት ፊደል፣ ከዚያም ግስ ይምረጡ።", "ግስን በፍጥነት ለማግኘት ማጣሪያውን ይጠቀሙ።"],
   }),
-  ...guide("today", { en: "ዛሬ · Today", ti: "ዛሬ · ናይ ሎሚ ትምህርቲ", am: "ዛሬ · የዛሬ ትምህርት" }, {
+  ...guide("today", { en: "ዮም · Today", ti: "ዮም · ናይ ሎሚ ትምህርቲ", am: "ዮም · የዛሬ ትምህርት" }, {
     en: [
-      "Start here each day: first ክለሳ (your reviews), then today's new words.",
+      "Start here each day: first ቀጸላ (your reviews), then today's new words.",
       "Learning a word: meet it, then answer about it both ways. It is learned after 3 right answers in 2 kinds of question. Games on today's words count too.",
       "The dots on a word show its right answers so far.",
       "Know a word already? Tap “I already know this” when it first appears: one hard question and it skips ahead.",
@@ -47,7 +47,7 @@ export const HELP_TEXT = {
       "Change how many new words a day under the number at the top.",
     ],
     ti: [
-      "መዓልታዊ ካብዚ ጀምሩ፦ መጀመርታ ክለሳ (ምድጋምኩም)፡ ድሕሪኡ ሓደሽቲ ቃላት ናይ ሎሚ።",
+      "መዓልታዊ ካብዚ ጀምሩ፦ መጀመርታ ቀጸላ (ምድጋምኩም)፡ ድሕሪኡ ሓደሽቲ ቃላት ናይ ሎሚ።",
       "ቃል ምምሃር፦ ተላለይዎ፡ ድሕሪኡ ብክልቲኡ ኣንፈት ሕቶታት መልሱ። ኣብ 2 ዓይነት ሕቶ 3 ቅኑዕ መልሲ ምስ ሃብኩም ከም ዝተማሃርኩምዎ ይቑጸር። ብናይ ሎሚ ቃላት ዝግበሩ ጸወታታት'ውን ይቑጸሩ።",
       "ኣብ ቃል ዘለዋ ነጥብታት ክሳዕ ሕጂ ዝሃብኩምዎ ቅኑዕ መልሲ የርእያ።",
       "ቃል ድሮ ትፈልጥዎ ዲኹም? መጀመርታ ክርአ ከሎ «እዚ ይፈልጦ እየ» ጠውቑ፦ ሓንቲ ከቢድ ሕቶ ምስ መለስኩም ይሓልፍ።",
@@ -55,7 +55,7 @@ export const HELP_TEXT = {
       "መዓልታዊ ክንደይ ሓደሽቲ ቃላት ከም እትደልዩ፡ ኣብ ትሕቲ እቲ ላዕሊ ዘሎ ቁጽሪ ቀይሩ።",
     ],
     am: [
-      "በየቀኑ ከዚህ ይጀምሩ፤ መጀመሪያ ክለሳ (መከለሻዎ)፣ ከዚያም የዛሬ አዳዲስ ቃላት።",
+      "በየቀኑ ከዚህ ይጀምሩ፤ መጀመሪያ ቀጸላ (መከለሻዎ)፣ ከዚያም የዛሬ አዳዲስ ቃላት።",
       "ቃልን መማር፤ ይተዋወቁት፣ ከዚያም በሁለቱም አቅጣጫ ስለሱ ይመልሱ። በ2 ዓይነት ጥያቄ 3 ትክክለኛ መልስ ከሰጡ እንደተማሩት ይቆጠራል። በዛሬ ቃላት የሚደረጉ ጨዋታዎችም ይቆጠራሉ።",
       "በቃሉ ላይ ያሉት ነጥቦች እስካሁን የሰጡትን ትክክለኛ መልስ ያሳያሉ።",
       "ቃሉን አስቀድመው ያውቁታል? መጀመሪያ ሲታይ «ይህን አውቀዋለሁ» ይንኩ፤ አንድ ከባድ ጥያቄ ከመለሱ ያልፋል።",
@@ -63,7 +63,7 @@ export const HELP_TEXT = {
       "በቀን ምን ያህል አዳዲስ ቃላት እንደሚፈልጉ ከላይ ካለው ቁጥር ስር ይቀይሩ።",
     ],
   }),
-  ...guide("review", { en: "ክለሳ · Review", ti: "ክለሳ · ምድጋም", am: "ክለሳ · መከለሻ" }, {
+  ...guide("review", { en: "ቀጸላ · Review", ti: "ቀጸላ · ድግማ", am: "ቀጸላ · ክለሳ" }, {
     en: [
       "Words come back just before you'd forget them: 1, 1, 3, 7, 21, 60 and 120 days.",
       "Say the meaning, then Show answer and pick: Didn't know (back tomorrow), Got it, or Easy (skips a step). Each button shows when the word will return.",
@@ -86,21 +86,21 @@ export const HELP_TEXT = {
       "ከመዝገበ ቃላት ወይም ከግሲ ያስቀመጧቸው ቃላት ከታች ተዘርዝረዋል።",
     ],
   }),
-  ...guide("progress", { en: "እድገት · Progress", ti: "እድገት · ምዕባለ", am: "እድገት" }, {
+  ...guide("progress", { en: "ልህቀት · Progress", ti: "ልህቀት · ዕቤት", am: "ልህቀት · እድገት" }, {
     en: [
-      "Verbs you know, from everything you do: ዛሬ, ክለሳ, games and quizzes.",
+      "Verbs you know, from everything you do: ዮም, ቀጸላ, games and quizzes.",
       "Known: right 3 times in its reviews. Mastered: passed the 3-week review.",
       "Reviews coming up shows how many words return each day this week.",
       "Practise these quizzes you on the words you miss most. Tap an ending to practise its words.",
     ],
     ti: [
-      "ትፈልጥዎም ግሲታት፡ ካብ ኩሉ እትገብርዎ፦ ዛሬ፡ ክለሳ፡ ጸወታታትን ፈተናታትን።",
+      "ትፈልጥዎም ግሲታት፡ ካብ ኩሉ እትገብርዎ፦ ዮም፡ ቀጸላ፡ ጸወታታትን ፈተናታትን።",
       "ዝተፈልጠ፦ ኣብ ምድጋሙ 3 ግዜ ቅኑዕ። ብምሉኡ ዝተማሃርኩምዎ፦ ናይ 3 ሰሙን ምድጋም ዝሓለፈ።",
       "«ዝመጽእ ምድጋም» ኣብዚ ሰሙን ነፍሲ ወከፍ መዓልቲ ክንደይ ቃላት ከም ዝምለሱ የርኢ።",
       "«ነዚኦም ተለማመዱ» ኣብቶም ብዙሕ እትጋገዩሎም ቃላት ይፍትነኩም። ቃላቱ ንምልምማድ ሓደ መወዳእታ ጠውቑ።",
     ],
     am: [
-      "የሚያውቋቸው ግሶች፣ ከሚያደርጉት ሁሉ፤ ዛሬ፣ ክለሳ፣ ጨዋታዎችና ፈተናዎች።",
+      "የሚያውቋቸው ግሶች፣ ከሚያደርጉት ሁሉ፤ ዮም፣ ቀጸላ፣ ተውኔትና ፈተናዎች።",
       "የታወቀ፤ በመከለሻው 3 ጊዜ ትክክል። የተካነ፤ የ3 ሳምንቱን መከለሻ ያለፈ።",
       "«የሚመጡ መከለሻዎች» በዚህ ሳምንት በየቀኑ ስንት ቃላት እንደሚመለሱ ያሳያል።",
       "«እነዚህን ይለማመዱ» በብዛት በሚሳሳቷቸው ቃላት ይፈትንዎታል። ቃላቱን ለመለማመድ አንድ መጨረሻ ይንኩ።",
@@ -126,7 +126,7 @@ export const HELP_TEXT = {
       "ፈተናውን አቁመው በኋላ መመለስ ይችላሉ።",
     ],
   }),
-  ...guide("game", { en: "ጨዋታዎች · Games", ti: "ጸወታታት", am: "ጨዋታዎች" }, {
+  ...guide("game", { en: "ተውኔት · Games", ti: "ተውኔት · ጸወታ", am: "ተውኔት · ጨዋታዎች" }, {
     en: [
       "ቃል is a new puzzle every day.",
       "Arcade games are timed; calm games have no clock.",
@@ -165,19 +165,19 @@ export const HELP_TEXT = {
       "Each verb follows one of 8 head verbs (አርእስት), and conjugates like it.",
       "Pick the head for the verb shown. The answer shows the book's mark and the head's pattern.",
       "Easy keeps look-alikes apart; Medium always pairs them (ቀተለ/ቀደሰ, ተንበለ/ማህረከ); Hard shows all 8.",
-      "Practice only: it doesn't change ዛሬ or ክለሳ.",
+      "Practice only: it doesn't change ዮም or ቀጸላ.",
     ],
     ti: [
       "ነፍሲ ወከፍ ግሲ ሓደ ካብ 8 ኣርእስት ይስዕብ፡ ከምኡ ድማ ይርባሕ።",
       "ነቲ ዝተራእየ ግሲ ርእሱ ምረጹ። እቲ መልሲ ናይቲ መጽሐፍ ምልክትን ኣገባብ እቲ ርእስን የርኢ።",
       "ቀሊል ተመሳሰልቲ ይፈላልዮም፤ ማእከላይ ኩሉ ግዜ ብጽምዲ የቕርቦም (ቀተለ/ቀደሰ፡ ተንበለ/ማህረከ)፤ ከቢድ ኩሎም 8 የርኢ።",
-      "ንልምምድ ጥራይ፦ ንዛሬ ወይ ክለሳ ኣይቕይሮን።",
+      "ንልምምድ ጥራይ፦ ንዮም ወይ ቀጸላ ኣይቕይሮን።",
     ],
     am: [
       "እያንዳንዱ ግስ ከ8ቱ አርእስት አንዱን ይከተላል፣ እንደሱም ይረባል።",
       "ለሚታየው ግስ ርእሱን ይምረጡ። መልሱ የመጽሐፉን ምልክትና የርእሱን አገባብ ያሳያል።",
       "ቀላል ተመሳሳዮቹን ይለያያል፤ መካከለኛ ሁልጊዜ ጥንድ ያደርጋቸዋል (ቀተለ/ቀደሰ፣ ተንበለ/ማህረከ)፤ ከባድ ሁሉንም 8ቱን ያሳያል።",
-      "ለልምምድ ብቻ፤ ዛሬንም ሆነ ክለሳን አይቀይርም።",
+      "ለልምምድ ብቻ፤ ዮምንም ሆነ ቀጸላን አይቀይርም።",
     ],
   }),
   ...guide("shooter", { en: "ቀስት", ti: "ቀስት", am: "ቀስት" }, {
@@ -249,7 +249,7 @@ export const HELP_TEXT = {
     ti: ["ኩሉ ክፍልታት እቲ መተግበሪ፡ ኣካውንትኩም፡ ቋንቋ፡ ትርኢትን ብዛዕባ ቤተ ቅኔን።"],
     am: ["የመተግበሪያው ሁሉም ክፍሎች፣ መለያዎ፣ ቋንቋ፣ ገጽታ እና ስለ ቤተ ቅኔ።"],
   }),
-  ...guide("about", { en: "About", ti: "ብዛዕባ ቤተ ቅኔ", am: "ስለ ቤተ ቅኔ" }, {
+  ...guide("about", { en: "በእንተ ቤተ ቅኔ · About", ti: "በእንተ ቤተ ቅኔ · ብዛዕባ", am: "በእንተ ቤተ ቅኔ · ስለ" }, {
     en: ["What ቤተ ቅኔ is for, its version, and how to reach us."],
     ti: ["ቤተ ቅኔ ንምንታይ ከም ዝኾነ፡ ስሪቱን ብኸመይ ክትረኽቡና ከም እትኽእሉን።"],
     am: ["ቤተ ቅኔ ለምን እንደሆነ፣ ስሪቱና እንዴት እንደሚያገኙን።"],

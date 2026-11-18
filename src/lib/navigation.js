@@ -14,11 +14,11 @@ export const NAV_GROUPS = [
   {
     labelKey: "nav.group.practise",
     items: [
-      { route: "today", href: "/today", title: "ዛሬ", englishKey: "nav.today", icon: "today-outline", badge: "today" },
-      { route: "review", href: "/review", title: "ክለሳ", englishKey: "nav.review", icon: "refresh-outline" },
-      { route: "progress", href: "/progress", title: "እድገት", englishKey: "nav.progress", icon: "stats-chart-outline" },
+      { route: "today", href: "/today", title: "ዮም", englishKey: "nav.today", icon: "today-outline", badge: "today" },
+      { route: "review", href: "/review", title: "ቀጸላ", englishKey: "nav.review", icon: "refresh-outline" },
+      { route: "progress", href: "/progress", title: "ልህቀት", englishKey: "nav.progress", icon: "stats-chart-outline" },
       { route: "verb-quiz", href: "/verb-quiz", title: "ግሲ ፈተና", englishKey: "nav.quiz", icon: "quiz-outline" },
-      { route: "game", href: "/game", title: "ጨዋታዎች", englishKey: "nav.games", icon: "game-controller-outline" },
+      { route: "game", href: "/game", title: "ተውኔት", englishKey: "nav.games", icon: "game-controller-outline" },
     ],
   },
   {
@@ -27,13 +27,15 @@ export const NAV_GROUPS = [
   },
 ];
 
-// Phone bottom tabs; everything else is one tap away under More.
+// Phone bottom tabs; everything else is one tap away under More. There is no room for
+// a translation under a tab, so tabs are in the learner's own language; the page they
+// open carries the ግዕዝ name as its title.
 export const TABS = [
-  { route: "index", href: "/", label: "መዝገበ", icon: "book-outline" },
-  { route: "verb-roots", href: "/verb-roots", label: "ግሲ", icon: "list-outline" },
-  { route: "today", href: "/today", label: "ዛሬ", icon: "today-outline", badge: "today" },
-  { route: "game", href: "/game", label: "ጨዋታ", icon: "game-controller-outline" },
-  { route: "more", href: "/more", labelKey: "nav.more", icon: "more-horizontal", latin: true },
+  { route: "index", href: "/", labelKey: "tab.dictionary", icon: "book-outline" },
+  { route: "verb-roots", href: "/verb-roots", labelKey: "tab.verbs", icon: "list-outline" },
+  { route: "today", href: "/today", labelKey: "tab.today", icon: "today-outline", badge: "today" },
+  { route: "game", href: "/game", labelKey: "tab.games", icon: "game-controller-outline" },
+  { route: "more", href: "/more", labelKey: "nav.more", icon: "more-horizontal" },
 ];
 
 // title: a ግዕዝ name, or titleKey for a name that is translated.
@@ -52,7 +54,7 @@ const EXTRA_PAGES = {
   "boss-battle": GAME_T("game.boss"),
   heads: GAME("ርእስ", "game.heads"),
   account: { titleKey: "nav.account" },
-  about: { title: "ስለ ቤተ ቅኔ", englishKey: "nav.about" },
+  about: { title: "በእንተ ቤተ ቅኔ", englishKey: "nav.about" },
   more: { title: "ቤተ ቅኔ", englishKey: "nav.everything" },
 };
 

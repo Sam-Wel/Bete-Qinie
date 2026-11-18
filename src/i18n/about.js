@@ -54,7 +54,7 @@ export const ABOUT = {
     am: "በሚማሯቸው ቃላት በሚጫወቱ ጨዋታዎች ይለማመዱ፤ ቃል፣ የዕለቱ እንቆቅልሽ፤ ከሰዓት ጋር የሚደረጉ ፈጣን ዙሮች፤ እንዲሁም ታላቁ ውጊያ፣ መብራትዎ አራት ጠላቶችን የሚያሳልፍዎት።",
   },
   "about.begin": { en: "Start with today's words. A few minutes a day is enough.", ti: "ብናይ ሎሚ ቃላት ጀምሩ። መዓልታዊ ቁሩብ ደቓይቕ ይኣኽል።", am: "በዛሬ ቃላት ይጀምሩ። በቀን ጥቂት ደቂቃዎች ይበቃሉ።" },
-  "about.beginButton": { en: "Start ዛሬ", ti: "ዛሬ ጀምሩ", am: "ዛሬን ይጀምሩ" },
+  "about.beginButton": { en: "Start ዮም", ti: "ዮም ጀምሩ", am: "ዮምን ይጀምሩ" },
 
   "colophon.title": { en: "Colophon", ti: "መዛዘሚ", am: "ማጠቃለያ" },
   "colophon.dev": { en: "ቤተ ቅኔ is still being developed. More features are coming soon.", ti: "ቤተ ቅኔ ገና ይስራሕ ኣሎ። ተወሳኺ ክፍልታት ኣብ ቀረባ ግዜ ይመጹ።", am: "ቤተ ቅኔ ገና እየተሠራ ነው። ተጨማሪ ክፍሎች በቅርቡ ይመጣሉ።" },

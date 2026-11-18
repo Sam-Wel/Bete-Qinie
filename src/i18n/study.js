@@ -15,10 +15,10 @@ export const STUDY = {
 
   "focus.today.label": { en: "Today's words", ti: "ናይ ሎሚ ቃላት", am: "የዛሬ ቃላት" },
   "focus.today.hint": { en: "Only the words you're learning today.", ti: "ሎሚ እትመሃርዎም ቃላት ጥራይ።", am: "ዛሬ የሚማሯቸው ቃላት ብቻ።" },
-  "focus.studying.label": { en: "Today's + ክለሳ", ti: "ናይ ሎሚ + ክለሳ", am: "የዛሬ + ክለሳ" },
+  "focus.studying.label": { en: "Today's + ቀጸላ", ti: "ናይ ሎሚ + ቀጸላ", am: "የዛሬ + ቀጸላ" },
   "focus.studying.hint": { en: "Today's words and the ones due for review.", ti: "ናይ ሎሚ ቃላትን ንምድጋም ዝበጽሑን።", am: "የዛሬ ቃላት እና ለመከለስ የደረሱት።" },
   "focus.free.label": { en: "Free play", ti: "ናጻ ጸወታ", am: "ነጻ ጨዋታ" },
-  "focus.free.hint": { en: "Any word. Practice only: new words aren't added to ክለሳ.", ti: "ዝኾነ ቃል። ንልምምድ ጥራይ፦ ሓደሽቲ ቃላት ናብ ክለሳ ኣይወሰኹን።", am: "ማንኛውም ቃል። ለልምምድ ብቻ፤ አዳዲስ ቃላት ወደ ክለሳ አይጨመሩም።" },
+  "focus.free.hint": { en: "Any word. Practice only: new words aren't added to ቀጸላ.", ti: "ዝኾነ ቃል። ንልምምድ ጥራይ፦ ሓደሽቲ ቃላት ናብ ቀጸላ ኣይወሰኹን።", am: "ማንኛውም ቃል። ለልምምድ ብቻ፤ አዳዲስ ቃላት ወደ ቀጸላ አይጨመሩም።" },
 
   "play.memory": { en: "Easy start: pair each word with its meaning", ti: "ቀሊል መጀመርታ፦ ነፍሲ ወከፍ ቃል ምስ ትርጉሙ ኣጣምሩ", am: "ቀላል መጀመሪያ፤ እያንዳንዱን ቃል ከትርጉሙ ጋር ያጣምሩ" },
   "play.lightning": { en: "Quick recall against the clock", ti: "ምስ ሰዓት ብቕልጡፍ ምዝካር", am: "ከሰዓት ጋር በፍጥነት ማስታወስ" },
@@ -41,7 +41,7 @@ export const STUDY = {
     ti: "ለውጢ ኣብቶም ገና ዘይጀመርኩምዎም ቃላት ሕጂ ይሰርሕ። ዝጀመርኩምዎም ይጸንሑ፤ ዘይወዳእኩምዎም ድማ ናብ ጽባሕ ይሰጋገሩ፡ ኣብ ቁጽሪ ናይ ጽባሕ ድማ ይቑጸሩ።",
     am: "ለውጡ ገና ባልጀመሯቸው ቃላት ላይ አሁን ይሠራል። የጀመሯቸው ይቆያሉ፤ ያልጨረሷቸው ወደ ነገ ይዘዋወራሉ፣ በነገው ቁጥርም ይቆጠራሉ።",
   },
-  "today.step1": { en: "ክለሳ: words due for review", ti: "ክለሳ፦ ንምድጋም ዝበጽሑ ቃላት", am: "ክለሳ፤ ለመከለስ የደረሱ ቃላት" },
+  "today.step1": { en: "ቀጸላ: words due for review", ti: "ቀጸላ፦ ንምድጋም ዝበጽሑ ቃላት", am: "ቀጸላ፤ ለመከለስ የደረሱ ቃላት" },
   "today.reviewsLater": {
     en: "Today: {n} reviews · {later} more on the coming days.",
     ti: "ሎሚ፦ {n} ምድጋም · {later} ተወሳኺ ኣብ ዝመጽኡ መዓልታት።",
@@ -62,15 +62,15 @@ export const STUDY = {
   "today.nothingDue": { en: "Nothing due. Well kept.", ti: "ዝድገም የለን። ጽቡቕ ተታሒዙ።", am: "የሚከለስ የለም። በደንብ ተይዟል።" },
   "today.step2": { en: "Learn today's {n} words", ti: "ናይ ሎሚ {n} ቃላት ተማሃሩ", am: "የዛሬውን {n} ቃላት ይማሩ" },
   "today.paused": {
-    en: "New words are paused: {due} reviews are due (more than {limit}). Clear some ክለሳ first and new words come back on their own.",
-    ti: "ሓደሽቲ ቃላት ደው ኢሎም ኣለዉ፦ {due} ምድጋም ይጽበ ኣሎ (ልዕሊ {limit})። መጀመርታ ገለ ክለሳ ወድኡ፡ ሓደሽቲ ቃላት ባዕሎም ይምለሱ።",
-    am: "አዳዲስ ቃላት ቆመዋል፤ {due} መከለሻ ይጠብቃል (ከ{limit} በላይ)። መጀመሪያ የተወሰነ ክለሳ ይጨርሱ፣ አዳዲስ ቃላት በራሳቸው ይመለሳሉ።",
+    en: "New words are paused: {due} reviews are due (more than {limit}). Clear some ቀጸላ first and new words come back on their own.",
+    ti: "ሓደሽቲ ቃላት ደው ኢሎም ኣለዉ፦ {due} ምድጋም ይጽበ ኣሎ (ልዕሊ {limit})። መጀመርታ ገለ ቀጸላ ወድኡ፡ ሓደሽቲ ቃላት ባዕሎም ይምለሱ።",
+    am: "አዳዲስ ቃላት ቆመዋል፤ {due} መከለሻ ይጠብቃል (ከ{limit} በላይ)። መጀመሪያ የተወሰነ ቀጸላ ይጨርሱ፣ አዳዲስ ቃላት በራሳቸው ይመለሳሉ።",
   },
   "today.addAnyway": { en: "Add today's words anyway", ti: "ብዝኾነ ናይ ሎሚ ቃላት ወስኹ", am: "ቢሆንም የዛሬ ቃላትን ይጨምሩ" },
   "today.allStudied": { en: "You've studied every verb with a meaning in this language. 🎉", ti: "ኣብዚ ቋንቋ ትርጉም ዘለዎም ኩሎም ግሲታት ተማሂርኩም ኢኹም። 🎉", am: "በዚህ ቋንቋ ትርጉም ያላቸውን ሁሉንም ግሶች አጥንተዋል። 🎉" },
   "today.start": { en: "Start learning", ti: "ምምሃር ጀምሩ", am: "መማር ይጀምሩ" },
   "today.keepLearning": { en: "Keep learning ({n} left)", ti: "ምምሃር ቀጽሉ ({n} ተሪፉ)", am: "መማር ይቀጥሉ ({n} ቀርቷል)" },
-  "today.allLearned": { en: "All of today's words are learned. They come back tomorrow in ክለሳ.", ti: "ኩሎም ናይ ሎሚ ቃላት ተማሂርኩምዎም። ጽባሕ ኣብ ክለሳ ይምለሱ።", am: "ሁሉንም የዛሬ ቃላት ተምረዋል። ነገ በክለሳ ይመለሳሉ።" },
+  "today.allLearned": { en: "All of today's words are learned. They come back tomorrow in ቀጸላ.", ti: "ኩሎም ናይ ሎሚ ቃላት ተማሂርኩምዎም። ጽባሕ ኣብ ቀጸላ ይምለሱ።", am: "ሁሉንም የዛሬ ቃላት ተምረዋል። ነገ በቀጸላ ይመለሳሉ።" },
   "today.showFewer": { en: "Show fewer", ti: "ውሑድ ኣርእዩ", am: "ጥቂት ያሳዩ" },
   "today.more": { en: "+{n} more", ti: "+{n} ተወሳኺ", am: "+{n} ተጨማሪ" },
   "today.step3": { en: "Play with today's words", ti: "ብናይ ሎሚ ቃላት ተጻወቱ", am: "በዛሬ ቃላት ይጫወቱ" },
@@ -91,7 +91,7 @@ export const STUDY = {
   "finish.right": { en: "{right}/{asked} right", ti: "{right}/{asked} ቅኑዕ", am: "{right}/{asked} ትክክል" },
   "finish.nothing": { en: "Nothing answered yet.", ti: "ገና ዝተመለሰ የለን።", am: "ገና የተመለሰ የለም።" },
   "finish.streak": { en: "{n}-day streak", ti: "{n} ተኸታታሊ መዓልቲ", am: "{n} ተከታታይ ቀን" },
-  "finish.backTomorrow": { en: "They come back tomorrow in ክለሳ.", ti: "ጽባሕ ኣብ ክለሳ ይምለሱ።", am: "ነገ በክለሳ ይመለሳሉ።" },
+  "finish.backTomorrow": { en: "They come back tomorrow in ቀጸላ.", ti: "ጽባሕ ኣብ ቀጸላ ይምለሱ።", am: "ነገ በቀጸላ ይመለሳሉ።" },
   "finish.pickUp": { en: "Pick up where you left off any time.", ti: "ኣብ ዝደለኹምዎ ግዜ ካብ ዘቋረጽኩምዎ ቀጽሉ።", am: "በማንኛውም ጊዜ ካቆሙበት ይቀጥሉ።" },
   "finish.seeYou": { en: "See you tomorrow.", ti: "ጽባሕ ንራኸብ።", am: "ነገ እንገናኝ።" },
 
@@ -106,17 +106,17 @@ export const STUDY = {
   "welcome.tip": { en: "Tap ? at the top of any page to see how it works.", ti: "ዝኾነ ገጽ ብኸመይ ከም ዝሰርሕ ንምርኣይ ኣብ ላዕሊ ዘሎ ? ጠውቑ።", am: "ገጹ እንዴት እንደሚሠራ ለማየት ከላይ ያለውን ? ይንኩ።" },
   "welcome.guest": { en: "Your progress is saved on this device. Sign in to keep it on every device.", ti: "ምዕባለኹም ኣብዚ መሳርሒ ይዕቀብ። ኣብ ኩሉ መሳርሒ ንምዕቃቡ እተዉ።", am: "ሂደትዎ በዚህ መሣሪያ ይቀመጣል። በሁሉም መሣሪያ እንዲቀመጥ ይግቡ።" },
 
-  "cleanup.title": { en: "Clear the pile in ክለሳ?", ti: "ኣብ ክለሳ ዝተኸምሩ ቃላት ነጽሁ?", am: "በክለሳ የተከመሩትን ቃላት ያጽዱ?" },
+  "cleanup.title": { en: "Clear the pile in ቀጸላ?", ti: "ኣብ ቀጸላ ዝተኸምሩ ቃላት ነጽሁ?", am: "በቀጸላ የተከመሩትን ቃላት ያጽዱ?" },
   "cleanup.body": {
     en: ({ n }) =>
-      `${n} ${n === 1 ? "word was" : "words were"} put into ክለሳ after you saw ${n === 1 ? "it" : "them"} only once or twice in a game. Move them back to new: they'll come back a few at a time in your daily words, and ክለሳ keeps only the words you've really studied.`,
+      `${n} ${n === 1 ? "word was" : "words were"} put into ቀጸላ after you saw ${n === 1 ? "it" : "them"} only once or twice in a game. Move them back to new: they'll come back a few at a time in your daily words, and ቀጸላ keeps only the words you've really studied.`,
     ti: ({ n }) =>
-      `${n} ቃላት ኣብ ጸወታ ሓደ ወይ ክልተ ግዜ ጥራይ ምስ ረኣኹምዎም ናብ ክለሳ ኣትዮም። ናብ ሓደሽቲ መልስዎም፦ ኣብ መዓልታዊ ቃላትኩም ቁሩብ ቁሩብ ይምለሱ፡ ክለሳ ድማ ነቶም ብሓቂ ዝተማሃርኩምዎም ጥራይ ይሕዝ።`,
+      `${n} ቃላት ኣብ ጸወታ ሓደ ወይ ክልተ ግዜ ጥራይ ምስ ረኣኹምዎም ናብ ቀጸላ ኣትዮም። ናብ ሓደሽቲ መልስዎም፦ ኣብ መዓልታዊ ቃላትኩም ቁሩብ ቁሩብ ይምለሱ፡ ቀጸላ ድማ ነቶም ብሓቂ ዝተማሃርኩምዎም ጥራይ ይሕዝ።`,
     am: ({ n }) =>
-      `${n} ቃላት በጨዋታ አንድ ወይም ሁለት ጊዜ ብቻ ካዩዋቸው በኋላ ወደ ክለሳ ገብተዋል። ወደ አዲስ ይመልሷቸው፤ በዕለታዊ ቃላትዎ ጥቂት በጥቂት ይመለሳሉ፣ ክለሳም በእርግጥ ያጠኗቸውን ቃላት ብቻ ይይዛል።`,
+      `${n} ቃላት በጨዋታ አንድ ወይም ሁለት ጊዜ ብቻ ካዩዋቸው በኋላ ወደ ቀጸላ ገብተዋል። ወደ አዲስ ይመልሷቸው፤ በዕለታዊ ቃላትዎ ጥቂት በጥቂት ይመለሳሉ፣ ቀጸላም በእርግጥ ያጠኗቸውን ቃላት ብቻ ይይዛል።`,
   },
   "cleanup.move": { en: "Move {n} back to new", ti: "{n} ናብ ሓደሽቲ መልሱ", am: "{n}ን ወደ አዲስ ይመልሱ" },
-  "cleanup.keep": { en: "Keep them in ክለሳ", ti: "ኣብ ክለሳ ይጽንሑ", am: "በክለሳ ይቆዩ" },
+  "cleanup.keep": { en: "Keep them in ቀጸላ", ti: "ኣብ ቀጸላ ይጽንሑ", am: "በቀጸላ ይቆዩ" },
 
   "learn.counterMeet": { en: "New word · {done} of {total} learned", ti: "ሓድሽ ቃል · ካብ {total} {done} ተማሂርኩም", am: "አዲስ ቃል · ከ{total} {done} ተምረዋል" },
   "learn.counterQuiz": {
@@ -137,7 +137,7 @@ export const STUDY = {
   },
   "learn.provedWrong": { en: "Not quite, so let's learn it.", ti: "ኣይኮነን፡ ስለዚ ንመሃሮ።", am: "ልክ አይደለም፤ ስለዚህ እንማረው።" },
   "learn.right": { en: "Right.", ti: "ቅኑዕ።", am: "ትክክል።" },
-  "learn.learned": { en: "Learned! It comes back tomorrow in ክለሳ.", ti: "ተማሂርኩምዎ! ጽባሕ ኣብ ክለሳ ይምለስ።", am: "ተምረውታል! ነገ በክለሳ ይመለሳል።" },
+  "learn.learned": { en: "Learned! It comes back tomorrow in ቀጸላ.", ti: "ተማሂርኩምዎ! ጽባሕ ኣብ ቀጸላ ይምለስ።", am: "ተምረውታል! ነገ በቀጸላ ይመለሳል።" },
   "learn.notThisTime": { en: "Not this time. It will come back in a moment.", ti: "ሕጂ ኣይኮነን። ቀጺሉ ይምለስ።", am: "በዚህ ጊዜ አልሆነም። ትንሽ ቆይቶ ይመለሳል።" },
   "learn.next": { en: "Next", ti: "ቀጽሉ", am: "ቀጣይ" },
 
@@ -163,7 +163,7 @@ export const STUDY = {
   "review.more": { en: "Review {n} more", ti: "ተወሳኺ {n} ደግሙ", am: "ተጨማሪ {n} ይከልሱ" },
   "review.caughtUp": { en: "All caught up. Next review {when}.", ti: "ኩሉ ተወዲኡ። ዝቕጽል ምድጋም {when}።", am: "ሁሉም ተጠናቋል። ቀጣይ መከለሻ {when}።" },
   "review.nothing": { en: "Nothing to review yet.", ti: "ገና ዝድገም የለን።", am: "ገና የሚከለስ የለም።" },
-  "review.goToday": { en: "Go to ዛሬ", ti: "ናብ ዛሬ ኪዱ", am: "ወደ ዛሬ ይሂዱ" },
+  "review.goToday": { en: "Go to ዮም", ti: "ናብ ዮም ኪዱ", am: "ወደ ዮም ይሂዱ" },
   "review.playGame": { en: "Play a game", ti: "ጸወታ ተጻወቱ", am: "ጨዋታ ይጫወቱ" },
   "review.onDevice": { en: "Kept on this device until you sign in.", ti: "ክሳዕ እትኣትዉ ኣብዚ መሳርሒ ይዕቀብ።", am: "እስኪገቡ ድረስ በዚህ መሣሪያ ይቀመጣል።" },
   "review.savedTitle": { en: "SAVED BY YOU", ti: "ዘቐመጥኩምዎም", am: "ያስቀመጧቸው" },
@@ -179,8 +179,8 @@ export const STUDY = {
   "prog.days": { en: plural("1 day", (n) => `${n} days`), ti: ({ n }) => `${n} መዓልቲ`, am: ({ n }) => `${n} ቀን` },
   "prog.streak": { en: "study streak", ti: "ተኸታታሊ መዓልታት ትምህርቲ", am: "ተከታታይ የጥናት ቀናት" },
   "prog.learnedWeeks": { en: "Words learned · last 8 weeks", ti: "ዝተማሃርኩምዎም ቃላት · ዝሓለፉ 8 ሰሙናት", am: "የተማሯቸው ቃላት · ያለፉት 8 ሳምንታት" },
-  "prog.noneLearned": { en: "No words learned in ዛሬ yet.", ti: "ገና ኣብ ዛሬ ዝተማሃርኩምዎ ቃል የለን።", am: "ገና በዛሬ የተማሩት ቃል የለም።" },
-  "prog.learnedEmpty": { en: "Words you learn in ዛሬ will show here, week by week.", ti: "ኣብ ዛሬ እትመሃርዎም ቃላት ሰሙን ብሰሙን ኣብዚ ክርኣዩ እዮም።", am: "በዛሬ የሚማሯቸው ቃላት በየሳምንቱ እዚህ ይታያሉ።" },
+  "prog.noneLearned": { en: "No words learned in ዮም yet.", ti: "ገና ኣብ ዮም ዝተማሃርኩምዎ ቃል የለን።", am: "ገና በዮም የተማሩት ቃል የለም።" },
+  "prog.learnedEmpty": { en: "Words you learn in ዮም will show here, week by week.", ti: "ኣብ ዮም እትመሃርዎም ቃላት ሰሙን ብሰሙን ኣብዚ ክርኣዩ እዮም።", am: "በዮም የሚማሯቸው ቃላት በየሳምንቱ እዚህ ይታያሉ።" },
   "prog.coming": { en: "Reviews coming up", ti: "ዝመጽእ ምድጋም", am: "የሚመጡ መከለሻዎች" },
   "prog.noReviews": { en: "No reviews this week.", ti: "ኣብዚ ሰሙን ምድጋም የለን።", am: "በዚህ ሳምንት መከለሻ የለም።" },
   "prog.noReviewsYet": {

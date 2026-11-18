@@ -7,7 +7,7 @@ export const LAB_KEY = "bete-qinie:lab:v1";
 
 export const LAB_PIECES = [
   { key: "opening", kept: true, label: "Opening the book", note: "On a first visit the cover opens onto ቤተ ቅኔ, then the app." },
-  { key: "pageTurn", kept: true, label: "Page turn", note: "The next card in learning and ክለሳ turns in like a page." },
+  { key: "pageTurn", kept: true, label: "Page turn", note: "The next card in learning and ቀጸላ turns in like a page." },
   { key: "inkTitles", kept: true, label: "Ink-written titles", note: "A page's title is written in, as if by a reed pen." },
   { key: "goldTab", kept: true, label: "Gold-leaf tab", note: "On phones, the tab highlight is gold leaf." },
   { key: "victoryLight", kept: true, label: "Victory light", note: "Light rays behind the Boss Battle cross." },
