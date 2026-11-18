@@ -106,7 +106,7 @@ export const STUDY = {
   "welcome.tip": { en: "Tap ? at the top of any page to see how it works.", ti: "ዝኾነ ገጽ ብኸመይ ከም ዝሰርሕ ንምርኣይ ኣብ ላዕሊ ዘሎ ? ጠውቑ።", am: "ገጹ እንዴት እንደሚሠራ ለማየት ከላይ ያለውን ? ይንኩ።" },
   "welcome.guest": { en: "Your progress is saved on this device. Sign in to keep it on every device.", ti: "ምዕባለኹም ኣብዚ መሳርሒ ይዕቀብ። ኣብ ኩሉ መሳርሒ ንምዕቃቡ እተዉ።", am: "ሂደትዎ በዚህ መሣሪያ ይቀመጣል። በሁሉም መሣሪያ እንዲቀመጥ ይግቡ።" },
 
-  "cleanup.title": { en: "Clear the pile in ቀጸላ?", ti: "ኣብ ቀጸላ ዝተኸምሩ ቃላት ነጽሁ?", am: "በቀጸላ የተከመሩትን ቃላት ያጽዱ?" },
+  "cleanup.title": { en: "Clear the pile in ቀጸላ?", ti: "ኩሉ ቃላት ኣጽንዕዎ", am: "በቀጸላ የተከመሩትን ቃላት ያጽዱ?" },
   "cleanup.body": {
     en: ({ n }) =>
       `${n} ${n === 1 ? "word was" : "words were"} put into ቀጸላ after you saw ${n === 1 ? "it" : "them"} only once or twice in a game. Move them back to new: they'll come back a few at a time in your daily words, and ቀጸላ keeps only the words you've really studied.`,
