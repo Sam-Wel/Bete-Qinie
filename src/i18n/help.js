@@ -206,12 +206,12 @@ export const HELP_TEXT = {
   }, true),
   ...guide("memory-match", { en: "Memory Match", ti: "ጽምዲ ርኸቡ", am: "ጥንዱን ያግኙ" }, {
     en: ["Turn two cards at a time and pair each verb with its meaning."],
-    ti: ["ብሓደ ግዜ ክልተ ካርድ ግልበጡ፡ ነፍሲ ወከፍ ግሲ ምስ ትርጉሙ ኣጣምሩ።"],
+    ti: ["ብሓደ ግዜ ክልተ ካርድ ገልብጡ፡ ነፍሲ ወከፍ ግሲ ምስ ትርጉሙ ኣጣምሩ።"],
     am: ["በአንድ ጊዜ ሁለት ካርድ ይግለጡና እያንዳንዱን ግስ ከትርጉሙ ጋር ያጣምሩ።"],
   }, true),
   ...guide("guess-action", { en: "Guess the Action", ti: "ግብሪ ገምቱ", am: "ድርጊቱን ይገምቱ" }, {
     en: ["See a picture of an action and pick the verb for it."],
-    ti: ["ስእሊ ግብሪ ርእዩ፡ ነቲ ዝሰማማዕ ግሲ ምረጹ።"],
+    ti: ["ስእሊ ግብሪ ተመልከቱ፡ ነቲ ዝሰማማዕ ግሲ ምረጹ።"],
     am: ["የድርጊት ስዕል አይተው ለሱ የሚሆነውን ግስ ይምረጡ።"],
   }, true),
   ...guide("unscramble", { en: "Unscramble", ti: "ግሲ ኣሰናድኡ", am: "ግሱን ያስተካክሉ" }, {
