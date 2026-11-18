@@ -4,7 +4,7 @@ import { Button } from "./ui";
 import { Sheet } from "./ui/Sheet";
 import { playOpening } from "./manuscript/BookOpening";
 import { setLabOn, setLabPiece, useLab } from "../hooks/useLab";
-import { LAB_PIECES } from "../lib/lab";
+import { TRIAL_PIECES } from "../lib/lab";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 
 // The design lab's panel: a small "Lab" button, only on a device that opened the app
@@ -21,8 +21,8 @@ export function DesignLab() {
       <Sheet visible={open} onClose={() => setOpen(false)} label="Design lab">
         <View style={styles.body}>
           <Text style={styles.title}>Design lab</Text>
-          <Text style={styles.note}>Motion being tried, on this device only. Switch pieces on to see them.</Text>
-          {LAB_PIECES.map((p) => {
+          <Text style={styles.note}>{TRIAL_PIECES.length ? "Motion being tried, on this device only. Switch pieces on to see them." : "Nothing on trial right now. Every piece so far is kept and on for everyone."}</Text>
+          {TRIAL_PIECES.map((p) => {
             const on = lab.pieces[p.key] === true;
             return (
               <Pressable

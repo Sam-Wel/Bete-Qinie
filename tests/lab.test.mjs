@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { LAB_OFF, LAB_PIECES, labFromUrl, parseLab, pieceOn } from "../src/lib/lab.js";
+import { LAB_OFF, LAB_PIECES, LAB_SERVER, labFromUrl, parseLab, pieceOn } from "../src/lib/lab.js";
 
 test("a saved lab is read back; unknown pieces and junk are dropped", () => {
   const saved = JSON.stringify({ on: true, pieces: { pageTurn: true, opening: false, nonsense: true } });
@@ -19,9 +19,16 @@ test("?lab=1 turns it on, ?lab=0 off, anything else leaves it", () => {
   assert.equal(labFromUrl("?lab=10", off), off);
 });
 
-test("a piece shows only when the lab is on and the piece is switched on", () => {
-  assert.equal(pieceOn({ on: true, pieces: { opening: true } }, "opening"), true);
-  assert.equal(pieceOn({ on: false, pieces: { opening: true } }, "opening"), false);
-  assert.equal(pieceOn({ on: true, pieces: {} }, "opening"), false);
+test("kept pieces are on for everyone; a trial piece needs the lab and its switch", () => {
+  // Kept pieces are on for everyone, lab or not, but never in the pre-built HTML.
+  for (const p of LAB_PIECES.filter((x) => x.kept)) {
+    assert.equal(pieceOn(LAB_OFF, p.key), true);
+    assert.equal(pieceOn(LAB_SERVER, p.key), false);
+  }
+  // A piece still on trial needs the lab on and its switch on.
+  assert.equal(pieceOn({ on: true, pieces: { trial: true } }, "trial"), true);
+  assert.equal(pieceOn({ on: false, pieces: { trial: true } }, "trial"), false);
+  assert.equal(pieceOn({ on: true, pieces: {} }, "trial"), false);
+  assert.equal(pieceOn(LAB_OFF, "unknown"), false);
   assert.equal(LAB_PIECES.length, 5);
 });

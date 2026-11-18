@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { LAB_KEY, LAB_OFF, labFromUrl, parseLab, pieceOn } from "../lib/lab";
+import { LAB_KEY, LAB_OFF, LAB_SERVER, labFromUrl, parseLab, pieceOn } from "../lib/lab";
 
 // The design lab's switches for this device (see src/lib/lab.js). Off while a pre-built
 // page hydrates, then read from storage and the address (?lab=1 / ?lab=0).
@@ -52,7 +52,7 @@ export function setLabOn(on) {
 }
 
 export function useLab() {
-  return useSyncExternalStore(subscribe, read, () => LAB_OFF);
+  return useSyncExternalStore(subscribe, read, () => LAB_SERVER);
 }
 
 export function useLabPiece(key) {
