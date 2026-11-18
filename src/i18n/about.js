@@ -4,7 +4,7 @@ export const ABOUT = {
   "about.part.verbs": { en: "Every verb by its ending, with its head (ርእስ) and its ርባታ.", ti: "ነፍሲ ወከፍ ግሲ ብመወዳእታኡ፡ ምስ ርእሱን ርባታኡን።", am: "እያንዳንዱ ግስ በመጨረሻው፣ ከርእሱና ከርባታው ጋር።" },
   "about.part.today": { en: "A small set of new words each day, learned step by step.", ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት፡ ደረጃ ብደረጃ ዝጽንዑ።", am: "በየቀኑ ጥቂት አዳዲስ ቃላት፣ በደረጃ የሚጠኑ።" },
   "about.part.review": { en: "Words come back just before you would forget them.", ti: "ቃላት ቅድሚ ምርሳዕኩምዎም ይምለሱ።", am: "ቃላት ከመርሳትዎ በፊት ይመለሳሉ።" },
-  "about.part.quiz": { en: "Test yourself family by family and watch your progress.", ti: "ስድራ ብስድራ ተፈተኑ፡ ምዕባለኹም ተኸታተሉ።", am: "ቤተሰብ በቤተሰብ ይፈተኑ፣ ሂደትዎን ይከታተሉ።" },
+  "about.part.quiz": { en: "Test yourself family by family and watch your progress.", ti: "ስድራ ብስድራ ተፈተኑ፡ ዕቤትኩም ተኸታተሉ።", am: "ቤተሰብ በቤተሰብ ይፈተኑ፣ እድገትዎን ይከታተሉ።" },
   "about.part.games": { en: "ቃል, ርእስ, ቀስት and more, played on the words you are learning.", ti: "ቃል፡ ርእስ፡ ቀስትን ካልኦትን፡ ብእትመሃርዎም ቃላት ዝጽወቱ።", am: "ቃል፣ ርእስ፣ ቀስት እና ሌሎችም፣ በሚማሯቸው ቃላት የሚጫወቱ።" },
   "about.part.meters": { en: "Measure a line of ቅኔ against the meters of each kind.", ti: "መስመር ቅኔ ምስ መዐቀኒ ነፍሲ ወከፍ ዓይነት ለክዑ።", am: "የቅኔ መስመርን ከእያንዳንዱ ዓይነት መለኪያ ጋር ይለኩ።" },
   "about.part.zema": { en: "Listen to ቅኔ chanted, and loop a line to learn it.", ti: "ብዜማ ዝተዘመረ ቅኔ ስምዑ፡ ንምምሃር መስመር ደጋግሙ።", am: "በዜማ የተዜመ ቅኔን ያዳምጡ፣ ለመማር መስመሩን ይድገሙ።" },
@@ -30,7 +30,7 @@ export const ABOUT = {
     ti: "ንዘመናት እዞም መጻሕፍቲ ኣብ ብራና ብኢድ ተቐዲሖም፤ ቅዱሳት ኣስማትን መእተዊታትን ብቐይሕ ተጻሒፎም፡ ነፍሲ ወከፍ ምዕራፍ ድማ ብዝተኣልመ ሐረግ ይኽፈት።",
     am: "ለዘመናት እነዚህ መጻሕፍት በብራና ላይ በእጅ ተገልብጠዋል፤ ቅዱሳት ስሞችና መክፈቻዎች በቀይ ተጽፈዋል፣ እያንዳንዱ ምዕራፍም በተሸመነ ሐረግ ይከፈታል።",
   },
-  "about.booksFrom": { en: "ቤተ ቅኔ's words come from two of them: ", ti: "ቃላት ቤተ ቅኔ ካብ ክልተ ካብኣቶም እዮም፦ ", am: "የቤተ ቅኔ ቃላት ከእነሱ ከሁለቱ የተወሰዱ ናቸው፤ " },
+  "about.booksFrom": { en: "ቤተ ቅኔ's words come from two of them: ", ti: "ቃላት ቤተ ቅኔ ካብ ክልተ ካብዞም መጻሕፍቲ እዮም፦ ", am: "የቤተ ቅኔ ቃላት ከእነዚህ ከሁለቱ የተወሰዱ ናቸው፤ " },
   "about.and": { en: " and ", ti: " ከምኡ'ውን ", am: " እና " },
   "about.end": { en: ".", ti: "።", am: "።" },
   "about.words": {
@@ -40,8 +40,8 @@ export const ABOUT = {
   },
   "about.day": {
     en: "Learn a few new words every day, review them just before you would forget them, and test yourself as you go. Your progress stays on this device, or in your account if you sign in.",
-    ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት ተማሃሩ፡ ቅድሚ ምርሳዕኩምዎም ድገምዎም፡ እናኸድኩም ድማ ተፈተኑ። ምዕባለኹም ኣብዚ መሳርሒ፡ ወይ እንተኣቲኹም ኣብ ኣካውንትኩም ይዕቀብ።",
-    am: "በየቀኑ ጥቂት አዳዲስ ቃላትን ይማሩ፣ ከመርሳትዎ በፊት ይከልሷቸው፣ እየሄዱም ራስዎን ይፈትኑ። ሂደትዎ በዚህ መሣሪያ፣ ወይም ከገቡ በመለያዎ ይቀመጣል።",
+    ti: "መዓልታዊ ቁሩብ ሓደሽቲ ቃላት ተማሃሩ፡ ቅድሚ ምርሳዕኩምዎም ድገምዎም፡ እናኸድኩም ድማ ተፈተኑ። ዕቤትኩም ኣብዚ መሳርሒ፡ ወይ እንተኣቲኹም ኣብ ኣካውንትኩም ይዕቀብ።",
+    am: "በየቀኑ ጥቂት አዳዲስ ቃላትን ይማሩ፣ ከመርሳትዎ በፊት ይከልሷቸው፣ እየሄዱም ራስዎን ይፈትኑ። እድገትዎ በዚህ መሣሪያ፣ ወይም ከገቡ በመለያዎ ይቀመጣል።",
   },
   "about.qine": {
     en: "From the verbs it goes on to ቅኔ itself: the meters each kind is measured by, ቅኔ chanted aloud to learn line by line, and the classical ቅኔ of the fathers to read and study.",

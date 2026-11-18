@@ -15,7 +15,7 @@ export const DICTIONARY = {
     am: many(() => "1 የግዕዝ ቃል", (n) => `${n} የግዕዝ ቃላት`),
   },
   "dict.noResults": { en: "No results found.", ti: "ዝተረኽበ የለን።", am: "ምንም አልተገኘም።" },
-  "dict.wordOfDay": { en: "WORD OF THE DAY", ti: "ቃል ናይ ሎሚ", am: "የዕለቱ ቃል" },
+  "dict.wordOfDay": { en: "WORD OF THE DAY", ti: "ናይ ሎሚ ቃል", am: "የዕለቱ ቃል" },
   "dict.todayStudy": { en: "ዮም: today's study", ti: "ዮም፦ ናይ ሎሚ ትምህርቲ", am: "ዮም፤ የዛሬ ትምህርት" },
   "dict.dueForReview": { en: ({ n }) => `${n} due for review`, ti: ({ n }) => `${n} ንምድጋም`, am: ({ n }) => `${n} ለመከለስ` },
   "dict.newToLearn": {
@@ -26,9 +26,9 @@ export const DICTIONARY = {
 
   "card.editInAdmin": { en: "Edit in admin", ti: "ኣብ ምሕደራ ኣርሙ", am: "በአስተዳደር ያርሙ" },
   "card.removed": { en: "{word} removed from ቀጸላ", ti: "{word} ካብ ቀጸላ ተኣልዩ", am: "{word} ከቀጸላ ተወግዷል" },
-  "card.saved": { en: "{word} saved to ቀጸላ", ti: "{word} ናብ ቀጸላ ተቐሚጡ", am: "{word} በቀጸላ ተቀምጧል" },
+  "card.saved": { en: "{word} saved to ቀጸላ", ti: "{word} ኣብ ቀጸላ ተቐሚጡ", am: "{word} በቀጸላ ተቀምጧል" },
   "card.inReviewTap": { en: "In ቀጸላ. Tap to remove.", ti: "ኣብ ቀጸላ ኣሎ። ንምእላዩ ጠውቑ።", am: "በቀጸላ ውስጥ ነው። ለማስወገድ ይንኩ።" },
-  "card.saveToReview": { en: "Save to ቀጸላ", ti: "ናብ ቀጸላ ኣቐምጡ", am: "በቀጸላ ያስቀምጡ" },
+  "card.saveToReview": { en: "Save to ቀጸላ", ti: "ኣብ ቀጸላ ኣቐምጡ", am: "በቀጸላ ያስቀምጡ" },
   "card.inReview": { en: "In ቀጸላ", ti: "ኣብ ቀጸላ", am: "በቀጸላ" },
   "card.save": { en: "Save", ti: "ኣቐምጡ", am: "ያስቀምጡ" },
   "card.savedShort": { en: "Saved", ti: "ተቐሚጡ", am: "ተቀምጧል" },
