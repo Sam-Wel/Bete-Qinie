@@ -182,7 +182,7 @@ export const HELP_TEXT = {
   }),
   ...guide("shooter", { en: "ቀስት", ti: "ቀስት", am: "ቀስት" }, {
     en: ["Shoot the verb that matches the meaning before time runs out."],
-    ti: ["ግዜ ከይወደአ ነቲ ምስቲ ትርጉም ዝሰማማዕ ግሲ ውቕዑ።"],
+    ti: ["ግዜ ከይወደአ ነቲ ምስቲ ትርጉም ዝሰማማዕ ግሲ ህረሙ።"],
     am: ["ጊዜው ሳያልቅ ከትርጉሙ ጋር የሚስማማውን ግስ ይምቱ።"],
   }, true),
   ...guide("lightning", { en: "Lightning Round", ti: "ናይ በርቂ ዙርያ", am: "የመብረቅ ዙር" }, {
@@ -196,7 +196,7 @@ export const HELP_TEXT = {
       "Overcome all four; the cross shines over each one you overcome.",
     ],
     ti: [
-      "መብራህቲ ሒዝኩም ኣለኹም። ነፍሲ ወከፍ ቅኑዕ መልሲ ነቲ ጸላኢ ብብርሃኑ ይወቕዖ፤ ጌጋ ወይ ዝደንጎየ መልሲ ግን መብራህትኹም የፋዝዞ።",
+      "መብራህቲ ሒዝኩም ኣለኹም። ነፍሲ ወከፍ ቅኑዕ መልሲ ነቲ ጸላኢ ብብርሃኑ ይሃርሞ፤ ጌጋ ወይ ዝደንጎየ መልሲ ግን መብራህትኹም የፋዝዞ።",
       "ንኣርባዕቲኦም ስዓሩ፤ ኣብ ልዕሊ ነፍሲ ወከፍ ዝሰዓርኩምዎ መስቀል ይበርህ።",
     ],
     am: [

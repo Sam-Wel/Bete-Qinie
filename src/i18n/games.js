@@ -1,7 +1,7 @@
 // The games hub, the frame every game shares (pickers, start card, results), and
 // each game's own words.
 export const GAMES = {
-  "games.line.shooter": { en: "Shoot the right verb in time", ti: "ቅኑዕ ግሲ ብግዜኡ ውቕዑ", am: "ትክክለኛውን ግስ በጊዜው ይምቱ" },
+  "games.line.shooter": { en: "Shoot the right verb in time", ti: "ቅኑዕ ግሲ ብግዜኡ ህረሙ", am: "ትክክለኛውን ግስ በጊዜው ይምቱ" },
   "games.line.lightning": { en: "Beat the clock, build combos", ti: "ንሰዓት ቅደምዎ፡ ተኸታታሊ ነጥቢ ኣክቡ", am: "ሰዓቱን ይቅደሙ፣ ተከታታይ ነጥብ ይሰብስቡ" },
   "games.line.boss": { en: "Four adversaries, rising difficulty", ti: "ኣርባዕተ ጸላእቲ፡ እናከበደ ዝኸይድ", am: "አራት ጠላቶች፣ እየከበደ የሚሄድ" },
   "games.line.memory": { en: "Pair each verb with its meaning", ti: "ነፍሲ ወከፍ ግሲ ምስ ትርጉሙ ኣጣምሩ", am: "እያንዳንዱን ግስ ከትርጉሙ ጋር ያጣምሩ" },
@@ -154,7 +154,7 @@ export const GAMES = {
   "boss.encourage": { en: "Study the words you missed, then light it again.", ti: "ዝተጋገኹምሎም ቃላት ኣጽንዑ፡ ድሕሪኡ እንደገና ኣብርህዎ።", am: "የተሳሳቷቸውን ቃላት ያጥኑ፣ ከዚያ እንደገና ያብሩት።" },
   "boss.yourLamp": { en: "Your lamp", ti: "መብራህትኹም", am: "መብራትዎ" },
   "boss.level": { en: "{name} · level {n}", ti: "{name} · ደረጃ {n}", am: "{name} · ደረጃ {n}" },
-  "boss.comboNote": { en: "🔥 {n} in a row · every 5th is a combo strike", ti: "🔥 {n} ተኸታታሊ · ነፍሲ ወከፍ 5ይ ተኸታታሊ መውቃዕቲ እዩ", am: "🔥 {n} ተከታታይ · እያንዳንዱ 5ኛ የተከታታይ ምት ነው" },
+  "boss.comboNote": { en: "🔥 {n} in a row · every 5th is a combo strike", ti: "🔥 {n} ተኸታታሊ · ነፍሲ ወከፍ 5ይ ተኸታታሊ ምህራም እዩ", am: "🔥 {n} ተከታታይ · እያንዳንዱ 5ኛ የተከታታይ ምት ነው" },
   "boss.victory": { en: "Victory!", ti: "ዓወት!", am: "ድል!" },
   "boss.overcomeNext": {
     en: ({ name, english, next }) => `${name} (${english}) is overcome. Next: ${next}`,
@@ -164,11 +164,11 @@ export const GAMES = {
   "boss.whichVerb": { en: "Which ግዕዝ verb means", ti: "ኣየናይ ግሲ ግዕዝ እዩ", am: "የትኛው የግዕዝ ግስ ነው" },
   "boss.lead": {
     en: "Carry your lamp against four adversaries. Answer about ግዕዝ verbs to strike with its light; miss, or take too long, and your lamp dims. Overcome each one and the cross shines over it.",
-    ti: "መብራህትኹም ሒዝኩም ንኣርባዕተ ጸላእቲ ግጠሙ። ብዛዕባ ግሲታት ግዕዝ መሊስኩም ብብርሃኑ ውቕዑ፤ እንተተጋገኹም ወይ እንተደንጎኹም መብራህትኹም ይፈዝዝ። ንነፍሲ ወከፍ ምስ ሰዓርኩም፡ መስቀል ኣብ ልዕሊኡ ይበርህ።",
+    ti: "መብራህትኹም ሒዝኩም ንኣርባዕተ ጸላእቲ ግጠሙ። ብብርሃኑ ክትሃርሙ ብዛዕባ ግሲታት ግዕዝ መልሱ፤ እንተተጋገኹም ወይ እንተደንጎኹም መብራህትኹም ይፈዝዝ። ንነፍሲ ወከፍ ምስ ሰዓርኩም፡ መስቀል ኣብ ልዕሊኡ ይበርህ።",
     am: "መብራትዎን ይዘው አራት ጠላቶችን ይግጠሙ። ስለ ግዕዝ ግሶች በመመለስ በብርሃኑ ይምቱ፤ ቢሳሳቱ ወይም ቢዘገዩ መብራትዎ ይደበዝዛል። እያንዳንዱን ሲያሸንፉ መስቀሉ በላዩ ያበራል።",
   },
   "boss.rule1": { en: "{list}: each tougher and faster", ti: "{list}፦ ነፍሲ ወከፍ ዝያዳ ዝኸበደን ዝቐልጠፈን", am: "{list}፤ እያንዳንዱ ይበልጥ የከበደና የፈጠነ" },
-  "boss.rule2": { en: "Every fifth right answer in a row is a combo strike", ti: "ነፍሲ ወከፍ ሓሙሻይ ተኸታታሊ ቅኑዕ መልሲ ተኸታታሊ መውቃዕቲ እዩ", am: "እያንዳንዱ አምስተኛ ተከታታይ ትክክለኛ መልስ የተከታታይ ምት ነው" },
+  "boss.rule2": { en: "Every fifth right answer in a row is a combo strike", ti: "ነፍሲ ወከፍ ሓሙሻይ ተኸታታሊ ቅኑዕ መልሲ ተኸታታሊ ምህራም እዩ", am: "እያንዳንዱ አምስተኛ ተከታታይ ትክክለኛ መልስ የተከታታይ ምት ነው" },
   "boss.rule3": { en: "Verbs you've missed before come first", ti: "ቅድሚ ሕጂ ዝተጋገኹምሎም ግሲታት ቀዲሞም ይመጹ", am: "ከዚህ በፊት የተሳሳቷቸው ግሶች ቀድመው ይመጣሉ" },
 
   "kal.level.easy": { en: "Easy", ti: "ቀሊል", am: "ቀላል" },
@@ -256,12 +256,12 @@ export const GAMES = {
   "shoot.top": { en: "The highest rank. Keep your best climbing.", ti: "እቲ ዝለዓለ ደረጃ። ዝበለጸ ነጥብኹም ምውሳኽ ቀጽሉ።", am: "ከፍተኛው ደረጃ። ምርጥ ውጤትዎን ማሳደግ ይቀጥሉ።" },
   "shoot.lead": {
     en: "Shoot the ግዕዝ verb that means the word under the bow before it gets past. The wrong ones end in the same letter, so they look alike.",
-    ti: "ቅድሚ ምሕላፉ ነቲ ትርጉም እቲ ኣብ ትሕቲ ቀስቲ ዘሎ ቃል ዝኾነ ግሲ ግዕዝ ውቕዑ። እቶም ጌጋታት ብሓደ ፊደል ስለ ዝውድኡ ይመሳሰሉ።",
+    ti: "ቅድሚ ምሕላፉ ነቲ ትርጉም እቲ ኣብ ትሕቲ ቀስቲ ዘሎ ቃል ዝኾነ ግሲ ግዕዝ ህረሙ። እቶም ጌጋታት ብሓደ ፊደል ስለ ዝውድኡ ይመሳሰሉ።",
     am: "ከቀስቱ በታች ያለውን ቃል ትርጉም የሆነውን የግዕዝ ግስ ሳያልፍ ይምቱ። የተሳሳቱት በአንድ ፊደል ስለሚያልቁ ይመሳሰላሉ።",
   },
   "shoot.rules": {
     en: ["• Hit it early for more points; hits in a row multiply them, up to ×5.", "• A wrong shot pulls every verb closer and breaks your run.", "• Three crosses. Ten hits in a row wins a lost one back."],
-    ti: ["• ኣቐዲምኩም እንተወቒዕኩም ዝያዳ ነጥቢ፤ ተኸታታሊ መውቃዕቲ ነጥቢ ክሳዕ ×5 የብዝሖ።", "• ጌጋ መውቃዕቲ ኩሎም ግሲታት የቕርቦም፡ ተኸታታልነትኩም ድማ ይስብሮ።", "• ሰለስተ መስቀላት። ዓሰርተ ተኸታታሊ መውቃዕቲ ዝጠፍአ የምልሰልኩም።"],
+    ti: ["• ኣቐዲምኩም እንተ ሃሪምኩም ዝያዳ ነጥቢ፤ ተኸታቲልኩም እንተ ሃሪምኩም ነጥቢ ክሳዕ ×5 ይበዝሕ።", "• ጌጋ እንተ ሃሪምኩም ኩሎም ግሲታት ይቐርቡ፡ ተኸታታልነትኩም ድማ ይስበር።", "• ሰለስተ መስቀላት። ዓሰርተ ግዜ ተኸታቲልኩም እንተ ሃሪምኩም ዝጠፍአ ይምለሰልኩም።"],
     am: ["• ቀድመው ቢመቱ ብዙ ነጥብ፤ ተከታታይ ምቶች ነጥቡን እስከ ×5 ያባዛሉ።", "• የተሳሳተ ምት ሁሉንም ግሶች ያቀርባል፣ ተከታታይነትዎንም ይሰብራል።", "• ሦስት መስቀሎች። አስር ተከታታይ ምት የጠፋውን ይመልሳል።"],
   },
   "shoot.best": { en: "Best", ti: "ዝበለጸ", am: "ምርጥ" },
