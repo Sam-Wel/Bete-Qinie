@@ -143,7 +143,12 @@ function DayCard({ church, yearly }) {
   const t = useT();
   const rows = [
     ...church.feasts.map((f) => ({ key: f.id, label: t("zikir.feast"), title: f.name, detail: f.rank ? t(`zikir.rank.${f.rank}`) : null })),
-    ...church.fasts.map((f) => ({ key: f.id, label: t("zikir.fast"), title: f.name, detail: f.id === "dihnet" ? t("zikir.dihnet") : rangeLabel(f.from, f.to) })),
+    ...church.fasts.map((f) => ({
+      key: f.id,
+      label: t("zikir.fast"),
+      title: f.name,
+      detail: f.id === "dihnet" ? t("zikir.dihnet") : f.onlyTilulat ? `${rangeLabel(f.from, f.to)} · ${t("zikir.gehadWeekend")}` : rangeLabel(f.from, f.to),
+    })),
     church.noFast && {
       key: "noFast",
       label: t("zikir.fast"),
@@ -238,7 +243,8 @@ export default function Zikir() {
       {(year?.sem || []).map((s) => <WerqCard key={s.id} section={s} kicker={t("zikir.yearTitle")} />)}
 
       {yearly.map((y) => (
-        <SaintCard key={`y-${y.entry.id}`} entry={y.entry} kicker={t("zikir.annualKicker")} note={y.printed ? `«${y.printed}»` : null} />
+        <SaintCard key={`y-${y.entry.id}`} entry={y.entry} kicker={t("zikir.annualKicker")}
+          note={y.printed ? `«${y.printed}»${y.synaxarium ? ` · ${t("zikir.synaxariumSays", { date: ethDayLabel({ month: y.m, day: y.d }) })}` : ""}` : null} />
       ))}
       {others.map((e) => <SaintCard key={e.id} entry={e} />)}
       {month.sem.map((s) => <WerqCard key={s.id} section={s} />)}

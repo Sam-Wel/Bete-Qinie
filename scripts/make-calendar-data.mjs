@@ -86,8 +86,23 @@ function werEntry(e) {
     pages: e.pages,
   };
 }
+// Where the book's yearly day is a slip, the day the ስንክሳር gives instead. The card still quotes
+// the book's line as printed, with the ስንክሳር's day beside it.
+const YEARLY_FIXES = {
+  // ያዕቆብ ወልደ ዘብዴዎስ: the book says "የአመቱ ሚያዝያ አስራ ስምንት"; the ስንክሳር and the book's own
+  // day (17) give ሚያዝያ 17
+  "day-17-02": [{ printed: [8, 18], synaxarium: [8, 17] }],
+};
 const withYearly = (e, entry) => {
-  const annual = yearlyDates(e.text).map((x) => ({ ...x, source: "book" }));
+  const annual = yearlyDates(e.text).map((x) => {
+    const fix = (YEARLY_FIXES[e.id] || []).find((f) => f.printed[0] === x.m && f.printed[1] === x.d);
+    return fix ? { ...x, m: fix.synaxarium[0], d: fix.synaxarium[1], synaxarium: true, source: "book" } : { ...x, source: "book" };
+  });
+  for (const [id, fixes] of Object.entries(YEARLY_FIXES)) {
+    if (id === e.id && fixes.some((f) => !annual.some((x) => x.synaxarium && x.m === f.synaxarium[0] && x.d === f.synaxarium[1]))) {
+      throw new Error(`YEARLY_FIXES for ${id} no longer matches the book's yearly line`);
+    }
+  }
   for (const [m, d] of CHURCH_YEARLY[e.id] || []) if (!annual.some((x) => x.m === m && x.d === d)) annual.push({ m, d, source: "church" });
   return { ...entry, annual };
 };

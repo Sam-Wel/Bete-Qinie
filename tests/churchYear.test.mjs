@@ -1,4 +1,5 @@
 import test from "node:test";
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { bahireHasab, churchDay, churchYear, dayOfYear, rangeLabel } from "../src/lib/churchYear.js";
 import { ethDayNumber, ethWeekday, toEthiopian } from "../src/lib/ethiopianDate.js";
@@ -90,6 +91,22 @@ test("feasts of the Lord fall where they should", () => {
   assert.ok(names(2018, 4, 12).includes("ስብከት"));
   assert.ok(names(2018, 4, 19).includes("ብርሃን"));
   assert.ok(names(2018, 4, 26).includes("ኖላዊ"));
+});
+
+test("ጾመ ገሀድ on a Saturday or Sunday is kept by not eating ጥሉላት only", () => {
+  assert.equal(ethWeekday(2017, 5, 10), 6); // ጥር 10, 2017 was a Saturday (18 January 2025)
+  const sat = churchDay({ year: 2017, month: 5, day: 10, weekday: 6 });
+  assert.equal(sat.fasts.find((f) => f.id === "gehad").onlyTilulat, true);
+  assert.equal(ethWeekday(2019, 5, 10), 1); // ጥር 10, 2019 is a Monday
+  const mon = churchDay({ year: 2019, month: 5, day: 10, weekday: 1 });
+  assert.equal(mon.fasts.find((f) => f.id === "gehad").onlyTilulat, undefined);
+  assert.equal(churchYear(2017).fasts.find((f) => f.id === "gehad").onlyTilulat, undefined); // the year's own list is untouched
+});
+
+test("ያዕቆብ ወልደ ዘብዴዎስ keeps his yearly feast on the ስንክሳር's day, ሚያዝያ 17", () => {
+  const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
+  const yaqob = cal.monthDays[17].wer.find((e) => e.id === "day-17-02");
+  assert.deepEqual(yaqob.annual.map((a) => [a.m, a.d, a.synaxarium, a.printed]), [[8, 17, true, "የአመቱ ሚያዝያ አስራ ስምንት ነው"]]);
 });
 
 test("Wednesdays and Fridays: fasted, except in the fifty days and on ልደት and ጥምቀት", () => {

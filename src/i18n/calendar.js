@@ -29,6 +29,8 @@ export const CALENDAR = {
   "zikir.noFast": { en: "Not a fast day", ti: "ኣይጾምን", am: "አይጾምም" },
   "zikir.noFastFifty": { en: "The fifty days after ትንሣኤ", ti: "ድሕሪ ትንሣኤ ዘለዉ ሓምሳ መዓልታት እዮም", am: "ከትንሣኤ በኋላ ያሉት ሃምሳ ቀናት ናቸው" },
   "zikir.noFastFeast": { en: "{feast} falls on this day", ti: "{feast} ብዚ መዓልቲ ይውዕል", am: "{feast} በዚህ ዕለት ይውላል" },
+  "zikir.gehadWeekend": { en: "A Saturday or Sunday: kept only by not eating ጥሉላት", ti: "ቀዳም ወይ ሰንበት ስለ ዝኾነ፡ ጥሉላት ብዘይምብላዕ ጥራይ ይጾም", am: "ቅዳሜ ወይም እሑድ ስለሆነ ጥሉላት ባለመብላት ብቻ ይጾማል" },
+  "zikir.synaxariumSays": { en: "The ስንክሳር gives {date}", ti: "ስንክሳር {date} ይብል", am: "ስንክሳሩ {date} ይላል" },
   "zikir.annualKicker": { en: "Yearly feast today", ti: "ሎሚ ዓመታዊ በዓሉ እዩ", am: "ዛሬ ዓመታዊ በዓሉ ነው" },
   "zikir.sources": {
     en: "Stories and ወርቅ from the books የወር ታሪክ and ሰምና ወርቅ, copied word for word. Feasts and fasts are reckoned by ባሕረ ሐሳብ.",

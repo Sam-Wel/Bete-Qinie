@@ -138,7 +138,10 @@ export function churchDay({ year, month, day, weekday }) {
   const y = churchYear(year);
   const n = dayOfYear(month, day);
   const feasts = y.feasts.filter((f) => f.n === n);
-  const fasts = y.fasts.filter((f) => f.from <= n && n <= f.to);
+  // ጾመ ገሀድ on a Saturday or Sunday is kept by not eating ጥሉላት, not by fasting until evening
+  const fasts = y.fasts
+    .filter((f) => f.from <= n && n <= f.to)
+    .map((f) => (f.id === "gehad" && (weekday === 6 || weekday === 0) ? { ...f, onlyTilulat: true } : f));
   const week = y.weeks.find((w) => w.from <= n && n <= w.to) || null;
   let noFast = null;
   if ((weekday === 3 || weekday === 5) && !fasts.length) {
