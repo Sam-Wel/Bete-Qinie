@@ -1,7 +1,9 @@
 import { useMemo, useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
+import { useLocalSearchParams } from "expo-router";
 import { Card, Icon, ScreenContainer } from "../../components/ui";
 import CALENDAR from "../../data/calendar.json";
+import { churchDay, dayOfYear, rangeLabel } from "../../lib/churchYear";
 import { addDays, ethDayLabel, ethYearLabel, ETH_WEEKDAYS, toEthiopian } from "../../lib/ethiopianDate";
 import { toGeez } from "../../lib/geezNumerals";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
@@ -9,7 +11,24 @@ import { dateLocale } from "../../i18n";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
 // ዝክረ ዕለት: who is commemorated on a day, what to tell for ቅኔ and what they are compared
-// with (የወር ታሪክ), and the day's ወርቅ words (ሰምና ወርቅ). Opens on today; ‹ › move a day.
+// with (የወር ታሪክ), and the day's ወርቅ words (ሰምና ወርቅ). Above them, the day as the church
+// keeps it: the feast of the Lord, the fast, whose yearly feast it is (src/lib/churchYear.js,
+// by ባሕረ ሐሳብ). Opens on today; ‹ › move a day.
+
+// the yearly feasts the የወር ታሪክ entries name ("የዓመቱ … ነው"), by "month-day"
+const YEARLY = {};
+for (const { wer } of Object.values(CALENDAR.monthDays)) {
+  for (const entry of wer) for (const a of entry.annual || []) (YEARLY[`${a.m}-${a.d}`] ||= []).push({ entry, ...a });
+}
+// ?date=2027-01-19 opens on that day; ‹ › and "Today" still count from today
+function daysFromToday(param) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(typeof param === "string" ? param : "");
+  if (!m) return 0;
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.round((new Date(+m[1], +m[2] - 1, +m[3]) - today) / 86400000);
+}
+const inSpan = (n, when) => dayOfYear(...when.from) <= n && n <= dayOfYear(...when.to);
 
 // the books run the comparisons together ("… ናቸው። … ናቸው።"); one per line reads better
 const sentences = (text) => text.split(/\s*(?:።|::|፡፡)\s*/).map((s) => s.trim()).filter(Boolean).map((s) => `${s}።`);
@@ -17,8 +36,8 @@ const pagesLabel = (pages) => (pages.length > 1 ? `${pages[0]}–${pages[pages.l
 
 function Chip({ children, tone }) {
   return (
-    <View style={[styles.chip, tone === "rubric" && styles.chipRubric]}>
-      <Text style={[styles.chipText, tone === "rubric" && styles.chipTextRubric]}>{children}</Text>
+    <View style={[styles.chip, tone === "rubric" && styles.chipRubric, tone === "gold" && styles.chipGold]}>
+      <Text style={[styles.chipText, tone === "rubric" && styles.chipTextRubric, tone === "gold" && styles.chipTextGold]}>{children}</Text>
     </View>
   );
 }
@@ -33,13 +52,14 @@ function BookLabel({ label, gloss }) {
   );
 }
 
-function SaintCard({ entry, kicker }) {
+function SaintCard({ entry, kicker, note }) {
   const t = useT();
   const [open, setOpen] = useState(false);
   return (
     <Card style={styles.card}>
       {kicker ? <Text style={styles.kicker}>{kicker}</Text> : null}
       <Text style={styles.saintTitle}>{entry.title}</Text>
+      {note ? <Text style={styles.yearlyNote}>{note}</Text> : null}
       <View style={styles.chips}>
         {entry.era ? <Chip>{`የ${entry.era}`}</Chip> : null}
         {entry.homeland.map((h) => <Chip key={h}>{`አገሩ ${h}`}</Chip>)}
@@ -106,17 +126,76 @@ function WerqCard({ section, kicker }) {
   );
 }
 
+// one line of the day card: "ጾም  ጾመ ነቢያት / ኅዳር ፲፭ – ታኅሣሥ ፳፰"
+function DayRow({ label, title, detail, last }) {
+  return (
+    <View style={[styles.dayRow, last && styles.dayRowLast]}>
+      <Text style={styles.dayRowLabel}>{label}</Text>
+      <View style={styles.dayRowBody}>
+        <Text style={styles.dayRowTitle}>{title}</Text>
+        {detail ? <Text style={styles.gloss}>{detail}</Text> : null}
+      </View>
+    </View>
+  );
+}
+
+function DayCard({ church, yearly }) {
+  const t = useT();
+  const rows = [
+    ...church.feasts.map((f) => ({ key: f.id, label: t("zikir.feast"), title: f.name, detail: f.rank ? t(`zikir.rank.${f.rank}`) : null })),
+    ...church.fasts.map((f) => ({ key: f.id, label: t("zikir.fast"), title: f.name, detail: f.id === "dihnet" ? t("zikir.dihnet") : rangeLabel(f.from, f.to) })),
+    church.noFast && {
+      key: "noFast",
+      label: t("zikir.fast"),
+      title: t("zikir.noFast"),
+      detail: church.noFast.reason === "fifty" ? t("zikir.noFastFifty") : t("zikir.noFastFeast", { feast: church.noFast.feast }),
+    },
+    church.week && { key: "week", label: t("zikir.week"), title: church.week.name },
+    yearly.length && { key: "yearly", label: t("zikir.yearly"), title: [...new Set(yearly.map((y) => y.entry.title))].join(" · ") },
+  ].filter(Boolean);
+  if (!rows.length) return null;
+  return (
+    <Card style={styles.dayCard}>
+      {rows.map(({ key, ...row }, i) => <DayRow key={key} {...row} last={i === rows.length - 1} />)}
+    </Card>
+  );
+}
+
+// the kicker over a ሰምና ወርቅ section that belongs to a season
+function seasonKicker(section, church) {
+  const [kind, id] = (section.when.period || "").split(":");
+  if (kind === "feast") return church.feasts.find((f) => f.id === id)?.name;
+  if (kind === "fast") {
+    const f = church.fasts.find((x) => x.id === id);
+    return f ? `${f.name} · ${rangeLabel(f.from, f.to)}` : "";
+  }
+  if (kind === "week") return `ዐቢይ ጾም · ${church.week?.name || ""}`;
+  return rangeLabel(dayOfYear(...section.when.from), dayOfYear(...section.when.to));
+}
+
 export default function Zikir() {
   const t = useT();
   const { lang } = useAppLanguage();
-  const [offset, setOffset] = useState(0);
+  const { date: dateParam } = useLocalSearchParams();
+  const [offset, setOffset] = useState(() => daysFromToday(dateParam));
   const date = useMemo(() => addDays(new Date(), offset), [offset]);
   const eth = toEthiopian(date);
+
+  const church = churchDay(eth);
 
   const month = CALENDAR.monthDays[eth.day] || { wer: [], sem: [] };
   const year = CALENDAR.yearDays[`${eth.month}-${eth.day}`];
   const weekday = CALENDAR.weekdays.find((w) => w.weekday === eth.weekday + 1);
-  const names = [...month.wer.map((e) => e.title), ...(year?.wer || []).map((e) => e.title)];
+  // saints keeping their yearly feast today come first, wherever in the month the book tells them
+  const yearly = YEARLY[`${eth.month}-${eth.day}`] || [];
+  const yearlyIds = new Set(yearly.map((y) => y.entry.id));
+  const others = month.wer.filter((e) => !yearlyIds.has(e.id));
+  const yearlyNames = [...new Set(yearly.map((y) => y.entry.title))];
+  const names = [...new Set([...others.map((e) => e.title), ...(year?.wer || []).map((e) => e.title)])].filter((n) => !yearlyNames.includes(n));
+  // ሰምና ወርቅ sections that belong to a season: a movable feast's own goes first, the rest after the day's
+  const seasonal = CALENDAR.seasonal.filter((s) => s.when && (s.when.period ? church.periods.has(s.when.period) : inSpan(church.n, s.when)));
+  const feastWerq = seasonal.filter((s) => s.when.period?.startsWith("feast:"));
+  const seasonWerq = seasonal.filter((s) => !s.when.period?.startsWith("feast:"));
   const gregorian = date.toLocaleDateString(dateLocale(lang), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 
   return (
@@ -128,7 +207,7 @@ export default function Zikir() {
         <View style={styles.dateCenter}>
           <Text style={styles.weekday}>{ETH_WEEKDAYS[eth.weekday]}</Text>
           <Text style={styles.ethDate}>{ethDayLabel(eth)}</Text>
-          <Text style={styles.ethYear}>{ethYearLabel(eth)}</Text>
+          <Text style={styles.ethYear}>{`${ethYearLabel(eth)} · ዘመነ ${church.evangelist}`}</Text>
           <Text style={styles.gregorian}>{gregorian}</Text>
           {offset !== 0 ? (
             <Pressable onPress={() => setOffset(0)} accessibilityRole="button" style={styles.todayButton}>
@@ -141,24 +220,34 @@ export default function Zikir() {
         </Pressable>
       </View>
 
-      {names.length ? (
+      <DayCard church={church} yearly={yearly} />
+
+      {yearlyNames.length || names.length ? (
         <View style={styles.summary}>
           <Text style={styles.gloss}>{t("zikir.commemorated")}</Text>
           <View style={styles.chips}>
-            {names.map((n, i) => <Chip key={i} tone="rubric">{n}</Chip>)}
+            {yearlyNames.map((n) => <Chip key={`y-${n}`} tone="gold">{n}</Chip>)}
+            {names.map((n) => <Chip key={n} tone="rubric">{n}</Chip>)}
           </View>
         </View>
       ) : null}
 
+      {feastWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
+
       {(year?.wer || []).map((e) => <SaintCard key={e.id} entry={e} kicker={t("zikir.yearTitle")} />)}
       {(year?.sem || []).map((s) => <WerqCard key={s.id} section={s} kicker={t("zikir.yearTitle")} />)}
 
-      {month.wer.map((e) => <SaintCard key={e.id} entry={e} />)}
+      {yearly.map((y) => (
+        <SaintCard key={`y-${y.entry.id}`} entry={y.entry} kicker={t("zikir.annualKicker")} note={y.printed ? `«${y.printed}»` : null} />
+      ))}
+      {others.map((e) => <SaintCard key={e.id} entry={e} />)}
       {month.sem.map((s) => <WerqCard key={s.id} section={s} />)}
+
+      {seasonWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
 
       {weekday ? <SaintCard entry={{ ...weekday, title: `የዕለት ታሪክ · ${weekday.title}` }} kicker={t("zikir.weekdayTitle")} /> : null}
 
-      {!names.length && !month.sem.length && !year ? <Text style={styles.note}>{t("zikir.empty")}</Text> : null}
+      {!yearly.length && !names.length && !month.sem.length && !year && !seasonal.length ? <Text style={styles.note}>{t("zikir.empty")}</Text> : null}
       <Text style={styles.sources}>{t("zikir.sources")}</Text>
     </ScreenContainer>
   );
@@ -176,6 +265,13 @@ const styles = StyleSheet.create({
   todayButton: { marginTop: 6, paddingHorizontal: 14, paddingVertical: 4, borderRadius: 14, backgroundColor: colors.primaryLight },
   todayButtonText: { ...typography.label, color: colors.primaryDark },
   summary: { gap: 6 },
+  dayCard: { gap: 0, paddingVertical: spacing.sm },
+  dayRow: { flexDirection: "row", gap: spacing.md, paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: colors.borderMuted },
+  dayRowLast: { borderBottomWidth: 0 },
+  dayRowLabel: { ...typography.label, width: 92, paddingTop: 3, color: colors.textSecondary },
+  dayRowBody: { flex: 1, gap: 2 },
+  dayRowTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, lineHeight: 27, color: colors.rubric },
+  yearlyNote: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 24, color: colors.primaryDark },
   card: { gap: spacing.md },
   kicker: { ...typography.label, fontSize: 12, letterSpacing: 0.6, color: colors.textSecondary, textTransform: "uppercase" },
   saintTitle: { ...typography.h2Ethiopic, color: colors.rubric },
@@ -184,6 +280,8 @@ const styles = StyleSheet.create({
   chipRubric: { backgroundColor: colors.accentLight, borderColor: colors.accentLight },
   chipText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 21, color: colors.textPrimary },
   chipTextRubric: { fontFamily: fontFamily.ethiopicBold, color: colors.accentDark },
+  chipGold: { backgroundColor: colors.primaryLight, borderColor: colors.primary },
+  chipTextGold: { fontFamily: fontFamily.ethiopicBold, color: colors.primaryDark },
   block: { gap: 6 },
   bookLabel: { flexDirection: "row", alignItems: "baseline", flexWrap: "wrap", gap: 8 },
   bookLabelText: { fontFamily: fontFamily.ethiopicBold, fontSize: 16, color: colors.rubric },

@@ -27,6 +27,11 @@ export function toEthiopian(date = new Date()) {
   };
 }
 
+// The other way: an Ethiopian date → its day number, and the weekday it falls on (0 = Sunday)
+export const ethDayNumber = (year, month, day) =>
+  ETH_EPOCH + 1461 * Math.floor(year / 4) + 365 * (year % 4) + 30 * (month - 1) + day - 1;
+export const ethWeekday = (year, month, day) => (ethDayNumber(year, month, day) + 1) % 7;
+
 export const addDays = (date, n) => new Date(date.getFullYear(), date.getMonth(), date.getDate() + n);
 
 // "ኅዳር ፳፬" and "፳፻፲፱ ዓ.ም."

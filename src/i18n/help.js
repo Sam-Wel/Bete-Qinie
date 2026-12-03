@@ -235,9 +235,9 @@ export const HELP_TEXT = {
     am: ["በዜማ የተዜመ ቅኔ ያዳምጡ።", "እየተማሩት ሳሉ ያንን መስመር ብቻ ደጋግመው ለመስማት መስመሩን ይንኩ።"],
   }),
   ...guide("zikir", { en: "ዝክረ ዕለት · Today's saints", ti: "ዝክረ ዕለት · ዝኽሪ ናይ ሎሚ", am: "ዝክረ ዕለት · የዕለቱ መታሰቢያ" }, {
-    en: ["Who is commemorated today, by the Ethiopian calendar: for each, what to tell in ቅኔ and who they are compared with, with the full story a tap away.", "The day's ወርቅ words from ሰምና ወርቅ come after. Use ‹ › to move a day."],
-    ti: ["ብዘመን ኣቆጻጽራ ኢትዮጵያ ሎሚ ዝዝከሩ፦ ንነፍሲ ወከፍ ንቅኔ ዝንገርን ምስ መን ከም ዝወዳደሩን፤ ምሉእ ዛንታኡ ብሓደ ምጥዋቕ።", "ድሕሪኡ ካብ ሰምና ወርቅ ቃላት ወርቂ ናይቲ መዓልቲ ይመጽእ። መዓልቲ ንምቕያር ‹ › ተጠቐሙ።"],
-    am: ["በኢትዮጵያ አቆጣጠር ዛሬ የሚታሰቡ፤ ለእያንዳንዳቸው ለቅኔ የሚነገረውና የሚነጻጸሩበት፣ ሙሉ ታሪካቸው በአንድ ንክኪ።", "ከዚያ ከሰምና ወርቅ የዕለቱ የወርቅ ቃላት ይከተላሉ። ቀን ለመቀየር ‹ › ይጠቀሙ።"],
+    en: ["At the top, the day as the church keeps it: the feast of the Lord, the fast, and whose yearly feast it is, reckoned by ባሕረ ሐሳብ.", "Then who is commemorated today: for each, what to tell in ቅኔ and who they are compared with, with the full story a tap away.", "The day's ወርቅ words from ሰምና ወርቅ come after, with the season's in a fast or in ዐቢይ ጾም. Use ‹ › to move a day."],
+    ti: ["ኣብ ላዕሊ፡ እታ መዓልቲ ከም ቤተ ክርስቲያን እትሕዛ፦ በዓል እግዚእ፡ ጾም፡ ዓመታዊ በዓል መን ምዃኑን፤ ብባሕረ ሐሳብ ዝተቖጽረ።", "ድሕሪኡ ሎሚ ዝዝከሩ፦ ንነፍሲ ወከፍ ንቅኔ ዝንገርን ምስ መን ከም ዝወዳደሩን፤ ምሉእ ዛንታኡ ብሓደ ምጥዋቕ።", "ድሕሪኡ ካብ ሰምና ወርቅ ቃላት ወርቂ ናይቲ መዓልቲ ይመጽእ፤ ኣብ ጾምን ኣብ ዐቢይ ጾምን ናይቲ ወቕቲ እውን። መዓልቲ ንምቕያር ‹ › ተጠቐሙ።"],
+    am: ["ከላይ ዕለቱ ቤተ ክርስቲያን እንደምትጠብቀው፤ የጌታ በዓል፣ ጾሙ እና የማን ዓመታዊ በዓል እንደሆነ፣ በባሕረ ሐሳብ የተቈጠረ።", "ከዚያ ዛሬ የሚታሰቡ፤ ለእያንዳንዳቸው ለቅኔ የሚነገረውና የሚነጻጸሩበት፣ ሙሉ ታሪካቸው በአንድ ንክኪ።", "ከዚያ ከሰምና ወርቅ የዕለቱ የወርቅ ቃላት ይከተላሉ፤ በጾምና በዐቢይ ጾም የወቅቱም። ቀን ለመቀየር ‹ › ይጠቀሙ።"],
   }),
   ...guide("blog", { en: "ቅኔ አበው", ti: "ቅኔ አበው", am: "ቅኔ አበው" }, {
     en: ["Classical ቅኔ to read. Open one to read it in full; some have a chanted recording in ዜማ."],

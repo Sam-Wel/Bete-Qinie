@@ -1,0 +1,107 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { bahireHasab, churchDay, churchYear, dayOfYear, rangeLabel } from "../src/lib/churchYear.js";
+import { ethDayNumber, ethWeekday, toEthiopian } from "../src/lib/ethiopianDate.js";
+
+// Easter by the Julian computus (Meeus), the reckoning every Orthodox church shares, as a local date
+function orthodoxEaster(Y) {
+  const a = Y % 4, b = Y % 7, c = Y % 19;
+  const d = (19 * c + 15) % 30;
+  const e = (2 * a + 4 * b - d + 34) % 7;
+  const month = Math.floor((d + e + 114) / 31);
+  const day = ((d + e + 114) % 31) + 1;
+  const aa = Math.floor((14 - month) / 12), yy = Y + 4800 - aa, mm = month + 12 * aa - 3;
+  const jdn = day + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - 32083; // Julian calendar
+  return fromDayNumber(jdn);
+}
+
+// a day number → that day as a local date (toEthiopian reads local dates)
+function fromDayNumber(jdn) {
+  const utc = new Date((jdn - 2440588) * 86400000);
+  return new Date(utc.getUTCFullYear(), utc.getUTCMonth(), utc.getUTCDate());
+}
+
+const at = (year, n) => ({ year, month: Math.floor((n - 1) / 30) + 1, day: ((n - 1) % 30) + 1 });
+
+test("ethDayNumber undoes toEthiopian", () => {
+  for (let i = 0; i < 3000; i += 7) {
+    const e = toEthiopian(new Date(2020, 0, 1 + i));
+    const back = toEthiopian(fromDayNumber(ethDayNumber(e.year, e.month, e.day)));
+    assert.deepEqual([back.year, back.month, back.day], [e.year, e.month, e.day]);
+  }
+  assert.equal(ethWeekday(2019, 3, 24), 4); // ኅዳር 24, 2019 is Thursday, 3 December 2026
+});
+
+test("the ባሕረ ሐሳብ numbers of 2019 ዓ.ም.", () => {
+  const b = bahireHasab(2019);
+  assert.equal(b.ameteAlem, 7519);
+  assert.equal(b.evangelist, "ሉቃስ");
+  assert.deepEqual([b.wenber, b.abeqte, b.metqi], [13, 23, 7]);
+  assert.equal(b.bealeMetqi, dayOfYear(2, 7)); // ጥቅምት 7
+  assert.equal(b.nenewe, dayOfYear(6, 15)); // ነነዌ የካቲት 15
+});
+
+test("ትንሣኤ for recent years", () => {
+  const tinsae = (y) => at(y, churchYear(y).at.tinsae);
+  assert.deepEqual(tinsae(2016), { year: 2016, month: 8, day: 27 }); // 5 May 2024
+  assert.deepEqual(tinsae(2017), { year: 2017, month: 8, day: 12 }); // 20 April 2025
+  assert.deepEqual(tinsae(2018), { year: 2018, month: 8, day: 4 }); // 12 April 2026
+  assert.deepEqual(tinsae(2019), { year: 2019, month: 8, day: 24 }); // 2 May 2027
+});
+
+test("ባሕረ ሐሳብ gives the Orthodox Easter in every year from 1000 to 3000 ዓ.ም.", () => {
+  for (let year = 1000; year <= 3000; year++) {
+    const y = churchYear(year);
+    const e = toEthiopian(orthodoxEaster(year + 8));
+    assert.equal(e.year, year);
+    assert.equal(dayOfYear(e.month, e.day), y.at.tinsae, `ትንሣኤ ${year}`);
+    const nenewe = at(year, y.bahire.nenewe);
+    assert.equal(ethWeekday(year, nenewe.month, nenewe.day), 1, `ነነዌ ${year} is a Monday`);
+    assert.ok(y.at.abiyTsom >= dayOfYear(6, 1) && y.at.abiyTsom <= dayOfYear(7, 5), `ዐቢይ ጾም ${year}`);
+    assert.ok(y.at.peraklitos >= dayOfYear(9, 15) && y.at.peraklitos <= dayOfYear(10, 19), `ጰራቅሊጦስ ${year}`);
+  }
+});
+
+test("ልደት is always 7 January: ታኅሣሥ 29, or 28 in ዘመነ ዮሐንስ", () => {
+  for (let year = 1893; year <= 2091; year++) {
+    const e = toEthiopian(new Date(year + 8, 0, 7));
+    assert.equal(dayOfYear(e.month, e.day), churchYear(year).lidet, `ልደት ${year}`);
+  }
+  assert.equal(churchYear(2020).lidet, dayOfYear(4, 28));
+  assert.equal(churchYear(2019).lidet, dayOfYear(4, 29));
+});
+
+test("today, ኅዳር 24 2019, is in ጾመ ነቢያት", () => {
+  const day = churchDay({ year: 2019, month: 3, day: 24, weekday: 4 });
+  assert.deepEqual(day.fasts.map((f) => f.name), ["ጾመ ነቢያት"]);
+  assert.equal(rangeLabel(day.fasts[0].from, day.fasts[0].to), "ኅዳር ፲፭ – ታኅሣሥ ፳፰");
+  assert.equal(day.evangelist, "ሉቃስ");
+  assert.ok(day.periods.has("fast:nebiyat"));
+});
+
+test("feasts of the Lord fall where they should", () => {
+  const names = (y, m, d) => churchDay({ year: y, month: m, day: d, weekday: ethWeekday(y, m, d) }).feasts.map((f) => f.name);
+  assert.ok(names(2019, 5, 11).includes("ጥምቀት"));
+  assert.ok(names(2019, 8, 24).includes("ትንሣኤ (ፋሲካ)"));
+  assert.ok(names(2019, 8, 22).includes("ስቅለት"));
+  assert.ok(names(2019, 1, 17).includes("በዓለ መስቀል"));
+  assert.ok(names(2020, 4, 28).includes("ልደት (ገና)"));
+  // ስብከት, ብርሃን, ኖላዊ are the Sundays from ታኅሣሥ 7; in 2018 the first was ታኅሣሥ 12
+  assert.ok(names(2018, 4, 12).includes("ስብከት"));
+  assert.ok(names(2018, 4, 19).includes("ብርሃን"));
+  assert.ok(names(2018, 4, 26).includes("ኖላዊ"));
+});
+
+test("Wednesdays and Fridays: fasted, except in the fifty days and on ልደት and ጥምቀት", () => {
+  const day = (y, m, d) => churchDay({ year: y, month: m, day: d, weekday: ethWeekday(y, m, d) });
+  assert.equal(ethWeekday(2019, 2, 4), 3);
+  assert.deepEqual(day(2019, 2, 4).fasts.map((f) => f.id), ["dihnet"]);
+  assert.equal(day(2019, 8, 27).noFast.reason, "fifty"); // the Wednesday after ትንሣኤ
+  assert.deepEqual(day(2019, 8, 27).fasts, []);
+  const wedTimqet = [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021].find((y) => [3, 5].includes(ethWeekday(y, 5, 11)));
+  assert.equal(day(wedTimqet, 5, 11).noFast.reason, "feast");
+  // a Wednesday inside ዐቢይ ጾም shows the season's fast, with its week
+  const lent = churchDay({ year: 2019, month: 7, day: 1, weekday: ethWeekday(2019, 7, 1) });
+  assert.deepEqual(lent.fasts.map((f) => f.id), ["abiy"]);
+  assert.ok(lent.week);
+});
