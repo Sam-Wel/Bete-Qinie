@@ -9,6 +9,7 @@ export const NAV_GROUPS = [
       { route: "verb-roots", href: "/verb-roots", title: "ግሲ", englishKey: "nav.verbs", icon: "list-outline" },
       { route: "meaqeni", href: "/meaqeni", title: "መዐቀኒ", englishKey: "nav.meters", icon: "grid-outline" },
       { route: "zema", href: "/zema", title: "ዜማ", englishKey: "nav.chant", icon: "musical-notes-outline" },
+      { route: "zikir", href: "/zikir", title: "ዝክረ ዕለት", englishKey: "nav.zikir", icon: "scroll-text" },
     ],
   },
   {

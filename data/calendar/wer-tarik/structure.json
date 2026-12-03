@@ -1,0 +1,67 @@
+{
+  "_about": "Manual structure decisions the page files cannot carry without changing the printed text. The builder applies these; the page files stay exactly as printed.",
+  "splits": [
+    {
+      "page": 1,
+      "at": "አምስተኛ",
+      "occurrence": "last",
+      "why": "Thursday (አምስተኛ) starts at the end of the last line of page 1 with no rule; it continues on page 2."
+    },
+    {
+      "page": 26,
+      "at": "ሁለተኛ ማትያስ",
+      "why": "One-line pointer at the end of day ፰ (after አባ ኪሮስ): the second commemoration of day 8 is ማትያስ ሐዋርያ, story under መጋቢት 8."
+    },
+    {
+      "page": 26,
+      "at": "ከዓመቱ በዘጠኝ",
+      "starts_day": 9,
+      "why": "Day ፱ has no heading; it is a one-line pointer (318 ሊቃውንት of ኒቅያ, story under መስከረም 21)."
+    },
+    {
+      "page": 88,
+      "at": "በእግዚአብሔር ፈቃድ በመንፈስ",
+      "closing": true,
+      "why": "The month part ends with a closing prayer straight after ቅዱስ ማርቆስ's entry, with no rule: …የተጀመረው የወር ታሪክ በዚሁ ተጠናቀቀ … አሜን።"
+    },
+    {
+      "page": 88,
+      "at": "በስመ አብ ወወልድ",
+      "starts_part": "year",
+      "why": "The year part has no printed heading (only the running head changes to የዓመት ታሪክ); it opens with this prayer."
+    },
+    {
+      "page": 88,
+      "at": "መስከረም አንድ ቀን",
+      "why": "End of the year part's opening prayer: the first date (መስከረም 1) starts on the next line with no rule."
+    },
+    {
+      "page": 88,
+      "at": "ሦስተኛ ቁልዝማዊው",
+      "why": "The third commemoration of መስከረም 1 (አባ ሜልኪ) starts mid-line."
+    },
+    {
+      "page": 88,
+      "at": "መስከረም ሁለት ቀን",
+      "why": "መስከረም 2 (ዮሐንስ መጥምቁ) starts on a new line with no rule."
+    }
+  ],
+  "weekday_names": [
+    "እሁድ",
+    "ሰኞ",
+    "ማክሰኞ",
+    "ረቡዕ",
+    "ሐሙስ",
+    "ዓርብ",
+    "ቅዳሜ"
+  ],
+  "unheaded_entry_labels": {
+    "day-01-01": "ኢዮብ",
+    "day-08-03": "ማትያስ ሐዋርያ",
+    "day-09-01": "ሦስት መቶ ዐሥራ ስምንት ሊቃውንት",
+    "year-1": "ኢዮብ",
+    "year-2": "ሐዋርያው በርተሎሜዎስ",
+    "year-3": "ቁልዝማዊው ጻድቅ አባ ሜልኪ",
+    "year-4": "ዮሐንስ መጥምቁ"
+  }
+}

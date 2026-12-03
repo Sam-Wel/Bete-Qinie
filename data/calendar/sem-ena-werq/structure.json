@@ -1,0 +1,15 @@
+{
+  "note": "Manual decisions for build-sem-ena-werq.mjs. The page files stay exactly as typed.",
+  "first_part": {"id": "month", "title": "የወር ወርቅ", "why": "Page 1 opens: በስመአብ … ብለን የወርን ወርቅ እንጀምራለን (we begin the month's ወርቅ)."},
+  "splits": [
+    {"page": 14, "at": "ተፈፀመ", "closing": true, "why": "Page 14 opens with the large title ተፈፀመ ዘወርኃ ወርቅ (the month's ወርቅ is finished)."},
+    {"page": 14, "at": "በስመ አብ", "starts_part": {"id": "year", "title": "የዓመት ወርቅ"}, "why": "… ብለን የዓመት ወርቅ መፃፍ እንጀምራለን (we begin writing the year's ወርቅ); then dated feasts, the Lent Sundays, the seasons, the prophets and Ethiopia."},
+    {"page": 26, "at": "ተፈፀመ የዓመት", "closing": true, "why": "Page 26 ends with the large title ተፈፀመ የዓመት ወርቅ (the year's ወርቅ is finished)."}
+  ],
+  "label_splits": {
+    "በአሚን ኬፋ ሳውል": {"label_words": 1, "why": "The underline runs under the names too (pages 1 and 8); elsewhere the label is በአሚን and ኬፋ ሳውል are the names compared."}
+  },
+  "join_runs": [
+    {"page": 26, "line": 15, "why": "The underline በአሚንና በአዕንዖ at the end of line 15 runs on to ወንጌል at the start of line 16: one label, as on page 1 (በአሚንና አዕንዖ ወንጌል)."}
+  ]
+}
