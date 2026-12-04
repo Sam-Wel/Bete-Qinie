@@ -65,10 +65,11 @@ const CHURCH_YEARLY = {
   "day-05-02": [[11, 5]], //           ጴጥሮስ (በዓለ ሐዋርያት, ሐምሌ 5)
   "day-05-03": [[11, 5]], //           ጳውሎስ
   "day-06-01": [[3, 6]], //            ቍስቋም
-  "day-07-01": [[11, 7]], //           ሥላሴ
+  "day-07-01": [[5, 7], [11, 7]], //   ሥላሴ: ጥር 7 is the day of ሰናዖር, the story the book tells; ሐምሌ 7 is ቤተ አብርሃም
   "day-12-01": [[3, 12], [10, 12]], // ሚካኤል
   "day-19-01": [[4, 19], [11, 19]], // ገብርኤል
   "day-24-01": [[4, 24]], //           ተክለ ሃይማኖት's ልደት (ሰምና ወርቅ ፳፬ ቀን ታህሣሥ); his ዕረፍት is in the text
+  "day-10-01": [[1, 17]], //           መስቀል: its text tells of ደመራ on መስከረም 16 and the feast on the 17th
 };
 
 // one የወር ታሪክ entry: the story, then what to tell for ቅኔ and what it is compared with
@@ -161,18 +162,108 @@ const SEASONAL_WHEN = {
   "የነቢያት ወርቅ": { period: "fast:nebiyat" },
   "የኢትዮጵያ ወርቅ": null, // no day of its own
 };
+// The year's ወርቅ has a few underlined phrases that are neither ወርቅ words nor comparison labels.
+// Two start a section of their own inside another: ፳፩ መስከረም inside መስከረም ፲ ቀን (the words
+// after it are ጉባኤ ኒቅያ's), and ዘሕማማት inside ዘሆሣዕና (the words after it are ሰሙነ ሕማማት's, not
+// names compared under በአርምሞ). The rest are notes printed at a section's foot; ዘፆም ፍልሰታ, at the
+// foot of ፲፱ ቀን ሐምሌ, heads the ነሐሴ sections after it. They are moved out of the word lists here;
+// the book's own copy keeps them where they are printed.
+const INNER_SECTIONS = {
+  "year-01": { at: "፳፩ መስከረም", id: "year-01b", date: [1, 21] },
+  "year-26": { at: "ዘሕማማት", id: "year-26b", when: { period: "week:himamat" } },
+};
+const FOOT_NOTES = {
+  "year-01b": { note: "የዘመኑ ፅጌ እንደ ወሩ ነው" },
+  "year-16": { note: "የኪዳነ ምሕረት እንደ ወሩ" },
+  "year-33": { note: "አመ ፳ሁ ለሰኔ ህንፀተ ቤታ" },
+  "year-37": { note: "ዘፆም ፍልሰታ", for: "year-38" },
+};
+const indexOfRun = (list, phrase) => {
+  const w = phrase.split(" ");
+  return list.findIndex((_, i) => list.slice(i, i + w.length).join(" ") === phrase);
+};
+// a section → [the part before `phrase`, a new section `id` headed `phrase` with what follows]
+function splitSection(sec, phrase, id) {
+  const len = phrase.split(" ").length;
+  const i = indexOfRun(sec.words, phrase);
+  if (i >= 0) {
+    return [{ ...sec, words: sec.words.slice(0, i), compare: [] }, { ...sec, id, heading: phrase, words: sec.words.slice(i + len) }];
+  }
+  for (let c = 0; c < sec.compare.length; c++) {
+    const j = indexOfRun(sec.compare[c].names, phrase);
+    if (j < 0) continue;
+    const head = { ...sec, compare: [...sec.compare.slice(0, c), { ...sec.compare[c], names: sec.compare[c].names.slice(0, j) }] };
+    return [head, { ...sec, id, heading: phrase, words: sec.compare[c].names.slice(j + len), compare: sec.compare.slice(c + 1) }];
+  }
+  throw new Error(`ሰምና ወርቅ ${sec.id}: "${phrase}" is no longer in the section`);
+}
+
 const seasonal = [];
+const yearPieces = []; // { sec, date: [month, day] } or { sec, when }
 for (const part of sem.parts) {
   for (const s of part.sections) {
     if (part.id === "month") {
       if (s.day) monthDays[s.day].sem.push(semSection(s));
-    } else if (s.day && monthIndex(s.month)) addYear(monthIndex(s.month), s.day, "sem", semSection(s));
-    else {
-      // Lent Sundays, the seasons, the prophets, Ethiopia, ጳጉሜን
-      const when = SEASONAL_WHEN[s.heading_as_printed];
-      if (when === undefined) throw new Error(`ሰምና ወርቅ section "${s.heading_as_printed}" has no entry in SEASONAL_WHEN`);
-      seasonal.push({ ...semSection(s), when });
+      continue;
     }
+    const piece = { sec: semSection(s), date: s.day && monthIndex(s.month) ? [monthIndex(s.month), s.day] : null };
+    const inner = INNER_SECTIONS[s.id];
+    if (!inner) yearPieces.push(piece);
+    else {
+      const [head, rest] = splitSection(piece.sec, inner.at, inner.id);
+      yearPieces.push({ ...piece, sec: head }, { sec: rest, date: inner.date || null, when: inner.when });
+    }
+  }
+}
+const notesFor = {};
+for (const p of yearPieces) {
+  const foot = FOOT_NOTES[p.sec.id];
+  if (!foot) continue;
+  const len = foot.note.split(" ").length;
+  if (p.sec.words.slice(-len).join(" ") !== foot.note) throw new Error(`ሰምና ወርቅ ${p.sec.id}: "${foot.note}" is no longer at its foot`);
+  (notesFor[foot.for || p.sec.id] ||= []).push(foot.note);
+  p.sec = { ...p.sec, words: p.sec.words.slice(0, -len) };
+}
+for (const p of yearPieces) {
+  const sec = notesFor[p.sec.id] ? { ...p.sec, notes: notesFor[p.sec.id] } : p.sec;
+  delete notesFor[p.sec.id];
+  if (p.date) addYear(p.date[0], p.date[1], "sem", sec);
+  else {
+    // Lent Sundays, the seasons, the prophets, Ethiopia, ጳጉሜን
+    const when = p.when !== undefined ? p.when : SEASONAL_WHEN[sec.heading];
+    if (when === undefined) throw new Error(`ሰምና ወርቅ section "${sec.heading}" has no entry in SEASONAL_WHEN`);
+    seasonal.push({ ...sec, when });
+  }
+}
+if (Object.keys(notesFor).length) throw new Error(`ሰምና ወርቅ notes with no section: ${Object.keys(notesFor).join(", ")}`);
+
+// ---- ታሪከ በዓል: short histories of the great yearly feasts the books do not tell
+// (data/calendar/feast-stories.md), keyed "month-day". A source is a web page ("- [label](url)")
+// or a page of the books ("- ሰምና ወርቅ ገጽ ፲፭ …"), which has no url.
+const feastStories = {};
+{
+  const text = fs.readFileSync(path.join(ROOT, "data/calendar/feast-stories.md"), "utf8");
+  for (const block of text.split(/^## /m).slice(1)) {
+    const [heading, ...lines] = block.split("\n");
+    const m = /^(\S+)\s+(\d{1,2})\s+·\s+(.+)$/.exec(heading.trim());
+    const month = m && monthIndex(m[1]);
+    const day = m && Number(m[2]);
+    if (!month || !day || day > 30 || (month === 13 && day > 6)) throw new Error(`feast-stories.md: bad heading "## ${heading}"`);
+    const sources = [];
+    const paragraphs = [];
+    let para = [];
+    for (const line of lines) {
+      const web = /^- \[(.+)\]\((https?:\/\/\S+)\)\s*$/.exec(line.trim());
+      const book = !web && /^- ((?:ሰምና ወርቅ|የወር ታሪክ) .+)$/.exec(line.trim());
+      if (web) sources.push({ label: web[1], url: web[2] });
+      else if (book) sources.push({ label: book[1] });
+      else if (line.trim().startsWith("- ")) throw new Error(`feast-stories.md: "${heading}": a source line is neither a link nor a book page: ${line.trim()}`);
+      else if (line.trim()) para.push(line.trim());
+      else if (para.length) (paragraphs.push(para.join(" ")), (para = []));
+    }
+    if (para.length) paragraphs.push(para.join(" "));
+    if (!sources.some((s) => s.url) || !paragraphs.length) throw new Error(`feast-stories.md: "${heading}" needs a web source and a story`);
+    (feastStories[`${month}-${day}`] ||= []).push({ title: m[3].trim(), paragraphs, sources });
   }
 }
 
@@ -184,8 +275,9 @@ const out = {
   monthDays,
   yearDays,
   seasonal,
+  feastStories,
 };
 const file = path.join(ROOT, "src/data/calendar.json");
 fs.writeFileSync(file, JSON.stringify(out) + "\n");
 const n = (o) => Object.values(o).reduce((a, x) => a + x.wer.length + x.sem.length, 0);
-console.log(`wrote ${path.relative(ROOT, file)}: ${(fs.statSync(file).size / 1024).toFixed(0)} KB; weekdays ${weekdays.length}, month items ${n(monthDays)}, year feasts ${Object.keys(yearDays).length} dates, seasonal ${seasonal.length}`);
+console.log(`wrote ${path.relative(ROOT, file)}: ${(fs.statSync(file).size / 1024).toFixed(0)} KB; weekdays ${weekdays.length}, month items ${n(monthDays)}, year feasts ${Object.keys(yearDays).length} dates, seasonal ${seasonal.length}, feast stories ${Object.keys(feastStories).length}`);

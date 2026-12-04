@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Linking, Pressable, StyleSheet, Text, View } from "react-native";
 import { useLocalSearchParams } from "expo-router";
 import { Card, Icon, ScreenContainer } from "../../components/ui";
 import CALENDAR from "../../data/calendar.json";
@@ -7,6 +7,7 @@ import { churchDay, dayOfYear, rangeLabel } from "../../lib/churchYear";
 import { addDays, ethDayLabel, ethYearLabel, ETH_WEEKDAYS, toEthiopian } from "../../lib/ethiopianDate";
 import { toGeez } from "../../lib/geezNumerals";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
+import { useLab } from "../../hooks/useLab";
 import { dateLocale } from "../../i18n";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
@@ -111,6 +112,8 @@ function WerqCard({ section, kicker }) {
           {section.words.map((w, i) => <Chip key={i}>{w}</Chip>)}
         </View>
       </View>
+      {/* a note the book underlines at the section's foot: «የኪዳነ ምሕረት እንደ ወሩ» */}
+      {(section.notes || []).map((n) => <Text key={n} style={styles.werqNote}>{`«${n}»`}</Text>)}
       {section.compare.length ? (
         <View style={styles.block}>
           <Text style={styles.gloss}>{t("zikir.werqCompare")}</Text>
@@ -122,6 +125,34 @@ function WerqCard({ section, kicker }) {
           ))}
         </View>
       ) : null}
+    </Card>
+  );
+}
+
+// ታሪከ በዓል: why a great yearly feast is kept (data/calendar/feast-stories.md), with its sources:
+// web pages, and the page of ሰምና ወርቅ whose words the story tells
+function FeastStoryCard({ story }) {
+  const t = useT();
+  return (
+    <Card style={styles.card}>
+      <Text style={styles.kicker}>{t("zikir.feastStory")}</Text>
+      <Text style={styles.saintTitle}>{story.title}</Text>
+      {story.paragraphs.map((p, i) => <Text key={i} style={styles.text}>{p}</Text>)}
+      <View style={styles.sourcesRow}>
+        <Text style={styles.gloss}>{t("zikir.feastSources")}</Text>
+        {story.sources.map((s) =>
+          s.url ? (
+            <Pressable key={s.url} onPress={() => Linking.openURL(s.url)} accessibilityRole="link"
+              style={({ hovered }) => [styles.sourceChip, hovered && styles.storyToggleHover]}>
+              <Text style={styles.sourceText}>{s.label}</Text>
+            </Pressable>
+          ) : (
+            <View key={s.label} style={[styles.sourceChip, styles.bookSource]}>
+              <Text style={styles.bookSourceText}>{s.label}</Text>
+            </View>
+          ),
+        )}
+      </View>
     </Card>
   );
 }
@@ -187,6 +218,10 @@ export default function Zikir() {
   const eth = toEthiopian(date);
 
   const church = churchDay(eth);
+  // the feast histories are written for the app, not copied from a book: on trial behind ?lab=1
+  // until Samuel has read them
+  const lab = useLab();
+  const feastStories = lab.on ? CALENDAR.feastStories?.[`${eth.month}-${eth.day}`] || [] : [];
 
   const month = CALENDAR.monthDays[eth.day] || { wer: [], sem: [] };
   const year = CALENDAR.yearDays[`${eth.month}-${eth.day}`];
@@ -237,6 +272,7 @@ export default function Zikir() {
         </View>
       ) : null}
 
+      {feastStories.map((s) => <FeastStoryCard key={s.title} story={s} />)}
       {feastWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
 
       {(year?.wer || []).map((e) => <SaintCard key={e.id} entry={e} kicker={t("zikir.yearTitle")} />)}
@@ -277,6 +313,12 @@ const styles = StyleSheet.create({
   dayRowLabel: { ...typography.label, width: 92, paddingTop: 3, color: colors.textSecondary },
   dayRowBody: { flex: 1, gap: 2 },
   dayRowTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, lineHeight: 27, color: colors.rubric },
+  sourcesRow: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: 6, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
+  sourceChip: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border },
+  sourceText: { ...typography.caption, color: colors.primaryDark },
+  bookSource: { borderColor: colors.rubric },
+  bookSourceText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, color: colors.rubric },
+  werqNote: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, color: colors.rubric },
   yearlyNote: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 24, color: colors.primaryDark },
   card: { gap: spacing.md },
   kicker: { ...typography.label, fontSize: 12, letterSpacing: 0.6, color: colors.textSecondary, textTransform: "uppercase" },

@@ -109,6 +109,52 @@ test("ያዕቆብ ወልደ ዘብዴዎስ keeps his yearly feast on the ስ�
   assert.deepEqual(yaqob.annual.map((a) => [a.m, a.d, a.synaxarium, a.printed]), [[8, 17, true, "የአመቱ ሚያዝያ አስራ ስምንት ነው"]]);
 });
 
+test("the great yearly feasts have their histories, each with sources", () => {
+  const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
+  for (const key of ["3-12", "3-21", "13-3", "10-12", "4-19", "11-19", "11-7", "5-21", "12-16", "5-3", "9-19"]) {
+    const [story] = cal.feastStories[key] || [];
+    assert.ok(story, `story for ${key}`);
+    assert.ok(story.paragraphs.join("").length > 200, `${key} has a story`);
+    assert.ok(story.sources.some((s) => s.url), `${key} has a web source`);
+    assert.ok(story.sources.every((s) => !s.url || /^https:\/\//.test(s.url)), `${key}: web sources are https`);
+  }
+  // where ሰምና ወርቅ's year ወርቅ has the day, the story names that page among its sources; but the
+  // book's ፲፱ቀን ታህሣሥ is ሳሙኤል's, not ገብርኤል's
+  for (const key of Object.keys(cal.feastStories)) {
+    if (!cal.yearDays[key]?.sem.length || key === "4-19") continue;
+    assert.ok(cal.feastStories[key][0].sources.some((s) => !s.url && s.label.startsWith("ሰምና ወርቅ ገጽ")), `${key} cites ሰምና ወርቅ`);
+  }
+  assert.equal(cal.feastStories["3-21"][0].title, "ጽዮን ማርያም");
+});
+
+test("ሰምና ወርቅ's year ወርቅ: sections inside sections, and the notes at a section's foot", () => {
+  const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
+  const [meskerem10] = cal.yearDays["1-10"].sem;
+  assert.equal(meskerem10.words.at(-1), "ማርታ");
+  const [meskerem21] = cal.yearDays["1-21"].sem;
+  assert.equal(meskerem21.heading, "፳፩ መስከረም");
+  assert.deepEqual([meskerem21.words[0], meskerem21.words.at(-1)], ["ማርያም", "ውግዘት"]);
+  assert.ok(meskerem21.words.includes("ኒቅያ"));
+  assert.deepEqual(meskerem21.notes, ["የዘመኑ ፅጌ እንደ ወሩ ነው"]);
+  assert.deepEqual(cal.yearDays["5-21"].sem[0].notes, ["የኪዳነ ምሕረት እንደ ወሩ"]);
+  assert.deepEqual(cal.yearDays["10-12"].sem[0].notes, ["አመ ፳ሁ ለሰኔ ህንፀተ ቤታ"]);
+  assert.equal(cal.yearDays["10-12"].sem[0].words.at(-1), "መንክር");
+  assert.equal(cal.yearDays["11-19"].sem[0].words.at(-1), "ማይ");
+  assert.deepEqual(cal.yearDays["12-1"].sem[0].notes, ["ዘፆም ፍልሰታ"]);
+  // ዘሕማማት starts the ወርቅ of ሰሙነ ሕማማት; it is not a name compared under ሆሳዕና's በአርምሞ
+  const hosanna = cal.seasonal.find((s) => s.heading === "ዘሆሣዕና");
+  assert.deepEqual(hosanna.compare.map((c) => [c.label, c.names]), [["በአርምሞ", ["አጋቶን", "ሙሴ", "ዘካርያስ", "ኢሳይያስ"]]]);
+  const himamat = cal.seasonal.find((s) => s.heading === "ዘሕማማት");
+  assert.deepEqual(himamat.when, { period: "week:himamat" });
+  assert.deepEqual([himamat.words[0], himamat.words.at(-1)], ["አይሁድ", "ስምዖን"]);
+});
+
+test("ሥላሴ keeps both yearly feasts: ጥር 7 (ሰናዖር, the book's story) and ሐምሌ 7 (ቤተ አብርሃም)", () => {
+  const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
+  const selassie = cal.monthDays[7].wer.find((e) => e.id === "day-07-01");
+  assert.deepEqual(selassie.annual.map((a) => [a.m, a.d]), [[5, 7], [11, 7]]);
+});
+
 test("Wednesdays and Fridays: fasted, except in the fifty days and on ልደት and ጥምቀት", () => {
   const day = (y, m, d) => churchDay({ year: y, month: m, day: d, weekday: ethWeekday(y, m, d) });
   assert.equal(ethWeekday(2019, 2, 4), 3);
