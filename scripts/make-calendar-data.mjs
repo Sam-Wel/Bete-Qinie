@@ -237,33 +237,80 @@ for (const p of yearPieces) {
 }
 if (Object.keys(notesFor).length) throw new Error(`ሰምና ወርቅ notes with no section: ${Object.keys(notesFor).join(", ")}`);
 
-// ---- ታሪከ በዓል: short histories of the great yearly feasts the books do not tell
-// (data/calendar/feast-stories.md), keyed "month-day". A source is a web page ("- [label](url)")
-// or a page of the books ("- ሰምና ወርቅ ገጽ ፲፭ …"), which has no url.
+// ---- ታሪከ በዓል: short histories of the yearly feasts, the movable feasts of the Lord and the
+// named Sundays (data/calendar/feast-stories.md), each with what to tell for ቅኔ and what it is
+// compared with, as the የወር ታሪክ gives them for its saints. A fixed feast is keyed "month-day";
+// a movable one by the church-year period it is kept in ("feast:tinsae", "week:zewerede"), which
+// src/lib/churchYear.js works out: a Sunday of ዐቢይ ጾም names its week, so its story serves the
+// week, as its ሰምና ወርቅ does. A source is a web page ("- [label](url)") or a page of the books
+// ("- ሰምና ወርቅ ገጽ ፲፭ …"), which has no url.
+const MOVABLE_STORIES = {
+  ስብከት: "feast:sibket",
+  ብርሃን: "feast:birhan",
+  ኖላዊ: "feast:nolawi",
+  "ጾመ ነነዌ": "fast:nenewe",
+  ዘወረደ: "week:zewerede",
+  ቅድስት: "week:qidist",
+  ምኩራብ: "week:mkurab",
+  መጻጉዕ: "week:metsagu",
+  "ደብረ ዘይት": "week:debreZeit",
+  "ገብር ኄር": "week:gebrHer",
+  ኒቆዲሞስ: "week:nikodimos",
+  ሆሳዕና: "feast:hosanna",
+  "ጸሎተ ሐሙስ": "feast:tselotHamus",
+  ስቅለት: "feast:siqlet",
+  "ቀዳም ሥዑር": "feast:qedamSiur",
+  ትንሣኤ: "feast:tinsae",
+  "ዳግም ትንሣኤ": "feast:dagmTinsae",
+  ዕርገት: "feast:erget",
+  ጰራቅሊጦስ: "feast:peraklitos",
+};
+// "### ለቅኔ የሚያስነግረው" is followed by paragraphs; "### የሚነጻጸሩት" by one "- " line each
+const STORY_PARTS = { "ለቅኔ የሚያስነግረው": "forQine", "የሚነጻጸሩት": "compare" };
 const feastStories = {};
 {
   const text = fs.readFileSync(path.join(ROOT, "data/calendar/feast-stories.md"), "utf8");
   for (const block of text.split(/^## /m).slice(1)) {
     const [heading, ...lines] = block.split("\n");
-    const m = /^(\S+)\s+(\d{1,2})\s+·\s+(.+)$/.exec(heading.trim());
+    const [when, ...rest] = heading.trim().split(" · ");
+    const title = rest.join(" · ").trim();
+    const m = /^(\S+)\s+(\d{1,2})$/.exec(when);
     const month = m && monthIndex(m[1]);
     const day = m && Number(m[2]);
-    if (!month || !day || day > 30 || (month === 13 && day > 6)) throw new Error(`feast-stories.md: bad heading "## ${heading}"`);
-    const sources = [];
-    const paragraphs = [];
+    const key = m ? (month && day && day <= 30 && !(month === 13 && day > 6) ? `${month}-${day}` : null) : MOVABLE_STORIES[when];
+    if (!key || !title) throw new Error(`feast-stories.md: bad heading "## ${heading}"`);
+    const story = { title, paragraphs: [], sources: [], forQine: [], compare: [] };
+    let part = "story";
     let para = [];
-    for (const line of lines) {
-      const web = /^- \[(.+)\]\((https?:\/\/\S+)\)\s*$/.exec(line.trim());
-      const book = !web && /^- ((?:ሰምና ወርቅ|የወር ታሪክ) .+)$/.exec(line.trim());
-      if (web) sources.push({ label: web[1], url: web[2] });
-      else if (book) sources.push({ label: book[1] });
-      else if (line.trim().startsWith("- ")) throw new Error(`feast-stories.md: "${heading}": a source line is neither a link nor a book page: ${line.trim()}`);
-      else if (line.trim()) para.push(line.trim());
-      else if (para.length) (paragraphs.push(para.join(" ")), (para = []));
+    const endPara = () => {
+      if (para.length) (part === "story" ? story.paragraphs : story.forQine).push(para.join(" "));
+      para = [];
+    };
+    for (const raw of lines) {
+      const line = raw.trim();
+      const sub = /^### (.+)$/.exec(line);
+      if (sub) {
+        endPara();
+        part = STORY_PARTS[sub[1].trim()];
+        if (!part) throw new Error(`feast-stories.md: "${heading}": unknown part "### ${sub[1]}"`);
+      } else if (part === "compare") {
+        if (line.startsWith("- ")) story.compare.push(line.slice(2).trim());
+        else if (line) throw new Error(`feast-stories.md: "${heading}": each comparison is a "- " line: ${line}`);
+      } else {
+        const web = part === "story" && /^- \[(.+)\]\((https?:\/\/\S+)\)$/.exec(line);
+        const book = part === "story" && !web && /^- ((?:ሰምና ወርቅ|የወር ታሪክ) .+)$/.exec(line);
+        if (web) story.sources.push({ label: web[1], url: web[2] });
+        else if (book) story.sources.push({ label: book[1] });
+        else if (line.startsWith("- ")) throw new Error(`feast-stories.md: "${heading}": a "- " line here must be a link or a book page: ${line}`);
+        else if (line) para.push(line);
+        else endPara();
+      }
     }
-    if (para.length) paragraphs.push(para.join(" "));
-    if (!sources.some((s) => s.url) || !paragraphs.length) throw new Error(`feast-stories.md: "${heading}" needs a web source and a story`);
-    (feastStories[`${month}-${day}`] ||= []).push({ title: m[3].trim(), paragraphs, sources });
+    endPara();
+    if (!story.sources.some((s) => s.url) || !story.paragraphs.length || !story.forQine.length || !story.compare.length) {
+      throw new Error(`feast-stories.md: "${heading}" needs a web source, a story, ለቅኔ የሚያስነግረው and የሚነጻጸሩት`);
+    }
+    (feastStories[key] ||= []).push(story);
   }
 }
 

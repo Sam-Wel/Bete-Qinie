@@ -104,6 +104,8 @@ export function churchYear(year) {
     { id: "ketera", n: dayOfYear(5, 10), name: "ከተራ" },
     { id: "tselotHamus", n: at.siqlet - 1, name: "ጸሎተ ሐሙስ" },
     { id: "qedamSiur", n: at.tinsae - 1, name: "ቀዳም ሥዑር" },
+    // the Sunday after ትንሣኤ, when the Lord came again to the disciples and to ቶማስ (ዮሐ. 20፥26)
+    { id: "dagmTinsae", n: at.tinsae + 7, name: "ዳግም ትንሣኤ" },
     { id: "rikbeKahnat", n: at.rikbeKahnat, name: "ርክበ ካህናት" },
     { id: "tsion", n: dayOfYear(3, 21), name: "ጽዮን ማርያም" },
     { id: "asterio", n: dayOfYear(5, 21), name: "አስተርእዮ ማርያም" },

@@ -127,6 +127,46 @@ test("the great yearly feasts have their histories, each with sources", () => {
   assert.equal(cal.feastStories["3-21"][0].title, "ጽዮን ማርያም");
 });
 
+test("every feast story tells what to say in ቅኔ and what it is compared with, as the የወር ታሪክ does", () => {
+  const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
+  for (const [key, stories] of Object.entries(cal.feastStories)) {
+    for (const s of stories) {
+      assert.ok(s.forQine.length && s.forQine.every((x) => x.endsWith("ነው።")), `${key}: ለቅኔ የሚያስነግረው`);
+      assert.ok(s.compare.length >= 3 && s.compare.every((x) => x.endsWith("።")), `${key}: የሚነጻጸሩት`);
+    }
+  }
+  // the feasts of the Lord, the named Sundays and the great yearly feasts the books leave untold
+  for (const key of ["5-6", "5-11", "5-12", "6-8", "7-29", "12-13", "3-8", "4-22", "9-11", "10-30"]) assert.ok(cal.feastStories[key], `story for ${key}`);
+  for (const key of ["feast:sibket", "feast:birhan", "feast:nolawi", "fast:nenewe", "week:zewerede", "week:qidist", "week:mkurab", "week:metsagu",
+    "week:debreZeit", "week:gebrHer", "week:nikodimos", "feast:hosanna", "feast:tselotHamus", "feast:siqlet", "feast:qedamSiur",
+    "feast:tinsae", "feast:dagmTinsae", "feast:erget", "feast:peraklitos"]) assert.ok(cal.feastStories[key], `story for ${key}`);
+});
+
+test("a movable feast's story is keyed by a period the church year really has", () => {
+  const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
+  const periods = new Set();
+  for (const year of [2018, 2019]) {
+    for (let n = 1; n <= 365; n++) {
+      const month = Math.floor((n - 1) / 30) + 1, day = ((n - 1) % 30) + 1;
+      for (const p of churchDay({ year, month, day, weekday: ethWeekday(year, month, day) }).periods) periods.add(p);
+    }
+  }
+  for (const key of Object.keys(cal.feastStories)) {
+    if (/^\d{1,2}-\d{1,2}$/.test(key)) continue;
+    assert.ok(periods.has(key), `${key} is a church-year period`);
+  }
+});
+
+test("ዳግም ትንሣኤ is the Sunday after ትንሣኤ", () => {
+  for (const year of [2017, 2018, 2019, 2020]) {
+    const y = churchYear(year);
+    const f = y.feasts.find((x) => x.id === "dagmTinsae");
+    assert.equal(f.n, y.at.tinsae + 7);
+    const month = Math.floor((f.n - 1) / 30) + 1, day = ((f.n - 1) % 30) + 1;
+    assert.equal(ethWeekday(year, month, day), 0, `ዳግም ትንሣኤ ${year} is a Sunday`);
+  }
+});
+
 test("ሰምና ወርቅ's year ወርቅ: sections inside sections, and the notes at a section's foot", () => {
   const cal = JSON.parse(readFileSync(new URL("../src/data/calendar.json", import.meta.url), "utf8"));
   const [meskerem10] = cal.yearDays["1-10"].sem;

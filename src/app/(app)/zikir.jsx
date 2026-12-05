@@ -129,30 +129,59 @@ function WerqCard({ section, kicker }) {
   );
 }
 
-// ታሪከ በዓል: why a great yearly feast is kept (data/calendar/feast-stories.md), with its sources:
-// web pages, and the page of ሰምና ወርቅ whose words the story tells
+// ታሪከ በዓል: why a feast is kept (data/calendar/feast-stories.md), laid out like a saint of the
+// የወር ታሪክ: what to tell for ቅኔ and what it is compared with, then the story behind a toggle,
+// with its sources: the page of ሰምና ወርቅ whose words it tells, and the web pages
 function FeastStoryCard({ story }) {
   const t = useT();
+  const [open, setOpen] = useState(false);
+  const book = story.sources.filter((s) => !s.url);
+  const web = story.sources.filter((s) => s.url);
   return (
     <Card style={styles.card}>
       <Text style={styles.kicker}>{t("zikir.feastStory")}</Text>
       <Text style={styles.saintTitle}>{story.title}</Text>
-      {story.paragraphs.map((p, i) => <Text key={i} style={styles.text}>{p}</Text>)}
-      <View style={styles.sourcesRow}>
-        <Text style={styles.gloss}>{t("zikir.feastSources")}</Text>
-        {story.sources.map((s) =>
-          s.url ? (
-            <Pressable key={s.url} onPress={() => Linking.openURL(s.url)} accessibilityRole="link"
-              style={({ hovered }) => [styles.sourceChip, hovered && styles.storyToggleHover]}>
-              <Text style={styles.sourceText}>{s.label}</Text>
-            </Pressable>
-          ) : (
-            <View key={s.label} style={[styles.sourceChip, styles.bookSource]}>
-              <Text style={styles.bookSourceText}>{s.label}</Text>
-            </View>
-          ),
-        )}
+      {book.length ? (
+        <View style={styles.chips}>
+          {book.map((s) => <Chip key={s.label} tone="rubric">{s.label}</Chip>)}
+        </View>
+      ) : null}
+
+      <View style={styles.block}>
+        <BookLabel label="ለቅኔ የሚያስነግረው" gloss={t("zikir.forQine")} />
+        {story.forQine.map((x, i) => <Text key={i} style={styles.text}>{x}</Text>)}
       </View>
+      <View style={styles.block}>
+        <BookLabel label="የሚነጻጸሩት" gloss={t("zikir.compare")} />
+        {story.compare.map((x, i) => (
+          <View key={i} style={styles.compareLine}>
+            <Text style={styles.bullet}>·</Text>
+            <Text style={[styles.text, styles.compareText]}>{x}</Text>
+          </View>
+        ))}
+      </View>
+
+      <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" accessibilityState={{ expanded: open }}
+        style={({ hovered, pressed }) => [styles.storyToggle, (hovered || pressed) && styles.storyToggleHover]}>
+        <Icon name={open ? "chevron-up" : "chevron-down"} size={16} color={colors.primaryDark} />
+        <Text style={styles.storyToggleText}>{t(open ? "zikir.hideStory" : "zikir.readStory")}</Text>
+      </Pressable>
+      {open ? (
+        <>
+          <View style={styles.storyBlock}>
+            {story.paragraphs.map((p, i) => <Text key={i} style={styles.text}>{p}</Text>)}
+          </View>
+          <View style={styles.sourcesRow}>
+            <Text style={styles.gloss}>{t("zikir.feastSources")}</Text>
+            {web.map((s) => (
+              <Pressable key={s.url} onPress={() => Linking.openURL(s.url)} accessibilityRole="link"
+                style={({ hovered }) => [styles.sourceChip, hovered && styles.storyToggleHover]}>
+                <Text style={styles.sourceText}>{s.label}</Text>
+              </Pressable>
+            ))}
+          </View>
+        </>
+      ) : null}
     </Card>
   );
 }
@@ -221,7 +250,8 @@ export default function Zikir() {
   // the feast histories are written for the app, not copied from a book: on trial behind ?lab=1
   // until Samuel has read them
   const lab = useLab();
-  const feastStories = lab.on ? CALENDAR.feastStories?.[`${eth.month}-${eth.day}`] || [] : [];
+  // a fixed feast by its day, a movable one by the period it is kept in ("feast:tinsae", "week:qidist")
+  const feastStories = lab.on ? [`${eth.month}-${eth.day}`, ...church.periods].flatMap((k) => CALENDAR.feastStories?.[k] || []) : [];
 
   const month = CALENDAR.monthDays[eth.day] || { wer: [], sem: [] };
   const year = CALENDAR.yearDays[`${eth.month}-${eth.day}`];
@@ -316,8 +346,6 @@ const styles = StyleSheet.create({
   sourcesRow: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: 6, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
   sourceChip: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border },
   sourceText: { ...typography.caption, color: colors.primaryDark },
-  bookSource: { borderColor: colors.rubric },
-  bookSourceText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, color: colors.rubric },
   werqNote: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, color: colors.rubric },
   yearlyNote: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 24, color: colors.primaryDark },
   card: { gap: spacing.md },
@@ -336,6 +364,7 @@ const styles = StyleSheet.create({
   gloss: { ...typography.caption, color: colors.textSecondary },
   text: { ...typography.bodyEthiopic, fontSize: 17, lineHeight: 29, color: colors.textPrimary },
   story: { paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
+  storyBlock: { gap: spacing.sm, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
   storyToggle: { flexDirection: "row", alignItems: "center", gap: 6, alignSelf: "flex-start", paddingVertical: 6, paddingHorizontal: 10, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border },
   storyToggleHover: { backgroundColor: colors.surfaceMuted },
   storyToggleText: { ...typography.label, color: colors.primaryDark },
