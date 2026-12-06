@@ -36,7 +36,7 @@ export const CALENDAR = {
   // the page's three parts, as tabs (with ?lab=1)
   "zikir.view.qine": { en: "For ቅኔ", ti: "ንቅኔ", am: "ለቅኔ" },
   "zikir.view.sinksar": { en: "ስንክሳር", ti: "ስንክሳር", am: "ስንክሳር" },
-  "zikir.view.gitsawe": { en: "Readings", ti: "ግጻዌ", am: "ግጻዌ" },
+  "zikir.view.gitsawe": { en: "ግጻዌ", ti: "ግጻዌ", am: "ግጻዌ" },
   // the reader's text size buttons
   "zikir.smallerText": { en: "Smaller text", ti: "መጠን ጽሑፍ ኣንእስ", am: "የጽሑፍ መጠን ቀንስ" },
   "zikir.largerText": { en: "Larger text", ti: "መጠን ጽሑፍ ኣዕቢ", am: "የጽሑፍ መጠን ጨምር" },
