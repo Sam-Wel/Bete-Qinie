@@ -13,6 +13,7 @@ import { toGeez } from "../../lib/geezNumerals";
 import { readingParagraphs, splitVerses, tidy } from "../../lib/zikirText";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { useLab } from "../../hooks/useLab";
+import { useReadingSize } from "../../hooks/useReadingSize";
 import { useWindowDimensions } from "../../hooks/useWindowDimensions";
 import { dateLocale } from "../../i18n";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
@@ -59,24 +60,58 @@ function BookLabel({ label, gloss }) {
   );
 }
 
+// The reader's text at the size chosen with its A / A buttons (src/hooks/useReadingSize.js)
+function useReaderType() {
+  const { size } = useReadingSize();
+  const line = Math.round(size * 1.83);
+  return {
+    title: { fontSize: Math.round(size * 1.17), lineHeight: Math.round(size * 1.78) },
+    text: { fontSize: size, lineHeight: line },
+    verseNo: { fontSize: Math.round(size * 0.78), lineHeight: line, width: Math.round(size * 1.45) },
+    salam: { fontSize: Math.round(size * 0.94), lineHeight: Math.round(size * 1.7) },
+  };
+}
+
+// a smaller A and a larger A, side by side
+function TextSizeButtons() {
+  const t = useT();
+  const { smaller, larger } = useReadingSize();
+  const button = (onPress, label, glyph) => (
+    <Pressable onPress={onPress || undefined} disabled={!onPress} accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ disabled: !onPress }}
+      style={({ hovered, pressed }) => [styles.sizeButton, onPress && (hovered || pressed) && styles.storyToggleHover, !onPress && styles.sizeButtonOff]}>
+      {glyph}
+    </Pressable>
+  );
+  return (
+    <View style={styles.sizeButtons}>
+      {button(smaller, t("zikir.smallerText"), <Text style={[styles.sizeA, styles.sizeASmall]}>A</Text>)}
+      <View style={styles.sizeDivider} />
+      {button(larger, t("zikir.largerText"), <Text style={[styles.sizeA, styles.sizeALarge]}>A</Text>)}
+    </View>
+  );
+}
+
 // A long text opens over the page to be read, so the page itself stays short: a sheet from the
-// bottom on a phone, a dialog on a wide screen, set for reading (one column, wide line spacing)
+// bottom on a phone, a dialog on a wide screen, set for reading (one column, wide line spacing),
+// its text as large as the reader likes
 function Reader({ open, onClose, kicker, title, note, children }) {
   const t = useT();
   const { width, height } = useWindowDimensions();
   const insets = useSafeAreaInsets();
+  const type = useReaderType();
   const phone = width < 600;
   return (
     <Sheet visible={open} onClose={onClose} label={title} maxWidth={680}>
       <View style={styles.readerHead}>
         <Text style={[styles.kicker, styles.readerKicker]} numberOfLines={1}>{kicker}</Text>
+        <TextSizeButtons />
         <Pressable onPress={onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.close")}
           style={({ hovered }) => [styles.readerClose, hovered && styles.storyToggleHover]}>
           <Icon name="close" size={20} color={colors.textSecondary} />
         </Pressable>
       </View>
       <ScrollView style={{ maxHeight: phone ? height * 0.92 - 96 - insets.bottom : height * 0.8 }} contentContainerStyle={styles.readerBody}>
-        <Text style={styles.readerTitle}>{title}</Text>
+        <Text style={[styles.readerTitle, type.title]}>{title}</Text>
         {children}
         {note ? <Text style={styles.note}>{note}</Text> : null}
       </ScrollView>
@@ -84,7 +119,36 @@ function Reader({ open, onClose, kicker, title, note, children }) {
   );
 }
 
-const Paragraphs = ({ items }) => items.map((p, i) => <Text key={i} style={styles.readerText}>{p}</Text>);
+function Paragraphs({ items }) {
+  const type = useReaderType();
+  return items.map((p, i) => <Text key={i} style={[styles.readerText, type.text]}>{p}</Text>);
+}
+
+// the ስንክሳር verse by verse, each number in a margin of its own
+function Verses({ verses }) {
+  const type = useReaderType();
+  return verses.map(([n, text], i) => (
+    <View key={i} style={styles.verse}>
+      <Text style={[styles.verseNo, type.verseNo]}>{n ? toGeez(n) : ""}</Text>
+      <Text style={[styles.readerText, type.text, styles.verseText]}>{text}</Text>
+    </View>
+  ));
+}
+
+function Salam({ salam }) {
+  const t = useT();
+  const type = useReaderType();
+  return (
+    <View style={styles.salam}>
+      <BookLabel label="ሰላም" gloss={t("zikir.salam")} />
+      {salam.flat().map((stanza, i) => (
+        <View key={i} style={styles.stanza}>
+          {stanza.map((line, j) => <Text key={j} style={[styles.salamLine, type.salam]}>{tidy(line)}</Text>)}
+        </View>
+      ))}
+    </View>
+  );
+}
 
 function ReadButton({ onPress }) {
   const t = useT();
@@ -303,22 +367,8 @@ function Commemoration({ item, first, kicker }) {
         </View>
       </Pressable>
       <Reader open={open} onClose={() => setOpen(false)} kicker={kicker} title={item.title} note={t("zikir.machineRead")}>
-        {verses.map(([n, text], i) => (
-          <View key={i} style={styles.verse}>
-            <Text style={styles.verseNo}>{n ? toGeez(n) : ""}</Text>
-            <Text style={[styles.readerText, styles.verseText]}>{text}</Text>
-          </View>
-        ))}
-        {item.salam.length ? (
-          <View style={styles.salam}>
-            <BookLabel label="ሰላም" gloss={t("zikir.salam")} />
-            {item.salam.flat().map((stanza, i) => (
-              <View key={i} style={styles.stanza}>
-                {stanza.map((line, j) => <Text key={j} style={styles.salamLine}>{tidy(line)}</Text>)}
-              </View>
-            ))}
-          </View>
-        ) : null}
+        <Verses verses={verses} />
+        {item.salam.length ? <Salam salam={item.salam} /> : null}
       </Reader>
     </>
   );
@@ -676,6 +726,13 @@ const styles = StyleSheet.create({
   readerHead: { flexDirection: "row", alignItems: "center", gap: spacing.md, paddingTop: spacing.xs },
   readerKicker: { flex: 1, textTransform: "none", letterSpacing: 0.3 },
   readerClose: { width: 34, height: 34, borderRadius: 17, alignItems: "center", justifyContent: "center", marginRight: -6 },
+  sizeButtons: { flexDirection: "row", alignItems: "center", borderWidth: 1, borderColor: colors.border, borderRadius: radii.pill, overflow: "hidden" },
+  sizeButton: { width: 42, height: 32, alignItems: "center", justifyContent: "center" },
+  sizeButtonOff: { opacity: 0.35 },
+  sizeDivider: { width: 1, height: 18, backgroundColor: colors.border },
+  sizeA: { fontFamily: fontFamily.latinSemiBold, color: colors.primaryDark },
+  sizeASmall: { fontSize: 13, lineHeight: 16 },
+  sizeALarge: { fontSize: 19, lineHeight: 22 },
   readerBody: { gap: spacing.md, paddingBottom: spacing.lg },
   readerTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 21, lineHeight: 32, color: colors.rubric, marginBottom: spacing.xs },
   readerText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 18, lineHeight: 33, color: colors.textPrimary },

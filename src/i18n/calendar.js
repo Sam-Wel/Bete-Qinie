@@ -37,6 +37,9 @@ export const CALENDAR = {
   "zikir.view.qine": { en: "For ቅኔ", ti: "ንቅኔ", am: "ለቅኔ" },
   "zikir.view.sinksar": { en: "ስንክሳር", ti: "ስንክሳር", am: "ስንክሳር" },
   "zikir.view.gitsawe": { en: "Readings", ti: "ግጻዌ", am: "ግጻዌ" },
+  // the reader's text size buttons
+  "zikir.smallerText": { en: "Smaller text", ti: "መጠን ጽሑፍ ኣንእስ", am: "የጽሑፍ መጠን ቀንስ" },
+  "zikir.largerText": { en: "Larger text", ti: "መጠን ጽሑፍ ኣዕቢ", am: "የጽሑፍ መጠን ጨምር" },
   "zikir.noneInBook": { en: "The book has nothing for this day.", ti: "እቲ መጽሓፍ ንዚ ዕለት ዝኾነ ነገር የብሉን።", am: "መጽሐፉ ለዚህ ዕለት ምንም የለውም።" },
   "zikir.salam": { en: "Hymn of greeting", ti: "ናይ ሰላምታ መዝሙር", am: "የሰላምታ መዝሙር" },
   "zikir.atMorning": { en: "Read at morning prayer", ti: "ኣብ ጸሎተ ንግሆ ዝንበብ", am: "በጠዋት ጸሎት የሚነበብ" },
