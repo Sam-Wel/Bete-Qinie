@@ -1,13 +1,19 @@
-import { useMemo, useState } from "react";
-import { Linking, Pressable, StyleSheet, Text, View } from "react-native";
+import { useEffect, useMemo, useState } from "react";
+import { Linking, Platform, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useLocalSearchParams } from "expo-router";
-import { Card, Icon, ScreenContainer } from "../../components/ui";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Card, Icon, ScreenContainer, Tabs } from "../../components/ui";
+import { Sheet } from "../../components/ui/Sheet";
+import { BoneCard } from "../../components/ui/Skeleton";
 import CALENDAR from "../../data/calendar.json";
 import { churchDay, dayOfYear, rangeLabel } from "../../lib/churchYear";
 import { addDays, ethDayLabel, ethYearLabel, ETH_WEEKDAYS, toEthiopian } from "../../lib/ethiopianDate";
+import { specialLabel, specialReadings } from "../../lib/gitsaweSpecial";
 import { toGeez } from "../../lib/geezNumerals";
+import { readingParagraphs, splitVerses, tidy } from "../../lib/zikirText";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { useLab } from "../../hooks/useLab";
+import { useWindowDimensions } from "../../hooks/useWindowDimensions";
 import { dateLocale } from "../../i18n";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
@@ -33,7 +39,7 @@ const inSpan = (n, when) => dayOfYear(...when.from) <= n && n <= dayOfYear(...wh
 
 // the books run the comparisons together ("… ናቸው። … ናቸው።"); one per line reads better
 const sentences = (text) => text.split(/\s*(?:።|::|፡፡)\s*/).map((s) => s.trim()).filter(Boolean).map((s) => `${s}።`);
-const pagesLabel = (pages) => (pages.length > 1 ? `${pages[0]}–${pages[pages.length - 1]}` : `${pages[0]}`);
+const pagesLabel = (pages) => (pages.length > 1 && pages[0] !== pages[pages.length - 1] ? `${pages[0]}–${pages[pages.length - 1]}` : `${pages[0]}`);
 
 function Chip({ children, tone }) {
   return (
@@ -53,9 +59,48 @@ function BookLabel({ label, gloss }) {
   );
 }
 
+// A long text opens over the page to be read, so the page itself stays short: a sheet from the
+// bottom on a phone, a dialog on a wide screen, set for reading (one column, wide line spacing)
+function Reader({ open, onClose, kicker, title, note, children }) {
+  const t = useT();
+  const { width, height } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const phone = width < 600;
+  return (
+    <Sheet visible={open} onClose={onClose} label={title} maxWidth={680}>
+      <View style={styles.readerHead}>
+        <Text style={[styles.kicker, styles.readerKicker]} numberOfLines={1}>{kicker}</Text>
+        <Pressable onPress={onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel={t("common.close")}
+          style={({ hovered }) => [styles.readerClose, hovered && styles.storyToggleHover]}>
+          <Icon name="close" size={20} color={colors.textSecondary} />
+        </Pressable>
+      </View>
+      <ScrollView style={{ maxHeight: phone ? height * 0.92 - 96 - insets.bottom : height * 0.8 }} contentContainerStyle={styles.readerBody}>
+        <Text style={styles.readerTitle}>{title}</Text>
+        {children}
+        {note ? <Text style={styles.note}>{note}</Text> : null}
+      </ScrollView>
+    </Sheet>
+  );
+}
+
+const Paragraphs = ({ items }) => items.map((p, i) => <Text key={i} style={styles.readerText}>{p}</Text>);
+
+function ReadButton({ onPress }) {
+  const t = useT();
+  return (
+    <Pressable onPress={onPress} accessibilityRole="button"
+      style={({ hovered, pressed }) => [styles.storyToggle, (hovered || pressed) && styles.storyToggleHover]}>
+      <Icon name="book-outline" size={16} color={colors.primaryDark} />
+      <Text style={styles.storyToggleText}>{t("zikir.readStory")}</Text>
+    </Pressable>
+  );
+}
+
 function SaintCard({ entry, kicker, note }) {
   const t = useT();
   const [open, setOpen] = useState(false);
+  const pages = `የወር ታሪክ · ${t("zikir.pages", { pages: pagesLabel(entry.pages) })}`;
   return (
     <Card style={styles.card}>
       {kicker ? <Text style={styles.kicker}>{kicker}</Text> : null}
@@ -64,7 +109,7 @@ function SaintCard({ entry, kicker, note }) {
       <View style={styles.chips}>
         {entry.era ? <Chip>{`የ${entry.era}`}</Chip> : null}
         {entry.homeland.map((h) => <Chip key={h}>{`አገሩ ${h}`}</Chip>)}
-        <Chip>{`የወር ታሪክ · ${t("zikir.pages", { pages: pagesLabel(entry.pages) })}`}</Chip>
+        <Chip>{pages}</Chip>
       </View>
 
       {entry.forQine.length ? (
@@ -88,12 +133,10 @@ function SaintCard({ entry, kicker, note }) {
 
       {entry.story ? (
         <>
-          <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" accessibilityState={{ expanded: open }}
-            style={({ hovered, pressed }) => [styles.storyToggle, (hovered || pressed) && styles.storyToggleHover]}>
-            <Icon name={open ? "chevron-up" : "chevron-down"} size={16} color={colors.primaryDark} />
-            <Text style={styles.storyToggleText}>{t(open ? "zikir.hideStory" : "zikir.readStory")}</Text>
-          </Pressable>
-          {open ? <Text style={[styles.text, styles.story]}>{entry.story}</Text> : null}
+          <ReadButton onPress={() => setOpen(true)} />
+          <Reader open={open} onClose={() => setOpen(false)} kicker={pages} title={entry.title}>
+            <Paragraphs items={readingParagraphs(entry.story)} />
+          </Reader>
         </>
       ) : null}
     </Card>
@@ -161,27 +204,233 @@ function FeastStoryCard({ story }) {
         ))}
       </View>
 
-      <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" accessibilityState={{ expanded: open }}
-        style={({ hovered, pressed }) => [styles.storyToggle, (hovered || pressed) && styles.storyToggleHover]}>
-        <Icon name={open ? "chevron-up" : "chevron-down"} size={16} color={colors.primaryDark} />
-        <Text style={styles.storyToggleText}>{t(open ? "zikir.hideStory" : "zikir.readStory")}</Text>
+      <ReadButton onPress={() => setOpen(true)} />
+      <Reader open={open} onClose={() => setOpen(false)} kicker={t("zikir.feastStory")} title={story.title}>
+        <Paragraphs items={story.paragraphs} />
+        <View style={styles.sourcesRow}>
+          <Text style={styles.gloss}>{t("zikir.feastSources")}</Text>
+          {web.map((s) => (
+            <Pressable key={s.url} onPress={() => Linking.openURL(s.url)} accessibilityRole="link"
+              style={({ hovered }) => [styles.sourceChip, hovered && styles.storyToggleHover]}>
+              <Text style={styles.sourceText}>{s.label}</Text>
+            </Pressable>
+          ))}
+        </View>
+      </Reader>
+    </Card>
+  );
+}
+
+// ስንክሳር and ግጻዌ: the day's saints as the ስንክሳር tells them, and the readings of its prayers
+// and ቅዳሴ. Read by OCR from the two books (scripts/make-zikir-days.mjs), one small file a day in
+// public/zikir-days, fetched when the day is shown; the web reads it from its own site, the app
+// from the website.
+const SITE = Platform.OS === "web" ? "" : process.env.EXPO_PUBLIC_SITE_URL || "https://bete-qinie.vercel.app";
+const dayBooks = new Map(); // "5-11" -> the day's file, once loaded
+
+function useDayBooks(month, day, enabled) {
+  const key = `${month}-${day}`;
+  const [state, setState] = useState({});
+  useEffect(() => {
+    if (!enabled || dayBooks.has(key)) return undefined;
+    let live = true;
+    setState({ key, loading: true });
+    fetch(`${SITE}/zikir-days/${key}.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        dayBooks.set(key, data);
+        if (live) setState({ key });
+      })
+      .catch(() => live && setState({ key, error: true }));
+    return () => {
+      live = false;
+    };
+  }, [key, enabled]);
+  if (!enabled) return {};
+  if (dayBooks.has(key)) return { data: dayBooks.get(key) };
+  return state.key === key ? state : { loading: true };
+}
+
+// the ግጻዌ's movable days and its Sundays (public/zikir-days/special.json, src/lib/gitsaweSpecial.js),
+// one file, loaded the first time a day that has any is shown
+let specialBook = null;
+
+function useSpecialBook(enabled) {
+  const [state, setState] = useState({});
+  useEffect(() => {
+    if (!enabled || specialBook) return undefined;
+    let live = true;
+    fetch(`${SITE}/zikir-days/special.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        specialBook = data;
+        if (live) setState({ done: true });
+      })
+      .catch(() => live && setState({ error: true }));
+    return () => {
+      live = false;
+    };
+  }, [enabled]);
+  if (!enabled) return {};
+  return specialBook ? { data: specialBook } : state;
+}
+
+// a commemoration of the ስንክሳር: its first sentence ("በዛቲ ዕለት አዕረፈ …"), which opens the story
+// and its ሰላም to read, verse by verse with the book's numbers
+function Commemoration({ item, first, kicker }) {
+  const t = useT();
+  const [open, setOpen] = useState(false);
+  const shortTitle = item.title.endsWith(" …") ? "" : item.title;
+  const verses = splitVerses(
+    item.paras.map(([n, text], i) => [n, i === 0 && shortTitle && text.startsWith(shortTitle) ? text.slice(shortTitle.length).replace(/^[\s።፡፤:]+/, "") : text])
+  );
+  const title = <Text style={styles.commemorationTitle}>{item.title}</Text>;
+  if (!verses.length && !item.salam.length) return <View style={[styles.commemoration, first && styles.commemorationFirst]}>{title}</View>;
+  return (
+    <>
+      <Pressable onPress={() => setOpen(true)} accessibilityRole="button"
+        style={({ hovered, pressed }) => [styles.commemoration, first && styles.commemorationFirst, (hovered || pressed) && styles.commemorationHover]}>
+        {title}
+        <View style={styles.readLink}>
+          <Icon name="book-outline" size={15} color={colors.primaryDark} />
+          <Text style={styles.storyToggleText}>{t("zikir.readStory")}</Text>
+        </View>
       </Pressable>
-      {open ? (
-        <>
-          <View style={styles.storyBlock}>
-            {story.paragraphs.map((p, i) => <Text key={i} style={styles.text}>{p}</Text>)}
+      <Reader open={open} onClose={() => setOpen(false)} kicker={kicker} title={item.title} note={t("zikir.machineRead")}>
+        {verses.map(([n, text], i) => (
+          <View key={i} style={styles.verse}>
+            <Text style={styles.verseNo}>{n ? toGeez(n) : ""}</Text>
+            <Text style={[styles.readerText, styles.verseText]}>{text}</Text>
           </View>
-          <View style={styles.sourcesRow}>
-            <Text style={styles.gloss}>{t("zikir.feastSources")}</Text>
-            {web.map((s) => (
-              <Pressable key={s.url} onPress={() => Linking.openURL(s.url)} accessibilityRole="link"
-                style={({ hovered }) => [styles.sourceChip, hovered && styles.storyToggleHover]}>
-                <Text style={styles.sourceText}>{s.label}</Text>
-              </Pressable>
+        ))}
+        {item.salam.length ? (
+          <View style={styles.salam}>
+            <BookLabel label="ሰላም" gloss={t("zikir.salam")} />
+            {item.salam.flat().map((stanza, i) => (
+              <View key={i} style={styles.stanza}>
+                {stanza.map((line, j) => <Text key={j} style={styles.salamLine}>{tidy(line)}</Text>)}
+              </View>
             ))}
           </View>
+        ) : null}
+      </Reader>
+    </>
+  );
+}
+
+function SinksarCard({ sinksar, dayLabel }) {
+  const t = useT();
+  const source = `ስንክሳር · ${t("zikir.pages", { pages: pagesLabel(sinksar.pages) })}`;
+  return (
+    <Card style={styles.card}>
+      <Text style={styles.gloss}>{source}</Text>
+      <View>
+        {sinksar.items.map((item, i) => <Commemoration key={i} item={item} first={i === 0} kicker={`ስንክሳር · ${dayLabel}`} />)}
+      </View>
+      <Text style={styles.note}>{t("zikir.machineRead")}</Text>
+    </Card>
+  );
+}
+
+// the readings of the day as the ግጻዌ sets them out: ዘነግህ, ዘቅዳሴ, ዘሠርክ; each reading with its
+// reference and the words it opens with (a ምስባክ in full)
+const SERVICE_GLOSS = { morning: "zikir.atMorning", liturgy: "zikir.atLiturgy", evening: "zikir.atEvening" };
+const KIND_LABEL = { "ቅዳሴ (አኰቴት)": "ቅዳሴ" };
+
+// "the 2nd Sunday of ጽጌ", as each language counts
+const ORDINALS = {
+  en: ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th"],
+  ti: ["ቀዳማይ", "ካልኣይ", "ሳልሳይ", "ራብዓይ", "ሓሙሻይ", "ሻድሻይ", "ሻውዓይ", "ሻምናይ", "ታሽዓይ"],
+  am: ["የመጀመሪያ", "ሁለተኛ", "ሦስተኛ", "አራተኛ", "አምስተኛ", "ስድስተኛ", "ሰባተኛ", "ስምንተኛ", "ዘጠነኛ"],
+};
+
+// why an entry of the movable days or the Sundays belongs to this day
+function whyLine(t, lang, s) {
+  if (s.type === "movable") return t("zikir.why.movable");
+  if (s.type === "date") return t("zikir.why.date", { date: rangeLabel(s.n, s.n) });
+  const range = rangeLabel(s.from, s.to);
+  if (!s.k) return t("zikir.why.part", { season: s.season, range });
+  const nth = (ORDINALS[lang] || ORDINALS.en)[s.k - 1];
+  return t(s.after ? "zikir.why.after" : "zikir.why.season", { nth, season: s.season, range });
+}
+
+function Services({ services }) {
+  const t = useT();
+  return services.map((s) => (
+    <View key={s.id} style={styles.block}>
+      <BookLabel label={`ዘ${s.geez}`} gloss={t(SERVICE_GLOSS[s.id])} />
+      {s.rows.map((r, i) => (
+        <View key={i}>
+          {/* a station of the ሆሳዕና procession, "እምድኅረ ቍርባን" */}
+          {r.section ? <Text style={styles.readingSection}>{r.section}</Text> : null}
+          <View style={[styles.readingRow, i === s.rows.length - 1 && styles.dayRowLast]}>
+            <Text style={styles.readingKind}>{KIND_LABEL[r.kind] || r.kind || "·"}</Text>
+            <View style={styles.readingBody}>
+              {r.ref ? <Text style={styles.readingRef}>{r.ref}</Text> : null}
+              {r.lines.map((line, j) => <Text key={j} style={styles.readingLine}>{tidy(line)}</Text>)}
+            </View>
+          </View>
+        </View>
+      ))}
+    </View>
+  ));
+}
+
+// The day's readings, and, when the day is one of the book's movable days or Sundays, those too, one
+// tab each: the date's first, then the book's choice for the day
+function GitsaweCard({ gitsawe, dayLabel, special, book }) {
+  const t = useT();
+  const { lang } = useAppLanguage();
+  const options = book ? special.filter((s) => book[s.id]) : [];
+  const [tab, setTab] = useState("date");
+  const chosen = options.find((s) => s.id === tab);
+  const entry = chosen ? book[chosen.id] : null;
+  const pages = entry ? entry.pages : gitsawe.pages;
+  const tabs = [{ id: "date", label: dayLabel }, ...options.map((s) => ({ id: s.id, label: specialLabel(s.id) }))];
+  const heading = entry ? entry.heading : gitsawe.title;
+  return (
+    <Card style={styles.card}>
+      {options.length ? (
+        <View style={styles.tabs} accessibilityRole="tablist">
+          {tabs.map((o) => (
+            <Pressable key={o.id} onPress={() => setTab(o.id)} accessibilityRole="tab" accessibilityState={{ selected: tab === o.id }}
+              style={({ hovered, pressed }) => [styles.tab, (hovered || pressed) && styles.tabHover, tab === o.id && styles.tabActive]}>
+              <Text style={[styles.tabText, tab === o.id && styles.tabTextActive]}>{o.label}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+      <View style={styles.headingBlock}>
+        {heading ? <Text style={styles.cardHeading}>{tidy(heading)}</Text> : null}
+        {chosen ? <Text style={styles.why}>{whyLine(t, lang, chosen)}</Text> : null}
+        <Text style={styles.gloss}>{`ግጻዌ ዘመምህር አሚናዳብ · ${t("zikir.pages", { pages: pagesLabel(pages) })}`}</Text>
+      </View>
+      {chosen?.assumed ? <Text style={styles.note}>{t("zikir.gitsaweAssumed")}</Text> : null}
+      {entry?.note ? <Text style={styles.werqNote}>{`«${entry.note}»`}</Text> : null}
+      {entry?.regular ? (
+        <View style={styles.block}>
+          <Text style={styles.gloss}>{t("zikir.gitsaweRegular", { date: dayLabel })}</Text>
+          <Pressable onPress={() => setTab("date")} accessibilityRole="button"
+            style={({ hovered, pressed }) => [styles.storyToggle, (hovered || pressed) && styles.storyToggleHover]}>
+            <Text style={styles.storyToggleText}>{t("zikir.gitsaweShowDate", { date: dayLabel })}</Text>
+          </Pressable>
+        </View>
+      ) : null}
+      {entry?.sameAs && book[entry.sameAs] ? (
+        <>
+          <Text style={styles.gloss}>{t("zikir.gitsaweSameAs", { name: specialLabel(entry.sameAs) })}</Text>
+          {/* "ዘቅዳሴ የትንሣኤን ምንባብ በል": the ቅዳሴ's readings only */}
+          <Services services={book[entry.sameAs].services.filter((s) => !entry.sameAsService || s.id === entry.sameAsService)} />
         </>
       ) : null}
+      <Services services={entry ? entry.services : gitsawe.services} />
+      <Text style={styles.note}>{t("zikir.machineRead")}</Text>
     </Card>
   );
 }
@@ -238,11 +487,17 @@ function seasonKicker(section, church) {
   return rangeLabel(dayOfYear(...section.when.from), dayOfYear(...section.when.to));
 }
 
+// The page's three parts, one at a time: what to tell for ቅኔ (የወር ታሪክ, ሰምና ወርቅ), the ስንክሳር,
+// and the ግጻዌ's readings. The last two are on trial behind ?lab=1; without it the page has only
+// the first, and no tabs. ?view=sinksar opens on a part.
+const VIEWS = ["qine", "sinksar", "gitsawe"];
+
 export default function Zikir() {
   const t = useT();
   const { lang } = useAppLanguage();
-  const { date: dateParam } = useLocalSearchParams();
+  const { date: dateParam, view: viewParam } = useLocalSearchParams();
   const [offset, setOffset] = useState(() => daysFromToday(dateParam));
+  const [view, setView] = useState(() => (VIEWS.includes(viewParam) ? viewParam : "qine"));
   const date = useMemo(() => addDays(new Date(), offset), [offset]);
   const eth = toEthiopian(date);
 
@@ -252,6 +507,11 @@ export default function Zikir() {
   const lab = useLab();
   // a fixed feast by its day, a movable one by the period it is kept in ("feast:tinsae", "week:qidist")
   const feastStories = lab.on ? [`${eth.month}-${eth.day}`, ...church.periods].flatMap((k) => CALENDAR.feastStories?.[k] || []) : [];
+  // the ስንክሳር and ግጻዌ, read by OCR: on trial behind ?lab=1 too
+  const books = useDayBooks(eth.month, eth.day, lab.on);
+  // the ግጻዌ's movable days and Sundays that fall on this day this year
+  const special = lab.on ? specialReadings(eth) : [];
+  const specialBook = useSpecialBook(special.length > 0);
 
   const month = CALENDAR.monthDays[eth.day] || { wer: [], sem: [] };
   const year = CALENDAR.yearDays[`${eth.month}-${eth.day}`];
@@ -267,6 +527,9 @@ export default function Zikir() {
   const feastWerq = seasonal.filter((s) => s.when.period?.startsWith("feast:"));
   const seasonWerq = seasonal.filter((s) => !s.when.period?.startsWith("feast:"));
   const gregorian = date.toLocaleDateString(dateLocale(lang), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const shown = lab.on ? view : "qine";
+  const dayLabel = ethDayLabel(eth);
+  const booksState = books.loading ? <BoneCard lines={4} /> : books.error ? <Text style={styles.note}>{t("zikir.booksError")}</Text> : null;
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
@@ -290,37 +553,64 @@ export default function Zikir() {
         </Pressable>
       </View>
 
-      <DayCard church={church} yearly={yearly} />
-
-      {yearlyNames.length || names.length ? (
-        <View style={styles.summary}>
-          <Text style={styles.gloss}>{t("zikir.commemorated")}</Text>
-          <View style={styles.chips}>
-            {yearlyNames.map((n) => <Chip key={`y-${n}`} tone="gold">{n}</Chip>)}
-            {names.map((n) => <Chip key={n} tone="rubric">{n}</Chip>)}
-          </View>
-        </View>
+      {lab.on ? (
+        <Tabs center tabs={VIEWS.map((key) => ({ key, label: t(`zikir.view.${key}`) }))} value={view} onChange={setView} style={styles.viewTabs} />
       ) : null}
 
-      {feastStories.map((s) => <FeastStoryCard key={s.title} story={s} />)}
-      {feastWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
+      <DayCard church={church} yearly={yearly} />
 
-      {(year?.wer || []).map((e) => <SaintCard key={e.id} entry={e} kicker={t("zikir.yearTitle")} />)}
-      {(year?.sem || []).map((s) => <WerqCard key={s.id} section={s} kicker={t("zikir.yearTitle")} />)}
+      {shown === "qine" ? (
+        <>
+          {yearlyNames.length || names.length ? (
+            <View style={styles.summary}>
+              <Text style={styles.gloss}>{t("zikir.commemorated")}</Text>
+              <View style={styles.chips}>
+                {yearlyNames.map((n) => <Chip key={`y-${n}`} tone="gold">{n}</Chip>)}
+                {names.map((n) => <Chip key={n} tone="rubric">{n}</Chip>)}
+              </View>
+            </View>
+          ) : null}
 
-      {yearly.map((y) => (
-        <SaintCard key={`y-${y.entry.id}`} entry={y.entry} kicker={t("zikir.annualKicker")}
-          note={y.printed ? `«${y.printed}»${y.synaxarium ? ` · ${t("zikir.synaxariumSays", { date: ethDayLabel({ month: y.m, day: y.d }) })}` : ""}` : null} />
-      ))}
-      {others.map((e) => <SaintCard key={e.id} entry={e} />)}
-      {month.sem.map((s) => <WerqCard key={s.id} section={s} />)}
+          {feastStories.map((s) => <FeastStoryCard key={s.title} story={s} />)}
+          {feastWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
 
-      {seasonWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
+          {(year?.wer || []).map((e) => <SaintCard key={e.id} entry={e} kicker={t("zikir.yearTitle")} />)}
+          {(year?.sem || []).map((s) => <WerqCard key={s.id} section={s} kicker={t("zikir.yearTitle")} />)}
 
-      {weekday ? <SaintCard entry={{ ...weekday, title: `የዕለት ታሪክ · ${weekday.title}` }} kicker={t("zikir.weekdayTitle")} /> : null}
+          {yearly.map((y) => (
+            <SaintCard key={`y-${y.entry.id}`} entry={y.entry} kicker={t("zikir.annualKicker")}
+              note={y.printed ? `«${y.printed}»${y.synaxarium ? ` · ${t("zikir.synaxariumSays", { date: ethDayLabel({ month: y.m, day: y.d }) })}` : ""}` : null} />
+          ))}
+          {others.map((e) => <SaintCard key={e.id} entry={e} />)}
+          {month.sem.map((s) => <WerqCard key={s.id} section={s} />)}
 
-      {!yearly.length && !names.length && !month.sem.length && !year && !seasonal.length ? <Text style={styles.note}>{t("zikir.empty")}</Text> : null}
-      <Text style={styles.sources}>{t("zikir.sources")}</Text>
+          {seasonWerq.map((s) => <WerqCard key={s.id} section={s} kicker={seasonKicker(s, church)} />)}
+
+          {weekday ? <SaintCard entry={{ ...weekday, title: `የዕለት ታሪክ · ${weekday.title}` }} kicker={t("zikir.weekdayTitle")} /> : null}
+
+          {!yearly.length && !names.length && !month.sem.length && !year && !seasonal.length ? <Text style={styles.note}>{t("zikir.empty")}</Text> : null}
+          <Text style={styles.sources}>{t("zikir.sources")}</Text>
+        </>
+      ) : null}
+
+      {/* keyed by the day, so a story opened on one day is closed on the next */}
+      {shown === "sinksar"
+        ? booksState ||
+          (books.data?.sinksar ? (
+            <SinksarCard key={`sinksar-${eth.month}-${eth.day}`} sinksar={books.data.sinksar} dayLabel={dayLabel} />
+          ) : (
+            <Text style={styles.note}>{t("zikir.noneInBook")}</Text>
+          ))
+        : null}
+      {shown === "gitsawe"
+        ? booksState ||
+          (books.data?.gitsawe ? (
+            <GitsaweCard key={`gitsawe-${eth.year}-${eth.month}-${eth.day}`} gitsawe={books.data.gitsawe} dayLabel={dayLabel}
+              special={special} book={specialBook.data} />
+          ) : (
+            <Text style={styles.note}>{t("zikir.noneInBook")}</Text>
+          ))
+        : null}
     </ScreenContainer>
   );
 }
@@ -363,8 +653,6 @@ const styles = StyleSheet.create({
   bookLabelText: { fontFamily: fontFamily.ethiopicBold, fontSize: 16, color: colors.rubric },
   gloss: { ...typography.caption, color: colors.textSecondary },
   text: { ...typography.bodyEthiopic, fontSize: 17, lineHeight: 29, color: colors.textPrimary },
-  story: { paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
-  storyBlock: { gap: spacing.sm, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
   storyToggle: { flexDirection: "row", alignItems: "center", gap: 6, alignSelf: "flex-start", paddingVertical: 6, paddingHorizontal: 10, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border },
   storyToggleHover: { backgroundColor: colors.surfaceMuted },
   storyToggleText: { ...typography.label, color: colors.primaryDark },
@@ -375,5 +663,43 @@ const styles = StyleSheet.create({
   bullet: { ...typography.bodyEthiopic, fontSize: 17, lineHeight: 29, color: colors.rubric },
   compareText: { flex: 1 },
   note: { ...typography.caption, color: colors.textSecondary, fontStyle: "italic" },
+  // a row of the ስንክሳር: the whole row opens the story
+  commemoration: {
+    gap: 4, paddingVertical: spacing.md, paddingHorizontal: spacing.sm, marginHorizontal: -spacing.sm,
+    borderTopWidth: 1, borderTopColor: colors.borderMuted, borderRadius: radii.md,
+  },
+  commemorationFirst: { borderTopWidth: 0, paddingTop: spacing.xs },
+  commemorationHover: { backgroundColor: colors.surfaceMuted },
+  commemorationTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 17, lineHeight: 28, color: colors.textPrimary },
+  readLink: { flexDirection: "row", alignItems: "center", gap: 6 },
+  // the reader: one column of text, wide line spacing, the verse numbers in a margin of their own
+  readerHead: { flexDirection: "row", alignItems: "center", gap: spacing.md, paddingTop: spacing.xs },
+  readerKicker: { flex: 1, textTransform: "none", letterSpacing: 0.3 },
+  readerClose: { width: 34, height: 34, borderRadius: 17, alignItems: "center", justifyContent: "center", marginRight: -6 },
+  readerBody: { gap: spacing.md, paddingBottom: spacing.lg },
+  readerTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 21, lineHeight: 32, color: colors.rubric, marginBottom: spacing.xs },
+  readerText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 18, lineHeight: 33, color: colors.textPrimary },
+  verse: { flexDirection: "row", gap: 10 },
+  verseNo: { width: 26, textAlign: "right", fontFamily: fontFamily.ethiopicBold, fontSize: 14, lineHeight: 33, color: colors.rubric },
+  verseText: { flex: 1 },
+  salam: { gap: spacing.sm, marginTop: spacing.sm, paddingTop: spacing.md, borderTopWidth: 1, borderTopColor: colors.borderMuted },
+  stanza: { paddingLeft: spacing.md, borderLeftWidth: 2, borderLeftColor: colors.primaryLight, marginBottom: 6 },
+  salamLine: { fontFamily: fontFamily.ethiopicRegular, fontSize: 17, lineHeight: 30, color: colors.textPrimary },
+  tabs: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
+  tab: { paddingHorizontal: 12, paddingVertical: 5, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
+  tabHover: { backgroundColor: colors.surfaceMuted },
+  tabActive: { backgroundColor: colors.primaryLight, borderColor: colors.primary },
+  tabText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 22, color: colors.textPrimary },
+  tabTextActive: { fontFamily: fontFamily.ethiopicBold, color: colors.primaryDark },
+  viewTabs: { marginBottom: 0, gap: spacing.lg },
+  headingBlock: { gap: 4 },
+  cardHeading: { fontFamily: fontFamily.ethiopicBold, fontSize: 19, lineHeight: 30, color: colors.rubric },
+  why: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 24, color: colors.textSecondary },
+  readingSection: { fontFamily: fontFamily.ethiopicBold, fontSize: 15, lineHeight: 24, color: colors.rubric, paddingTop: spacing.sm },
+  readingRow: { flexDirection: "row", gap: spacing.md, paddingVertical: 6, borderBottomWidth: 1, borderBottomColor: colors.borderMuted },
+  readingKind: { width: 92, paddingTop: 2, fontFamily: fontFamily.ethiopicBold, fontSize: 15, lineHeight: 24, color: colors.rubric },
+  readingBody: { flex: 1, gap: 2 },
+  readingRef: { fontFamily: fontFamily.ethiopicBold, fontSize: 16, lineHeight: 26, color: colors.textPrimary },
+  readingLine: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 24, color: colors.textSecondary },
   sources: { ...typography.caption, color: colors.textSecondary, textAlign: "center" },
 });

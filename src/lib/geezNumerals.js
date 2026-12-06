@@ -22,3 +22,18 @@ export function toGeez(n) {
     })
     .join("");
 }
+
+// ፲፫ → 13, ፳፻፪ → 2002; NaN for anything else (or past ፼, which no verse number reaches)
+const VALUE = Object.fromEntries([...ONES.slice(1).map((d, i) => [d, i + 1]), ...TENS.slice(1).map((d, i) => [d, (i + 1) * 10])]);
+export function fromGeez(text) {
+  let hundreds = 0;
+  let rest = 0;
+  for (const ch of text) {
+    if (ch === "፻") {
+      hundreds += (rest || 1) * 100;
+      rest = 0;
+    } else if (VALUE[ch]) rest += VALUE[ch];
+    else return NaN;
+  }
+  return hundreds + rest || NaN;
+}
