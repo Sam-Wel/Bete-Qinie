@@ -292,11 +292,11 @@ function FeastStoryCard({ story }) {
 const SITE = Platform.OS === "web" ? "" : process.env.EXPO_PUBLIC_SITE_URL || "https://bete-qinie.vercel.app";
 const dayBooks = new Map(); // "5-11" -> the day's file, once loaded
 
-function useDayBooks(month, day, enabled) {
+function useDayBooks(month, day) {
   const key = `${month}-${day}`;
   const [state, setState] = useState({});
   useEffect(() => {
-    if (!enabled || dayBooks.has(key)) return undefined;
+    if (dayBooks.has(key)) return undefined;
     let live = true;
     setState({ key, loading: true });
     fetch(`${SITE}/zikir-days/${key}.json`)
@@ -312,8 +312,7 @@ function useDayBooks(month, day, enabled) {
     return () => {
       live = false;
     };
-  }, [key, enabled]);
-  if (!enabled) return {};
+  }, [key]);
   if (dayBooks.has(key)) return { data: dayBooks.get(key) };
   return state.key === key ? state : { loading: true };
 }
@@ -538,8 +537,7 @@ function seasonKicker(section, church) {
 }
 
 // The page's three parts, one at a time: what to tell for ቅኔ (የወር ታሪክ, ሰምና ወርቅ), the ስንክሳር,
-// and the ግጻዌ's readings. The last two are on trial behind ?lab=1; without it the page has only
-// the first, and no tabs. ?view=sinksar opens on a part.
+// and the ግጻዌ's readings. ?view=sinksar opens on a part.
 const VIEWS = ["qine", "sinksar", "gitsawe"];
 
 export default function Zikir() {
@@ -557,10 +555,10 @@ export default function Zikir() {
   const lab = useLab();
   // a fixed feast by its day, a movable one by the period it is kept in ("feast:tinsae", "week:qidist")
   const feastStories = lab.on ? [`${eth.month}-${eth.day}`, ...church.periods].flatMap((k) => CALENDAR.feastStories?.[k] || []) : [];
-  // the ስንክሳር and ግጻዌ, read by OCR: on trial behind ?lab=1 too
-  const books = useDayBooks(eth.month, eth.day, lab.on);
+  // the ስንክሳር and ግጻዌ, read by OCR, for everyone since Dec 6 2026
+  const books = useDayBooks(eth.month, eth.day);
   // the ግጻዌ's movable days and Sundays that fall on this day this year
-  const special = lab.on ? specialReadings(eth) : [];
+  const special = specialReadings(eth);
   const specialBook = useSpecialBook(special.length > 0);
 
   const month = CALENDAR.monthDays[eth.day] || { wer: [], sem: [] };
@@ -577,7 +575,6 @@ export default function Zikir() {
   const feastWerq = seasonal.filter((s) => s.when.period?.startsWith("feast:"));
   const seasonWerq = seasonal.filter((s) => !s.when.period?.startsWith("feast:"));
   const gregorian = date.toLocaleDateString(dateLocale(lang), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-  const shown = lab.on ? view : "qine";
   const dayLabel = ethDayLabel(eth);
   const booksState = books.loading ? <BoneCard lines={4} /> : books.error ? <Text style={styles.note}>{t("zikir.booksError")}</Text> : null;
 
@@ -603,13 +600,11 @@ export default function Zikir() {
         </Pressable>
       </View>
 
-      {lab.on ? (
-        <Tabs center tabs={VIEWS.map((key) => ({ key, label: t(`zikir.view.${key}`) }))} value={view} onChange={setView} style={styles.viewTabs} />
-      ) : null}
+      <Tabs center tabs={VIEWS.map((key) => ({ key, label: t(`zikir.view.${key}`) }))} value={view} onChange={setView} style={styles.viewTabs} />
 
       <DayCard church={church} yearly={yearly} />
 
-      {shown === "qine" ? (
+      {view === "qine" ? (
         <>
           {yearlyNames.length || names.length ? (
             <View style={styles.summary}>
@@ -644,7 +639,7 @@ export default function Zikir() {
       ) : null}
 
       {/* keyed by the day, so a story opened on one day is closed on the next */}
-      {shown === "sinksar"
+      {view === "sinksar"
         ? booksState ||
           (books.data?.sinksar ? (
             <SinksarCard key={`sinksar-${eth.month}-${eth.day}`} sinksar={books.data.sinksar} dayLabel={dayLabel} />
@@ -652,7 +647,7 @@ export default function Zikir() {
             <Text style={styles.note}>{t("zikir.noneInBook")}</Text>
           ))
         : null}
-      {shown === "gitsawe"
+      {view === "gitsawe"
         ? booksState ||
           (books.data?.gitsawe ? (
             <GitsaweCard key={`gitsawe-${eth.year}-${eth.month}-${eth.day}`} gitsawe={books.data.gitsawe} dayLabel={dayLabel}
