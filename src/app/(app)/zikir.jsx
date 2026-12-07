@@ -12,7 +12,6 @@ import { specialLabel, specialReadings } from "../../lib/gitsaweSpecial";
 import { toGeez } from "../../lib/geezNumerals";
 import { readingParagraphs, splitVerses, tidy } from "../../lib/zikirText";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
-import { useLab } from "../../hooks/useLab";
 import { useReadingSize } from "../../hooks/useReadingSize";
 import { useWindowDimensions } from "../../hooks/useWindowDimensions";
 import { dateLocale } from "../../i18n";
@@ -550,11 +549,10 @@ export default function Zikir() {
   const eth = toEthiopian(date);
 
   const church = churchDay(eth);
-  // the feast histories are written for the app, not copied from a book: on trial behind ?lab=1
-  // until Samuel has read them
-  const lab = useLab();
-  // a fixed feast by its day, a movable one by the period it is kept in ("feast:tinsae", "week:qidist")
-  const feastStories = lab.on ? [`${eth.month}-${eth.day}`, ...church.periods].flatMap((k) => CALENDAR.feastStories?.[k] || []) : [];
+  // the feast histories (written for the app from the sources each one cites; for everyone since
+  // Dec 6 2026, once Samuel had read them): a fixed feast by its day, a movable one by the period
+  // it is kept in ("feast:tinsae", "week:qidist")
+  const feastStories = [`${eth.month}-${eth.day}`, ...church.periods].flatMap((k) => CALENDAR.feastStories?.[k] || []);
   // the ስንክሳር and ግጻዌ, read by OCR, for everyone since Dec 6 2026
   const books = useDayBooks(eth.month, eth.day);
   // the ግጻዌ's movable days and Sundays that fall on this day this year

@@ -33,7 +33,7 @@ export const CALENDAR = {
   "zikir.feastStory": { en: "Why this feast is kept", ti: "እዚ በዓል ስለምንታይ ይኽበር", am: "በዓሉ ለምን ይከበራል" },
   "zikir.feastSources": { en: "Sources", ti: "ምንጭታት", am: "ምንጮች" },
   "zikir.annualKicker": { en: "Yearly feast today", ti: "ሎሚ ዓመታዊ በዓሉ እዩ", am: "ዛሬ ዓመታዊ በዓሉ ነው" },
-  // the page's three parts, as tabs (with ?lab=1)
+  // the page's three parts, as tabs
   "zikir.view.qine": { en: "For ቅኔ", ti: "ንቅኔ", am: "ለቅኔ" },
   "zikir.view.sinksar": { en: "ስንክሳር", ti: "ስንክሳር", am: "ስንክሳር" },
   "zikir.view.gitsawe": { en: "ግጻዌ", ti: "ግጻዌ", am: "ግጻዌ" },
