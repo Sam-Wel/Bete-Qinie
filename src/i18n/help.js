@@ -240,9 +240,9 @@ export const HELP_TEXT = {
     am: ["ከላይ ዕለቱ ቤተ ክርስቲያን እንደምትጠብቀው፤ የጌታ በዓል፣ ጾሙ እና የማን ዓመታዊ በዓል እንደሆነ፣ በባሕረ ሐሳብ የተቈጠረ።", "ከዚያ ዛሬ የሚታሰቡ፤ ለእያንዳንዳቸው ለቅኔ የሚነገረውና የሚነጻጸሩበት፣ ሙሉ ታሪካቸው በአንድ ንክኪ።", "ከዚያ ከሰምና ወርቅ የዕለቱ የወርቅ ቃላት ይከተላሉ፤ በጾምና በዐቢይ ጾም የወቅቱም። ቀን ለመቀየር ‹ › ይጠቀሙ።"],
   }),
   ...guide("blog", { en: "ቅኔ አበው", ti: "ቅኔ አበው", am: "ቅኔ አበው" }, {
-    en: ["Classical ቅኔ to read. Open one to read it in full; some have a chanted recording in ዜማ."],
-    ti: ["ዝንበብ ጥንታዊ ቅኔ። ምሉኡ ንምንባብ ሓደ ክፈቱ፤ ገሊኦም ኣብ ዜማ ብዜማ ዝተቐድሐ ድምጺ ኣለዎም።"],
-    am: ["የሚነበብ የጥንት ቅኔ። ሙሉውን ለማንበብ አንዱን ይክፈቱ፤ አንዳንዶቹ በዜማ የተቀዳ ድምፅ አላቸው።"],
+    en: ["Classical ቅኔ to read. Open one to read it in full; some have a chanted recording in ዜማ.", "Signed in, choose at the top between your own ቅኔ and ቅኔ አበው, the fathers' examples."],
+    ti: ["ዝንበብ ጥንታዊ ቅኔ። ምሉኡ ንምንባብ ሓደ ክፈቱ፤ ገሊኦም ኣብ ዜማ ብዜማ ዝተቐድሐ ድምጺ ኣለዎም።", "ምስ ኣተኹም፡ ኣብ ላዕሊ ናትኩም ቅኔ ወይ ቅኔ አበው፡ ናይ ኣቦታት ኣብነታት፡ ክትመርጹ ትኽእሉ።"],
+    am: ["የሚነበብ የጥንት ቅኔ። ሙሉውን ለማንበብ አንዱን ይክፈቱ፤ አንዳንዶቹ በዜማ የተቀዳ ድምፅ አላቸው።", "ሲገቡ ከላይ የእርስዎን ቅኔ ወይም ቅኔ አበውን፣ የአባቶችን ምሳሌዎች፣ መምረጥ ይችላሉ።"],
   }),
   ...guide("account", { en: "Account", ti: "ኣካውንት", am: "መለያ" }, {
     en: ["Signed in, your progress is kept in your account and on every device."],

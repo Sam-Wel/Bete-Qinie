@@ -66,6 +66,10 @@ export const READING = {
   "blog.allTypes": { en: "All Content Types", ti: "ኩሉ ዓይነታት", am: "ሁሉም ዓይነቶች" },
   "blog.search": { en: "Search posts...", ti: "ጽሑፋት ድለዩ...", am: "ጽሑፎችን ይፈልጉ..." },
   "blog.none": { en: "No blog posts match your search or filter criteria.", ti: "ምስ ድሌትኩም ዝሰማማዕ ጽሑፍ የለን።", am: "ከፍለጋዎ ጋር የሚስማማ ጽሑፍ የለም።" },
+  // Signed in, ቅኔ አበው switches between the person's own ቅኔ and the fathers' examples.
+  "blog.view.mine": { en: "Your ቅኔ ({count})", ti: "ቅኔኹም ({count})", am: "የእርስዎ ቅኔ ({count})" },
+  "blog.view.elders": { en: "The fathers' ቅኔ ({count})", ti: "ቅኔ አበው ({count})", am: "ቅኔ አበው ({count})" },
+  "blog.noneMine": { en: "You have no ቅኔ of your own yet.", ti: "ክሳብ ሕጂ ናትኩም ቅኔ የለን።", am: "እስካሁን የእርስዎ ቅኔ የለም።" },
   "blog.previous": { en: "Previous", ti: "ዝሓለፈ", am: "ያለፈው" },
   "blog.page": { en: "Page {page} of {total}", ti: "ገጽ {page} ካብ {total}", am: "ገጽ {page} ከ{total}" },
   "blog.next": { en: "Next", ti: "ዝቕጽል", am: "ቀጣይ" },

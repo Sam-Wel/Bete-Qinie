@@ -2,21 +2,28 @@ import { useState } from "react";
 import { ActivityIndicator, FlatList, Pressable, StyleSheet, Text, View } from "react-native";
 import { Link } from "expo-router";
 import { useBlogPosts } from "../../../hooks/useBlogPosts";
+import { useAuth } from "../../../context/AuthContext";
 import { BLOG_CONTENT_TYPES } from "../../../util/blogContentTypes";
 import { toVerseLines } from "../../../util/renderBlogContent";
-import { ScreenContainer, Card, TextField, Button, EmptyState, Select } from "../../../components/ui";
+import { ScreenContainer, Card, TextField, Button, EmptyState, Select, Tabs } from "../../../components/ui";
 import { colors, fontFamily, spacing, typography } from "../../../theme";
 import { useT } from "../../../hooks/useAppLanguage";
 
 // A ቅኔ is short; four verses is enough to recognise one in a list.
 const PREVIEW_LINES = 4;
 
+// The view last chosen (your own ቅኔ or the fathers'), kept while the app is open,
+// so Back from a ቅኔ returns to the same list.
+let lastChosen = null;
+
 export default function BlogList() {
   const t = useT();
+  const { user } = useAuth();
+  const userId = user?.id ?? null;
+  const [chosen, setChosen] = useState(lastChosen);
   const [searchText, setSearchText] = useState("");
   const {
     paginatedPosts,
-    filteredPosts,
     page,
     totalPages,
     nextPage,
@@ -26,7 +33,15 @@ export default function BlogList() {
     filterContentType,
     handleSearch,
     handleFilterContentType,
-  } = useBlogPosts();
+    view,
+    mineCount,
+    eldersCount,
+  } = useBlogPosts({ view: chosen, userId });
+
+  const choose = (next) => {
+    lastChosen = next;
+    setChosen(next);
+  };
 
   if (loading) {
     return (
@@ -39,6 +54,18 @@ export default function BlogList() {
   return (
     <ScreenContainer contentContainerStyle={styles.noPadding}>
       <View style={styles.controls}>
+        {/* Signed in, a person switches between their own ቅኔ and the fathers'. */}
+        {userId ? (
+          <Tabs
+            tabs={[
+              { key: "mine", label: t("blog.view.mine", { count: mineCount }) },
+              { key: "elders", label: t("blog.view.elders", { count: eldersCount }) },
+            ]}
+            value={view}
+            onChange={choose}
+            style={styles.tabs}
+          />
+        ) : null}
         <TextField
           value={searchText}
           onChangeText={(value) => {
@@ -63,7 +90,7 @@ export default function BlogList() {
         ListEmptyComponent={
           !fetchError && (
             <EmptyState
-              message={t("blog.none")}
+              message={view === "mine" && mineCount === 0 ? t("blog.noneMine") : t("blog.none")}
               icon="document-text-outline"
             />
           )
@@ -128,6 +155,7 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
     gap: spacing.sm + 2,
   },
+  tabs: { marginBottom: spacing.xs },
   error: {
     ...typography.body,
     color: colors.dangerDark,
