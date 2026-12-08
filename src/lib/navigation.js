@@ -10,6 +10,8 @@ export const NAV_GROUPS = [
       { route: "meaqeni", href: "/meaqeni", title: "መዐቀኒ", englishKey: "nav.meters", icon: "grid-outline" },
       { route: "zema", href: "/zema", title: "ዜማ", englishKey: "nav.chant", icon: "musical-notes-outline" },
       { route: "zikir", href: "/zikir", title: "ዝክረ ዕለት", englishKey: "nav.zikir", icon: "scroll-text" },
+      // on trial: listed only where ?lab=1 is on (see labItems), until Samuel approves it
+      { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline", lab: true },
     ],
   },
   {
@@ -27,6 +29,9 @@ export const NAV_GROUPS = [
     items: [{ route: "blog", href: "/blog", title: "ቅኔ አበው", englishKey: "nav.blog", icon: "newspaper-outline" }],
   },
 ];
+
+// A group's items as this device lists them: items on trial (lab: true) only with ?lab=1 on.
+export const labItems = (items, lab) => items.filter((item) => !item.lab || lab?.on);
 
 // Phone bottom tabs; everything else is one tap away under More. There is no room for
 // a translation under a tab, so tabs are in the learner's own language; the page they

@@ -7,6 +7,7 @@ import { QUIZ } from "./quiz";
 import { READING } from "./reading";
 import { ABOUT } from "./about";
 import { CALENDAR } from "./calendar";
+import { AGEBAB } from "./agebab";
 
 // The app's own words (labels, buttons, guides, messages) in ትግርኛ, አማርኛ and English.
 // Each area keeps its strings in one file, the three languages side by side:
@@ -15,7 +16,7 @@ import { CALENDAR } from "./calendar";
 // function of the values (for counts, where word order differs). Anything missing in
 // ትግርኛ or አማርኛ falls back to English. ግዕዝ terms (ዛሬ, ክለሳ, ርባታ…) and the
 // dictionary's own data are the same in every language and are not listed here.
-export const STRINGS = { ...FRAME, ...HELP_TEXT, ...DICTIONARY, ...STUDY, ...GAMES, ...QUIZ, ...READING, ...ABOUT, ...CALENDAR };
+export const STRINGS = { ...FRAME, ...HELP_TEXT, ...DICTIONARY, ...STUDY, ...GAMES, ...QUIZ, ...READING, ...ABOUT, ...CALENDAR, ...AGEBAB };
 
 export const APP_LANGUAGES = [
   { code: "ti", name: "ትግርኛ" },

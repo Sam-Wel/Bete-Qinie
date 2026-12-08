@@ -3,7 +3,8 @@ import { router } from "expo-router";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useAuth } from "../context/AuthContext";
 import { useBadges } from "../hooks/useDueCount";
-import { NAV_GROUPS, sectionOf } from "../lib/navigation";
+import { NAV_GROUPS, labItems, sectionOf } from "../lib/navigation";
+import { useLab } from "../hooks/useLab";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { ThemeSwitch } from "./nav/ThemeSwitch";
 import { CrossMenuIcon } from "./ui/CrossMenuIcon";
@@ -65,6 +66,7 @@ function NavItem({ item, active, badges, onPress }) {
 // The sidebar: permanent on wide screens. Sections grouped, the current one
 // highlighted, appearance and account at the bottom.
 export function DrawerContent({ state, navigation }) {
+  const lab = useLab();
   const { user, profile, canEdit } = useAuth();
   const t = useT();
   const badges = useBadges();
@@ -82,7 +84,7 @@ export function DrawerContent({ state, navigation }) {
         {NAV_GROUPS.map((group) => (
           <View key={group.labelKey} style={styles.group}>
             <Text style={styles.groupLabel}>{t(group.labelKey)}</Text>
-            {group.items.map((item) => (
+            {labItems(group.items, lab).map((item) => (
               <NavItem key={item.route} item={item} active={current === item.route} badges={badges} onPress={() => go(item.href)} />
             ))}
           </View>

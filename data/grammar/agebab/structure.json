@@ -1,0 +1,80 @@
+{
+  "_about": "The book's teaching order: 8 parts, each a run of pages, and the lessons in each, in the order the book teaches them. A lesson with a file in lessons/<id>.json is written; the rest are planned (checkpoint 2). The split into lessons is mine; the order is the book's.",
+  "parts": [
+    {
+      "id": "qine", "pages": [1, 1],
+      "name": { "en": "What ቅኔ is", "ti": "ቅኔ እንታይ እዩ", "am": "ቅኔ ምንድን ነው" },
+      "lessons": [{ "id": "qine", "title": "ቅኔ", "pages": [1] }]
+    },
+    {
+      "id": "gis", "pages": [1, 8],
+      "name": { "en": "The verb: the heads and their tables", "ti": "ግሲ፡ ኣርእስትን ርባታኦምን", "am": "ግስ፡ አርእስትና እርባታቸው" },
+      "lessons": [
+        { "id": "arist", "title": "ኣርእስትና ርባታቸው", "pages": [1, 2, 3] },
+        { "id": "serawit", "title": "ሠራዊት", "pages": [3, 4, 5, 6, 7] },
+        { "id": "merahut", "title": "መራኁት፣ አዕማድ፣ አሥራው፣ መራሕያን", "pages": [7, 8] },
+        { "id": "tsewatiw", "title": "ጸዋትው", "pages": [8] }
+      ]
+    },
+    {
+      "id": "gebir", "pages": [8, 9],
+      "name": { "en": "ገቢርና ተገብሮ", "ti": "ገቢርን ተገብሮን", "am": "ገቢርና ተገብሮ" },
+      "lessons": [{ "id": "gebir-tegebro", "title": "ገቢርና ተገብሮ", "pages": [8, 9] }]
+    },
+    {
+      "id": "sentence", "pages": [9, 14],
+      "name": { "en": "The parts of a sentence", "ti": "ክፍልታት ሓረግ", "am": "የዓረፍተ ነገር ክፍሎች" },
+      "lessons": [
+        { "id": "maesarya", "title": "ማእሰርያ", "pages": [9] },
+        { "id": "sabiwoch", "title": "ሳቢዎች", "pages": [10] },
+        { "id": "qitsil", "title": "ቅጽል", "pages": [10, 11] },
+        { "id": "musha-zerf", "title": "‘ተ’ን የሚያስቀሩና ሙሻ ዘርፍ", "pages": [11, 12] },
+        { "id": "letters", "title": "የግሥ መነሻና መድረሻ፣ ኣብዥ፣ መሳግር", "pages": [12] },
+        { "id": "tsiyaf", "title": "የሰዋስው ጸያፍ", "pages": [12, 13] },
+        { "id": "sem-werq", "title": "ሰምና ወርቅ", "pages": [13, 14] },
+        { "id": "semi", "title": "ሰሚዎች", "pages": [14] }
+      ]
+    },
+    {
+      "id": "derived", "pages": [14, 15],
+      "name": { "en": "Words made from words", "ti": "ካብ ቃላት ዝተሰርሑ ቃላት", "am": "ከቃላት የተሠሩ ቃላት" },
+      "lessons": [
+        { "id": "baed-zer", "title": "ባዕድ ዘር፣ ሳቢ ዘር፣ ምዕላድ", "pages": [14, 15] },
+        { "id": "medbel", "title": "መድበል፣ ስርዋጽ፣ ባዕድ መስም", "pages": [15] },
+        { "id": "zirzir", "title": "ብትን ዝርዝርና ዘመድ ዝርዝር", "pages": [15] }
+      ]
+    },
+    {
+      "id": "meanings", "pages": [15, 22],
+      "name": { "en": "Particles by their Amharic meaning", "ti": "ኣገባባት ብትርጉሞም ብኣምሓርኛ", "am": "አገባቦች በአማርኛ ትርጉማቸው" },
+      "lessons": [
+        { "id": "na-sile", "title": "ና፣ ስለ", "pages": [15, 16] },
+        { "id": "wede-inde", "title": "ወደ፣ እንደ", "pages": [16, 17] },
+        { "id": "zend-gize", "title": "ዘንድ፣ ጊዜ", "pages": [17, 18] },
+        { "id": "sa-be", "title": "ሳ፣ ስ፣ በ", "pages": [18, 19, 20] },
+        { "id": "ke-iye", "title": "ከ፣ እየ፣ ያህል፣ እንጂ", "pages": [20, 21] },
+        { "id": "fit-hwala", "title": "ፊት፣ መካከል፣ ኋላ፣ እስከ፣ ኬሉታ", "pages": [21, 22] }
+      ]
+    },
+    {
+      "id": "helpers", "pages": [23, 23],
+      "name": { "en": "Helpers and words that stand apart", "ti": "ተራዳእትን ኣጓላመስትን", "am": "ተራዳኞችና አጓላማሾች" },
+      "lessons": [{ "id": "teradagn", "title": "ተራዳኝና ኣጓላማሽ", "pages": [23] }]
+    },
+    {
+      "id": "particles", "pages": [23, 32],
+      "name": { "en": "One particle, many meanings", "ti": "ሓደ ኣገባብ፣ ብዙሕ ትርጉም", "am": "አንድ አገባብ፣ ብዙ ትርጉም" },
+      "lessons": [
+        { "id": "im", "title": "እም", "pages": [23, 24] },
+        { "id": "we", "title": "ወ", "pages": [24] },
+        { "id": "habe-sobe", "title": "ግዕዝ፣ ኀበ፣ ሶበ፣ እመ", "pages": [25] },
+        { "id": "be-wiste", "title": "በ፣ ኦ፣ ውስተ፣ መንገለ", "pages": [26, 27] },
+        { "id": "inze-kama", "title": "እንዘ፣ እስመ፣ ኣምጣነ፣ መጠነ፣ ከመ", "pages": [27, 28] },
+        { "id": "le", "title": "ለ", "pages": [28, 29] },
+        { "id": "ze-inte", "title": "ዘ፣ እንተ", "pages": [29, 30] },
+        { "id": "inbele-ame", "title": "እንበለ፣ ኢ፣ እፎ፣ ህየንተ፣ ኣመ፣ በዘ፣ እምዘ", "pages": [30, 31] },
+        { "id": "ille-misle", "title": "እለ፣ ጊዜ፣ ባሕቱ፣ ወእደ፣ ምስለ", "pages": [32] }
+      ]
+    }
+  ]
+}

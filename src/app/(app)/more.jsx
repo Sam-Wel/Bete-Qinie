@@ -5,7 +5,8 @@ import { ThemeSwitch } from "../../components/nav/ThemeSwitch";
 import { Icon, ScreenContainer } from "../../components/ui";
 import { useAuth } from "../../context/AuthContext";
 import { useBadges } from "../../hooks/useDueCount";
-import { NAV_GROUPS } from "../../lib/navigation";
+import { NAV_GROUPS, labItems } from "../../lib/navigation";
+import { useLab } from "../../hooks/useLab";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { LanguageSwitch } from "../../components/nav/LanguageSwitch";
 import { useT } from "../../hooks/useAppLanguage";
@@ -22,6 +23,7 @@ function Row({ icon, title, english, badge, last, onPress, latin }) {
 
 // Phones: every section of the app in its group, plus account and appearance.
 export default function More() {
+  const lab = useLab();
   const { user, profile, canEdit } = useAuth();
   const t = useT();
   const badges = useBadges();
@@ -43,14 +45,14 @@ export default function More() {
         <View key={group.labelKey} style={styles.group}>
           <Text style={styles.groupLabel}>{t(group.labelKey)}</Text>
           <View style={styles.list}>
-            {group.items.map((item, i) => (
+            {labItems(group.items, lab).map((item, i, items) => (
               <Row
                 key={item.route}
                 icon={item.icon}
                 title={item.title}
                 english={t(item.englishKey)}
                 badge={badges[item.badge] ? <DueBadge count={badges[item.badge]} label={t(item.badge === "due" ? "badge.due" : "badge.toDo", { n: badges[item.badge] > 99 ? "99+" : badges[item.badge] })} calm={item.badge === "today" && !badges.due} /> : null}
-                last={i === group.items.length - 1}
+                last={i === items.length - 1}
                 onPress={() => router.navigate(item.href)}
               />
             ))}

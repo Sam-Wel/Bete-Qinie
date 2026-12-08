@@ -1,0 +1,166 @@
+{
+  "id": "maesarya",
+  "title": "ማእሰርያ",
+  "name": { "en": "The word that binds the sentence", "ti": "ንሓረግ ዝኣስር ቃል", "am": "ዓረፍተ ነገርን የሚያስር ቃል" },
+  "pages": [9],
+  "summary": {
+    "en": "Every sentence is tied together by one word, its ማእሰርያ, 'the binder' (from አሰረ 'to bind'). The book counts 15 kinds of word that can bind: the verb in its 3 forms, the particles ለ and በ, and 10 fixed words such as ቦ 'there is', ይቤ 'said' and ውእቱ 'is'. Any other word can close a sentence too, except a ቦዝ verb and ኣምጣነ. Then it is a መመርመሪያ ማእሰርያ.",
+    "ti": "ነፍሲ ወከፍ ሓረግ ብሓደ ቃል እዩ ዝእሰር፤ እዚ ቃል ማእሰርያ ይበሃል (ካብ 'ኣሰረ')። እቲ መጽሓፍ ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ይቖጽር፤ ግስ ብሰለስተ ቅርጽታቱ፣ ኣገባባት ለን በን፣ ከምኡ'ውን ከም ቦ 'ኣሎ'፣ ይቤ 'በለ'፣ ውእቱ 'እዩ' ዝኣመሰሉ ዓሰርተ ነባራት። ብዘይካ ቦዝ ግስን ኣምጣነን ካልእ ቃል'ውን ንሓረግ ክዓጽዎ ይኽእል፤ ሽዑ መመርመሪያ ማእሰርያ ይበሃል።",
+    "am": "እያንዳንዱ ዓረፍተ ነገር በአንድ ቃል ይታሰራል፤ ይህ ቃል ማእሰርያ ይባላል (ከ'አሰረ')። መጽሐፉ ማእሰርያ ሊሆኑ የሚችሉ ፲፭ ዓይነት ቃላትን ይቆጥራል፤ ግስ በሦስቱ መልኮቹ፣ ለ እና በ አገባቦች፣ እንዲሁም እንደ ቦ 'አለ፣ ይገኛል'፣ ይቤ 'አለ፣ ተናገረ'፣ ውእቱ 'ነው' ያሉ አሥር ነባሮች። ከቦዝ ግስና ከኣምጣነ በቀር ሌላ ቃልም ዓረፍተ ነገሩን ሊዘጋ ይችላል፤ ያን ጊዜ መመርመሪያ ማእሰርያ ይባላል።"
+  },
+  "sections": [
+    {
+      "id": "fifteen",
+      "title": "ማእሰርያ የሚሆኑ ቀለማት ፲፭",
+      "name": { "en": "The fifteen binders", "ti": "እቶም ፲፭ ማእሰርያታት", "am": "፲፭ቱ ማእሰርያዎች" },
+      "blocks": [
+        { "type": "book", "page": 9, "text": "ማእሰርያ የሚሆኑ ቀለማት ፲፭ ናቸው፣ ከሐላፊ አንቀጽ ፣ ከ አገባብ 2፣ ከ ነባር 10 ናቸው" },
+        {
+          "type": "text",
+          "en": "A sentence can have many words, but one of them ties the rest together and closes it: the ማእሰርያ, 'the binder'. Most often it is the main verb. In the book's raised labels it is written ማእ.\n\nThe book counts 15 kinds of word that can be the binder: the verb, 2 particles (ለ and በ) and 10 ነባር, fixed words that are not conjugated like a verb. It names only ሐላፊ አንቀጽ for the verb, but its examples give three forms, ሐላፊ, ትንቢት and ትእዛዝ, which makes 15.",
+          "ti": "ሓረግ ብዙሓት ቃላት ክህልዎ ይኽእል፣ ሓደ ካብኣቶም ግን ነቶም ካልኦት ኣሲሩ ንሓረግ ይዓጽዎ፤ እዚ ማእሰርያ ይበሃል። መብዛሕትኡ ግዜ ቀንዲ ግስ እዩ። ኣብቶም ናይቲ መጽሓፍ ልዕል ኢሎም ዝተጻሕፉ ምልክታት 'ማእ' ተባሂሉ ይጽሓፍ።\n\nእቲ መጽሓፍ ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ይቖጽር፤ ግስ፣ ክልተ ኣገባባት (ለን በን)፣ ከምኡ'ውን ዓሰርተ ነባራት፣ ማለት ከም ግስ ዘይርብሑ ቅዉማት ቃላት። ንግስ 'ሐላፊ አንቀጽ' ጥራይ ይጠቅስ፣ ኣብነታቱ ግን ሰለስተ ቅርጽታት ይህቡ፤ ሐላፊ፣ ትንቢትን ትእዛዝን። በዚ ድማ ፲፭ ይኾኑ።",
+          "am": "ዓረፍተ ነገር ብዙ ቃላት ሊኖሩት ይችላል፤ ከእነርሱ አንዱ ግን ሌሎቹን አስሮ ዓረፍተ ነገሩን ይዘጋዋል፤ ይህ ማእሰርያ ይባላል። ብዙውን ጊዜ ዋናው ግስ ነው። በመጽሐፉ ከፍ ብለው በተጻፉት ምልክቶች 'ማእ' ተብሎ ይጻፋል።\n\nመጽሐፉ ማእሰርያ ሊሆኑ የሚችሉ ፲፭ ዓይነት ቃላትን ይቆጥራል፤ ግስ፣ ሁለት አገባቦች (ለ እና በ)፣ እንዲሁም አሥር ነባሮች፣ ማለትም እንደ ግስ የማይረቡ ጽኑ ቃላት። ለግሱ 'ሐላፊ አንቀጽ' ብቻ ይጠቅሳል፤ ምሳሌዎቹ ግን ሦስት መልኮችን ይሰጣሉ፤ ሐላፊ፣ ትንቢትና ትእዛዝ። በዚህም ፲፭ ይሆናሉ።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "",
+            { "en": "Binder", "ti": "ማእሰርያ", "am": "ማእሰርያ" },
+            { "en": "Meaning", "ti": "ትርጉም", "am": "ትርጉም" }
+          ],
+          "rows": [
+            ["፩", "ሐላፊ አንቀጽ", { "en": "a verb in the past", "ti": "ግስ ብሓላፊ", "am": "ግስ በኃላፊ" }],
+            ["፪", "ትንቢት", { "en": "a verb in the present or future", "ti": "ግስ ብህሉው ወይ ብመጻኢ", "am": "ግስ በአሁን ወይም በወደፊት" }],
+            ["፫", "ትእዛዝ", { "en": "a verb as a command or a wish", "ti": "ግስ ብትእዛዝ ወይ ብምንዮት", "am": "ግስ በትእዛዝ ወይም በምኞት" }],
+            ["፬", "ለ", { "en": "is due to, belongs to", "ti": "ይግባእ፣ ናይ … እዩ", "am": "ይገባል፣ የ… ነው" }],
+            ["፭", "በ", { "en": "is in", "ti": "ኣብ … ኣሎ", "am": "በ… አለ" }],
+            ["፮", "ቦ", { "en": "there is", "ti": "ኣሎ", "am": "አለ፣ ይገኛል" }],
+            ["፯", "አልቦ", { "en": "there is not", "ti": "የለን", "am": "የለም" }],
+            ["፰", "ይቤ", { "en": "said", "ti": "በለ", "am": "አለ፣ ተናገረ" }],
+            ["፱", "ውእቱ", { "en": "is", "ti": "እዩ", "am": "ነው" }],
+            ["፲", "ሰይ ሊተ", { "en": "woe is me", "ti": "ወይለይ", "am": "ወዮልኝ" }],
+            ["፲፩", "ኢ", { "en": "is not", "ti": "ኣይኮነን", "am": "አይደለም" }],
+            ["፲፪", "ኦ", { "en": "woe to …!", "ti": "ወይለኻ …!", "am": "ወዮልህ …!" }],
+            ["፲፫", "ኣሌ ለኪ", { "en": "woe to you (said to a woman)", "ti": "ወይለኺ", "am": "ወዮልሽ" }],
+            ["፲፬", "ሐሰ ለከ", { "en": "far be it from you", "ti": "ካባኻ ይርሓቕ", "am": "ከአንተ ይራቅ" }],
+            ["፲፭", "ኣኮ", { "en": "is not", "ti": "ኣይኮነን", "am": "አይደለም" }]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb",
+      "title": "ሐላፊ፣ ትንቢት፣ ትእዛዝ",
+      "name": { "en": "The verb as binder", "ti": "ግስ ከም ማእሰርያ", "am": "ግስ እንደ ማእሰርያ" },
+      "blocks": [
+        {
+          "type": "examples",
+          "page": 9,
+          "items": [
+            { "lead": "ሐላፊ ኣንቀጽ ሊያስር፣", "printed": "ተባሕተወ<sup>ማእ</sup>መርቆሬዎስ<sup>ባለቤት ወርቅ</sup>ኣብ<sup>ሰምዕ</sup>", "am": "ኣባት መርቆሬዎስ ብቸኛ ሆነ", "en": "Father Merkorewos became a hermit." },
+            { "lead": "ትንቢት ሊያስር፣", "printed": "ይትበሐቶ<sup>ማእ</sup>መርቆሬዎስ<sup>ወርቅ ባቤ</sup>ኣብ<sup>ሰምዕ</sup>", "am": "ኣባት መርቆሬዎስ ብቸኛ ይሆናል", "en": "Father Merkorewos will become a hermit.", "issue": "11" },
+            { "lead": "ትእዛዝ ሲያስር፣", "printed": "ይትባሕቶ<sup>ማእ</sup>መርቆሬዎስ<sup>ባቤ ወርቅ</sup>ኣብ<sup>ሰምዕ</sup>", "am": "ኣባት መርቆሬዎስ ብቸኛ ይሁን", "en": "May Father Merkorewos become a hermit.", "issue": "11" }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "One sentence, three times: first in the past, then in the future, then as a wish. Only the binder changes. ኣብ 'father' is labelled ሰምዕ and መርቆሬዎስ ወርቅ: the title is the wax and the name is the gold, and the name is also the subject (ባቤ). ሰምና ወርቅ has its own lesson (p13). The book is the teaching of የኔታ ዕዝራ of ደብረ ድማኅ ኣቡነ መርቆሬዎስ (p32), so its examples often name the saint.",
+          "ti": "ሓደ ሓረግ ሰለስተ ግዜ፤ ቀዳማይ ብሓላፊ፣ ደሓር ብመጻኢ፣ ደሓር ከም ምንዮት። ዝቕየር ማእሰርያ ጥራይ እዩ። ኣብ 'ኣቦ' ሰምዕ፣ መርቆሬዎስ ድማ ወርቅ ተባሂሎም ተመልኪቶም፤ እቲ ማዕርግ ሰም፣ እቲ ስም ድማ ወርቅ እዩ፣ እቲ ስም ከኣ ባለቤት (ባቤ) እዩ። ሰምና ወርቅ ናይ ባዕሉ ትምህርቲ ኣለዎ (ገጽ ፲፫)። እዚ መጽሓፍ ትምህርቲ የኔታ ዕዝራ ናይ ደብረ ድማኅ ኣቡነ መርቆሬዎስ እዩ (ገጽ ፴፪)፤ ስለዚ ኣብነታቱ ብዙሕ ግዜ ስም እቲ ቅዱስ ይጠቕሱ።",
+          "am": "አንድ ዓረፍተ ነገር ሦስት ጊዜ፤ መጀመሪያ በኃላፊ፣ ከዚያ በወደፊት፣ ከዚያ እንደ ምኞት። የሚለወጠው ማእሰርያው ብቻ ነው። ኣብ 'አባት' ሰምዕ፣ መርቆሬዎስ ደግሞ ወርቅ ተብለው ተመልክተዋል፤ ማዕረጉ ሰም፣ ስሙ ደግሞ ወርቅ ነው፤ ስሙም ባለቤት (ባቤ) ነው። ሰምና ወርቅ የራሱ ትምህርት አለው (ገጽ ፲፫)። ይህ መጽሐፍ የደብረ ድማኅ ኣቡነ መርቆሬዎስ የየኔታ ዕዝራ ትምህርት ነው (ገጽ ፴፪)፤ ስለዚህ ምሳሌዎቹ ብዙ ጊዜ የቅዱሱን ስም ይጠቅሳሉ።"
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "title": "ለ፣ በ",
+      "name": { "en": "Two particles as binders", "ti": "ክልተ ኣገባባት ከም ማእሰርያ", "am": "ሁለት አገባቦች እንደ ማእሰርያ" },
+      "blocks": [
+        {
+          "type": "examples",
+          "page": 9,
+          "items": [
+            { "lead": "‘ለ’ ሊያስር=", "printed": "ስብሐት<sup>ባቤ</sup>ለ<sup>ማእ</sup>ኣብ<sup>ለወደቀበት ማድረጃ</sup>", "am": "ለ ኣባት ምስጋና ይገባል", "en": "Glory is due to the Father." },
+            { "lead": "‘በ’ ሊያስር =", "printed": "አቡነ<sup>የባቤ ሰሚ</sup>ዘ<sup>ቅ</sup>በ<sup>ማእ</sup>ሰማያት<sup>በወደቀበት</sup>", "am": "በሰማያት ያለህ ኣባታችን", "en": "Our Father, who are in heaven." }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Here there is no verb at all: the particle itself binds. In ስብሐት ለ ኣብ the ለ says 'is due to', and ኣብ is the word ለ falls on (ለወደቀበት). In the opening of the Lord's Prayer, በ says 'is in', and its subject is ዘ 'who', which describes አቡነ, the one spoken to (ሰሚ).",
+          "ti": "ኣብዚ ግስ ፈጺሙ የለን፤ እቲ ኣገባብ ባዕሉ እዩ ዝኣስር። ኣብ 'ስብሐት ለ ኣብ' እቲ ለ 'ይግባእ' ይብል፣ ኣብ ድማ ለ ዝወደቐሉ ቃል እዩ (ለወደቀበት)። ኣብ መጀመርታ 'ኣቡነ ዘበሰማያት'፣ በ 'ኣብ … ኣሎ' ይብል፤ ባለቤቱ ድማ ዘ 'እቲ ዝ…' እዩ፣ ንሱ ንኣቡነ፣ ማለት ነቲ ዝዝረቦ (ሰሚ)፣ ይገልጾ።",
+          "am": "እዚህ ግስ ፈጽሞ የለም፤ አገባቡ ራሱ ያስራል። በ'ስብሐት ለ ኣብ' ውስጥ ለ 'ይገባል' ይላል፤ ኣብ ደግሞ ለ የወደቀበት ቃል ነው (ለወደቀበት)። በ'አቡነ ዘበሰማያት' መጀመሪያ ላይ በ 'በ… አለ' ይላል፤ ባለቤቱም ዘ 'ያለ' ነው፤ እሱም አቡነን፣ ማለትም የሚነገረውን (ሰሚ)፣ ይገልጻል።"
+        }
+      ]
+    },
+    {
+      "id": "nebar",
+      "title": "ነባር",
+      "name": { "en": "The ten fixed words", "ti": "እቶም ዓሰርተ ነባራት", "am": "አሥሩ ነባሮች" },
+      "blocks": [
+        {
+          "type": "examples",
+          "page": 9,
+          "items": [
+            { "lead": "‘ቦ’ ሊያስር =", "printed": "ቦ<sup>ማእ</sup>ሕይወት<sup>ባቤ</sup>", "am": "ሕይወት ኣለበት", "en": "There is life in it." },
+            { "lead": "አልቦ", "printed": "አልቦ<sup>ማእ</sup>ኃጥእ<sup>ባቤ</sup>", "am": "ኃጥእ ኣይደለም", "en": "There is no sinner.", "question": "L3" },
+            { "lead": "ይቤ", "printed": "ይቤ<sup>ማእ</sup>በላዕኩ<sup>የይቤተሳቢ</sup>ኅብስተ<sup>የበላዕክተደራጅ</sup>ኣብርሃም<sup>ባቤ</sup>", "am": "ኣብርሃም እንጌራን በላሁ ኣለ", "en": "Abraham said, 'I ate bread.'" },
+            { "lead": "ውእቱ", "printed": "ኄር<sup>የውእቱተለዋጭ</sup>ውእቱ<sup>ማእ</sup>ኣብርሃም<sup>ባቤ</sup>", "am": "ኣብርሃም ቸር ነው", "en": "Abraham is good." },
+            { "lead": "ሰይ ሊተ", "printed": "ሰይ<sup>ማእ</sup>ሊተ<sup>አጓላማሽ</sup>ዘ<sup>ቦጭየሰይባቤ</sup>ርሕቀ<sup>አንቀ</sup>ማኅደርየ<sup>የቦጭባቤ</sup>", "am": "ማደርያየ የራቀ ወዮልኝ", "en": "Woe is me, whose dwelling has gone far away." },
+            { "lead": "ኢ", "printed": "ኢ<sup>ማእ</sup>ኃጥእ<sup>የኢተለዋ</sup>ኣብርሃም<sup>ባቤ</sup>", "am": "ኣብርሃም ኃጥእ ኣይደለም", "en": "Abraham is not a sinner." },
+            { "lead": "ኦ", "printed": "ኦ<sup>ማእ</sup>ይሁዳ<sup>ባቤ</sup>ዘ<sup>የይሁቅ</sup>ሤጥከ<sup>አንቀ</sup>እግዚእከ<sup>የሤጥ</sup>", "am": "ገዥህን የሸጥክ ይሁዳ ሆይ ወዮልህ", "en": "Woe to you, Judas, who sold your Lord!" },
+            { "lead": "ኣሌ ለኪ", "printed": "ኣሌ<sup>ማእ</sup>ለኪ<sup>አጓ</sup>ኢየሩሳሌም<sup>ባቤ</sup>ዘ<sup>የኢየቅ</sup>ትቀትሊዮሙ<sup>አንቀ</sup>ለ<sup>ተጠ</sup>ነቢያት<sup>ለወደ</sup>ወ<sup>አዳጋሚ</sup>ትወግሪዮሙ<sup>አንቀ</sup>ለ<sup>ተጠ</sup>ሐዋርያት<sup>ለወደ</sup>", "am": "ነቢያትን የምትገድዪ ሐዋርያትን የምትወግሪ ኢየሩሳሌም ሆይ ወዮልሽ", "en": "Woe to you, Jerusalem, who kill the prophets and stone the apostles!" },
+            { "lead": "ሐሰ ለከ", "printed": "ሐሰ<sup>ማእ</sup>ለከ<sup>አጓ</sup>እግዚኦ<sup>ባቤ</sup>ኢታጥፍአኒ<sup>ዘንአንቀ</sup>በ<sup>ማድ</sup>ከንቱ<sup>አንቀ</sup>", "am": "ጌታ ሆይ በብላሽ ኣታጠፋኝ", "en": "Far be it from you, Lord, to destroy me for nothing.", "issue": "13" },
+            { "lead": "ኣኮ", "printed": "ኣኮም<sup>ማእ</sup>ኪራም<sup>የአኮተለዋ</sup>ኣብርሃም<sup>ባቤ</sup>", "am": "ኣብርሃም ኪራም ኣይደለም", "en": "Abraham is not Hiram.", "issue": "12" }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Read the labels and the pattern shows. With ውእቱ, ኢ and ኣኮ the subject is said to be (or not to be) something, and that something is the ተለዋጭ: ኄር 'good' is the ተለዋጭ of ውእቱ, ኃጥእ the ተለዋጭ of ኢ. With ይቤ the words said are its ተሳቢ, and inside them ኅብስተ is the object (ተደራጊ) of በላዕኩ, in its ገቢር form.\n\nThe cries of woe (ሰይ ሊተ, ኦ, ኣሌ ለኪ, ሐሰ ለከ) bind too. Their ሊተ, ለኪ and ለከ, 'to me, to you', stand apart from the main parts and are marked አጓላማሽ. A ዘ clause can follow ('who …'), with its own verb marked አንቀ, because that verb is not the binder.",
+          "ti": "ነቶም ምልክታት ኣንብብዎም፣ እቲ ስርዓት ይርአ። ምስ ውእቱ፣ ኢን ኣኮን፣ ባለቤት ገለ ምዃኑ (ወይ ዘይምዃኑ) ይንገር፣ እቲ ገለ ድማ ተለዋጭ እዩ፤ ኄር 'ሕያዋይ' ናይ ውእቱ ተለዋጭ፣ ኃጥእ ናይ ኢ ተለዋጭ እዩ። ምስ ይቤ እቲ ዝተባህለ ቃል ተሳቢኡ እዩ፣ ኣብ ውሽጡ ድማ ኅብስተ ናይ በላዕኩ ተደራጊ እዩ፣ ብቕርጺ ገቢር።\n\nእተን ናይ ወይለ ጭርሖታት (ሰይ ሊተ፣ ኦ፣ ኣሌ ለኪ፣ ሐሰ ለከ)'ውን ይኣስራ። ሊተ፣ ለኪን ለከን 'ንዓይ፣ ንዓኺ፣ ንዓኻ' ካብቶም ቀንዲ ክፍልታት ተፈልዮም ይቖሙ፣ አጓላማሽ ተባሂሎም ድማ ይምልከቱ። ድሕሪኡ ዘ ዘለዎ ሓረግ ('እቲ ዝ…') ክስዕብ ይኽእል፤ ግሱ ማእሰርያ ስለ ዘይኮነ ድማ አንቀ ተባሂሉ ይምልከት።",
+          "am": "ምልክቶቹን አንብቡ፣ ሥርዓቱ ይታያል። ከውእቱ፣ ከኢና ከኣኮ ጋር ባለቤቱ አንድ ነገር እንደሆነ (ወይም እንዳልሆነ) ይነገራል፤ ያ ነገር ተለዋጭ ነው፤ ኄር 'ቸር' የውእቱ ተለዋጭ፣ ኃጥእ የኢ ተለዋጭ ነው። ከይቤ ጋር የተነገረው ቃል ተሳቢው ነው፤ በውስጡም ኅብስተ የበላዕኩ ተደራጊ ነው፣ በገቢር መልክ።\n\nየወዮታ ጩኸቶቹም (ሰይ ሊተ፣ ኦ፣ ኣሌ ለኪ፣ ሐሰ ለከ) ያስራሉ። ሊተ፣ ለኪና ለከ 'ለእኔ፣ ለአንቺ፣ ለአንተ' ከዋናዎቹ ክፍሎች ተለይተው ይቆማሉ፤ አጓላማሽ ተብለውም ይመለከታሉ። ከዚያ በኋላ ዘ ያለበት ሐረግ ('የ…ው') ሊከተል ይችላል፤ ግሱ ማእሰርያ ስላልሆነ አንቀ ተብሎ ይመለከታል።"
+        },
+        {
+          "type": "note",
+          "question": "L3",
+          "en": "አልቦ ኃጥእ reads 'there is no sinner' (ኃጥእ የለም), but the book's Amharic is ኃጥእ ኣይደለም 'is not a sinner'. Which is meant?",
+          "ti": "አልቦ ኃጥእ 'ኃጥእ የለን' ተባሂሉ ይንበብ፣ ናይቲ መጽሓፍ ኣምሓርኛ ግን 'ኃጥእ ኣይደለም' (ኃጥእ ኣይኮነን) እዩ። ኣየናይ እዩ ዝተደልየ?",
+          "am": "አልቦ ኃጥእ 'ኃጥእ የለም' ተብሎ ይነበባል፤ የመጽሐፉ አማርኛ ግን 'ኃጥእ ኣይደለም' ነው። የትኛው ነው የታሰበው?"
+        },
+        {
+          "type": "note",
+          "mine": true,
+          "en": "ኪራም is a name: Hiram, king of Tyre, as the Amharic Bible spells it. p13 pairs it with ኣብርሃም again (ኣብርሃም ና ኪራም).",
+          "ti": "ኪራም ስም እዩ፤ ኪራም ንጉሥ ጢሮስ፣ ከምቲ መጽሓፍ ቅዱስ ብኣምሓርኛ ዝጽሕፎ። ገጽ ፲፫ እንደገና ምስ ኣብርሃም የጣምሮ (ኣብርሃም ና ኪራም)።",
+          "am": "ኪራም ስም ነው፤ የጢሮስ ንጉሥ ኪራም፣ የአማርኛ መጽሐፍ ቅዱስ እንደሚጽፈው። ገጽ ፲፫ እንደገና ከኣብርሃም ጋር ያጣምረዋል (ኣብርሃም ና ኪራም)።"
+        }
+      ]
+    },
+    {
+      "id": "memermeriya",
+      "title": "መመርመሪያ ማእሰርያ",
+      "name": { "en": "Any other word as binder", "ti": "ካልእ ቃል ከም ማእሰርያ", "am": "ሌላ ቃል እንደ ማእሰርያ" },
+      "blocks": [
+        { "type": "book", "page": 9, "text": "ሌሎች ግን ከ ቦዝ ኣንቀጽና ከ ‘ኣምጣነ’ በስተቀር ሁላቸው መመርመሪያ ማእሰርያ ይሆናሉ ፣ ለ ‘ውእቱ’ ቦታ የለውም ይላል።" },
+        {
+          "type": "text",
+          "en": "Beyond the 15, any word can close a sentence, except a ቦዝ verb ('having done …') and ኣምጣነ. Then it is a መመርመሪያ ማእሰርያ, labelled መ.ማእ or መመ ማእ. Usually it is a noun or an adjective said of the subject, and the sentence has no ውእቱ: as the book puts it, there is no place for ውእቱ. Two examples from later in the book:",
+          "ti": "ብዘይካቶም ፲፭፣ ብዘይካ ቦዝ ግስ ('…ኢሉ') ን ኣምጣነን ዝኾነ ቃል ንሓረግ ክዓጽዎ ይኽእል። ሽዑ መመርመሪያ ማእሰርያ ይበሃል፣ 'መ.ማእ' ወይ 'መመ ማእ' ተባሂሉ ይምልከት። መብዛሕትኡ ግዜ ብዛዕባ ባለቤት ዝንገር ስም ወይ ቅጽል እዩ፣ እቲ ሓረግ ድማ ውእቱ የብሉን፤ ከምቲ እቲ መጽሓፍ ዝብሎ፣ ንውእቱ ቦታ የብሉን። ካብቲ መጽሓፍ ክልተ ኣብነታት፦",
+          "am": "ከ፲፭ቱ ሌላ፣ ከቦዝ ግስ ('…ቶ') እና ከኣምጣነ በቀር ማንኛውም ቃል ዓረፍተ ነገሩን ሊዘጋ ይችላል። ያን ጊዜ መመርመሪያ ማእሰርያ ይባላል፤ 'መ.ማእ' ወይም 'መመ ማእ' ተብሎ ይመለከታል። ብዙውን ጊዜ ስለ ባለቤቱ የሚነገር ስም ወይም ቅጽል ነው፤ ዓረፍተ ነገሩም ውእቱ የለውም፤ መጽሐፉ እንደሚለው ለውእቱ ቦታ የለውም። ከመጽሐፉ ሁለት ምሳሌዎች፦"
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "page": 29, "printed": "ያሬድ<sup>ባቤ</sup>ማኅሌታይ<sup>ቅ</sup>ለ<sup>ደፊ</sup>እግዚኣብሔር<sup>የካህዘር</sup>ካህኑ<sup>መ.ማእ</sup>", "am": "ማኅሌታይ ያሬድ የእግዚኣብሔር ካህን ነው", "en": "Yared the hymn-singer is God's priest." },
+            { "page": 15, "printed": "ብጹዓን<sup>መማእ</sup>ጻድቃን<sup>ባቤ</sup>እስመ<sup>ና አስ</sup>እሙንቱ<sup>የጻድ አጸፋ</sup>ይቀውሙ<sup>አንቀ</sup>በ<sup>ማድ</sup>የማነ<sup>በወደ</sup>ክርስቶስ<sup>ዘር</sup>", "am": "ጻድቃን የተመሰገኑ ናቸው በክርስቶስ ቀኝ ይቆማሉና የተመሰገኑ ናቸው", "en": "Blessed are the righteous, for they will stand at the right hand of Christ." }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "In the first, ካህኑ 'his priest' binds: no ውእቱ is needed to say 'Yared is God's priest'. In the second, ብጹዓን 'blessed' binds, and the verb ይቀውሙ 'they will stand' is only an አንቀ inside the clause that እስመ opens ('for …').",
+          "ti": "ኣብቲ ቀዳማይ፣ ካህኑ 'ካህኑ' እዩ ዝኣስር፤ 'ያሬድ ካህን እግዚኣብሔር እዩ' ንምባል ውእቱ ኣየድልን። ኣብቲ ካልኣይ፣ ብጹዓን 'ብጹኣን' እዩ ዝኣስር፤ እቲ ግስ ይቀውሙ 'ደው ክብሉ እዮም' ድማ ኣብቲ እስመ ('ምኽንያቱ …') ዝኸፍቶ ንኡስ ሓረግ ዘሎ አንቀ ጥራይ እዩ።",
+          "am": "በመጀመሪያው፣ ካህኑ 'ካህኑ' ያስራል፤ 'ያሬድ የእግዚአብሔር ካህን ነው' ለማለት ውእቱ አያስፈልግም። በሁለተኛው፣ ብጹዓን 'ብፁዓን' ያስራል፤ ግሱ ይቀውሙ 'ይቆማሉ' ደግሞ እስመ ('…ና') በሚከፍተው ንዑስ ሐረግ ውስጥ ያለ አንቀ ብቻ ነው።"
+        }
+      ]
+    }
+  ],
+  "questions": ["L3", "11", "12", "13"]
+}
