@@ -26,9 +26,53 @@ function Forms({ forms }) {
   );
 }
 
+// The book's examples, sense by sense: the Ge'ez line, its translation and the printed reference.
+function Examples({ senses }) {
+  return (
+    <View style={styles.groups}>
+      {senses.map((s) => (
+        <View key={s.n} style={styles.sense}>
+          <Text style={styles.senseHead}>
+            {(s.n ? `${s.n}. ` : "") +
+              ["am", "ti", "en"]
+                .map((l) => (s.gloss?.[l] || []).map((g) => g.text).join("፣ "))
+                .filter(Boolean)
+                .join(" · ")}
+          </Text>
+          {s.examples.map((x, i) => (
+            <View key={i} style={styles.example}>
+              <Text style={styles.exText}>
+                {x.text}
+                {x.reference ? <Text style={styles.exRef}>{`  ${x.reference}`}</Text> : null}
+              </Text>
+              {x.translation?.en ? <Text style={styles.exTr}>{x.translation.en}</Text> : null}
+            </View>
+          ))}
+        </View>
+      ))}
+    </View>
+  );
+}
+
+function Toggle({ label, open, onPress }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="button"
+      accessibilityState={{ expanded: open }}
+      style={({ hovered }) => [styles.toggle, hovered && styles.toggleHover]}
+    >
+      <Text style={styles.toggleText}>{label}</Text>
+      <Icon name={open ? "chevron-up" : "chevron-down"} size={16} color={colors.primaryDark} />
+    </Pressable>
+  );
+}
+
 function LexiconWord({ word, showGloss, look, formsOpen = false }) {
   const t = useT();
   const [open, setOpen] = useState(formsOpen);
+  const [exOpen, setExOpen] = useState(false);
+  const withExamples = (word.senses || []).filter((s) => s.examples?.length);
   const heads = headsOf(word);
   return (
     <View style={styles.word}>
@@ -41,15 +85,10 @@ function LexiconWord({ word, showGloss, look, formsOpen = false }) {
           </View>
         ))}
         {showGloss && bookGloss(word) ? <Text style={styles.gloss}>{bookGloss(word)}</Text> : null}
-        <Pressable
-          onPress={() => setOpen(!open)}
-          accessibilityRole="button"
-          accessibilityState={{ expanded: open }}
-          style={({ hovered }) => [styles.toggle, hovered && styles.toggleHover]}
-        >
-          <Text style={styles.toggleText}>ርባታ</Text>
-          <Icon name={open ? "chevron-up" : "chevron-down"} size={16} color={colors.primaryDark} />
-        </Pressable>
+        <View style={styles.toggles}>
+          {withExamples.length ? <Toggle label="ምሳሌ" open={exOpen} onPress={() => setExOpen(!exOpen)} /> : null}
+          <Toggle label="ርባታ" open={open} onPress={() => setOpen(!open)} />
+        </View>
       </View>
       {word.openQuestions.length ? <Text style={styles.note}>{t("lex.checking")}</Text> : null}
       {open ? (
@@ -61,6 +100,7 @@ function LexiconWord({ word, showGloss, look, formsOpen = false }) {
           <Forms forms={word.forms} />
         )
       ) : null}
+      {exOpen ? <Examples senses={withExamples} /> : null}
     </View>
   );
 }
@@ -114,8 +154,14 @@ const styles = StyleSheet.create({
   chipHead: { fontFamily: fontFamily.ethiopicBold, fontSize: 15, lineHeight: 22, color: colors.textPrimary },
   chipMark: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, color: colors.accentDark },
   gloss: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, color: colors.textSecondary },
+  toggles: { marginLeft: "auto", flexDirection: "row", flexShrink: 0, gap: spacing.sm },
+  sense: { gap: 4 },
+  senseHead: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, lineHeight: 22, color: colors.textSecondary },
+  example: { gap: 2, paddingLeft: spacing.sm, borderLeftWidth: 2, borderLeftColor: colors.primaryLight },
+  exText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 17, lineHeight: 26, color: colors.textPrimary },
+  exRef: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, color: colors.accentDark },
+  exTr: { ...typography.caption, color: colors.textSecondary },
   toggle: {
-    marginLeft: "auto",
     flexDirection: "row",
     alignItems: "center",
     gap: 4,
