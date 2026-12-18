@@ -6,7 +6,6 @@ import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
 import { LexiconHeads, LexiconSection } from "./LexiconSection";
 import { useLexiconWord } from "../hooks/useLexicon";
-import { useLabPiece } from "../hooks/useLab";
 import { ReportMistake } from "./ReportMistake";
 import { toast } from "./Toast";
 import { Icon } from "./ui/Icon";
@@ -53,9 +52,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   const compact = useWindowDimensions().width < 600;
   // The book's word(s) with this spelling: their head chips sit under the headword; with
   // several (spelled alike, different heads) the chip picked chooses the ርባታ and examples.
-  // (The new card only: design lab piece "wordCard". Otherwise LexiconSection looks it up.)
-  const newCard = useLabPiece("wordCard");
-  const lex = useLexiconWord(newCard && tag === "ግዕዝ" ? word : "");
+  const lex = useLexiconWord(tag === "ግዕዝ" ? word : "");
   const [picked, setEntry] = useState(0);
   const entry = Math.max(0, Math.min(picked, lex.words.length - 1));
   const meaningText = (code) => meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ");

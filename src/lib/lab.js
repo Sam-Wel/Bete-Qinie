@@ -11,7 +11,6 @@ export const LAB_PIECES = [
   { key: "inkTitles", kept: true, label: "Ink-written titles", note: "A page's title is written in, as if by a reed pen." },
   { key: "goldTab", kept: true, label: "Gold-leaf tab", note: "On phones, the tab highlight is gold leaf." },
   { key: "victoryLight", kept: true, label: "Victory light", note: "Light rays behind the Boss Battle cross." },
-  { key: "wordCard", label: "New word card", note: "Dictionary and ግሲ cards: ርባታ or ምሳሌ, one at a time; the book's meanings as a list to tap open; one meaning language; ርባታ in three parts; words spelled alike side by side." },
 ];
 
 export const LAB_OFF = Object.freeze({ on: false, pieces: Object.freeze({}) });

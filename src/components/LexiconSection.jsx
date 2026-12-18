@@ -9,8 +9,6 @@ import { Icon } from "./ui/Icon";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
 import { CanonArch } from "./manuscript/CanonArch";
 import { useT } from "../hooks/useAppLanguage";
-import { useLabPiece } from "../hooks/useLab";
-import { LexiconSectionClassic } from "./LexiconSectionClassic";
 
 const LANGS = ["ti", "am", "en"];
 const LANG_NAMES = { ti: "ትግርኛ", am: "አማርኛ", en: "English" };
@@ -263,7 +261,7 @@ function LexiconWord({ word, look, formsOpen = false }) {
 // under the headword and passes `lex` and the word picked; on its own (the admin page)
 // this looks the word up and shows the chips above the panels. Nothing shows when the live
 // lexicon release has no such word.
-function LexiconSectionNew({ word, look, formsOpen, lex, selected }) {
+export function LexiconSection({ word, look, formsOpen, lex, selected }) {
   const t = useT();
   const router = useRouter();
   const own = useLexiconWord(lex ? "" : word);
@@ -293,12 +291,6 @@ function LexiconSectionNew({ word, look, formsOpen, lex, selected }) {
       <LexiconWord key={entry.id} word={entry} look={look} formsOpen={formsOpen} />
     </View>
   );
-}
-
-// The new card is on trial in the design lab (piece "wordCard"); everyone else keeps the
-// card as it was.
-export function LexiconSection(props) {
-  return useLabPiece("wordCard") ? <LexiconSectionNew {...props} /> : <LexiconSectionClassic word={props.word} look={props.look} formsOpen={props.formsOpen} />;
 }
 
 const styles = StyleSheet.create({
