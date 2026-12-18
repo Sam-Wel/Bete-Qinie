@@ -186,7 +186,8 @@ export default function About() {
         </View>
       </View>
       <Text style={styles.label}>{t("colophon.books")}</Text>
-      <Text style={styles.body}>መጽሐፈ ግስ ወሰዋስው · ፈለገ ግስ</Text>
+      <Text style={styles.body}>መጽሐፈ ግስ ወሰዋስው · ፈለገ ግስ · መጽሐፈ ግስ ወሰዋስው (ዘማር ይስሐቅ)</Text>
+      <Text style={styles.body}>{t("colophon.bible")}</Text>
       <Text style={styles.label}>{t("colophon.paintings")}</Text>
       {PAINTINGS.map((art) => (
         <Text key={art.base} style={styles.credit}>

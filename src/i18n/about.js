@@ -62,6 +62,11 @@ export const ABOUT = {
   "colophon.data": { en: "Dictionary data", ti: "ሓበሬታ መዝገበ ቃላት", am: "የመዝገበ ቃላት መረጃ" },
   "colophon.released": { en: "{v} · released {date}", ti: "{v} · ዝወጸሉ {date}", am: "{v} · የወጣበት {date}" },
   "colophon.books": { en: "Reference books", ti: "መወከሲ መጻሕፍቲ", am: "የማጣቀሻ መጻሕፍት" },
+  "colophon.bible": {
+    en: "Bible passages beside the examples: the Amharic 2000 (ሰማንያ አሐዱ) and Tigrinya ትመ15 Bibles, © Bible Society of Ethiopia.",
+    ti: "ኣብ ጎኒ ኣብነታት ዘለዉ ጥቕስታት መጽሓፍ ቅዱስ፦ ካብ ናይ ኣምሓርኛ 2000 (ሰማንያ አሐዱ) ከምኡውን ናይ ትግርኛ ትመ15 መጽሓፍ ቅዱስ፡ © ማሕበር መጽሓፍ ቅዱስ ኢትዮጵያ።",
+    am: "ከምሳሌዎቹ ጎን ያሉት የመጽሐፍ ቅዱስ ጥቅሶች፦ ከአማርኛ 2000 (ሰማንያ አሐዱ) እና ከትግርኛ ትመ15 መጽሐፍ ቅዱስ፣ © የኢትዮጵያ መጽሐፍ ቅዱስ ማኅበር።",
+  },
   "colophon.paintings": { en: "Paintings", ti: "ስእልታት", am: "ሥዕሎች" },
   "colophon.contact": { en: "Contact", ti: "ርክብ", am: "አድራሻ" },
   "colophon.write": { en: "Questions, corrections, or ideas for ቤተ ቅኔ? Write to:", ti: "ንቤተ ቅኔ ሕቶ፡ መእረምታ ወይ ሓሳብ ኣለኩም? ናብዚ ጽሓፉ፦", am: "ለቤተ ቅኔ ጥያቄ፣ እርማት ወይም ሐሳብ አለዎት? ወደዚህ ይጻፉ፤" },

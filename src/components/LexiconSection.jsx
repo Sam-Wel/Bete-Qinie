@@ -45,6 +45,13 @@ function Examples({ senses }) {
                 {x.text}
                 {x.reference ? <Text style={styles.exRef}>{`  ${x.reference}`}</Text> : null}
               </Text>
+              {["ti", "am"].map((l) =>
+                x.bible?.[l]?.text ? (
+                  <Text key={l} style={styles.exBible}>
+                    {x.bible[l].text}
+                  </Text>
+                ) : null,
+              )}
               {x.translation?.en ? <Text style={styles.exTr}>{x.translation.en}</Text> : null}
             </View>
           ))}
@@ -161,6 +168,7 @@ const styles = StyleSheet.create({
   exText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 17, lineHeight: 26, color: colors.textPrimary },
   exRef: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, color: colors.accentDark },
   exTr: { ...typography.caption, color: colors.textSecondary },
+  exBible: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 23, color: colors.textSecondary },
   toggle: {
     flexDirection: "row",
     alignItems: "center",
