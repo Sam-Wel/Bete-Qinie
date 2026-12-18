@@ -38,6 +38,10 @@ export const DICTIONARY = {
   "lex.noForms": { en: "No forms printed for this word.", ti: "ነዚ ቃል ዝተሓትመ ርባታ የለን።", am: "ለዚህ ቃል የታተመ ርባታ የለም።" },
   "lex.signIn": { en: "Sign in to use the dictionary.", ti: "ነዚ መዝገበ ቃላት ንምጥቃም እተዉ።", am: "መዝገበ ቃላቱን ለመጠቀም ይግቡ።" },
   "lex.limit": { en: "Daily limit reached. Please try again tomorrow.", ti: "ናይ ሎሚ ደረት ተኸዲኑ ኣሎ። ጽባሕ ደጊምኩም ፈትኑ።", am: "የዛሬ ገደብ ደርሷል። እባክዎ ነገ ይሞክሩ።" },
+  "lex.meaningsIn": { en: "Meanings in", ti: "ትርጉም ብ", am: "ትርጉም በ" },
+  "lex.bookSenses": { en: "Meanings in the book", ti: "ትርጉማት ብመጽሐፍ", am: "በመጽሐፉ ያሉ ትርጉሞች" },
+  "lex.allSenses": { en: "Show all {n}", ti: "ኩሉ {n} ኣርኢ", am: "ሁሉንም {n} አሳይ" },
+  "lex.fewer": { en: "Show fewer", ti: "ውሑድ ኣርኢ", am: "ያነሰ አሳይ" },
   "lex.checking": { en: "Some of this entry is still being checked.", ti: "ገለ ክፋል ናይዚ ቃል ገና ይምርመር ኣሎ።", am: "የዚህ ቃል አንዳንድ ክፍል ገና እየተመረመረ ነው።" },
 
   "report.link": { en: "Report a mistake", ti: "ጌጋ ሓብሩ", am: "ስህተት ያሳውቁ" },

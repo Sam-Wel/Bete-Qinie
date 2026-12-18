@@ -1,9 +1,12 @@
+import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useWindowDimensions } from "../hooks/useWindowDimensions";
 import { router } from "expo-router";
 import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
-import { LexiconSection } from "./LexiconSection";
+import { LexiconHeads, LexiconSection } from "./LexiconSection";
+import { useLexiconWord } from "../hooks/useLexicon";
+import { useLabPiece } from "../hooks/useLab";
 import { ReportMistake } from "./ReportMistake";
 import { toast } from "./Toast";
 import { Icon } from "./ui/Icon";
@@ -48,6 +51,13 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   const tiles = LANGUAGE_ORDER.filter((code) => meanings[code]?.length);
   // Phones: one panel with a row per language, so a word fits on screen with its ርባታ.
   const compact = useWindowDimensions().width < 600;
+  // The book's word(s) with this spelling: their head chips sit under the headword; with
+  // several (spelled alike, different heads) the chip picked chooses the ርባታ and examples.
+  // (The new card only: design lab piece "wordCard". Otherwise LexiconSection looks it up.)
+  const newCard = useLabPiece("wordCard");
+  const lex = useLexiconWord(newCard && tag === "ግዕዝ" ? word : "");
+  const [picked, setEntry] = useState(0);
+  const entry = Math.max(0, Math.min(picked, lex.words.length - 1));
   const meaningText = (code) => meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ");
 
   return (
@@ -80,6 +90,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
           </Pressable>
         ) : null}
       </View>
+      {lex.words.length ? <LexiconHeads entries={lex.words} selected={entry} onSelect={setEntry} /> : null}
 
       {tiles.length && compact ? (
         <View style={styles.rows}>
@@ -105,7 +116,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
         <Text style={styles.none}>{t("card.noTranslations")}</Text>
       )}
 
-      {tag === "ግዕዝ" ? <LexiconSection word={word} look={look} formsOpen={formsOpen} /> : null}
+      {tag === "ግዕዝ" ? <LexiconSection word={word} look={look} formsOpen={formsOpen} lex={lex} selected={entry} /> : null}
 
       {examples.length ? (
         <View style={styles.examples}>

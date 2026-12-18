@@ -8,7 +8,7 @@ import { TRIAL_PIECES } from "../lib/lab";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 
 // The design lab's panel: a small "Lab" button, only on a device that opened the app
-// with ?lab=1, and a sheet of switches for the motion pieces being tried.
+// with ?lab=1, and a sheet of switches for the pieces being tried.
 export function DesignLab() {
   const lab = useLab();
   const [open, setOpen] = useState(false);
@@ -21,7 +21,7 @@ export function DesignLab() {
       <Sheet visible={open} onClose={() => setOpen(false)} label="Design lab">
         <View style={styles.body}>
           <Text style={styles.title}>Design lab</Text>
-          <Text style={styles.note}>{TRIAL_PIECES.length ? "Motion being tried, on this device only. Switch pieces on to see them." : "Nothing on trial right now. Every piece so far is kept and on for everyone."}</Text>
+          <Text style={styles.note}>{TRIAL_PIECES.length ? "Pieces being tried, on this device only. Switch them on to see them." : "Nothing on trial right now. Every piece so far is kept and on for everyone."}</Text>
           {TRIAL_PIECES.map((p) => {
             const on = lab.pieces[p.key] === true;
             return (

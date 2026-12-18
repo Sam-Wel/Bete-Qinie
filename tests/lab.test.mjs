@@ -30,5 +30,9 @@ test("kept pieces are on for everyone; a trial piece needs the lab and its switc
   assert.equal(pieceOn({ on: false, pieces: { trial: true } }, "trial"), false);
   assert.equal(pieceOn({ on: true, pieces: {} }, "trial"), false);
   assert.equal(pieceOn(LAB_OFF, "unknown"), false);
-  assert.equal(LAB_PIECES.length, 5);
+  assert.equal(LAB_PIECES.length, 6);
+  // The new word card is on trial: everyone else keeps the old card.
+  assert.equal(pieceOn(LAB_OFF, "wordCard"), false);
+  assert.equal(pieceOn(LAB_SERVER, "wordCard"), false);
+  assert.equal(pieceOn({ on: true, pieces: { wordCard: true } }, "wordCard"), true);
 });

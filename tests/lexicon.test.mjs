@@ -7,6 +7,7 @@ import {
   LOOK_ALIKE,
   bookGloss,
   buildLexicon,
+  formParts,
   formsByName,
   headItems,
   headPattern,
@@ -124,6 +125,23 @@ test("forms are grouped by name in ርባታ order", () => {
   assert.deepEqual(groups.map((g) => g.slot), ["perfect", "wusta_m_sg", "wusta_f_pl", "baed_qitsl"]);
   assert.deepEqual(groups[1].forms, ["ሥዩብ", "ሠያብ"]);
   assert.equal(groups[2].label, "ውስጠ ዘ · ለሴት በብዙ");
+});
+
+test("every form gets a Ge'ez name, and the ርባታ splits into its three parts", () => {
+  const forms = [
+    { form: "ሐረመ", slot: "perfect", traditional_name: "ሓላፊ አንቀጽ" },
+    { form: "የሐርም", slot: "imperfect", traditional_name: null },
+    { form: "ሕሩም", slot: "wusta_m_sg", traditional_name: "ውስጠ ዘ" },
+    { form: "ሐረምት", slot: "medbel", traditional_name: "መድበል" },
+  ];
+  const groups = formsByName(forms);
+  assert.equal(groups[1].label, "ካልአይ አንቀጽ");
+  assert.ok(groups.every((g) => /[ሀ-፿]/.test(g.label)), "no slot key leaks in as a label");
+  assert.deepEqual(formParts(forms).map((p) => [p.key, p.groups.map((g) => g.slot)]), [
+    ["verb", ["perfect", "imperfect"]],
+    ["wusta", ["wusta_m_sg"]],
+    ["noun", ["medbel"]],
+  ]);
 });
 
 test("isDailyLimit recognises the database's daily-limit error only", () => {

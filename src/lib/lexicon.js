@@ -183,13 +183,52 @@ export function headPattern(lexicon, head) {
 
 const WUSTA_NAMES = { wusta_m_sg: "ውስጠ ዘ", wusta_m_pl: "ውስጠ ዘ · በብዙ", wusta_f_sg: "ውስጠ ዘ · ለሴት", wusta_f_pl: "ውስጠ ዘ · ለሴት በብዙ" };
 
+// Each slot's name as the lexicon's ርባታ table gives it (geez-lexicon arist/arist.json),
+// so a form whose book printed no name still gets a Ge'ez one, never the slot key.
+export const SLOT_NAMES = {
+  perfect: "ሓላፊ አንቀጽ",
+  imperfect: "ካልአይ አንቀጽ",
+  zend: "ዘንድ አንቀጽ",
+  tezaz: "ትእዛዝ",
+  nus: "ንኡስ አንቀጽ",
+  boz: "ቦ ዘዓንቀጽ",
+  ...WUSTA_NAMES,
+  baed_qitsl: "ባዕድ ቅጽል",
+  medbel: "መድበል",
+  sabi_zer: "ሳቢ ዘር",
+  baed_zer: "ባዕድ ዘር",
+  zemed_zer: "ዘመድ ዘር",
+  tire_zer: "ጥሬ ዘር",
+  tire_mielad: "ጥሬ ምእላድ",
+  mielad: "ምእላድ",
+  plural: "በብዙ",
+};
+
+// The ርባታ in three parts: the verb's own forms, the ውስጠ ዘ participles, and the nouns.
+export const SLOT_PARTS = [
+  { key: "verb", label: "አንቀጽ", slots: ["perfect", "imperfect", "zend", "tezaz", "nus", "boz"] },
+  { key: "wusta", label: "ውስጠ ዘ", slots: ["wusta_m_sg", "wusta_m_pl", "wusta_f_sg", "wusta_f_pl"] },
+  { key: "noun", label: "ቅጽል ወዘር", slots: ["baed_qitsl", "medbel", "sabi_zer", "baed_zer", "zemed_zer", "tire_zer", "tire_mielad", "mielad", "plural"] },
+];
+
+// formsByName's groups split into SLOT_PARTS (empty parts left out; unknown slots go last
+// as a part of their own): [{ key, label, groups }].
+export function formParts(forms) {
+  const groups = formsByName(forms);
+  const parts = SLOT_PARTS.map((p) => ({ key: p.key, label: p.label, groups: groups.filter((g) => p.slots.includes(g.slot)) }));
+  const known = new Set(SLOT_PARTS.flatMap((p) => p.slots));
+  const rest = groups.filter((g) => !known.has(g.slot));
+  if (rest.length) parts.push({ key: "other", label: "", groups: rest });
+  return parts.filter((p) => p.groups.length);
+}
+
 // A word's printed forms grouped for display, in ርባታ order:
 // [{ slot, label, forms: [text] }]. forms: a word's forms (lexicon_word), ordered by n.
 export function formsByName(forms) {
   const groups = new Map();
   for (const f of forms || []) {
     const key = f.slot || "other";
-    if (!groups.has(key)) groups.set(key, { slot: key, label: WUSTA_NAMES[key] || f.traditional_name || f.book_label || key, forms: [] });
+    if (!groups.has(key)) groups.set(key, { slot: key, label: SLOT_NAMES[key] || f.traditional_name || f.book_label || key, forms: [] });
     const g = groups.get(key);
     if (!g.forms.includes(f.form)) g.forms.push(f.form);
   }
