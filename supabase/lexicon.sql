@@ -1,3 +1,8 @@
+-- !!! WARNING !!! Re-running this file REOPENS public read: it recreates the
+-- "viewable by everyone" policies on the lexicon tables and the grants for anon, which
+-- lets anyone download the whole lexicon. After running it, ALWAYS re-run PART 2 of
+-- supabase/lexicon_lockdown.sql straight away.
+--
 -- Bete Qinie: Ge'ez lexicon releases (verb heads, ርባታ forms, head tables)
 --
 -- Run this once in the Supabase SQL editor. Safe to run again.

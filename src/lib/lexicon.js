@@ -1,7 +1,7 @@
 // The Ge'ez lexicon in the app: verbs with the head (ርእስ) they follow, read from
 // the book's printed class marks, and their printed forms with ርባታ slots. The data
-// comes from a "core" release of ~/Projects/geez-lexicon (see supabase/lexicon.sql and
-// scripts/import-lexicon.mjs). Pure functions, like verbQuiz.js, so they can be tested.
+// comes from a "core" release of ~/Projects/geez-lexicon (see supabase/lexicon.sql,
+// supabase/lexicon_lockdown.sql and scripts/import-lexicon.mjs). Pure functions, like verbQuiz.js, so they can be tested.
 
 import { shuffle } from "./verbQuiz";
 
@@ -25,27 +25,32 @@ export const PATTERN_SLOTS = ["perfect", "imperfect", "zend", "nus"];
 
 const clean = (text) => (text || "").trim();
 
-// rows: lexicon_current_words rows { lex_id, headword, spellings, heads, senses, open_questions, sources }.
-// heads: the release's head tables [{ head, gloss, branch_of, book_labels, slots: [{ slot, name, forms, gloss }] }].
-export function buildLexicon(rows, heads = []) {
-  const words = rows.map((r) => ({
+// One word from the database functions (lexicon_word, lexicon_head_quiz, lexicon_links):
+// { lex_id, headword, spellings, heads, senses, open_questions, forms? }.
+export function wordFromRow(r) {
+  return {
     id: r.lex_id,
     headword: clean(r.headword),
     spellings: [...new Set([r.headword, ...(r.spellings || [])].map(clean).filter(Boolean))],
     heads: (r.heads || []).filter((h) => h && h.class),
     senses: r.senses || [],
     openQuestions: r.open_questions || [],
-    sources: r.sources || [],
-  }));
-  const byId = Object.fromEntries(words.map((w) => [w.id, w]));
-  const bySpelling = {};
-  for (const w of words) for (const s of w.spellings) (bySpelling[s] = bySpelling[s] || []).push(w);
-  const headTables = Object.fromEntries((heads || []).map((h) => [h.head, h]));
-  return { words, byId, bySpelling, heads: headTables };
+    forms: r.forms || [],
+  };
 }
 
-// Lexicon words spelled this way (a spelling can belong to two homographs).
-export const lookup = (lexicon, spelling) => (lexicon ? lexicon.bySpelling[clean(spelling)] || [] : []);
+// rows: database function rows (see wordFromRow); the words are only those the screen asked for.
+// heads: the release's head tables [{ head, gloss, branch_of, book_labels, slots: [{ slot, name, forms, gloss }] }].
+export function buildLexicon(rows, heads = []) {
+  const words = rows.map(wordFromRow);
+  const byId = Object.fromEntries(words.map((w) => [w.id, w]));
+  const headTables = Object.fromEntries((heads || []).map((h) => [h.head, h]));
+  return { words, byId, heads: headTables };
+}
+
+// The database raises 'lexicon_daily_limit' (supabase/lexicon_lockdown.sql) when a signed-in
+// user has used the day's calls.
+export const isDailyLimit = (error) => /lexicon_daily_limit/.test(String(error?.message ?? error ?? ""));
 
 // The distinct heads of a word, in HEAD_ORDER, with the book's mark for each.
 export function headsOf(word) {
@@ -179,7 +184,7 @@ export function headPattern(lexicon, head) {
 const WUSTA_NAMES = { wusta_m_sg: "ውስጠ ዘ", wusta_m_pl: "ውስጠ ዘ · በብዙ", wusta_f_sg: "ውስጠ ዘ · ለሴት", wusta_f_pl: "ውስጠ ዘ · ለሴት በብዙ" };
 
 // A word's printed forms grouped for display, in ርባታ order:
-// [{ slot, label, forms: [text] }]. forms: lexicon_current_forms rows ordered by n.
+// [{ slot, label, forms: [text] }]. forms: a word's forms (lexicon_word), ordered by n.
 export function formsByName(forms) {
   const groups = new Map();
   for (const f of forms || []) {

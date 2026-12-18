@@ -1,19 +1,17 @@
 import { useState } from "react";
-import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
-import { useLexicon, useLexiconForms } from "../hooks/useLexicon";
-import { bookGloss, formsByName, headsOf, lookup } from "../lib/lexicon";
+import { useRouter } from "expo-router";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import { useLexiconWord } from "../hooks/useLexicon";
+import { bookGloss, formsByName, headsOf } from "../lib/lexicon";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
 import { CanonArch } from "./manuscript/CanonArch";
 import { useT } from "../hooks/useAppLanguage";
 
-// The book's ርባታ of one lexicon word: its printed forms grouped by name, loaded on open.
-function Forms({ lexId }) {
+// The book's ርባታ of one lexicon word: its printed forms grouped by name.
+function Forms({ forms }) {
   const t = useT();
-  const { forms, error, loading } = useLexiconForms(lexId);
-  if (loading) return <ActivityIndicator color={colors.primary} style={{ alignSelf: "flex-start" }} />;
-  if (error) return <Text style={styles.note}>{error}</Text>;
   const groups = formsByName(forms);
   if (!groups.length) return <Text style={styles.note}>{t("lex.noForms")}</Text>;
   return (
@@ -57,10 +55,10 @@ function LexiconWord({ word, showGloss, look, formsOpen = false }) {
       {open ? (
         look === "manuscript" ? (
           <CanonArch>
-            <Forms lexId={word.id} />
+            <Forms forms={word.forms} />
           </CanonArch>
         ) : (
-          <Forms lexId={word.id} />
+          <Forms forms={word.forms} />
         )
       ) : null}
     </View>
@@ -71,8 +69,23 @@ function LexiconWord({ word, showGloss, look, formsOpen = false }) {
 // printed forms. Shown on Dictionary and ግሲ word cards when the live lexicon release
 // has the word; nothing is shown otherwise. The source and data version are on the About page.
 export function LexiconSection({ word, look, formsOpen }) {
-  const { lexicon } = useLexicon();
-  const matches = lookup(lexicon, word);
+  const t = useT();
+  const router = useRouter();
+  const { words: matches, needsSignIn, limitReached } = useLexiconWord(word);
+  if (needsSignIn || limitReached) {
+    return (
+      <View style={styles.section}>
+        <OrnamentDivider />
+        {needsSignIn ? (
+          <Pressable onPress={() => router.navigate("/auth/sign-in")} accessibilityRole="link">
+            <Text style={[styles.note, styles.link]}>{t("lex.signIn")}</Text>
+          </Pressable>
+        ) : (
+          <Text style={styles.note}>{t("lex.limit")}</Text>
+        )}
+      </View>
+    );
+  }
   if (!matches.length) return null;
   return (
     <View style={styles.section}>
@@ -119,4 +132,5 @@ const styles = StyleSheet.create({
   groupName: { fontFamily: fontFamily.ethiopicBold, fontSize: 13, color: colors.textSecondary, minWidth: 110 },
   groupForms: { fontFamily: fontFamily.ethiopicRegular, fontSize: 17, lineHeight: 26, color: colors.textPrimary, flexShrink: 1 },
   note: { ...typography.caption, color: colors.textSecondary },
+  link: { textDecorationLine: "underline", color: colors.primaryDark },
 });

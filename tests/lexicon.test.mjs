@@ -14,8 +14,8 @@ import {
   headsOf,
   isRightHead,
   linkToBank,
-  lookup,
   pickBalanced,
+  isDailyLimit,
 } from "../src/lib/lexicon.js";
 
 // A slice of the real data-v0.3.0 release (all 8 heads, words the verbs fixture
@@ -25,12 +25,6 @@ const fixture = JSON.parse(readFileSync(new URL("./fixtures/lexicon.json", impor
 const lexicon = buildLexicon(fixture.rows, fixture.heads);
 const links = linkToBank(lexicon, bank);
 const items = headItems(lexicon, links);
-
-test("words are found by any of their spellings", () => {
-  assert.deepEqual(lookup(lexicon, "ሤበ").map((w) => w.id), ["shayaba"]);
-  assert.deepEqual(lookup(lexicon, " ሠይበ ").map((w) => w.id), ["shayaba"]);
-  assert.deepEqual(lookup(lexicon, "ሀሀሀ"), []);
-});
 
 test("a word's heads come in head order with the book's mark", () => {
   assert.deepEqual(headsOf(lexicon.byId.shayaba), [
@@ -130,4 +124,10 @@ test("forms are grouped by name in ርባታ order", () => {
   assert.deepEqual(groups.map((g) => g.slot), ["perfect", "wusta_m_sg", "wusta_f_pl", "baed_qitsl"]);
   assert.deepEqual(groups[1].forms, ["ሥዩብ", "ሠያብ"]);
   assert.equal(groups[2].label, "ውስጠ ዘ · ለሴት በብዙ");
+});
+
+test("isDailyLimit recognises the database's daily-limit error only", () => {
+  assert.equal(isDailyLimit({ message: "lexicon_daily_limit" }), true);
+  assert.equal(isDailyLimit({ message: "lexicon_sign_in_required" }), false);
+  assert.equal(isDailyLimit(null), false);
 });

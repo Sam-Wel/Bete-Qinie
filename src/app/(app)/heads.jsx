@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { ActivityIndicator, StyleSheet, Text, View } from "react-native";
 import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
 import { Button } from "../../components/ui";
@@ -7,7 +7,9 @@ import { Choices } from "../../components/games/Choices";
 import { GameResults } from "../../components/games/GameResults";
 import { Meanings } from "../../components/verbQuiz/QuizPlay";
 import { shared } from "../../components/verbQuiz/shared";
-import { useLexicon } from "../../hooks/useLexicon";
+import { fetchHeadQuiz, useLexicon } from "../../hooks/useLexicon";
+import { useAuth } from "../../context/AuthContext";
+import { useRouter } from "expo-router";
 import { useVerbGame } from "../../hooks/useVerbGame";
 import {
   HEAD_DIFFICULTIES,
@@ -20,6 +22,7 @@ import {
   pickBalanced,
 } from "../../lib/lexicon";
 import { LANGUAGES } from "../../lib/verbQuiz";
+import { isDailyLimit } from "../../lib/lexicon";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { useT } from "../../hooks/useAppLanguage";
 
@@ -49,15 +52,39 @@ export default function Heads() {
   const t = useT();
   const game = useVerbGame("verb_heads");
   const { lexicon, release, available, loading } = useLexicon();
+  const { user, loading: authLoading } = useAuth();
+  const router = useRouter();
+  const [limited, setLimited] = useState(false);
   const [difficulty, setDifficulty] = useState("easy");
   const [round, setRound] = useState(null); // { questions, index, chosen, right, streak, best, score, missed }
   const [result, setResult] = useState(null);
 
-  const links = useMemo(() => (lexicon && game.bank ? linkToBank(lexicon, game.bank) : {}), [lexicon, game.bank]);
-  const items = useMemo(() => (lexicon ? headItems(lexicon, links) : []), [lexicon, links]);
+  const [starting, setStarting] = useState(false);
+  const [failed, setFailed] = useState(false);
   const langs = [game.lang, ...LANGUAGES.map((l) => l.code).filter((c) => c !== game.lang)];
 
-  const start = () => {
+  const start = async () => {
+    if (starting) return;
+    setStarting(true);
+    setFailed(false);
+    setLimited(false);
+    let items;
+    try {
+      // A fresh random draw from the database, plus today's words (focus) so they come first.
+      const focus = game.bank && game.focusIds ? game.bank.words.filter((e) => game.focusIds.has(e.id)).map((e) => e.word) : [];
+      const drawn = await fetchHeadQuiz(focus);
+      items = headItems(drawn, game.bank ? linkToBank(drawn, game.bank) : {});
+    } catch (err) {
+      if (isDailyLimit(err)) setLimited(true);
+      else setFailed(true);
+      setStarting(false);
+      return;
+    }
+    setStarting(false);
+    if (items.length < 4) {
+      setFailed(true);
+      return;
+    }
     const picked = pickBalanced(items, Math.min(ROUND, items.length), Math.random, game.focusIds);
     setRound({
       questions: picked.map((item) => headQuestion(item, difficulty)),
@@ -195,19 +222,20 @@ export default function Heads() {
       </View>
     );
   } else {
-    const ready = available && items.length >= 4;
+    const signedOut = !authLoading && !user;
+    const ready = available && !starting && !signedOut && !limited;
     body = (
       <StartCard
         emoji="📜"
         lead={t("heads.lead")}
         rules={[
           ...t("heads.rules"),
-          ready ? t("heads.count", { n: items.length }) : null,
+          ready && release?.words ? t("heads.count", { n: release.words }) : null,
         ].filter(Boolean)}
         best={game.best}
         onStart={start}
         disabled={!ready}
-        note={ready ? null : t("heads.notLoaded")}
+        note={signedOut ? t("lex.signIn") : limited ? t("lex.limit") : failed || (!available && !loading) ? t("heads.notLoaded") : null}
       >
         <LanguagePicker lang={game.lang} onChange={game.setLang} />
         <FocusPicker game={game} />

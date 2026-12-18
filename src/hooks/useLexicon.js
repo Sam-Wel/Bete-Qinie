@@ -1,70 +1,47 @@
 import { useEffect, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { supabase } from "../lib/supabaseClient";
-import { fetchAll } from "../lib/fetchAll";
-import { buildLexicon } from "../lib/lexicon";
+import { buildLexicon, isDailyLimit, wordFromRow } from "../lib/lexicon";
+import { useAuth } from "../context/AuthContext";
 import { HOUR, onResume } from "../lib/appResume";
 
-// The live Ge'ez lexicon release: which release it is, and its verbs (heads, glosses,
-// open questions). Words are cached on the device per release tag, so a new release
-// loads fresh by itself and an old cache is never shown for a newer release. Until
-// supabase/lexicon.sql has been run (or while nothing is live) `available` is false
-// and the features that use the lexicon stay hidden.
+// The live Ge'ez lexicon release, and the words a screen asks for. The app never
+// downloads the lexicon: it asks the database for the release's meta (lexicon_release),
+// one word at a time (lexicon_word), or a few game questions (lexicon_head_quiz,
+// lexicon_links); see supabase/lexicon_lockdown.sql. Words are kept in memory for the
+// session. Until that file is run (or while nothing is live) `available` is false and
+// the features that use the lexicon stay hidden.
 
-const CACHE_PREFIX = "bete-qinie:lexicon:";
-const CURRENT_KEY = `${CACHE_PREFIX}current`;
-
-let memory = null; // { available, release, lexicon }
-let pending = null;
-const listeners = new Set();
-
-async function readCache(tag) {
-  try {
-    const cached = JSON.parse((await AsyncStorage.getItem(CACHE_PREFIX + tag)) || "null");
-    return cached?.rows && cached?.release ? cached : null;
-  } catch {
-    return null;
-  }
+// The whole-lexicon cache older versions kept on the device: not used any more.
+let cleaned = false;
+function removeOldCache() {
+  if (cleaned) return;
+  cleaned = true;
+  AsyncStorage.getAllKeys()
+    .then((keys) => AsyncStorage.multiRemove(keys.filter((k) => k.startsWith("bete-qinie:lexicon:"))))
+    .catch(() => {});
 }
 
-async function loadLexicon() {
-  const { data: release, error } = await supabase
-    .from("lexicon_releases")
-    .select("tag, version, released_on, words, forms, heads")
-    .eq("is_current", true)
-    .maybeSingle();
+let memory = null; // { available, release, lexicon: { heads } }
+let pending = null;
+const listeners = new Set();
+const wordMemory = new Map(); // spelling → [word]
+const linksMemory = new Map(); // focus spellings → link rows
 
-  if (error) {
-    // Offline, or the tables don't exist yet: use the last live release seen on this device.
-    const tag = await AsyncStorage.getItem(CURRENT_KEY).catch(() => null);
-    const cached = tag ? await readCache(tag) : null;
-    return cached
-      ? { available: true, release: cached.release, lexicon: buildLexicon(cached.rows, cached.release.heads) }
-      : { available: false, release: null, lexicon: null };
-  }
-  if (!release) return { available: false, release: null, lexicon: null };
-
-  const cached = await readCache(release.tag);
-  if (cached) return { available: true, release, lexicon: buildLexicon(cached.rows, release.heads) };
-
-  const rows = await fetchAll(() =>
-    supabase
-      .from("lexicon_current_words")
-      .select("lex_id, headword, spellings, heads, senses, open_questions, sources")
-      .order("lex_id")
-  );
-  const previous = await AsyncStorage.getItem(CURRENT_KEY).catch(() => null);
-  AsyncStorage.setItem(CACHE_PREFIX + release.tag, JSON.stringify({ release, rows })).catch(() => {});
-  AsyncStorage.setItem(CURRENT_KEY, release.tag).catch(() => {});
-  if (previous && previous !== release.tag) AsyncStorage.removeItem(CACHE_PREFIX + previous).catch(() => {});
-  return { available: true, release, lexicon: buildLexicon(rows, release.heads) };
+async function loadRelease() {
+  const { data, error } = await supabase.rpc("lexicon_release");
+  const release = error ? null : Array.isArray(data) ? data[0] : data;
+  return release
+    ? { available: true, release, lexicon: buildLexicon([], release.heads) }
+    : { available: false, release: null, lexicon: null };
 }
 
 function ensureLoaded() {
   if (memory || pending) return;
-  pending = loadLexicon()
+  removeOldCache();
+  pending = loadRelease()
     .catch((err) => {
-      console.error("Error loading the lexicon:", err);
+      console.error("Error loading the lexicon release:", err);
       return { available: false, release: null, lexicon: null };
     })
     .then((result) => {
@@ -81,15 +58,17 @@ function watchForRelease() {
   watching = true;
   onResume(async (away) => {
     if (away < HOUR || !memory || pending) return;
-    const { data, error } = await supabase.from("lexicon_releases").select("tag").eq("is_current", true).maybeSingle();
-    if (error || (data?.tag ?? null) === (memory.release?.tag ?? null)) return;
+    const { data, error } = await supabase.rpc("lexicon_release");
+    const tag = (Array.isArray(data) ? data[0] : data)?.tag ?? null;
+    if (error || tag === (memory.release?.tag ?? null)) return;
     memory = null;
-    formsMemory.clear();
+    wordMemory.clear();
     ensureLoaded();
   });
 }
 
-// { lexicon, release, available, loading }. One request per app session, shared by every caller.
+// { release, lexicon, available, loading }. One request per app session, shared by every caller.
+// lexicon only carries the head tables (lexicon.heads), for headPattern.
 export function useLexicon() {
   const [state, setState] = useState(memory);
 
@@ -111,37 +90,70 @@ export function useLexicon() {
   };
 }
 
-const formsMemory = new Map(); // lex id → forms
-
-// One word's printed forms (lexicon_current_forms rows, in printed order), loaded when asked for.
-export function useLexiconForms(lexId, enabled = true) {
-  const [forms, setForms] = useState(lexId ? formsMemory.get(lexId) ?? null : null);
-  const [error, setError] = useState(null);
+// The lexicon words spelled this way, with their printed forms (at most 3: a spelling can
+// belong to homographs). Signed-in users only (the database refuses others, and every
+// call counts against a daily cap), so signed-out visitors get needsSignIn and no request.
+// { words, loading, needsSignIn, limitReached }; words is [] when there are none.
+export function useLexiconWord(spelling) {
+  const { user, loading: authLoading } = useAuth();
+  const key = (spelling || "").trim();
+  const [words, setWords] = useState(key ? wordMemory.get(key) ?? null : []);
+  const [limitReached, setLimitReached] = useState(false);
+  const signedIn = Boolean(user);
 
   useEffect(() => {
-    if (!lexId || !enabled || formsMemory.has(lexId)) {
-      if (lexId && formsMemory.has(lexId)) setForms(formsMemory.get(lexId));
+    setLimitReached(false);
+    if (!key || !signedIn) {
+      setWords([]);
       return undefined;
     }
+    if (wordMemory.has(key)) {
+      setWords(wordMemory.get(key));
+      return undefined;
+    }
+    setWords(null);
     let cancelled = false;
-    supabase
-      .from("lexicon_current_forms")
-      .select("n, form, slot, traditional_name, book_label, book")
-      .eq("lex_id", lexId)
-      .order("n")
-      .then(({ data, error: err }) => {
-        if (cancelled) return;
-        if (err) {
-          setError("Couldn't load the forms.");
-          return;
+    supabase.rpc("lexicon_word", { p_spelling: key }).then(({ data, error }) => {
+      if (error) {
+        if (!cancelled) {
+          setLimitReached(isDailyLimit(error));
+          setWords([]);
         }
-        formsMemory.set(lexId, data);
-        setForms(data);
-      });
+        return; // not remembered, so a later visit asks again
+      }
+      const found = (data || []).map(wordFromRow);
+      wordMemory.set(key, found);
+      if (!cancelled) setWords(found);
+    });
     return () => {
       cancelled = true;
     };
-  }, [lexId, enabled]);
+  }, [key, signedIn]);
 
-  return { forms, error, loading: enabled && !forms && !error };
+  return {
+    words: words ?? [],
+    loading: words === null,
+    needsSignIn: Boolean(key) && !authLoading && !signedIn,
+    limitReached,
+  };
+}
+
+// Questions for the ርእስ game: a random draw from the database plus the words behind the
+// player's focus spellings (so today's words can come first). Returns a lexicon
+// (buildLexicon shape) for headItems and linkToBank.
+export async function fetchHeadQuiz(focusSpellings = []) {
+  const spellings = focusSpellings.slice(0, 400);
+  const linksKey = spellings.join("|");
+  const [quiz, links] = await Promise.all([
+    supabase.rpc("lexicon_head_quiz", { p_n: 30 }),
+    !spellings.length || linksMemory.has(linksKey)
+      ? Promise.resolve({ data: linksMemory.get(linksKey) || [] }) // same focus words: no new call
+      : supabase.rpc("lexicon_links", { p_spellings: spellings }),
+  ]);
+  if (quiz.error) throw quiz.error;
+  if (links.error && isDailyLimit(links.error)) throw links.error;
+  if (spellings.length && !links.error && !linksMemory.has(linksKey)) linksMemory.set(linksKey, links.data || []);
+  const rows = new Map();
+  for (const r of [...(quiz.data || []), ...(links.data || [])]) rows.set(r.lex_id, r);
+  return buildLexicon([...rows.values()], []);
 }
