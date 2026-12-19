@@ -63,6 +63,7 @@ function watchForRelease() {
     if (error || tag === (memory.release?.tag ?? null)) return;
     memory = null;
     wordMemory.clear();
+    dayMemory.clear();
     ensureLoaded();
   });
 }
@@ -97,7 +98,8 @@ export function useLexicon() {
 export function useLexiconWord(spelling) {
   const { user, loading: authLoading } = useAuth();
   const key = (spelling || "").trim();
-  const [words, setWords] = useState(key ? wordMemory.get(key) ?? null : []);
+  // Signed out: nothing, not even what this session remembers (a sign-out keeps the memory).
+  const [words, setWords] = useState(key && user ? wordMemory.get(key) ?? null : []);
   const [limitReached, setLimitReached] = useState(false);
   const signedIn = Boolean(user);
 
@@ -154,7 +156,7 @@ const dayMemory = new Map(); // local date → [word], the day's word first
 export function useLexiconWordOfDay() {
   const { user, loading: authLoading } = useAuth();
   const day = localDay();
-  const [words, setWords] = useState(() => dayMemory.get(day) ?? null);
+  const [words, setWords] = useState(() => (user ? dayMemory.get(day) ?? null : null));
   const signedIn = Boolean(user);
 
   useEffect(() => {
@@ -169,9 +171,10 @@ export function useLexiconWordOfDay() {
     setWords(null);
     let cancelled = false;
     supabase.rpc("lexicon_word_of_day", { p_day: day }).then(({ data, error }) => {
-      // Kept even after an error (no such function yet, the day's cap): not asked again this session.
+      // Kept after success, and after the errors that last (no such function yet, the day's
+      // cap): not asked again this session. Other errors are asked again next time.
       const found = error ? [] : (data || []).map(wordFromRow);
-      dayMemory.set(day, found);
+      if (!error || error.code === "PGRST202" || isDailyLimit(error)) dayMemory.set(day, found);
       if (found.length) wordMemory.set(found[0].headword, found);
       if (!cancelled) setWords(found);
     });
