@@ -6,6 +6,8 @@ import {
   HEAD_ORDER,
   LOOK_ALIKE,
   bookGloss,
+  dayVerse,
+  glossesOf,
   buildLexicon,
   formParts,
   formsByName,
@@ -148,4 +150,32 @@ test("isDailyLimit recognises the database's daily-limit error only", () => {
   assert.equal(isDailyLimit({ message: "lexicon_daily_limit" }), true);
   assert.equal(isDailyLimit({ message: "lexicon_sign_in_required" }), false);
   assert.equal(isDailyLimit(null), false);
+});
+
+// The word of the day (Dec 19 2026): one example with a fully matched Bible passage, and
+// meanings from the first sense that has each language.
+test("dayVerse picks a fully matched passage, in the chosen language when there is one", () => {
+  const ex = (text, match, ti, am) => ({ text, bible: { match, ...(ti ? { ti: { text: ti } } : {}), ...(am ? { am: { text: am } } : {}) } });
+  const word = {
+    senses: [
+      { examples: [ex("ሀ", "part", "ትግ", "አማ"), { text: "ለ" }] },
+      { examples: [ex("ሐ", "full", null, "አማ ሐ"), ex("መ", "full", "ትግ መ", null)] },
+    ],
+  };
+  assert.equal(dayVerse(word, "am").text, "ሐ");
+  assert.equal(dayVerse(word, "ti").text, "መ");
+  assert.equal(dayVerse(word, "en").text, "ሐ"); // no English passage: the first full match
+  assert.equal(dayVerse({ senses: [{ examples: [ex("ሀ", "part", "ትግ")] }] }, "ti"), null);
+  assert.equal(dayVerse(null, "ti"), null);
+});
+
+test("glossesOf takes each language from the first sense that has it", () => {
+  const word = {
+    senses: [
+      { gloss: { am: [{ text: " ሰበረ " }, { text: "ሰበረ" }], en: [] } },
+      { gloss: { ti: [{ text: "ሰበረ" }], en: [{ text: "to break" }] } },
+    ],
+  };
+  assert.deepEqual(glossesOf(word), { ti: ["ሰበረ"], am: ["ሰበረ"], en: ["to break"] });
+  assert.deepEqual(glossesOf({}), { ti: [], am: [], en: [] });
 });

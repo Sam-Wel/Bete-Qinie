@@ -70,6 +70,27 @@ export function bookGloss(word, lang = "am") {
   return lang === "am" ? null : bookGloss(word, "am");
 }
 
+// A word's meanings as the word card takes them ({ ti: [...], am: [...], en: [...] }): each
+// language's glosses from the first sense that has any. For the word of the day when the app
+// has no verb with its spelling.
+export function glossesOf(word) {
+  const out = {};
+  for (const lang of ["ti", "am", "en"]) {
+    const sense = (word?.senses || []).find((s) => (s.gloss?.[lang] || []).some((g) => clean(g.text)));
+    out[lang] = sense ? [...new Set(sense.gloss[lang].map((g) => clean(g.text)).filter(Boolean))] : [];
+  }
+  return out;
+}
+
+// The example the word of the day shows: the first, in the book's order, whose Bible passage
+// matched in full, preferring one with the passage in `lang` (Tigrinya or Amharic).
+export function dayVerse(word, lang) {
+  const full = (word?.senses || [])
+    .flatMap((s) => s.examples || [])
+    .filter((x) => x?.bible?.match === "full" && (clean(x.bible.ti?.text) || clean(x.bible.am?.text)));
+  return full.find((x) => clean(x.bible[lang]?.text)) || full[0] || null;
+}
+
 // lex id → the app's verb (bank entry) with the same spelling, for meanings and today's focus.
 export function linkToBank(lexicon, bank) {
   if (!lexicon || !bank) return {};

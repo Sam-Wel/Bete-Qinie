@@ -4,7 +4,7 @@ import { useWindowDimensions } from "../hooks/useWindowDimensions";
 import { router } from "expo-router";
 import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
-import { LexiconHeads, LexiconSection } from "./LexiconSection";
+import { DayVerse, LexiconHeads, LexiconSection } from "./LexiconSection";
 import { useLexiconWord } from "../hooks/useLexicon";
 import { ReportMistake } from "./ReportMistake";
 import { toast } from "./Toast";
@@ -41,8 +41,9 @@ function EditLink({ id }) {
 }
 
 // A ሐረግ opens the entry and the ርባታ stands under a canon arch (look "manuscript", the
-// default; "plain" leaves both out). formsOpen shows the ርባታ already open.
-export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples = [], languageMap = {}, look = "manuscript", formsOpen = false }) {
+// default; "plain" leaves both out). formsOpen shows the ርባታ already open. verse (the word
+// of the day) shows one of the book's examples with its Bible passage under the meanings.
+export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples = [], languageMap = {}, look = "manuscript", formsOpen = false, verse = false }) {
   const t = useT();
   const progress = useWordProgress();
   const { canEdit } = useAuth();
@@ -112,6 +113,8 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
       ) : (
         <Text style={styles.none}>{t("card.noTranslations")}</Text>
       )}
+
+      {verse && lex.words[entry] ? <DayVerse word={lex.words[entry]} /> : null}
 
       {tag === "ግዕዝ" ? <LexiconSection word={word} look={look} formsOpen={formsOpen} lex={lex} selected={entry} /> : null}
 

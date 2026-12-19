@@ -3,7 +3,7 @@ import { useRouter } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useLexiconWord } from "../hooks/useLexicon";
 import { useGameLanguage } from "../hooks/useGameLanguage";
-import { formParts, headsOf } from "../lib/lexicon";
+import { dayVerse, formParts, headsOf } from "../lib/lexicon";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
@@ -137,7 +137,7 @@ function LangChoice({ value, onChange }) {
   );
 }
 
-function Example({ x, lang }) {
+function Example({ x, lang, lines }) {
   const tr = translationOf(x, lang);
   return (
     <View style={styles.example}>
@@ -146,11 +146,25 @@ function Example({ x, lang }) {
         {x.reference ? <Text style={styles.exRef}>{`  ${x.reference}`}</Text> : null}
       </Text>
       {tr ? (
-        <Text style={[styles.exTr, tr.lang === "en" && styles.latin]}>
+        <Text numberOfLines={lines} style={[styles.exTr, tr.lang === "en" && styles.latin]}>
           <LangTag lang={tr.lang} chosen={lang} />
           {tr.text}
         </Text>
       ) : null}
+    </View>
+  );
+}
+
+// The word of the day's verse: one example from the book with its Bible passage (dayVerse),
+// in the meaning language picked on the word card, under a rubric rule. A long passage is cut
+// to four lines; the ምሳሌ panel below shows it whole.
+export function DayVerse({ word }) {
+  const [lang] = useGameLanguage();
+  const x = dayVerse(word, lang);
+  if (!x) return null;
+  return (
+    <View style={styles.dayVerse}>
+      <Example x={x} lang={lang} lines={4} />
     </View>
   );
 }
@@ -351,6 +365,7 @@ const styles = StyleSheet.create({
   latin: { fontFamily: fontFamily.latinRegular },
   langTag: { fontFamily: fontFamily.ethiopicBold, fontSize: 11, color: colors.accentDark },
   example: { gap: 2 },
+  dayVerse: { borderLeftWidth: 3, borderLeftColor: colors.rubric, paddingLeft: spacing.md, paddingVertical: 2 },
   exText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 17, lineHeight: 26, color: colors.textPrimary },
   exRef: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, color: colors.rubric },
   exTr: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 21, color: colors.textSecondary },

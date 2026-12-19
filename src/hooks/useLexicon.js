@@ -138,6 +138,54 @@ export function useLexiconWord(spelling) {
   };
 }
 
+// The user's local date, YYYY-MM-DD.
+function localDay(d = new Date()) {
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+const dayMemory = new Map(); // local date → [word], the day's word first
+
+// The word of the day (lexicon_word_of_day, supabase/lexicon_word_of_day.sql): one lexicon
+// word with a Bible passage, the same for everyone each day. Signed-in only, one call a day
+// per session. The rows are also kept as lexicon_word's answer for that spelling, so the word
+// card under it asks nothing more. { word, loading }: word is null when signed out, on an
+// error, or before that file is run (the home page then picks from the verb bank).
+export function useLexiconWordOfDay() {
+  const { user, loading: authLoading } = useAuth();
+  const day = localDay();
+  const [words, setWords] = useState(() => dayMemory.get(day) ?? null);
+  const signedIn = Boolean(user);
+
+  useEffect(() => {
+    if (!signedIn) {
+      setWords([]);
+      return undefined;
+    }
+    if (dayMemory.has(day)) {
+      setWords(dayMemory.get(day));
+      return undefined;
+    }
+    setWords(null);
+    let cancelled = false;
+    supabase.rpc("lexicon_word_of_day", { p_day: day }).then(({ data, error }) => {
+      // Kept even after an error (no such function yet, the day's cap): not asked again this session.
+      const found = error ? [] : (data || []).map(wordFromRow);
+      dayMemory.set(day, found);
+      if (found.length) wordMemory.set(found[0].headword, found);
+      if (!cancelled) setWords(found);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [day, signedIn]);
+
+  return {
+    word: words?.[0] ?? null,
+    loading: authLoading || (signedIn && words === null),
+  };
+}
+
 // Questions for the ርእስ game: a random draw from the database plus the words behind the
 // player's focus spellings (so today's words can come first). Returns a lexicon
 // (buildLexicon shape) for headItems and linkToBank.
