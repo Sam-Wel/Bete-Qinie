@@ -1,4 +1,4 @@
--- The word of the day on the Dictionary home page, for signed-in users. Run after
+-- The word of the day on the Dictionary home page, for everyone. Run after
 -- lexicon_lockdown.sql (it uses lexicon_spend); running it again is safe.
 --
 -- One lexicon word a day, the same for everyone. It is drawn from the current release's words
@@ -10,7 +10,8 @@
 -- Returns what lexicon_word returns for that word's headword (its homographs too, at most 3),
 -- the day's word first, so the word card needs no second call. p_day is the user's local date;
 -- a date more than a day from the server's counts as today, so the function can't be walked
--- through the pool. Signed-in only; counts as 1 call against the daily cap.
+-- through the pool. Open to signed-out visitors too (Samuel, 2026-12-20, until subscriptions);
+-- a signed-in user's call counts as 1 against the daily cap.
 drop function if exists public.lexicon_word_of_day(date);
 create function public.lexicon_word_of_day(p_day date default null)
 returns table (lex_id text, headword text, spellings text[], heads jsonb, senses jsonb, open_questions jsonb, forms jsonb)
@@ -25,7 +26,9 @@ declare
   chosen_id text;
   chosen_head text;
 begin
-  perform public.lexicon_spend(1);
+  if auth.uid() is not null then
+    perform public.lexicon_spend(1);
+  end if;
   if d < current_date - 1 or d > current_date + 1 then
     d := current_date;
   end if;
@@ -81,4 +84,4 @@ end;
 $$;
 
 revoke execute on function public.lexicon_word_of_day(date) from public, anon, authenticated;
-grant execute on function public.lexicon_word_of_day(date) to authenticated;
+grant execute on function public.lexicon_word_of_day(date) to anon, authenticated;

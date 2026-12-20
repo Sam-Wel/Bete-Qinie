@@ -41,9 +41,10 @@ function EditLink({ id }) {
 }
 
 // A ሐረግ opens the entry and the ርባታ stands under a canon arch (look "manuscript", the
-// default; "plain" leaves both out). formsOpen shows the ርባታ already open. verse (the word
-// of the day) shows one of the book's examples with its Bible passage under the meanings.
-export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples = [], languageMap = {}, look = "manuscript", formsOpen = false, verse = false }) {
+// default; "plain" leaves both out). formsOpen shows the ርባታ already open. dayWord (the word
+// of the day, from the lexicon) shows one of the book's examples with its Bible passage under
+// the meanings, and its ርእስ even when signed out (the full word is for signed-in users).
+export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples = [], languageMap = {}, look = "manuscript", formsOpen = false, dayWord = null }) {
   const t = useT();
   const progress = useWordProgress();
   const { canEdit } = useAuth();
@@ -88,7 +89,11 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
           </Pressable>
         ) : null}
       </View>
-      {lex.words.length ? <LexiconHeads entries={lex.words} selected={entry} onSelect={setEntry} /> : null}
+      {lex.words.length ? (
+        <LexiconHeads entries={lex.words} selected={entry} onSelect={setEntry} />
+      ) : dayWord ? (
+        <LexiconHeads entries={[dayWord]} />
+      ) : null}
 
       {tiles.length && compact ? (
         <View style={styles.rows}>
@@ -114,7 +119,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
         <Text style={styles.none}>{t("card.noTranslations")}</Text>
       )}
 
-      {verse && lex.words[entry] ? <DayVerse word={lex.words[entry]} /> : null}
+      {dayWord ? <DayVerse word={lex.words[entry] ?? dayWord} /> : null}
 
       {tag === "ግዕዝ" ? <LexiconSection word={word} look={look} formsOpen={formsOpen} lex={lex} selected={entry} /> : null}
 

@@ -91,21 +91,33 @@ export function useLexicon() {
   };
 }
 
+// Samuel, 2026-12-20: the ርባታ and ምሳሌ are open to everyone for now (a subscription will
+// lock them later; supabase/lexicon_open.sql). false puts back the sign-in requirement.
+export const LEXICON_OPEN = true;
+
+// The database's "permission denied": a lookup refused to a signed-out visitor, as before
+// lexicon_open.sql is run.
+const isRefused = (error) => error?.code === "42501";
+
 // The lexicon words spelled this way, with their printed forms (at most 3: a spelling can
-// belong to homographs). Signed-in users only (the database refuses others, and every
-// call counts against a daily cap), so signed-out visitors get needsSignIn and no request.
+// belong to homographs). While LEXICON_OPEN, for everyone; a signed-in user's call counts
+// against a daily cap. Signed-out visitors get needsSignIn and no request when the lexicon is
+// locked, or when the database refuses them (lexicon_open.sql not run yet).
 // { words, loading, needsSignIn, limitReached }; words is [] when there are none.
 export function useLexiconWord(spelling) {
   const { user, loading: authLoading } = useAuth();
   const key = (spelling || "").trim();
-  // Signed out: nothing, not even what this session remembers (a sign-out keeps the memory).
-  const [words, setWords] = useState(key && user ? wordMemory.get(key) ?? null : []);
-  const [limitReached, setLimitReached] = useState(false);
   const signedIn = Boolean(user);
+  const allowed = signedIn || LEXICON_OPEN;
+  // Not allowed: nothing, not even what this session remembers (a sign-out keeps the memory).
+  const [words, setWords] = useState(key && allowed ? wordMemory.get(key) ?? null : []);
+  const [limitReached, setLimitReached] = useState(false);
+  const [refused, setRefused] = useState(false);
 
   useEffect(() => {
     setLimitReached(false);
-    if (!key || !signedIn) {
+    setRefused(false);
+    if (!key || !allowed) {
       setWords([]);
       return undefined;
     }
@@ -119,6 +131,7 @@ export function useLexiconWord(spelling) {
       if (error) {
         if (!cancelled) {
           setLimitReached(isDailyLimit(error));
+          setRefused(isRefused(error));
           setWords([]);
         }
         return; // not remembered, so a later visit asks again
@@ -130,12 +143,12 @@ export function useLexiconWord(spelling) {
     return () => {
       cancelled = true;
     };
-  }, [key, signedIn]);
+  }, [key, allowed]);
 
   return {
     words: words ?? [],
     loading: words === null,
-    needsSignIn: Boolean(key) && !authLoading && !signedIn,
+    needsSignIn: Boolean(key) && !authLoading && !signedIn && (!LEXICON_OPEN || refused),
     limitReached,
   };
 }
@@ -149,18 +162,19 @@ function localDay(d = new Date()) {
 const dayMemory = new Map(); // local date → [word], the day's word first
 
 // The word of the day (lexicon_word_of_day, supabase/lexicon_word_of_day.sql): one lexicon
-// word with a Bible passage, the same for everyone each day. Signed-in only, one call a day
-// per session. The rows are also kept as lexicon_word's answer for that spelling, so the word
-// card under it asks nothing more. { word, loading }: word is null when signed out, on an
-// error, or before that file is run (the home page then picks from the verb bank).
+// word with a Bible passage, the same for everyone each day; one call a day per session. The
+// rows are also kept as lexicon_word's answer for that spelling, so the word card under it
+// asks nothing more. { word, loading }: word is null on an error, before that file is run, or
+// for signed-out visitors when the lexicon is locked (the home page then picks from the verb bank).
 export function useLexiconWordOfDay() {
   const { user, loading: authLoading } = useAuth();
   const day = localDay();
-  const [words, setWords] = useState(() => (user ? dayMemory.get(day) ?? null : null));
-  const signedIn = Boolean(user);
+  const allowed = Boolean(user) || LEXICON_OPEN;
+  const [words, setWords] = useState(() => (allowed ? dayMemory.get(day) ?? null : null));
 
   useEffect(() => {
-    if (!signedIn) {
+    if (authLoading) return undefined;
+    if (!allowed) {
       setWords([]);
       return undefined;
     }
@@ -171,22 +185,19 @@ export function useLexiconWordOfDay() {
     setWords(null);
     let cancelled = false;
     supabase.rpc("lexicon_word_of_day", { p_day: day }).then(({ data, error }) => {
-      // Kept after success, and after the errors that last (no such function yet, the day's
-      // cap): not asked again this session. Other errors are asked again next time.
+      // Kept after success, and after the errors that last (no such function yet, refused,
+      // the day's cap): not asked again this session. Other errors are asked again next time.
       const found = error ? [] : (data || []).map(wordFromRow);
-      if (!error || error.code === "PGRST202" || isDailyLimit(error)) dayMemory.set(day, found);
+      if (!error || error.code === "PGRST202" || isRefused(error) || isDailyLimit(error)) dayMemory.set(day, found);
       if (found.length) wordMemory.set(found[0].headword, found);
       if (!cancelled) setWords(found);
     });
     return () => {
       cancelled = true;
     };
-  }, [day, signedIn]);
+  }, [day, allowed, authLoading]);
 
-  return {
-    word: words?.[0] ?? null,
-    loading: authLoading || (signedIn && words === null),
-  };
+  return { word: words?.[0] ?? null, loading: authLoading || words === null };
 }
 
 // Questions for the ርእስ game: a random draw from the database plus the words behind the

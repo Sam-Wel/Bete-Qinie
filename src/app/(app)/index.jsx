@@ -75,9 +75,9 @@ export default function Dictionary() {
   const [movedTo, setMovedTo] = useState(null); // the language a search was found in, when not the chip's
   const current = languages.find((l) => l.language_code === selectedLanguage);
 
-  // One verb a day, the same for everyone that day. Signed in: a word from the book with a Bible
-  // passage (lexicon_word_of_day), shown with that verse. Signed out, or until the database has
-  // that function: a verb with a meaning in every language.
+  // One verb a day, the same for everyone that day: a word from the book with a Bible passage
+  // (lexicon_word_of_day), shown with that verse. Until the database has that function: a verb
+  // with a meaning in every language.
   const { bank } = useVerbBank();
   const lexDay = useLexiconWordOfDay();
   // Phones: the search button sits inside the box instead of taking a row of its own.
@@ -93,10 +93,10 @@ export default function Dictionary() {
   const dayCard = useMemo(() => {
     if (!bank || lexDay.loading) return null;
     const lex = lexDay.word;
-    if (!lex) return wordOfDay && { ...wordOfDay, verse: false };
+    if (!lex) return wordOfDay && { ...wordOfDay, lex: null };
     // The app's verb with this spelling, for its meanings and the Save button.
     const verb = bank.words.find((e) => e.word === lex.headword) || bank.words.find((e) => lex.spellings.includes(e.word));
-    return { word: lex.headword, id: verb?.id ?? null, tr: verb?.tr ?? glossesOf(lex), verse: true };
+    return { word: lex.headword, id: verb?.id ?? null, tr: verb?.tr ?? glossesOf(lex), lex };
   }, [bank, lexDay.loading, lexDay.word, wordOfDay]);
 
   const runSearch = async (searchQuery, searchLanguage) => {
@@ -208,7 +208,7 @@ export default function Dictionary() {
       {!loading && !results.length && !searched && dayCard ? (
         <View style={styles.dayWord}>
           <Text style={styles.dayWordLabel}>{t("dict.wordOfDay")}</Text>
-          <WordCard word={dayCard.word} geezId={dayCard.id} meanings={dayCard.tr} languageMap={languageMap} verse={dayCard.verse} />
+          <WordCard word={dayCard.word} geezId={dayCard.id} meanings={dayCard.tr} languageMap={languageMap} dayWord={dayCard.lex} />
         </View>
       ) : null}
 
