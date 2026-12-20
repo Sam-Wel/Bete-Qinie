@@ -112,6 +112,23 @@ function Forms({ forms }) {
   );
 }
 
+// The ርባታ panel: the word's forms; for a head verb, its table and then, under their own
+// heading, the forms the books print besides it.
+function FormsPanel({ word }) {
+  const t = useT();
+  return (
+    <View style={styles.parts}>
+      <Forms forms={word.forms} />
+      {word.bookForms?.length ? (
+        <View style={styles.bookAlso}>
+          <Text style={styles.bookAlsoLabel}>{t("lex.bookAlso")}</Text>
+          <Forms forms={word.bookForms} />
+        </View>
+      ) : null}
+    </View>
+  );
+}
+
 // The meaning language: the one ግሲ ፈተና, ግሲ and the games already share, so a choice
 // here holds there too and on every other card.
 function LangChoice({ value, onChange }) {
@@ -259,10 +276,10 @@ function LexiconWord({ word, look, formsOpen = false }) {
       {panel === "forms" ? (
         look === "manuscript" ? (
           <CanonArch>
-            <Forms forms={word.forms} />
+            <FormsPanel word={word} />
           </CanonArch>
         ) : (
-          <Forms forms={word.forms} />
+          <FormsPanel word={word} />
         )
       ) : null}
       {panel === "ex" ? <Examples senses={word.senses || []} /> : null}
@@ -373,6 +390,8 @@ const styles = StyleSheet.create({
   moreText: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, color: colors.primaryDark, textDecorationLine: "underline" },
   parts: { gap: spacing.md },
   part: { gap: 6 },
+  bookAlso: { gap: spacing.sm, borderTopWidth: 1, borderTopColor: colors.border, paddingTop: spacing.md },
+  bookAlsoLabel: { ...typography.caption, fontFamily: fontFamily.ethiopicBold, color: colors.textSecondary },
   partLabel: { fontFamily: fontFamily.ethiopicBold, fontSize: 12, letterSpacing: 0.5, color: colors.rubric },
   group: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm, alignItems: "baseline" },
   groupName: { fontFamily: fontFamily.ethiopicBold, fontSize: 13, color: colors.textSecondary, minWidth: 110 },

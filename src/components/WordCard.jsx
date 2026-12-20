@@ -1,11 +1,12 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useWindowDimensions } from "../hooks/useWindowDimensions";
 import { router } from "expo-router";
 import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
 import { DayVerse, LexiconHeads, LexiconSection } from "./LexiconSection";
-import { useLexiconWord } from "../hooks/useLexicon";
+import { useLexicon, useLexiconWord } from "../hooks/useLexicon";
+import { headTableWord, withHeadTable } from "../lib/lexicon";
 import { ReportMistake } from "./ReportMistake";
 import { toast } from "./Toast";
 import { Icon } from "./ui/Icon";
@@ -54,7 +55,15 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   const compact = useWindowDimensions().width < 600;
   // The book's word(s) with this spelling: their head chips sit under the headword; with
   // several (spelled alike, different heads) the chip picked chooses the ርባታ and examples.
-  const lex = useLexiconWord(tag === "ግዕዝ" ? word : "");
+  const found = useLexiconWord(tag === "ግዕዝ" ? word : "");
+  // A head verb (ቀተለ, ቀደሰ…): its table from the release is its ርባታ, with or without a
+  // lexicon word of that spelling (the head tables are in lexicon_release, open to everyone).
+  const { lexicon } = useLexicon();
+  const table = useMemo(() => (tag === "ግዕዝ" ? headTableWord(lexicon, word) : null), [lexicon, tag, word]);
+  const lex =
+    table && !found.loading && !found.needsSignIn && !found.limitReached
+      ? { ...found, words: withHeadTable(found.words, table) }
+      : found;
   const [picked, setEntry] = useState(0);
   const entry = Math.max(0, Math.min(picked, lex.words.length - 1));
   const meaningText = (code) => meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ");

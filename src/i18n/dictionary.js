@@ -36,6 +36,7 @@ export const DICTIONARY = {
   "common.undo": { en: "Undo", ti: "ምለሱ", am: "ይመልሱ" },
 
   "lex.noForms": { en: "No forms printed for this word.", ti: "ነዚ ቃል ዝተሓትመ ርባታ የለን።", am: "ለዚህ ቃል የታተመ ርባታ የለም።" },
+  "lex.bookAlso": { en: "The books also print", ti: "መጻሕፍቲ ዝውስኽዎ", am: "መጻሕፍቱ የሚጨምሩት" },
   "lex.signIn": { en: "Sign in to use the dictionary.", ti: "ነዚ መዝገበ ቃላት ንምጥቃም እተዉ።", am: "መዝገበ ቃላቱን ለመጠቀም ይግቡ።" },
   "lex.limit": { en: "Daily limit reached. Please try again tomorrow.", ti: "ናይ ሎሚ ደረት ተኸዲኑ ኣሎ። ጽባሕ ደጊምኩም ፈትኑ።", am: "የዛሬ ገደብ ደርሷል። እባክዎ ነገ ይሞክሩ።" },
   "lex.meaningsIn": { en: "Meanings in", ti: "ትርጉም ብ", am: "ትርጉም በ" },

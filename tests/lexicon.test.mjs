@@ -8,6 +8,8 @@ import {
   bookGloss,
   dayVerse,
   glossesOf,
+  headTableWord,
+  withHeadTable,
   buildLexicon,
   formParts,
   formsByName,
@@ -178,4 +180,32 @@ test("glossesOf takes each language from the first sense that has it", () => {
   };
   assert.deepEqual(glossesOf(word), { ti: ["ሰበረ"], am: ["ሰበረ"], en: ["to break"] });
   assert.deepEqual(glossesOf({}), { ti: [], am: [], en: [] });
+});
+
+test("a head verb's card shows its head table as the ርባታ, and the books' other forms apart", () => {
+  const lexicon = buildLexicon([], [
+    { head: "ቀተለ", slots: [{ slot: "perfect", forms: ["ቀተለ"] }, { slot: "imperfect", forms: ["ይቀትል"] }, { slot: "nus", forms: [] }] },
+  ]);
+  assert.equal(headTableWord(lexicon, "ሰበረ"), null);
+  assert.equal(headTableWord(null, "ቀተለ"), null);
+  const table = headTableWord(lexicon, " ቀተለ ");
+  assert.deepEqual(table.forms, [{ form: "ቀተለ", slot: "perfect" }, { form: "ይቀትል", slot: "imperfect" }]);
+  assert.deepEqual(table.heads, [{ class: "ቀተለ", book_label: null }]);
+  // No lexicon word: the table alone. A word of that head: the table first. Another head: as it is.
+  assert.deepEqual(withHeadTable([], table), [table]);
+  const mine = { id: "qatala", heads: [{ class: "ቀተለ", book_label: "ርእስ" }], forms: [{ form: "ቀተለ", slot: "perfect" }, { form: "ቀታሊ", slot: "baed_qitsl" }] };
+  const other = { id: "qattala", heads: [{ class: "ቀደሰ" }], forms: [] };
+  const [a, b] = withHeadTable([mine, other], table);
+  assert.deepEqual(a.forms, table.forms);
+  assert.deepEqual(a.bookForms, [{ form: "ቀታሊ", slot: "baed_qitsl" }]);
+  assert.equal(b, other);
+  assert.equal(withHeadTable([mine], null)[0], mine);
+});
+
+test("a head verb's own head comes first among its heads", () => {
+  assert.deepEqual(headsOf({ headword: "ቀደሰ", heads: [{ class: "ቀተለ" }, { class: "ቀደሰ", book_label: "ርእሰ" }] }), [
+    { head: "ቀደሰ", mark: "ርእሰ" },
+    { head: "ቀተለ", mark: null },
+  ]);
+  assert.deepEqual(headsOf({ headword: "ጸብሐ", heads: [{ class: "ቀደሰ" }, { class: "ቀተለ" }] }).map((h) => h.head), ["ቀተለ", "ቀደሰ"]);
 });

@@ -58,7 +58,10 @@ export function headsOf(word) {
   for (const h of word?.heads || []) {
     if (!seen.has(h.class)) seen.set(h.class, h.book_label || null);
   }
-  return HEAD_ORDER.filter((h) => seen.has(h)).map((head) => ({ head, mark: seen.get(head) }));
+  // A head verb's own head first (ቀደሰ: ቀደሰ, then ቀተለ); the others in HEAD_ORDER.
+  const own = clean(word?.headword);
+  const order = HEAD_ORDER.includes(own) ? [own, ...HEAD_ORDER.filter((h) => h !== own)] : HEAD_ORDER;
+  return order.filter((h) => seen.has(h)).map((head) => ({ head, mark: seen.get(head) }));
 }
 
 // The book's Amharic (or Tigrinya) gloss of a word, for when the app has no meaning of its own.
@@ -200,6 +203,39 @@ export function headPattern(lexicon, head) {
   return PATTERN_SLOTS.map((slot) => table.slots.find((s) => s.slot === slot))
     .filter((s) => s && s.forms?.length)
     .map((s) => ({ slot: s.slot, name: s.name, forms: s.forms }));
+}
+
+// A head verb's own ርባታ: its table in the release (Samuel's tables, geez-lexicon
+// arist/arist.json), shaped like a lexicon_word word so the card shows it with the same chip
+// and panel. null when the spelling is not one of the 8 heads.
+export function headTableWord(lexicon, spelling) {
+  const table = lexicon?.heads?.[clean(spelling)];
+  if (!table) return null;
+  return {
+    id: `head:${table.head}`,
+    headword: table.head,
+    spellings: [table.head],
+    heads: [{ class: table.head, book_label: null }],
+    senses: [],
+    openQuestions: [],
+    forms: (table.slots || []).flatMap((s) => (s.forms || []).map((form) => ({ form, slot: s.slot }))),
+  };
+}
+
+// A head verb's card: its ርባታ is its head table (for ቀተለ, books 2 and 3 agree with the table:
+// Q0074); the forms its lexicon word's books print besides (another form, or the same one in
+// another slot) come after as bookForms, under their own heading. With no lexicon word, the
+// table alone. Words of other heads, spelled the same, are left as they are.
+export function withHeadTable(words, table) {
+  if (!table) return words;
+  if (!words.length) return [table];
+  const key = (f) => `${f.slot}|${f.form}`;
+  const inTable = new Set(table.forms.map(key));
+  return words.map((w) =>
+    headsOf(w).some((h) => h.head === table.headword)
+      ? { ...w, forms: table.forms, bookForms: (w.forms || []).filter((f) => !inTable.has(key(f))) }
+      : w
+  );
 }
 
 const WUSTA_NAMES = { wusta_m_sg: "ውስጠ ዘ", wusta_m_pl: "ውስጠ ዘ · በብዙ", wusta_f_sg: "ውስጠ ዘ · ለሴት", wusta_f_pl: "ውስጠ ዘ · ለሴት በብዙ" };
