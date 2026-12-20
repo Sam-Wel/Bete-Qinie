@@ -60,8 +60,9 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   // lexicon word of that spelling (the head tables are in lexicon_release, open to everyone).
   const { lexicon } = useLexicon();
   const table = useMemo(() => (tag === "ግዕዝ" ? headTableWord(lexicon, word) : null), [lexicon, tag, word]);
+  // Not for the word of the day when its lookup failed: its own chip and verse stay.
   const lex =
-    table && !found.loading && !found.needsSignIn && !found.limitReached
+    table && !found.loading && !found.needsSignIn && !found.limitReached && !(dayWord && !found.words.length)
       ? { ...found, words: withHeadTable(found.words, table) }
       : found;
   const [picked, setEntry] = useState(0);
