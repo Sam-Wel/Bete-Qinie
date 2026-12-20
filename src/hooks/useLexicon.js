@@ -143,7 +143,7 @@ export function useLexiconWord(spelling) {
     return () => {
       cancelled = true;
     };
-  }, [key, allowed]);
+  }, [key, allowed, signedIn]);
 
   return {
     words: words ?? [],
@@ -169,7 +169,8 @@ const dayMemory = new Map(); // local date → [word], the day's word first
 export function useLexiconWordOfDay() {
   const { user, loading: authLoading } = useAuth();
   const day = localDay();
-  const allowed = Boolean(user) || LEXICON_OPEN;
+  const signedIn = Boolean(user);
+  const allowed = signedIn || LEXICON_OPEN;
   const [words, setWords] = useState(() => (allowed ? dayMemory.get(day) ?? null : null));
 
   useEffect(() => {
@@ -185,17 +186,17 @@ export function useLexiconWordOfDay() {
     setWords(null);
     let cancelled = false;
     supabase.rpc("lexicon_word_of_day", { p_day: day }).then(({ data, error }) => {
-      // Kept after success, and after the errors that last (no such function yet, refused,
-      // the day's cap): not asked again this session. Other errors are asked again next time.
+      // Kept after success, and after the errors that last (no such function yet, the day's
+      // cap): not asked again this session. Others, a refusal too, are asked again next time.
       const found = error ? [] : (data || []).map(wordFromRow);
-      if (!error || error.code === "PGRST202" || isRefused(error) || isDailyLimit(error)) dayMemory.set(day, found);
+      if (!error || error.code === "PGRST202" || isDailyLimit(error)) dayMemory.set(day, found);
       if (found.length) wordMemory.set(found[0].headword, found);
       if (!cancelled) setWords(found);
     });
     return () => {
       cancelled = true;
     };
-  }, [day, allowed, authLoading]);
+  }, [day, allowed, signedIn, authLoading]);
 
   return { word: words?.[0] ?? null, loading: authLoading || words === null };
 }

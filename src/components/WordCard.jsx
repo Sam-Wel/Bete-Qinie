@@ -43,7 +43,7 @@ function EditLink({ id }) {
 // A ሐረግ opens the entry and the ርባታ stands under a canon arch (look "manuscript", the
 // default; "plain" leaves both out). formsOpen shows the ርባታ already open. dayWord (the word
 // of the day, from the lexicon) shows one of the book's examples with its Bible passage under
-// the meanings, and its ርእስ even when signed out (the full word is for signed-in users).
+// the meanings, and its ርእስ even when the lexicon is locked to signed-in users (LEXICON_OPEN).
 export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples = [], languageMap = {}, look = "manuscript", formsOpen = false, dayWord = null }) {
   const t = useT();
   const progress = useWordProgress();
