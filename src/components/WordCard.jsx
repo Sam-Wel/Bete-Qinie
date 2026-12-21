@@ -107,8 +107,6 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
       </View>
       {lex.words.length ? (
         <LexiconHeads entries={lex.words} selected={entry} onSelect={setEntry} />
-      ) : dayWord ? (
-        <LexiconHeads entries={[dayWord]} />
       ) : null}
 
       {tiles.length && compact ? (

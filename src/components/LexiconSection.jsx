@@ -45,11 +45,15 @@ function LangTag({ lang, chosen }) {
 // The head chips under a word's headword. One lexicon word: its head(s), as printed. Several words
 // spelled alike (ጸብሐ under ቀተለ and under ቀደሰ): one numbered chip each, with its first
 // meaning; the chip picked chooses whose ርባታ and examples the card shows.
-export function LexiconHeads({ entries, selected = 0, onSelect }) {
+export function LexiconHeads({ entries, selected = 0, onSelect, single = false }) {
   const [lang] = useGameLanguage();
   if (!entries?.length) return null;
   // One word: its head is the small mark above it (WordCard); chips only to choose between words.
-  if (entries.length === 1) return null;
+  if (entries.length === 1) {
+    // Where no word card shows the mark (the admin page), it sits here instead.
+    const marks = single ? headMarks(entries[0]) : [];
+    return marks.length ? <Text style={styles.chipMark}>{marks.join(" ")}</Text> : null;
+  }
   return (
     <View style={styles.heads} accessibilityRole="radiogroup">
       {entries.map((e, i) => {
@@ -305,7 +309,7 @@ export function LexiconSection({ word, look, formsOpen, lex, selected }) {
   return (
     <View style={styles.section}>
       <OrnamentDivider />
-      {lex ? null : <LexiconHeads entries={matches} selected={index} onSelect={setPick} />}
+      {lex ? null : <LexiconHeads entries={matches} selected={index} onSelect={setPick} single />}
       <LexiconWord key={entry.id} word={entry} look={look} formsOpen={formsOpen} />
     </View>
   );
@@ -325,7 +329,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.primaryLight,
   },
   chipHead: { fontFamily: fontFamily.ethiopicBold, fontSize: 15, lineHeight: 22, color: colors.textPrimary },
-  chipMark: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, color: colors.accentDark },
+  chipMark: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, color: colors.rubric },
   choice: { backgroundColor: colors.surface, borderWidth: 1, borderColor: colors.border, maxWidth: "100%" },
   choiceOn: { backgroundColor: colors.primaryLight, borderColor: colors.primary },
   choiceNum: { fontFamily: fontFamily.latinSemiBold, fontSize: 12, color: colors.rubric },
