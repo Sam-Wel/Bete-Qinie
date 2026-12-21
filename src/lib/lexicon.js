@@ -64,6 +64,12 @@ export function headsOf(word) {
   return order.filter((h) => seen.has(h)).map((head) => ({ head, mark: seen.get(head) }));
 }
 
+// A head's short mark, as the books print it small above a word (ቀተለ → ቀ·ተ).
+const HEAD_MARK = { ቀተለ: "ቀ·ተ", ቀደሰ: "ቀ·ደ", ተንበለ: "ተ·ን", ማህረከ: "ማ·ህ", ባረከ: "ባ·ረ", ሴሰየ: "ሴ·ሰ", ክህለ: "ክ·ህ", ጦመረ: "ጦ·መ" };
+export function headMarks(word) {
+  return headsOf(word).map((h) => HEAD_MARK[h.head]);
+}
+
 // The book's Amharic (or Tigrinya) gloss of a word, for when the app has no meaning of its own.
 export function bookGloss(word, lang = "am") {
   for (const s of word?.senses || []) {

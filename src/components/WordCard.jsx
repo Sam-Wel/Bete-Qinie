@@ -6,7 +6,7 @@ import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
 import { DayVerse, LexiconHeads, LexiconSection } from "./LexiconSection";
 import { useLexicon, useLexiconWord } from "../hooks/useLexicon";
-import { headTableWord, withHeadTable } from "../lib/lexicon";
+import { headMarks, headTableWord, withHeadTable } from "../lib/lexicon";
 import { ReportMistake } from "./ReportMistake";
 import { toast } from "./Toast";
 import { Icon } from "./ui/Icon";
@@ -67,13 +67,19 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
       : found;
   const [picked, setEntry] = useState(0);
   const entry = Math.max(0, Math.min(picked, lex.words.length - 1));
+  // The head's short mark, small above the word as the books print it.
+  const shownWord = lex.words.length ? lex.words[entry] : dayWord;
+  const marks = shownWord ? headMarks(shownWord) : [];
   const meaningText = (code) => meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ");
 
   return (
     <View style={styles.card}>
       {look === "manuscript" ? <Harag pattern="checker" thickness={13} /> : null}
       <View style={styles.wordRow}>
-        <Text style={[styles.word, tag === "ግዕዝ" && styles.geezWord]}>{word}</Text>
+        <View>
+          {marks.length ? <Text style={styles.headMark}>{marks.join(" ")}</Text> : null}
+          <Text style={[styles.word, tag === "ግዕዝ" && styles.geezWord]}>{word}</Text>
+        </View>
         {tag ? <Text style={styles.tag}>{tag}</Text> : null}
         {geezId ? (
           <Pressable
@@ -162,6 +168,7 @@ const styles = StyleSheet.create({
   wordRow: { flexDirection: "row", alignItems: "center", gap: spacing.md, flexWrap: "wrap" },
   word: { fontFamily: fontFamily.ethiopicBold, fontSize: 32, lineHeight: 42, color: colors.textPrimary },
   geezWord: { color: colors.rubric },
+  headMark: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, lineHeight: 14, color: colors.rubric, marginBottom: -4 },
   tag: {
     ...typography.caption,
     fontFamily: fontFamily.ethiopicBold,

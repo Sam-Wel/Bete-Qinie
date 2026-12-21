@@ -3,7 +3,7 @@ import { useRouter } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useLexiconWord } from "../hooks/useLexicon";
 import { useGameLanguage } from "../hooks/useGameLanguage";
-import { dayVerse, formParts, headsOf } from "../lib/lexicon";
+import { dayVerse, formParts, headMarks } from "../lib/lexicon";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
@@ -48,23 +48,10 @@ function LangTag({ lang, chosen }) {
 export function LexiconHeads({ entries, selected = 0, onSelect }) {
   const [lang] = useGameLanguage();
   if (!entries?.length) return null;
-  if (entries.length === 1) {
-    if (!headsOf(entries[0]).length) return null;
-    return (
-      <View style={styles.heads}>
-        <Text style={styles.headsLabel}>ርእስ</Text>
-        {headsOf(entries[0]).map((h) => (
-          <View key={h.head} style={styles.chip}>
-            <Text style={styles.chipHead}>{h.head}</Text>
-            {h.mark ? <Text style={styles.chipMark}>{h.mark}</Text> : null}
-          </View>
-        ))}
-      </View>
-    );
-  }
+  // One word: its head is the small mark above it (WordCard); chips only to choose between words.
+  if (entries.length === 1) return null;
   return (
     <View style={styles.heads} accessibilityRole="radiogroup">
-      <Text style={styles.headsLabel}>ርእስ</Text>
       {entries.map((e, i) => {
         const on = i === selected;
         const first = senseGloss(e.senses?.[0], lang).text.split(/[፣,]/)[0];
@@ -77,7 +64,7 @@ export function LexiconHeads({ entries, selected = 0, onSelect }) {
             style={({ hovered }) => [styles.chip, styles.choice, hovered && !on && styles.hover, on && styles.choiceOn]}
           >
             <Text style={styles.choiceNum}>{i + 1}</Text>
-            <Text style={styles.chipHead}>{headsOf(e).map((h) => h.head).join(" · ")}</Text>
+            <Text style={styles.chipHead}>{headMarks(e).join(" ")}</Text>
             {first ? (
               <Text style={[styles.choiceGloss, /[a-z]/i.test(first) && styles.latin]} numberOfLines={1}>
                 {first}
@@ -328,7 +315,6 @@ const styles = StyleSheet.create({
   section: { gap: spacing.sm },
   word: { gap: spacing.md },
   heads: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: 6, marginTop: -spacing.xs },
-  headsLabel: { fontFamily: fontFamily.ethiopicBold, fontSize: 13, letterSpacing: 1, color: colors.primaryDark, marginRight: 2 },
   chip: {
     flexDirection: "row",
     alignItems: "baseline",
