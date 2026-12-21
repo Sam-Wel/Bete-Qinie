@@ -182,7 +182,8 @@ export function useDictionarySearch() {
       }
       // Not in the app's word list: a Ge'ez spelling the book has still opens its word card
       // (meanings, head mark and ርባታ from the lexicon), without Save.
-      if (!found.error && !found.entries.length && ETHIOPIC.test(searchQuery)) {
+      const appMissed = !found.error && !found.entries.length;
+      if (appMissed && ETHIOPIC.test(searchQuery)) {
         const lex = await findLexiconWord(searchQuery.trim());
         if (lex.length) {
           found = { entries: [{ geezId: null, geez: searchQuery.trim(), meanings: {} }] };
@@ -196,8 +197,8 @@ export function useDictionarySearch() {
         return;
       }
       setResults(found.entries);
-      if (!found.entries.length) {
-        // Counted for the editors' "Searches with no result" (no account attached);
+      if (appMissed) {
+        // Counted (also when the lexicon has the word: the app's word list still lacks it) for the editors' "Searches with no result" (no account attached);
         // fire and forget, and harmless before supabase/admin_tools.sql is run.
         supabase.rpc("log_search_miss", { p_term: searchQuery.trim(), p_language: order[0] }).then(
           () => {},
