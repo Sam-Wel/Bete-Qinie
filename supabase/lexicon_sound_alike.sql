@@ -5,9 +5,9 @@
 create or replace function public.lexicon_fold(p text)
 returns text
 language sql
-immutable
+immutable strict parallel safe
 as $$
-  select translate(p, 'ሐሑሒሓሔሕሖሗኀኁኂኃኄኅኆሠሡሢሣሤሥሦሧዐዑዒዓዔዕዖፀፁፂፃፄፅፆ', 'ሀሁሂሃሄህሆሇሀሁሂሃሄህሆሰሱሲሳሴስሶሷአኡኢኣኤእኦጸጹጺጻጼጽጾ')
+  select translate(p, 'ሐሑሒሓሔሕሖሗኀኁኂኃኄኅኆሠሡሢሣሤሥሦሧዐዑዒዓዔዕዖፀፁፂፃፄፅፆኇፇ', 'ሀሁሂሃሄህሆሇሀሁሂሃሄህሆሰሱሲሳሴስሶሷአኡኢኣኤእኦጸጹጺጻጼጽጾሇጿ')
 $$;
 
 create or replace function public.lexicon_word(p_spelling text)
@@ -66,3 +66,4 @@ end;
 $$;
 
 grant execute on function public.lexicon_word(text) to anon, authenticated;
+revoke execute on function public.lexicon_fold(text) from public, anon, authenticated;
