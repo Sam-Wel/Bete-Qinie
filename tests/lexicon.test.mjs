@@ -19,6 +19,7 @@ import {
   headsOf,
   headMarks,
   foldGeez,
+  meaningItems,
   isRightHead,
   linkToBank,
   pickBalanced,
@@ -221,4 +222,26 @@ test("headMarks: only the marks over the spelling looked up, letters that sound 
   assert.deepEqual(headMarks(lahasa), ["ቀ·ተ", "ክ·ህ"]);
   assert.equal(foldGeez("ኀበነ"), foldGeez("ሐበነ"));
   assert.equal(foldGeez("ዐሠፀ"), "አሰጸ");
+});
+
+test("meaningItems: the book's senses, then the app's meanings no sense gives", () => {
+  const senses = [
+    { n: 1, gloss: { am: [{ text: "አመሰገነ" }], ti: [{ text: "ኣመስገነ" }], en: [{ text: "to praise" }] }, examples: [{ text: "x" }] },
+    { n: 2, gloss: { am: [{ text: "ቀደሰ" }], en: [{ text: "to sanctify" }] } },
+    { n: 4, gloss: { en: [{ text: "to consecrate, choose" }] } },
+  ];
+  const app = { am: ["አመሰገነ"], ti: ["ኣመስገነ", "ተደፋፈረ"], en: ["sanctify", "praise", "consecrate", "be bold"] };
+  const items = meaningItems(senses, app);
+  assert.deepEqual(items.map((i) => i.n), [1, 2, 4, null]);
+  assert.equal(items[0].gloss.ti, "ኣመስገነ");
+  assert.equal(items[0].examples.length, 1);
+  assert.deepEqual(items[3], { n: null, gloss: { ti: "ተደፋፈረ", am: "", en: "be bold" }, examples: [], app: true });
+  // Nothing new in the app's list: no extra item. Sound-alike letters count as one.
+  assert.equal(meaningItems(senses, { am: ["አመሰገነ"], ti: ["ኣመስገነ"] }).length, 3);
+  assert.equal(meaningItems([{ n: 1, gloss: { am: [{ text: "ኀደረ" }] } }], { am: ["ሐደረ"] }).length, 1);
+  // No senses: the app's meanings are the one item, not marked.
+  assert.deepEqual(meaningItems([], { en: ["cover"], ti: ["ለበጠ", "ሸለመ"] }), [
+    { n: 1, gloss: { ti: "ለበጠ፣ ሸለመ", am: "", en: "cover" }, examples: [], app: false },
+  ]);
+  assert.deepEqual(meaningItems([], {}), []);
 });

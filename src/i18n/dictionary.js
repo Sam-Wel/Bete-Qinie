@@ -40,8 +40,8 @@ export const DICTIONARY = {
   "lex.signIn": { en: "Sign in to use the dictionary.", ti: "ነዚ መዝገበ ቃላት ንምጥቃም እተዉ።", am: "መዝገበ ቃላቱን ለመጠቀም ይግቡ።" },
   "lex.limit": { en: "Daily limit reached. Please try again tomorrow.", ti: "ናይ ሎሚ ደረት ተኸዲኑ ኣሎ። ጽባሕ ደጊምኩም ፈትኑ።", am: "የዛሬ ገደብ ደርሷል። እባክዎ ነገ ይሞክሩ።" },
   "lex.meaningsIn": { en: "Meanings in", ti: "ትርጉም ብ", am: "ትርጉም በ" },
-  "lex.bookSenses": { en: "Meanings in the book", ti: "ትርጉማት ብመጽሐፍ", am: "በመጽሐፉ ያሉ ትርጉሞች" },
-  "lex.allSenses": { en: "Show all {n}", ti: "ኩሉ {n} ኣርኢ", am: "ሁሉንም {n} አሳይ" },
+  "lex.allMeanings": { en: "Show all {n} meanings", ti: "ኩሉ {n} ትርጉም ኣርኢ", am: "ሁሉንም {n} ትርጉሞች አሳይ" },
+  "lex.fromApp": { en: "Dictionary", ti: "መዝገበ ቃላት", am: "መዝገበ ቃላት" },
   "lex.fewer": { en: "Show fewer", ti: "ውሑድ ኣርኢ", am: "ያነሰ አሳይ" },
   "lex.checking": { en: "Some of this entry is still being checked.", ti: "ገለ ክፋል ናይዚ ቃል ገና ይምርመር ኣሎ።", am: "የዚህ ቃል አንዳንድ ክፍል ገና እየተመረመረ ነው።" },
 

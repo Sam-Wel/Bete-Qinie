@@ -84,6 +84,39 @@ export function headMarks(word, spelling) {
   return heads.map((h) => HEAD_MARK[h.head]);
 }
 
+// The word page's one list of meanings: the book's senses, numbered as the book numbers them,
+// each with its glosses ({ ti, am, en } as text) and its examples. The app's own meanings
+// (`app`, language → list, from its word list) that no sense already gives come last, as one
+// item marked `app`; with no senses they are the only item. Text compares with letters that
+// sound alike as one, spaces and punctuation and a leading English "to" ignored.
+const MEANING_LANGS = ["ti", "am", "en"];
+const meaningKey = (text) =>
+  foldGeez(text)
+    .toLowerCase()
+    .replace(/^to\s+/, "")
+    .replace(/[\s()[\]፣፤,;:.!?\-–—]/g, "");
+const glossText = (list, lang) =>
+  [...new Set((list || []).map((g) => clean(typeof g === "string" ? g : g?.text)).filter(Boolean))].join(lang === "en" ? ", " : "፣ ");
+export function meaningItems(senses = [], app = {}) {
+  const items = (senses || [])
+    .map((s, i) => ({
+      n: s.n ?? i + 1,
+      gloss: Object.fromEntries(MEANING_LANGS.map((l) => [l, glossText(s.gloss?.[l], l)])),
+      examples: s.examples || [],
+      app: false,
+    }))
+    .filter((it) => MEANING_LANGS.some((l) => it.gloss[l]) || it.examples.length);
+  const known = new Set();
+  for (const it of items)
+    for (const l of MEANING_LANGS)
+      for (const piece of [it.gloss[l], ...it.gloss[l].split(/[፣,;/]/)]) if (meaningKey(piece)) known.add(meaningKey(piece));
+  const rest = Object.fromEntries(
+    MEANING_LANGS.map((l) => [l, glossText((app?.[l] || []).filter((m) => meaningKey(m) && !known.has(meaningKey(m))), l)])
+  );
+  if (MEANING_LANGS.some((l) => rest[l])) items.push({ n: items.length ? null : 1, gloss: rest, examples: [], app: items.length > 0 });
+  return items;
+}
+
 // The book's Amharic (or Tigrinya) gloss of a word, for when the app has no meaning of its own.
 export function bookGloss(word, lang = "am") {
   for (const s of word?.senses || []) {

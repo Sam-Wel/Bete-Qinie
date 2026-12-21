@@ -153,6 +153,20 @@ export function useLexiconWord(spelling) {
   };
 }
 
+// The dictionary's last try for a Ge'ez search its own word list doesn't have: the lexicon's
+// words with that spelling (lexicon_word, sound-alike letters too), kept as the word card's
+// answer for that spelling so the card asks nothing more. [] when none, or on any error.
+export async function findLexiconWord(spelling) {
+  const key = (spelling || "").trim();
+  if (!key) return [];
+  if (wordMemory.has(key)) return wordMemory.get(key);
+  const { data, error } = await supabase.rpc("lexicon_word", { p_spelling: key });
+  if (error) return [];
+  const found = (data || []).map(wordFromRow);
+  wordMemory.set(key, found);
+  return found;
+}
+
 // The user's local date, YYYY-MM-DD.
 function localDay(d = new Date()) {
   const pad = (n) => String(n).padStart(2, "0");

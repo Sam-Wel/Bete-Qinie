@@ -2,7 +2,9 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import Fuse from "fuse.js";
 import { supabase } from "../lib/supabaseClient";
 import { searchOrder } from "../lib/searchLanguage";
+import { findLexiconWord } from "./useLexicon";
 
+const ETHIOPIC = /[ሀ-፿]/;
 const SUGGESTION_DEBOUNCE_MS = 300;
 const SUGGESTION_CANDIDATE_LIMIT = 25;
 const SUGGESTION_RESULT_LIMIT = 5;
@@ -177,6 +179,15 @@ export function useDictionarySearch() {
           break;
         }
         found ??= attempt;
+      }
+      // Not in the app's word list: a Ge'ez spelling the book has still opens its word card
+      // (meanings, head mark and ርባታ from the lexicon), without Save.
+      if (!found.error && !found.entries.length && ETHIOPIC.test(searchQuery)) {
+        const lex = await findLexiconWord(searchQuery.trim());
+        if (lex.length) {
+          found = { entries: [{ geezId: null, geez: searchQuery.trim(), meanings: {} }] };
+          foundIn = "gz";
+        }
       }
       setSelectedLanguage(foundIn);
       if (found.error) {

@@ -4,9 +4,10 @@ import { useWindowDimensions } from "../hooks/useWindowDimensions";
 import { router } from "expo-router";
 import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
-import { DayVerse, LexiconHeads, LexiconSection } from "./LexiconSection";
+import { LexiconHeads, LexiconSection } from "./LexiconSection";
+import { Meanings } from "./Meanings";
 import { useLexicon, useLexiconWord } from "../hooks/useLexicon";
-import { headMarks, headTableWord, withHeadTable } from "../lib/lexicon";
+import { dayVerse, headMarks, headTableWord, meaningItems, withHeadTable } from "../lib/lexicon";
 import { ReportMistake } from "./ReportMistake";
 import { toast } from "./Toast";
 import { Icon } from "./ui/Icon";
@@ -50,7 +51,6 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   const progress = useWordProgress();
   const { canEdit } = useAuth();
   const saved = Boolean(geezId && progress.stats[geezId]?.saved);
-  const tiles = LANGUAGE_ORDER.filter((code) => meanings[code]?.length);
   // Phones: one panel with a row per language, so a word fits on screen with its ርባታ.
   const compact = useWindowDimensions().width < 600;
   // The book's word(s) with this spelling: their head chips sit under the headword; with
@@ -70,7 +70,12 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   // The head's short mark, small above the word as the books print it.
   const shownWord = lex.words.length ? lex.words[entry] : dayWord;
   const marks = shownWord ? headMarks(shownWord, word) : [];
-  const meaningText = (code) => meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ");
+  // One list of meanings: the book's senses with their examples, then what the app's own
+  // word list adds (meaningItems). The word of the day opens the meaning with its verse.
+  const senses = tag === "ግዕዝ" ? shownWord?.senses : null;
+  const items = useMemo(() => meaningItems(senses || [], meanings || {}), [senses, meanings]);
+  const dayX = dayWord ? dayVerse(shownWord, "ti") : null;
+  const openAt = dayX ? Math.max(0, items.findIndex((it) => it.examples.includes(dayX))) : 0;
 
   return (
     <View style={styles.card}>
@@ -109,31 +114,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
         <LexiconHeads entries={lex.words} selected={entry} onSelect={setEntry} />
       ) : null}
 
-      {tiles.length && compact ? (
-        <View style={styles.rows}>
-          {tiles.map((code, i) => (
-            <View key={code} style={[styles.row, i > 0 && styles.rowLine]}>
-              <Text style={styles.rowLang}>{languageName(code, languageMap[code])}</Text>
-              <Text style={[code === "en" ? styles.meaningLatin : styles.meaningWords, styles.rowText]}>{meaningText(code)}</Text>
-            </View>
-          ))}
-        </View>
-      ) : tiles.length ? (
-        <View style={styles.meanings}>
-          {tiles.map((code) => (
-            <View key={code} style={styles.meaning}>
-              <Text style={styles.meaningLang}>{languageName(code, languageMap[code])}</Text>
-              <Text style={code === "en" ? styles.meaningLatin : styles.meaningWords}>
-                {meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ")}
-              </Text>
-            </View>
-          ))}
-        </View>
-      ) : (
-        <Text style={styles.none}>{t("card.noTranslations")}</Text>
-      )}
-
-      {dayWord ? <DayVerse word={lex.words[entry] ?? dayWord} /> : null}
+      <Meanings key={`${word}-${shownWord?.id ?? ""}-${openAt}`} items={items} open={openAt} />
 
       {tag === "ግዕዝ" ? <LexiconSection word={word} look={look} formsOpen={formsOpen} lex={lex} selected={entry} /> : null}
 
@@ -194,24 +175,6 @@ const styles = StyleSheet.create({
   editText: { ...typography.caption, fontFamily: fontFamily.latinSemiBold, color: colors.primaryDark, textDecorationLine: "underline" },
   saveOn: { borderColor: colors.success, backgroundColor: colors.successLight },
   saveText: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, color: colors.primaryDark },
-  meanings: { flexDirection: "row", flexWrap: "wrap", gap: spacing.md },
-  meaning: {
-    flexGrow: 1,
-    flexBasis: 180,
-    gap: 4,
-    padding: spacing.md,
-    borderRadius: radii.md,
-    backgroundColor: colors.background,
-  },
-  meaningLang: { fontFamily: fontFamily.ethiopicBold, fontSize: 13, color: colors.primaryDark },
-  rows: { borderRadius: radii.md, backgroundColor: colors.background, paddingHorizontal: spacing.md },
-  row: { flexDirection: "row", alignItems: "baseline", gap: spacing.md, paddingVertical: spacing.sm + 2 },
-  rowLine: { borderTopWidth: 1, borderTopColor: colors.borderMuted },
-  rowLang: { fontFamily: fontFamily.ethiopicBold, fontSize: 13, color: colors.primaryDark, width: 64 },
-  rowText: { flex: 1 },
-  meaningWords: { fontFamily: fontFamily.ethiopicRegular, fontSize: 17, lineHeight: 26, color: colors.textPrimary },
-  meaningLatin: { fontFamily: fontFamily.latinRegular, fontSize: 16, lineHeight: 24, color: colors.textPrimary },
-  none: { ...typography.caption, color: colors.textSecondary },
   examples: { gap: 4, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.border },
   label: { fontFamily: fontFamily.ethiopicBold, fontSize: 13, letterSpacing: 1, color: colors.primaryDark },
   example: { fontFamily: fontFamily.ethiopicRegular, fontSize: 16, lineHeight: 26, color: colors.textPrimary },
