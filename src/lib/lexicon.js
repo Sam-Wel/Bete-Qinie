@@ -66,8 +66,22 @@ export function headsOf(word) {
 
 // A head's short mark, as the books print it small above a word (ቀተለ → ቀ·ተ).
 const HEAD_MARK = { ቀተለ: "ቀ·ተ", ቀደሰ: "ቀ·ደ", ተንበለ: "ተ·ን", ማህረከ: "ማ·ህ", ባረከ: "ባ·ረ", ሴሰየ: "ሴ·ሰ", ክህለ: "ክ·ህ", ጦመረ: "ጦ·መ" };
-export function headMarks(word) {
-  return headsOf(word).map((h) => HEAD_MARK[h.head]);
+// With the spelling that was looked up, only the marks the books print over that spelling
+// (ልሕሰ: ክ·ህ, though its word ለሐሰ is ቀ·ተ); all of the word's marks when no row names it.
+// Letters that sound alike count as one, as the lookup does (ሐበነ finds ኀበነ).
+const FOLD = [[0x1210, 0x1200, 8], [0x1280, 0x1200, 8], [0x1220, 0x1230, 8], [0x12d0, 0x12a0, 7], [0x1340, 0x1338, 8]];
+export function foldGeez(text) {
+  return [...clean(text)].map((ch) => {
+    const c = ch.codePointAt(0);
+    const f = FOLD.find(([from, , n]) => c >= from && c < from + n);
+    return f ? String.fromCodePoint(f[1] + c - f[0]) : ch;
+  }).join("");
+}
+export function headMarks(word, spelling) {
+  const want = spelling ? foldGeez(spelling) : "";
+  const rows = (word?.heads || []).filter((h) => h.class && want && foldGeez(h.form) === want);
+  const heads = headsOf(rows.length ? { ...word, heads: rows } : word);
+  return heads.map((h) => HEAD_MARK[h.head]);
 }
 
 // The book's Amharic (or Tigrinya) gloss of a word, for when the app has no meaning of its own.

@@ -17,6 +17,8 @@ import {
   headPattern,
   headQuestion,
   headsOf,
+  headMarks,
+  foldGeez,
   isRightHead,
   linkToBank,
   pickBalanced,
@@ -208,4 +210,15 @@ test("a head verb's own head comes first among its heads", () => {
     { head: "ቀተለ", mark: null },
   ]);
   assert.deepEqual(headsOf({ headword: "ጸብሐ", heads: [{ class: "ቀደሰ" }, { class: "ቀተለ" }] }).map((h) => h.head), ["ቀተለ", "ቀደሰ"]);
+});
+
+test("headMarks: only the marks over the spelling looked up, letters that sound alike as one", () => {
+  const lahasa = { headword: "ለሐሰ", heads: [{ form: "ለሐሰ", class: "ቀተለ" }, { form: "ልሕሰ", class: "ክህለ" }] };
+  assert.deepEqual(headMarks(lahasa, "ልሕሰ"), ["ክ·ህ"]);
+  assert.deepEqual(headMarks(lahasa, "ለሐሰ"), ["ቀ·ተ"]);
+  assert.deepEqual(headMarks(lahasa, "ለሀሰ"), ["ቀ·ተ"]);
+  assert.deepEqual(headMarks(lahasa, "ሌላ"), ["ቀ·ተ", "ክ·ህ"]);
+  assert.deepEqual(headMarks(lahasa), ["ቀ·ተ", "ክ·ህ"]);
+  assert.equal(foldGeez("ኀበነ"), foldGeez("ሐበነ"));
+  assert.equal(foldGeez("ዐሠፀ"), "አሰጸ");
 });

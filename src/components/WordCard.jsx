@@ -69,7 +69,7 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
   const entry = Math.max(0, Math.min(picked, lex.words.length - 1));
   // The head's short mark, small above the word as the books print it.
   const shownWord = lex.words.length ? lex.words[entry] : dayWord;
-  const marks = shownWord ? headMarks(shownWord) : [];
+  const marks = shownWord ? headMarks(shownWord, word) : [];
   const meaningText = (code) => meanings[code].join(code === "en" ? ", " : "፣ ").replace(/፣\s*/g, "፣ ");
 
   return (
