@@ -7,6 +7,7 @@ import { useRecentSearches } from "../../hooks/useRecentSearches";
 import { useBadges } from "../../hooks/useDueCount";
 import { Button, EmptyState, Icon, ScreenContainer, Select } from "../../components/ui";
 import { LANGUAGE_ORDER, WordCard, languageName } from "../../components/WordCard";
+import { ResultList } from "../../components/ResultList";
 import { AnnouncementBanner } from "../../components/AnnouncementBanner";
 import { useVerbBank } from "../../hooks/useVerbBank";
 import { useLexiconWordOfDay } from "../../hooks/useLexicon";
@@ -189,7 +190,15 @@ export default function Dictionary() {
         </Text>
       ) : null}
 
-      {results.map((entry, i) => (
+      {results.length > 1 ? (
+        <ResultList
+          results={results}
+          searched={searched}
+          examples={sewasewExamples}
+          languageMap={languageMap}
+          tagOf={(entry) => (entry.geez ? "ግዕዝ" : current ? languageName(current.language_code, current.language_name) : null)}
+        />
+      ) : results.map((entry, i) => (
         <WordCard
           key={entry.geezId ?? i}
           word={entry.geez ?? searched}
