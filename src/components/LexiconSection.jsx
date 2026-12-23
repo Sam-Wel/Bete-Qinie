@@ -183,7 +183,7 @@ export function LexiconSection({ word, look, formsOpen, lex, selected }) {
   const entry = matches[index];
   return (
     <View style={styles.section}>
-      <OrnamentDivider />
+      {lex && wordKind(entry) && !(entry.forms || []).length ? null : <OrnamentDivider />}
       {lex ? null : <LexiconHeads entries={matches} selected={index} onSelect={setPick} single />}
       {lex ? null : <WordKind word={entry} />}
       {lex ? null : <Meanings key={`m-${entry.id}`} items={meaningItems(entry.senses)} />}

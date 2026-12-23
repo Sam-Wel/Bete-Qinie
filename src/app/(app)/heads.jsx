@@ -230,7 +230,6 @@ export default function Heads() {
         lead={t("heads.lead")}
         rules={[
           ...t("heads.rules"),
-          ready && release?.words ? t("heads.count", { n: release.words }) : null,
         ].filter(Boolean)}
         best={game.best}
         onStart={start}
