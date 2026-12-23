@@ -1,0 +1,260 @@
+{
+ "id": "we",
+ "title": "ወ",
+ "name": {
+  "en": "The many readings of ወ",
+  "ti": "ብዙሓት ትርጉማት ወ",
+  "am": "የወ ብዙ ትርጉሞች"
+ },
+ "pages": [
+  24
+ ],
+ "summary": {
+  "en": "ወ is read in many ways, and its label gives the reading: as an Amharic word (ጊዜ, ጋራ, እንደ, የ, ሊ, ፈጽሞ, እንጅ, ኋላ, ስንኳን, ስ, ከ, በ) or as a named kind of joining (ጥቅልል in numbers, ውጥን ጥራሽ, ኬሉታ and ዘተረስዐ for the order of two verbs, ተቃራኒ/ኣዳጋሚ, ዋዌ, ኣጫፋሪ, ጥልቅ, ኣውራጅ). The list runs from p24 to the top of p25, where the book adds that a dash can stand for ወ.",
+  "ti": "ወ ብብዙሕ መንገዲ ይትርጎም፣ እቲ ምልክቱ ድማ ትርጉሙ ይነግር፤ ከም ኣምሓርኛ ቃል (ጊዜ፣ ጋራ፣ እንደ፣ የ፣ ሊ፣ ፈጽሞ፣ እንጅ፣ ኋላ፣ ስንኳን፣ ስ፣ ከ፣ በ) ወይ ከም ስም ዘለዎ ዓይነት ምትእስሳር (ጥቅልል ኣብ ቁጽሪ፣ ውጥን ጥራሽ፣ ኬሉታን ዘተረስዐን ንስርዓት ክልተ ግሳት፣ ተቃራኒ/ኣዳጋሚ፣ ዋዌ፣ ኣጫፋሪ፣ ጥልቅ፣ ኣውራጅ)። እቲ ዝርዝር ካብ ገጽ 24 ክሳብ ላዕሊ ገጽ 25 ይቕጽል፣ ኣብኡ ሰረዝ ኣብ ክንዲ ወ ክቐውም ከም ዝኽእል ይውስኽ።",
+  "am": "ወ በብዙ መንገድ ይተረጐማል፤ ምልክቱም ትርጉሙን ይናገራል፤ እንደ አማርኛ ቃል (ጊዜ፣ ጋራ፣ እንደ፣ የ፣ ሊ፣ ፈጽሞ፣ እንጅ፣ ኋላ፣ ስንኳን፣ ስ፣ ከ፣ በ) ወይም ስም ያለው የአያያዝ ዓይነት (ጥቅልል በቍጥር፣ ውጥን ጥራሽ፣ ኬሉታና ዘተረስዐ ለሁለት ግሶች ቅደም ተከተል፣ ተቃራኒ/ኣዳጋሚ፣ ዋዌ፣ ኣጫፋሪ፣ ጥልቅ፣ ኣውራጅ)። ዝርዝሩ ከገጽ 24 እስከ ገጽ 25 ላይኛው ክፍል ይዘልቃል፤ እዚያም ሰረዝ በወ ፈንታ ሊቆም እንደሚችል ይጨምራል።"
+ },
+ "sections": [
+  {
+   "id": "we-words",
+   "title": "ወ - ‘ጊዜ’",
+   "name": {
+    "en": "ወ read as ጊዜ, ጋራ, እንደ, የ",
+    "ti": "ወ ከም ጊዜ፣ ጋራ፣ እንደ፣ የ",
+    "am": "ወ እንደ ጊዜ፣ ጋራ፣ እንደ፣ የ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 24,
+     "text": "ወ - ‘ጊዜ’ ="
+    },
+    {
+     "type": "text",
+     "en": "ወ is the commonest particle in Ge'ez, and a teacher does not read it the same way every time. It is written joined to the next word (ወጸቢሖ, ወምድር), and its raised label does not name its role in the sentence the way ማእ or ባቤ do: it gives the Amharic word the teacher reads it as — ጊዜ, ጋራ, እንደ, የ, ሊ, ፈጽሞ, እንጅ, ኋላ, ስንኳን, ስ — or, for the joining uses, a name: ጥቅልል, ኬሉታ, ዘተረስዐ, ኣዳጋሚ, ዋዌ, ኣጫፋሪ, ጥልቅ, ኣውራጅ. The book lists these one after another, each with one line. To know which reading is meant, look at what stands on both sides of ወ: two verbs, two nouns, a number, a time word.",
+     "ti": "ወ ኣብ ግዕዝ እቲ ዝበዝሐ ኣገባብ እዩ፣ መምህር ድማ ኩሉ ሳዕ ብሓደ መንገዲ ኣይትርጉሞን። ምስ ዝቕጽል ቃል ተላጊቡ ይጽሓፍ (ወጸቢሖ፣ ወምድር)፣ እቲ ኣብ ልዕሊኡ ዘሎ ምልክት ድማ ከም ማእ ወይ ባቤ ኣብ ሓረግ ዘለዎ ስራሕ ኣይነግርን፤ መምህር ብኣምሓርኛ ብምንታይ ከም ዝትርጉሞ ይነግር — ጊዜ፣ ጋራ፣ እንደ፣ የ፣ ሊ፣ ፈጽሞ፣ እንጅ፣ ኋላ፣ ስንኳን፣ ስ — ወይ ድማ ነቶም ዘራኽቡ ኣጠቓቕማታት ስም ይህብ፤ ጥቅልል፣ ኬሉታ፣ ዘተረስዐ፣ ኣዳጋሚ፣ ዋዌ፣ ኣጫፋሪ፣ ጥልቅ፣ ኣውራጅ። እቲ መጽሓፍ ንነፍሲ ወከፎም ብሓንቲ መስመር ሓደ ድሕሪ ሓደ ይዝርዝሮም። ኣየናይ ትርጉም ከም ዝደሊ ንምፍላጥ፣ ኣብ ክልቲኡ ሸነኽ ወ እንታይ ከም ዘሎ ርአ፤ ክልተ ግሲ፣ ክልተ ስም፣ ቁጽሪ፣ ናይ ግዜ ቃል።",
+     "am": "ወ በግዕዝ በጣም የሚበዛው አገባብ ነው፤ መምህሩም ሁልጊዜ በአንድ ዓይነት አይተረጉመውም። ከሚቀጥለው ቃል ጋራ ተጣብቆ ይጻፋል (ወጸቢሖ፣ ወምድር)፤ በላዩ ያለው ምልክትም እንደ ማእ ወይም ባቤ በዓረፍተ ነገሩ ውስጥ ያለውን ሥራ አይናገርም፤ መምህሩ በአማርኛ በምን እንደሚፈታው ይነግራል — ጊዜ፣ ጋራ፣ እንደ፣ የ፣ ሊ፣ ፈጽሞ፣ እንጅ፣ ኋላ፣ ስንኳን፣ ስ — ወይም ለአያያዥ አገልግሎቶቹ ስም ይሰጣል፤ ጥቅልል፣ ኬሉታ፣ ዘተረስዐ፣ ኣዳጋሚ፣ ዋዌ፣ ኣጫፋሪ፣ ጥልቅ፣ ኣውራጅ። መጽሐፉ እያንዳንዱን በአንድ መስመር ምሳሌ አንዱን ከሌላው አስከትሎ ይዘረዝራል። የትኛው ትርጉም እንደሚፈለግ ለማወቅ በወ ግራና ቀኝ ያለውን ተመልከት፤ ሁለት ግስ፣ ሁለት ስም፣ ቍጥር፣ የጊዜ ቃል።"
+    },
+    {
+     "type": "text",
+     "en": "The first four readings turn ወ into an Amharic word. As ‘ጊዜ’ it stands before a ቦዝ አንቀጽ and gives the time of the main verb: ወጸቢሖ 'when it dawned' (the same line is on p17 among the ጊዜ particles). As ‘ጋራ’ it ties two nouns that share one verb, 'heaven with earth'. As ‘እንደ’ it opens a clause that is the content of a verb of knowing: ዕወቁ … ወተመውዑ 'know that the mighty were beaten'. As ‘የ’ it marks the whole sentence as a description: 'it is Gabriel who was sent'. Note the labels: the word after ወ is said to fall on that reading (እንደወደ on ተመውዑ, ወ‘የ’ወደ on ተፈነወ).",
+     "ti": "እተን ቀዳሞት ኣርባዕተ ትርጉማት ንወ ናብ ኣምሓርኛ ቃል ይቕይርኦ። ከም ‘ጊዜ’ ቅድሚ ቦዝ ኣንቀጽ ደው ኢሉ ናይቲ ቀንዲ ግሲ ግዜ ይነግር፤ ወጸቢሖ 'ምስ ወግሐ' (እዚ መስመር ኣብ ገጽ 17 ምስቶም ናይ ጊዜ ኣገባባት'ውን ኣሎ)። ከም ‘ጋራ’ ንሓደ ግሲ ዝካፈሉ ክልተ ስማት የራኽብ፤ 'ሰማይ ምስ ምድሪ'። ከም ‘እንደ’ ንግሲ ፍልጠት ትሕዝቶ ዝኸውን ንኡስ ሓረግ ይኸፍት፤ ዕወቁ … ወተመውዑ 'እቶም ሓያላት ከም ዝተሳዕሩ ፍለጡ'። ከም ‘የ’ ድማ ንብምሉኡ ሓረግ መግለጺ ይገብሮ፤ 'እቲ ዝተላእከ ገብርኤል እዩ'። ነቲ ምልክት ኣስተውዕል፤ ድሕሪ ወ ዘሎ ቃል ኣብቲ ትርጉም ከም ዝወደቐ ይበሃል (ኣብ ተመውዑ እንደወደ፣ ኣብ ተፈነወ ወ‘የ’ወደ)።",
+     "am": "የመጀመሪያዎቹ አራት ትርጉሞች ወን ወደ አማርኛ ቃል ይለውጡታል። እንደ ‘ጊዜ’ ከቦዝ አንቀጽ በፊት ቆሞ የዋናውን ግስ ጊዜ ይናገራል፤ ወጸቢሖ 'በነጋ ጊዜ' (ይህ መስመር በገጽ 17 ከጊዜ አገባቦች ጋራም አለ)። እንደ ‘ጋራ’ አንድ ግስ የሚጋሩ ሁለት ስሞችን ያያይዛል፤ 'ሰማይ ከምድር ጋራ'። እንደ ‘እንደ’ የዕውቀት ግስ ይዘት የሚሆን ንኡስ ሐረግ ይከፍታል፤ ዕወቁ … ወተመውዑ 'ብርታተኞች እንደ ተሸነፉ ዕወቁ'። እንደ ‘የ’ ደግሞ ሙሉውን ዓረፍተ ነገር ገላጭ ያደርገዋል፤ 'የተላከ ገብርኤል ነው'። ምልክቶቹን ልብ በል፤ ከወ በኋላ ያለው ቃል በዚያ ትርጉም እንደ ወደቀ ይነገራል (በተመውዑ ላይ እንደወደ፣ በተፈነወ ላይ ወ‘የ’ወደ)።"
+    },
+    {
+     "type": "examples",
+     "page": 24,
+     "items": [
+      {
+       "lead": "ወ - ‘ጊዜ’ =",
+       "printed": "ወ<sup>ጊዜ</sup>ጸቢሖ<sup>ቦዝ ኣንቀ</sup>ተማከሩ<sup>ማእ</sup>ሊቃነ<sup>ባቤ</sup> ካህናት<sup>የሊቃ ዘር</sup>",
+       "am": "የቀሳውስቶች አለቆች በነጋ ጊዜ ተማከሩ",
+       "en": "When morning came, the chief priests took counsel."
+      },
+      {
+       "lead": "ወ- ‘ጋራ’ =",
+       "printed": "ሰማይ<sup>ባቤ</sup>ወ<sup>ጋራ</sup>ምድር<sup>ወወደ</sup>ይኀልፍ<sup>ማእ</sup>",
+       "am": "ሰማይ ከምድር ጋራ ያልፋል",
+       "en": "Heaven together with earth will pass away."
+      },
+      {
+       "lead": "‘እንደ’=",
+       "printed": "ኣእምሩ<sup>ማእ</sup>ድኩማን<sup>ባቤ</sup>ወ<sup>እንደ</sup>ተመውዑ<sup>እንደወደ</sup>ኀያላን<sup>የተመ ባቤ</sup>",
+       "am": "ደካሞች ሆይ ብርታተኞች እንደ ተሸነፉ ዕወቁ",
+       "en": "You who are weak, know that the mighty have been overcome."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ‘የ’ line is given here, not word by word, because the label over ተፈነወ is printed with quote marks inside it (ወ‘የ’ወደ, 'falls on ወ read as የ'), which the label reader cannot take apart: ‘- ‘የ’ = ወበሳድስ ወርኅ ተፈነወ ገብርኤል መልኣክ እም ኀበ እግዚኣብሔር /በስድስተኛ ወር የተላከ ገብርኤል መልኣክ ከእግዚኣብሔር ዘንድ ነው/’ — 'It was the angel Gabriel who was sent from God in the sixth month.' ወ makes the whole sentence a description ending in ነው.",
+     "ti": "እታ ናይ ‘የ’ መስመር ቃል ብቃል ኣይቀረበትን፣ እቲ ኣብ ልዕሊ ተፈነወ ዘሎ ምልክት ኣብ ውሽጡ ትእምርቲ ጥቕሲ ሒዙ ስለ ዝተሓተመ (ወ‘የ’ወደ)፤ ወበሳድስ ወርኅ ተፈነወ ገብርኤል መልኣክ እም ኀበ እግዚኣብሔር — 'ኣብ ሻድሸይ ወርሒ ካብ እግዚኣብሔር ዝተላእከ ገብርኤል መልኣኽ እዩ'። ወ ንብምሉኡ ሓረግ ብ‘እዩ’ ዝዛዘም መግለጺ ይገብሮ።",
+     "am": "የ‘የ’ መስመር ቃል በቃል አልቀረበም፤ በተፈነወ ላይ ያለው ምልክት በውስጡ የጥቅስ ምልክት ይዞ ስለ ታተመ (ወ‘የ’ወደ)፤ ወበሳድስ ወርኅ ተፈነወ ገብርኤል መልኣክ እም ኀበ እግዚኣብሔር — 'በስድስተኛ ወር የተላከ ገብርኤል መልኣክ ከእግዚኣብሔር ዘንድ ነው'። ወ ሙሉውን ዓረፍተ ነገር በ‘ነው’ የሚጨርስ ገላጭ ያደርገዋል።"
+    }
+   ]
+  },
+  {
+   "id": "we-join",
+   "title": "‘ጥቅልል’",
+   "name": {
+    "en": "Numbers, purpose, emphasis, contrast",
+    "ti": "ቁጽሪ፣ ዕላማ፣ ኣሓያልነት፣ ተጻራርነት",
+    "am": "ቍጥር፣ ዓላማ፣ ማጠንከሪያ፣ ተቃርኖ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The next readings join or colour words. ‘ጥቅልል’ (rolling up) is the ወ inside a compound number: ዓሰርቱ ወክልኤቱ is 'ten and two', read as one number, 'twelve', so ወ is not translated at all. ‘ሊ’ joins a verb of purpose to the main verb: 'ask your father, so that he may tell you'. ‘ፈጽሞ’ stands between two verbs of the same meaning and makes the second one an intensifier (labelled ኣዳጋሚ ማእ): ተፈሥሐ ወተኀሥየ 'he rejoiced exceedingly'. ‘ውጥን ጥራሽ’ (here written ው.ጥራሽ) carries the verb of the first part on to a new subject: the church greets you, and Mark my son (greets you too); in Amharic the verb is said again with ም. ‘እንጅ’ sets a denial against what goes before: 'they have eyes, but they do not see'. ‘ኋላ’ gives what follows a ቦዝ አንቀጽ: 'after passing Paphos they entered Capernaum'.",
+     "ti": "ቀጺሎም ዘለዉ ትርጉማት ንቃላት የራኽቡ ወይ ሕብሪ ይህቡ። ‘ጥቅልል’ እቲ ኣብ ውሁድ ቁጽሪ ዘሎ ወ እዩ፤ ዓሰርቱ ወክልኤቱ 'ዓሰርተን ክልተን' ከም ሓደ ቁጽሪ 'ዓሰርተ ክልተ' ይንበብ፣ ስለዚ ወ ፈጺሙ ኣይትርጎምን። ‘ሊ’ ንግሲ ዕላማ ምስቲ ቀንዲ ግሲ የራኽብ፤ 'ክነግረካ ንኣቦኻ ሕተቶ'። ‘ፈጽሞ’ ኣብ መንጎ ክልተ ሓደ ትርጉም ዘለዎም ግሳት ደው ኢሉ ነቲ ካልኣይ ኣሓያሊ ይገብሮ (ኣዳጋሚ ማእ ይበሃል)፤ ተፈሥሐ ወተኀሥየ 'ኣዝዩ ተሓጎሰ'። ‘ውጥን ጥራሽ’ (ኣብዚ ው.ጥራሽ ተጻሒፉ) ንግሲ ናይቲ ቀዳማይ ክፋል ናብ ሓድሽ ባለቤት የሰጋግሮ፤ ቤተ ክርስቲያን ሰላም ትብለኩም፣ ወዲ ማርቆስ'ውን (ሰላም ይብለኩም)፤ ብኣምሓርኛ እቲ ግሲ ብ‘ም’ ይድገም። ‘እንጅ’ ንዝቐደመ ብኣሉታ ይቃወሞ፤ 'ዓይኒ ኣለዎም፣ ግን ኣይርእዩን'። ‘ኋላ’ ድሕሪ ቦዝ ኣንቀጽ ዝመጽእ ይነግር፤ 'ንጳፋ ሓሊፎም ናብ ቅፍርናሆም ኣተዉ'።",
+     "am": "ቀጥለው ያሉት ትርጉሞች ቃላትን ያያይዛሉ ወይም ቀለም ይሰጣሉ። ‘ጥቅልል’ በተጣመረ ቍጥር ውስጥ ያለው ወ ነው፤ ዓሰርቱ ወክልኤቱ 'ዐሥርና ሁለት' እንደ አንድ ቍጥር 'ዐሥራ ሁለት' ይነበባል፤ ስለዚህ ወ ጨርሶ አይተረጐምም። ‘ሊ’ የዓላማ ግስን ከዋናው ግስ ጋራ ያያይዛል፤ 'ሊነግርህ ኣባትህን ጠይቀው'። ‘ፈጽሞ’ አንድ ትርጉም ባላቸው ሁለት ግሶች መካከል ቆሞ ሁለተኛውን አጠንካሪ ያደርገዋል (ኣዳጋሚ ማእ ይባላል)፤ ተፈሥሐ ወተኀሥየ 'ፈጽሞ ደስ ተሰኘ'። ‘ውጥን ጥራሽ’ (እዚህ ው.ጥራሽ ተብሎ ተጽፏል) የመጀመሪያውን ክፍል ግስ ወደ አዲስ ባለቤት ያሻግረዋል፤ ቤተ ክርስቲያን እጅ ትነሣላችኋለች፣ ልጄ ማርቆስም (እጅ ይነሣላችኋል)፤ በአማርኛ ግሱ በ‘ም’ ይደገማል። ‘እንጅ’ የቀደመውን በአሉታ ይቃወማል፤ 'ዓይን አላቸው፤ ግን አያዩም'። ‘ኋላ’ ከቦዝ አንቀጽ በኋላ የሚመጣውን ይናገራል፤ 'ከጳፋ በኋላ ወደ ቅፍርናሆም ገቡ'።"
+    },
+    {
+     "type": "examples",
+     "page": 24,
+     "items": [
+      {
+       "lead": "‘ጥቅልል’=",
+       "printed": "ዓሰርቱ<sup>የሐዋ ቅ</sup>ወ<sup>ጥቅልል</sup>ክልኤቱ<sup>ቅ</sup>ሐዋርያት<sup>ባቤ</sup>",
+       "am": "ዓስራ ሁለት ሐዋርያት",
+       "en": "The twelve apostles."
+      },
+      {
+       "printed": "ተሰአሎ<sup>ማእ</sup>ለ<sup>ተጠ</sup>ኣቡከ<sup>ለ ወደ</sup>ወ<sup>ሊ</sup>ይነግረከ<sup>ሊ ወደ</sup>",
+       "am": "ሊነግርህ ኣባትህን ጠይቀው",
+       "en": "Ask your father, and he will tell you."
+      },
+      {
+       "lead": "‘ ፈጽሞ’ -",
+       "printed": "ተፈሥሐ<sup>ማእ</sup>ወ<sup>ፈጽሞ</sup>ተኀሥየ<sup>ኣዳጋሚማእ</sup>",
+       "am": "ፈጽሞ ደስ ተሰኘ",
+       "en": "He rejoiced exceedingly."
+      },
+      {
+       "lead": "‘ዉጥን ጥራሽ’ -",
+       "printed": "ትኤምኀክሙ<sup>ማእ</sup>ቅድስት<sup>የቤቅ</sup> ቤተክርስቲያን<sup>ባቤ</sup>ወ<sup>ው.ጥራሽ</sup>ማርቆስ<sup>ባቤ</sup>ወልድየ<sup>የማር ቅ</sup>",
+       "am": "የተመሰገነች ቤተክርስቲያን እጅ ትነሳለችሁ ልጄ ማርቆስንም እጅ ይነሳላችሁ",
+       "en": "The holy church greets you, and so does Mark my son."
+      },
+      {
+       "lead": "‘እንጅ’ -",
+       "printed": "ዓይን<sup>የቦሙ</sup> <sup>ባቤ</sup>ቦሙ<sup>ማእ</sup>ወ<sup>እንጅ</sup>ኢይሬእዩ<sup>ኣንቀ</sup>",
+       "am": "ኣያዩም እንጅ ኣይንስ ኣላቸው",
+       "en": "They have eyes, but they do not see."
+      },
+      {
+       "lead": "‘ኋላ’",
+       "printed": "ወ<sup>ኋላ</sup>ኀሊፎሙ <sup>ኣንቀ</sup>እም<sup>ከ መነ</sup>ጳፋ<sup>እም</sup> <sup>ወደ</sup>ቦኡ<sup>ማእ</sup>ቅፍርናሆም<sup>ባቤ</sup>",
+       "am": "ከጳፋ በኋላ ወደ ቅፍርናሆም ገቡ",
+       "en": "After passing Paphos they came to Capernaum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "we-verbs",
+   "title": "‘ኬሉታ’",
+   "name": {
+    "en": "Two verbs, two nouns",
+    "ti": "ክልተ ግሳት፣ ክልተ ስማት",
+    "am": "ሁለት ግሶች፣ ሁለት ስሞች"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "Between two verbs, which one comes first in time matters. ‘ኬሉታ’ is the ordinary order: the first verb happens first and the verb after ወ follows from it, ሐመ ወሞተ 'he fell ill and died' (Amharic folds the first verb into a gerund, ታምሞ ሞተ). ‘ዘተረስዐ’ (the forgotten one) is the reverse: the verb after ወ is the one that happened first, put last as if remembered late, ሞተ ወሐመ — and the Amharic is still ታምሞ ሞተ; note that here the earlier verb is labelled ኣንቀ, not ማእ. ‘ተቃራኒ (ኣዳጋሚ)’ joins two full actions of equal weight, each with its own object: 'he ate bread and drank wine'. ‘ዋዌ’ is a plain ወ at the head of a sentence that carries the story on and is not translated: 'having finished all, he rested on the Sabbath'. ‘ኣጫፋሪ’ joins two nouns that are both subject of one verb: 'Michael and Gabriel came'; with numbers the same ወ is read ‘ከ’: 'nine months and five days'.",
+     "ti": "ኣብ መንጎ ክልተ ግሳት፣ ኣየናይ ቅድም ከም ዝተፈጸመ የገድስ። ‘ኬሉታ’ እቲ ልሙድ ስርዓት እዩ፤ እቲ ቀዳማይ ግሲ ቅድም ይፍጸም፣ እቲ ድሕሪ ወ ዘሎ ድማ ካብኡ ይስዕብ፤ ሐመ ወሞተ 'ሓሚሙ ሞተ'። ‘ዘተረስዐ’ (እቲ ዝተረስዐ) እቲ ግልባጡ እዩ፤ እቲ ድሕሪ ወ ዘሎ ግሲ ቅድም ዝተፈጸመ እዩ፣ ከም ደሓር ዝተዘከረ ኣብ መወዳእታ ይቕመጥ፤ ሞተ ወሐመ — ትርጉሙ ግን ሕጂ'ውን 'ታምሞ ሞተ' እዩ፤ ኣብዚ እቲ ቀዳማይ ፍጻመ ኣንቀ ምባሉ ኣስተውዕል። ‘ተቃራኒ (ኣዳጋሚ)’ ክልተ ማዕረ ዝኾኑ ምሉኣት ተግባራት፣ ነፍሲ ወከፎም ናይ ገዛእ ርእሶም ተደራጊ ሒዞም የራኽብ፤ 'እንጀራ በልዐ ወይኒ'ውን ሰትየ'። ‘ዋዌ’ ኣብ መጀመርታ ሓረግ ዘሎ ንታሪኽ ዘቀጽል ቀሊል ወ እዩ፣ ኣይትርጎምን፤ 'ኩሉ ወዲኡ ብሰንበት ዐረፈ'። ‘ኣጫፋሪ’ ክልቲኦም ባለቤት ሓደ ግሲ ዝኾኑ ክልተ ስማት የራኽብ፤ 'ሚካኤልን ገብርኤልን መጹ'፤ ምስ ቁጽሪ ድማ እዚ ወ ‘ከ’ ተባሂሉ ይንበብ፤ 'ትሽዓተ ወርሒን ሓሙሽተ መዓልትን'።",
+     "am": "በሁለት ግሶች መካከል የትኛው ቀድሞ እንደ ተፈጸመ ያስፈልጋል። ‘ኬሉታ’ የተለመደው ቅደም ተከተል ነው፤ የመጀመሪያው ግስ ቀድሞ ይፈጸማል፤ ከወ በኋላ ያለውም ከእሱ ይከተላል፤ ሐመ ወሞተ 'ታምሞ ሞተ'። ‘ዘተረስዐ’ (የተረሳው) ተገላቢጦሹ ነው፤ ከወ በኋላ ያለው ግስ ቀድሞ የተፈጸመው ነው፤ ዘግይቶ እንደ ታሰበ በመጨረሻ ይቀመጣል፤ ሞተ ወሐመ — ፍቺው ግን አሁንም 'ታምሞ ሞተ' ነው፤ እዚህ ቀድሞ የተፈጸመው ኣንቀ መባሉን ልብ በል። ‘ተቃራኒ (ኣዳጋሚ)’ እኩል ክብደት ያላቸውን፣ እያንዳንዳቸው የራሳቸው ተደራጊ ያላቸውን ሁለት ሙሉ ድርጊቶች ያያይዛል፤ 'እንጀራን በላ ወይንንም ጠጣ'። ‘ዋዌ’ በዓረፍተ ነገር መጀመሪያ ያለ ታሪኩን የሚያስቀጥል ተራ ወ ነው፤ አይተረጐምም፤ 'ሁሉን ፈጽሞ በሰንበት ዐረፈ'። ‘ኣጫፋሪ’ ሁለቱም የአንድ ግስ ባለቤት የሆኑ ሁለት ስሞችን ያያይዛል፤ 'ሚካኤል ና ገብርኤል መጡ'፤ ከቍጥር ጋራ ደግሞ ይኸው ወ ‘ከ’ ተብሎ ይነበባል፤ 'ዘጠኝ ወር ከአምስት ቀን'።"
+    },
+    {
+     "type": "examples",
+     "page": 24,
+     "items": [
+      {
+       "lead": "‘ኬሉታ’ -",
+       "printed": "ሐመ<sup>ማእ</sup>ወ<sup>ኬሉታ</sup>ሞተ<sup>ማእ</sup>",
+       "am": "ታምሞ ሞተ",
+       "en": "He fell ill and died."
+      },
+      {
+       "lead": "‘ዘተረስዐ’",
+       "printed": "ሞተ<sup>ማእ</sup>ወ<sup>ዘተረ</sup>ሐመ<sup>ኣንቀ</sup>",
+       "am": "ታምሞ ሞተ",
+       "en": "He died, having fallen ill (the illness, which came first, is named last)."
+      },
+      {
+       "lead": "‘ተቃራኒ’ (ኣዳጋሚ) -",
+       "printed": "በልዐ<sup>ማእ</sup>ኅብስተ<sup>የበልተደ</sup>ወ <sup>ኣዳጋ</sup>ሰትየ<sup>ማእ</sup>ወይነ<sup>የሰት ተደ</sup>",
+       "am": "እንጀራን በላ ወይንንም ጠጣ",
+       "en": "He ate bread and drank wine."
+      },
+      {
+       "lead": "‘ዋዌ’ -",
+       "printed": "ወ<sup>ዋዌ</sup>ኵሎ<sup>የፈጺተደ</sup>ፈጺሞ<sup>ቦዝ ኣን</sup>አዕረፈ<sup>ማእ</sup>በ<sup>ማድ</sup>ሰንበት <sup>በወደቀ</sup>",
+       "am": "ሁሉን ፈጽሞ በሰንበት ኣሳረፈ",
+       "en": "And having finished everything, he rested on the Sabbath."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ‘ከ’ line (፱ተ ኣውርኀ ወ፭ተ ዕለተ, 'nine months and five days') is not given word by word here: the label over ኣውርኀ is printed as ‘በወ ተጫ ኣገባ /ከ\\ ያወጣሉ’, a short remark run into the label, and the line's closing slash is fused onto ዕለተ, so its labels cannot be read reliably. The ‘ኣጫፋሪ’ line ሚካኤል ወገብርኤል መጽኡ 'Michael and Gabriel came' is left out for the same reason: the label over ሚካኤል is printed ‘በወተጫ የ መጽ ባቤ’, a remark run into the label (perhaps 'joined by ወ as ኣጫፋሪ'); it is asked in the questions.",
+     "ti": "እታ ናይ ‘ከ’ መስመር (፱ተ ኣውርኀ ወ፭ተ ዕለተ፣ 'ትሽዓተ ወርሒን ሓሙሽተ መዓልትን') ኣብዚ ቃል ብቃል ኣይቀረበትን፤ እቲ ኣብ ልዕሊ ኣውርኀ ዘሎ ምልክት ‘በወ ተጫ ኣገባ /ከ\\ ያወጣሉ’ ተባሂሉ ተሓቲሙ ኣሎ፣ ሓጺር መብርሂ ምስ ምልክት ዝተሓወሰ፣ እቲ መዕጸዊ ሕንጻጽ'ውን ምስ ዕለተ ተላጊቡ፣ ስለዚ ምልክታታ ብእሙን ክንበቡ ኣይክእሉን። እታ ናይ ‘ኣጫፋሪ’ መስመር (ሚካኤል ወገብርኤል መጽኡ 'ሚካኤልን ገብርኤልን መጹ') እውን ብተመሳሳሊ ምኽንያት ኣይቀረበትን፤ ኣብ ልዕሊ ሚካኤል ‘በወተጫ የ መጽ ባቤ’ ተባሂሉ ተሓቲሙ፣ መብርሂ ምስ ምልክት ዝተሓወሰ ይመስል፤ ኣብ ሕቶታት ቀሪቡ ኣሎ።",
+     "am": "የ‘ከ’ መስመር (፱ተ ኣውርኀ ወ፭ተ ዕለተ፣ 'ዘጠኝ ወር ከ ፭ስት ቀን') እዚህ ቃል በቃል አልቀረበም፤ በኣውርኀ ላይ ያለው ምልክት ‘በወ ተጫ ኣገባ /ከ\\ ያወጣሉ’ ተብሎ ታትሟል፤ ከምልክቱ ጋራ የተቀላቀለ አጭር ማብራሪያ ነው፤ መዝጊያው ሰረዝም ከዕለተ ጋራ ተጣብቋል፤ ስለዚህ ምልክቶቹ በእርግጠኝነት ሊነበቡ አይችሉም። የ‘ኣጫፋሪ’ መስመርም (ሚካኤል ወገብርኤል መጽኡ 'ሚካኤል ና ገብርኤል መጡ') በዚሁ ምክንያት አልቀረበም፤ በሚካኤል ላይ ‘በወተጫ የ መጽ ባቤ’ ተብሎ ታትሟል፤ ከምልክቱ ጋራ የተቀላቀለ ማብራሪያ ይመስላል፤ በጥያቄዎቹ ውስጥ ቀርቧል።"
+    }
+   ]
+  },
+  {
+   "id": "we-last",
+   "title": "‘ጥልቅ’",
+   "name": {
+    "en": "ጥልቅ, ስንኳን, ስ, ኣውራጅ, በ",
+    "ti": "ጥልቅ፣ ስንኳን፣ ስ፣ ኣውራጅ፣ በ",
+    "am": "ጥልቅ፣ ስንኳን፣ ስ፣ ኣውራጅ፣ በ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The last readings are about place and contrast. ‘ጥልቅ’ (deep) is a ወ that only fills: before ውስተ 'into' it adds nothing that Amharic must say. ‘ስንኳን’ means 'not even': the sun's light does not even come near Mary's beauty. ‘ስ’ is the Amharic ending ስ that marks the second of two matching questions: 'where shall I go from your spirit, and where shall I flee from your face?'. ‘ኣውራጅ’ (bringer-down) carries the verb of the first part down to a second object: 'I will take no bulls from your house, and (no) heifers from your flock'. The list goes on at the top of p25 with ‘በ’ (heard and, by seeing, bore witness), and the book closes by saying that a ወ also comes as a dash (ሰረዝ) — that is, where a list is written with dashes, each dash stands for a ወ.",
+     "ti": "እተን ዳሕረዎት ትርጉማት ብዛዕባ ቦታን ተጻራርነትን እየን። ‘ጥልቅ’ ዝመልእ ጥራይ ዝኾነ ወ እዩ፤ ቅድሚ ውስተ 'ናብ ውሽጢ' ብኣምሓርኛ ክበሃል ዘድሊ ነገር ኣይውስኽን። ‘ስንኳን’ 'ዋላ'ውን ኣይ…' ማለት እዩ፤ ብርሃን ጸሓይ ንጽባቐ ማርያም ዋላ'ውን ኣይመስሎን። ‘ስ’ እቲ ኣብ ካልኣይ ካብ ክልተ ተመሳሰልቲ ሕቶታት ዝእቶ ናይ ኣምሓርኛ ‘ስ’ እዩ፤ 'ካብ መንፈስካ ናበይ ክኸይድ እየ፣ ካብ ገጽካኸ ናበይ ክሃድም እየ?'። ‘ኣውራጅ’ ንግሲ ናይቲ ቀዳማይ ክፋል ናብ ካልኣይ ተደራጊ የውርዶ፤ 'ካብ ቤትካ ብዕራይ ኣይወስድን፣ ካብ መጓሰኻ'ውን ዕጉል ኣይወስድን'። እቲ ዝርዝር ኣብ ላዕሊ ገጽ 25 ብ‘በ’ ይቕጽል (ሰሚዑ ብምርኣዩ መስከረ)፣ እቲ መጽሓፍ ድማ ወ ብሰረዝ'ውን ከም ዝመጽእ ብምንጋር ይዛዝም፤ ማለት ዝርዝር ብሰረዝ ኣብ ዝጽሓፈሉ፣ ነፍሲ ወከፍ ሰረዝ ኣብ ክንዲ ወ ደው ይብል።",
+     "am": "የመጨረሻዎቹ ትርጉሞች ስለ ቦታና ስለ ተቃርኖ ናቸው። ‘ጥልቅ’ ቦታ ብቻ የሚሞላ ወ ነው፤ ከውስተ 'ወደ ውስጥ' በፊት በአማርኛ መባል ያለበትን ነገር አይጨምርም። ‘ስንኳን’ 'እንኳ… አይ' ማለት ነው፤ የፀሐይ ብርሃን የማርያምን ደምግባት ስንኳን አይመስልም። ‘ስ’ ከሁለት ተመሳሳይ ጥያቄዎች በሁለተኛው የሚገባው የአማርኛ ‘ስ’ ነው፤ 'ከመንፈስህ ወዴት እሄዳለሁ፤ ከፊትህስ ወዴት እሸሻለሁ?'። ‘ኣውራጅ’ የመጀመሪያውን ክፍል ግስ ወደ ሁለተኛ ተደራጊ ያወርደዋል፤ 'ከቤትህ በሬዎችን አልነሣም፤ ከመንጋህም ጊደሮችን (አልነሣም)'። ዝርዝሩ በገጽ 25 ላይ በ‘በ’ ይቀጥላል (ሰምቶ በማየቱ መሰከረ)፤ መጽሐፉም ወ በሰረዝም እንደሚመጣ በመናገር ይደመድማል፤ ይኸውም ዝርዝር በሰረዝ በሚጻፍበት እያንዳንዱ ሰረዝ በወ ፈንታ ይቆማል።"
+    },
+    {
+     "type": "examples",
+     "page": 24,
+     "items": [
+      {
+       "lead": "‘ጥልቅ’ -",
+       "printed": "ወ<sup>ጥልቅ</sup>ውስተ<sup>መንጸ</sup>ባሕር<sup>ውስ ወደ</sup>ቦአ<sup>ማእ</sup>",
+       "am": "ከባሕር ውስጥ ገባ",
+       "en": "He went into the sea."
+      },
+      {
+       "lead": "ስንኳ’ -",
+       "printed": "ይሤኒ<sup>ማእ</sup>ላኅያ<sup>ባቤ</sup>ለ<sup>ዘር</sup> <sup>ኣያ</sup>ማርያ<sup>የላኅዘር</sup>ወ<sup>ስንኳን</sup>ብርሃነ <sup>የኢይት ባቤ</sup>ፀሐይ<sup>ዘር</sup>ኢይትማሰላ<sup>ማእ</sup>",
+       "am": "የማርያም ደምግባት ያማረ ነው የፀሐይ ብርሃን ስንኳን ኣይመስላትም",
+       "en": "Mary's beauty is fair; not even the light of the sun is like it."
+      },
+      {
+       "printed": "ኣይቴ<sup>ኣጓ</sup> አሐውር<sup>ማእ</sup>እ<sup>መነ</sup>መንፈስከ<sup>እም</sup> <sup>ወደ</sup>ወ<sup>ስ</sup>ኣይቴ<sup>ኣጓ</sup>እጐይይ<sup>ማእ</sup>እም<sup>መነ</sup>ቅድመ<sup>መንጸ</sup>ገጽከ<sup>ቅ</sup>",
+       "am": "ከመንፈስህ ወዴት እሄዳለሁ ከፊትህስ ወዴት እሸሻለሁ",
+       "en": "Where shall I go from your spirit, and where shall I flee from your face?"
+      },
+      {
+       "printed": "ኢይነሥእ<sup>ማእ</sup>ኣልሕምተ<sup>የኢይ ተደ</sup>እም<sup>መነ</sup>ቤትከ<sup>እም</sup> <sup>ወደ</sup>ወ<sup>ኣውራጅ</sup>ኢሐራጊተ<sup>የኢይተደ</sup>እ<sup>መነ</sup>መርዔትከ <sup>እምወደ</sup>",
+       "en": "I will take no bulls from your house, nor heifers from your flock (the book's Amharic runs on to p25)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "ሰምዐ<sup>ማእ</sup>ወ<sup>በ</sup>ርእየ<sup>ኣንቀ</sup>",
+       "am": "በኣየ መሰከረ",
+       "en": "He bore witness by what he saw (he heard, and by seeing …)."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 25,
+     "text": "በሰረዝ መንገድም ወ ሰረዝ ይሆናል።"
+    },
+    {
+     "type": "note",
+     "en": "Two small things to notice. ወ is not always written: in እ<sup>…</sup>መንፈስከ and እ<sup>…</sup>መርዔትከ the book writes እ for እም, as the end of the እም lesson just taught (እም before a word starting with መ drops its ም). And ‘በ’ has a page-break slip: its Amharic is printed ‘በኣየ መሰከረ’, likely for 'ሰምቶ በማየቱ መሰከረ' or similar; it is kept as printed.",
+     "ti": "ክልተ ንኣሽቱ ነገራት ኣስተውዕል። ኣብ እ…መንፈስከን እ…መርዔትከን እቲ መጽሓፍ ኣብ ክንዲ እም እ ይጽሕፍ፣ ከምቲ ኣብ መወዳእታ ትምህርቲ እም ዝተማህረ (እም ቅድሚ ብመ ዝጅምር ቃል ‘ም’ኡ ይጥፍእ)። ናይ ‘በ’ ኣምሓርኛ ድማ ‘በኣየ መሰከረ’ ተባሂሉ ተሓቲሙ ኣሎ፣ ምናልባት ንዝሓጸረ ትርጉም፤ ከምቲ ዝተሓተመ ተሪፉ ኣሎ።",
+     "am": "ሁለት ትናንሽ ነገሮችን ልብ በል። በእ…መንፈስከና በእ…መርዔትከ መጽሐፉ በእም ፈንታ እ ብሎ ይጽፋል፤ በእም ትምህርት መጨረሻ እንደ ተማርነው (እም በመ ከሚጀምር ቃል በፊት ‘ም’ን ይተዋል)። የ‘በ’ አማርኛም ‘በኣየ መሰከረ’ ተብሎ ታትሟል፤ ምናልባት ያጠረ ፍቺ ነው፤ እንደ ታተመ ቀርቷል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-we-1",
+  "agebab-we-2",
+  "agebab-we-3",
+  "agebab-we-4"
+ ]
+}

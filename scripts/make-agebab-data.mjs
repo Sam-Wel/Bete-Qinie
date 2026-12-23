@@ -22,6 +22,14 @@ const LANGS = ["en", "ti", "am"];
 const read = (p) => JSON.parse(fs.readFileSync(path.join(SRC, p), "utf8"));
 const glossary = read("glossary.json");
 const structure = read("structure.json");
+// Check one lesson only (fleet job agebab): node scripts/make-agebab-data.mjs --only <lesson id>
+// It reads that lesson and the terms it proposes in glossary-add/<id>.json, and writes nothing.
+const ONLY = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1] : null;
+if (ONLY && fs.existsSync(path.join(SRC, `glossary-add/${ONLY}.json`))) {
+  const add = read(`glossary-add/${ONLY}.json`);
+  glossary.terms.push(...(add.terms || []));
+  for (const k of ["particles", "meanings"]) glossary.label_parts[k].push(...((add.label_parts || {})[k] || []));
+}
 const lex = makeLexicon(glossary);
 
 // the copy, page by page, without its front matter
@@ -157,7 +165,7 @@ function runs(line) {
 }
 
 const lessons = [];
-for (const meta of listed.filter((l) => l.ready)) {
+for (const meta of listed.filter((l) => l.ready && (!ONLY || l.id === ONLY))) {
   const lesson = read(`lessons/${meta.id}.json`);
   const where = `lessons/${meta.id}.json`;
   if (lesson.id !== meta.id) problem(where, `its id is ${lesson.id}`);
@@ -197,6 +205,13 @@ for (const l of lessons)
         for (const w of item.words)
           for (const p of w.parts || []) for (const id of [p.t, p.ofTerm].filter(Boolean)) if (!ids.has(id)) problem(`lessons/${l.id}.json`, `label part ${id} is not in the glossary`);
 
+if (ONLY) {
+  const mine = problems.filter((p) => p.includes(`lessons/${ONLY}.json`) || p.startsWith("glossary"));
+  if (!lessons.length) mine.push(`lessons/${ONLY}.json: missing, or not in structure.json`);
+  if (mine.length) { console.error(`${mine.length} problem(s):\n${mine.map((p) => `  ${p}`).join("\n")}`); process.exit(1); }
+  console.log(`lessons/${ONLY}.json OK`);
+  process.exit(0);
+}
 if (problems.length) {
   console.error(`${problems.length} problem(s); nothing written:\n${problems.map((p) => `  ${p}`).join("\n")}`);
   process.exit(1);

@@ -1,0 +1,272 @@
+{
+ "id": "im",
+ "title": "እም",
+ "name": {
+  "en": "The particle እም and its many readings",
+  "ti": "ኣገባብ እም ብዙሕ ንባባቱን",
+  "am": "አገባቡ እም ና ብዙ ንባቦቹ"
+ },
+ "pages": [
+  23,
+  24
+ ],
+ "summary": {
+  "en": "እም 'from' is one word read many ways: ከ, ጋራ, ወዲህ, ወዲያ, በ, ነበር, ይልቅ, ተለይቶ, ተመርጦ, ኣሻሽሎ, ወደ, ሁኖ, ከፍሎ. With ዘ it implies ተረክበ ('Light from Light'); hard against an ኣንቀጽ verb it is a ማእሰርያ; before a ም-row letter it is written እ with the joint doubled (እማርያም).",
+  "ti": "እም 'ካብ' ሓደ ቃል ኮይኑ ብብዙሕ መንገዲ ይንበብ፤ ከ፣ ጋራ፣ ወዲህ፣ ወዲያ፣ በ፣ ነበር፣ ይልቅ፣ ተለይቶ፣ ተመርጦ፣ ኣሻሽሎ፣ ወደ፣ ሁኖ፣ ከፍሎ። ምስ ዘ ተረክበ የርድእ ('ብርሃን ካብ ብርሃን')፤ ምስ ኣንቀጽ ግሲ ተጸጊዑ ማእሰርያ ይኸውን፤ ቅድሚ ፊደል ም ሰራዊት እ ተባሂሉ ይጽሓፍ (እማርያም)።",
+  "am": "እም 'ከ' አንድ ቃል ሆኖ በብዙ መንገድ ይነበባል፤ ከ፣ ጋራ፣ ወዲህ፣ ወዲያ፣ በ፣ ነበር፣ ይልቅ፣ ተለይቶ፣ ተመርጦ፣ ኣሻሽሎ፣ ወደ፣ ሁኖ፣ ከፍሎ። ከዘ ጋር ተረክበን ያስታውቃል ('ከብርሃን የተገኘ ብርሃን')፤ ከአንቀጽ ግስ ጋር ጠብቆ ማእሰርያ ይሆናል፤ ከም ሠራዊት ፊደል በፊት እ ተብሎ ይጻፋል (እማርያም)።"
+ },
+ "sections": [
+  {
+   "id": "readings",
+   "title": "እም",
+   "name": {
+    "en": "እም: from, with, since, beyond, when",
+    "ti": "እም፤ ካብ፣ ምስ፣ ካብ … ንነጀው፣ ንሸነኽ፣ ምስ",
+    "am": "እም፤ ከ፣ ጋራ፣ ወዲህ፣ ወዲያ፣ በ፣ ነበር"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 23,
+     "text": "ባንድ ቃል እየተናበቡ ለብዙ ነገር የሚከቱ አገባቦች ፣ እም፣"
+    },
+    {
+     "type": "text",
+     "en": "The book now turns to particles that, staying one word, are read in many ways. The first is እም. Its basic sense is 'from' (Amharic ከ), but the teacher reads it with whatever Amharic word the sentence needs: ከ, ጋራ, ወዲህ, ወዲያ, በ, ነበር, ይልቅ, ተለይቶ, ተመርጦ, ኣሻሽሎ, ወደ, ሁኖ, ከፍሎ. That reading is the first part of its raised label (እም<sup>ከ</sup>, እም<sup>ጋራ መንገ</sup>, እም<sup>ወዲህመን</sup> …); the rest (መን, መነ, መንገ(ሽ)) marks it as a word that opens the phrase. The noun it governs is labelled እም ወደ, 'what እም points to'.\n\nFirst, plain ‘ከ’ 'from', ‘ጋራ’ 'with', ‘ወዲህ’ 'since, on this side of' and ‘ወዲያ’ 'beyond'.",
+     "ti": "ሕጂ እቲ መጽሓፍ ሓደ ቃል ኮይኖም ብብዙሕ መንገዲ ናብ ዝንበቡ ኣገባባት ይሰጋገር። እቲ ቀዳማይ እም እዩ። መሰረታዊ ትርጉሙ 'ካብ' (ብኣምሓርኛ ከ) እዩ፣ መምህር ግን ከም ድሌት እቲ ሓረግ ብዝተፈላለየ ኣምሓርኛ ቃል የንብቦ፤ ከ፣ ጋራ፣ ወዲህ፣ ወዲያ፣ በ፣ ነበር፣ ይልቅ፣ ተለይቶ፣ ተመርጦ፣ ኣሻሽሎ፣ ወደ፣ ሁኖ፣ ከፍሎ። እዚ ንባብ እቲ ቀዳማይ ክፋል ናይቲ ልዕሊኡ ዘሎ ምልክት እዩ (እም<sup>ከ</sup>፣ እም<sup>ጋራ መንገ</sup>፣ እም<sup>ወዲህመን</sup> …)፤ እቲ ዝተረፈ (መን፣ መነ፣ መንገ(ሽ)) ሓረግ ከም ዝኸፍት የርኢ። እቲ ዝገዝኦ ስም ድማ 'እም ወደ' ይበሃል።\n\nቅድም፣ ‘ከ’ 'ካብ'፣ ‘ጋራ’ 'ምስ'፣ ‘ወዲህ’ 'ካብ … ንነጀው' ን ‘ወዲያ’ 'ንላዕሊ፣ ንሸነኽ' ን።",
+     "am": "አሁን መጽሐፉ አንድ ቃል ሆነው በብዙ መንገድ ወደሚነበቡ አገባቦች ይሸጋገራል። የመጀመሪያው እም ነው። መሠረታዊ ትርጉሙ 'ከ' ነው፤ መምህሩ ግን ዓረፍተ ነገሩ በሚፈልገው የአማርኛ ቃል ያነበዋል፤ ከ፣ ጋራ፣ ወዲህ፣ ወዲያ፣ በ፣ ነበር፣ ይልቅ፣ ተለይቶ፣ ተመርጦ፣ ኣሻሽሎ፣ ወደ፣ ሁኖ፣ ከፍሎ። ይህ ንባብ ከላዩ ያለው ምልክት የመጀመሪያ ክፍል ነው (እም<sup>ከ</sup>፣ እም<sup>ጋራ መንገ</sup>፣ እም<sup>ወዲህመን</sup> …)፤ የቀረው (መን፣ መነ፣ መንገ(ሽ)) ሐረግ መክፈቱን ያሳያል። የሚገዛው ስም ደግሞ 'እም ወደ' ይባላል።\n\nመጀመሪያ ‘ከ’፣ ‘ጋራ’፣ ‘ወዲህ’ና ‘ወዲያ’።"
+    },
+    {
+     "type": "examples",
+     "page": 23,
+     "items": [
+      {
+       "printed": "ወረደ<sup>ማእ</sup>እግዚእነ<sup>ባቤ</sup>እም<sup>ከ</sup> <sup>መንገሽ</sup>ሰማይ<sup>እም ወደ</sup>",
+       "am": "ጌታችን ከሰማይ ወረደ",
+       "en": "Our Lord came down from heaven."
+      },
+      {
+       "printed": "እም<sup>ጋራ መንገ</sup>ኣብ<sup>እምወደ</sup>ዘ<sup>ቦጭ</sup>ሀሎ<sup>ኣን</sup>እም<sup>ከ</sup> <sup>መነ</sup>ቅድመ<sup>መን</sup>ዓለም<sup>ቅድወደ</sup>",
+       "am": "ከኣብ ጋራ የነበረ ከ ዓለም በፊት",
+       "en": "Who was with the Father before the world."
+      },
+      {
+       "printed": "እም<sup>ወዲህመን</sup>ዘ<sup>በርከ</sup>ተንሥአ<sup>ኣን</sup>እግዚእነ<sup>ባቤ</sup>መሀረ<sup>ማእ</sup>ወንጌለ<sup>የመሀተደ</sup>",
+       "am": "ጌታችን ከተነሣ ወዲህ ወንጌልን ኣስተማረ",
+       "en": "Since our Lord rose, he has taught the Gospel."
+      },
+      {
+       "printed": "ኢያበርህ<sup>ማእ</sup>ፀሐይ<sup>ባቤ</sup>እም<sup>ወዲህመን</sup>ኣድማስ<sup>እም ወደ</sup>",
+       "am": "ፀሐይ ከኣድማስ ወዲያ ኣያበራም",
+       "en": "The sun does not shine beyond the horizon."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the second line እም comes twice: the first is read ‘ጋራ’ (with the Father), the second, before ቅድመ, is plain ‘ከ’ and with ቅድመ makes 'before' (ከ … በፊት). In the third, እም takes ዘ as door-opener (በርከ), so it opens a clause: 'since he rose'. In the ‘ወዲያ’ line the label is printed ወዲህ, the same as in the line above; the heading and the Amharic both say ወዲያ, so ወዲህ is very likely a slip.",
+     "ti": "ኣብቲ ካልኣይ መስመር እም ክልተ ግዜ ይመጽእ፤ እቲ ቀዳማይ ‘ጋራ’ (ምስ ኣብ) ይንበብ፣ እቲ ካልኣይ ቅድሚ ቅድመ ዘሎ ግን ንጹህ ‘ከ’ እዩ፣ ምስ ቅድመ ድማ 'ቅድሚ' (ከ … በፊት) ይኸውን። ኣብቲ ሳልሳይ እም ንዘ ከም በር ከፋች (በርከ) ይወስዶ፣ ስለዚ ንኡስ ሓረግ ይኸፍት፤ 'ካብ ዝተንስኤ'። ኣብ መስመር ‘ወዲያ’ እቲ ምልክት ከምቲ ኣብ ላዕሊ ዘሎ ወዲህ ተጻሒፉ፤ እቲ ኣርእስትን ኣምሓርኛን ግን ወዲያ ስለ ዝብሉ፣ ወዲህ ጌጋ ናይ ጸሓፊ ክኸውን ይኽእል።",
+     "am": "በሁለተኛው መስመር እም ሁለት ጊዜ ይመጣል፤ የመጀመሪያው ‘ጋራ’ ይነበባል (ከኣብ ጋራ)፣ ከቅድመ በፊት ያለው ሁለተኛው ግን ተራ ‘ከ’ ነው፣ ከቅድመ ጋር 'ከ … በፊት' ይሆናል። በሦስተኛው እም ዘን እንደ በር ከፋች (በርከ) ይወስዳል፣ ስለዚህ ንኡስ ሐረግ ይከፍታል፤ 'ከተነሣ ወዲህ'። በ‘ወዲያ’ መስመር ምልክቱ እንደ ላዩ መስመር ወዲህ ተብሎ ታትሟል፤ ርእሱና አማርኛው ግን ወዲያ ስለሚሉ ወዲህ የጽሕፈት ስሕተት ሳይሆን አይቀርም።"
+    },
+    {
+     "type": "text",
+     "en": "Next ‘ከ’ again, ‘በ’ and ‘ነበር’. Before a verbal noun (ተቀንዮ 'being subject') እም gives the time or state: ‘በ’ 'with all men having submitted', or ‘ነበር’ 'it was when … had submitted', a past state now over.",
+     "ti": "ቀጺሉ ‘ከ’ ደጊሙ፣ ‘በ’ን ‘ነበር’ን። ቅድሚ ግብራዊ ስም (ተቀንዮ 'ምግዛእ') እም ግዜ ወይ ኩነታት ይህብ፤ ‘በ’ 'ኩሉ ሰብ ምስ ተገዝአ'፣ ወይ ‘ነበር’ 'ኩሎም ኣራዊት ተገዚኦም ዝነበሩሉ'፣ ዝሓለፈ ኩነታት።",
+     "am": "ቀጥሎ እንደገና ‘ከ’፣ ‘በ’ና ‘ነበር’። ከግብር ስም በፊት (ተቀንዮ 'መገዛት') እም ጊዜን ወይም ሁኔታን ይሰጣል፤ ‘በ’ 'ሁሉ ሰው በተገዛ'፣ ወይም ‘ነበር’ 'ሁሉ አራዊት ተገዝተው የነበሩበት'፣ ያለፈ ሁኔታ።"
+    },
+    {
+     "type": "examples",
+     "page": 23,
+     "items": [
+      {
+       "printed": "እም<sup>ከ መን</sup>ትደቅ<sup>ዘን ኣን</sup>ኣሐቲ<sup>የቃልቅ</sup>ቃል<sup>የትደባቤ</sup>እም<sup>መነ</sup>ኦሪት<sup>እምወደ</sup>ወ<sup>ኣጫ</sup>ነቢያት",
+       "am": "ከኦሪትና ከነቢያት ኣንዲት ቃል ከምትወድቅ",
+       "en": "Than that one word should fall from the Law and the Prophets."
+      },
+      {
+       "printed": "እም<sup>በ</sup> <sup>መን</sup>ተቀንዮ<sup>ማእ</sup>ኵሉ<sup>የሰብቅ</sup>ሰብእ<sup>ባቤ</sup>ለ<sup>ኣቀ</sup>እግዚኣብሔር<sup>ለወደ</sup>",
+       "am": "ሁሉ ሰው ለእግዚኣብሔር በተገዛ",
+       "en": "When all men had submitted to God."
+      },
+      {
+       "printed": "እም<sup>ነበርመን</sup>ተቀንዮ<sup>ማእ</sup>ኵሉ<sup>የኣራቅ</sup>ኣራዊት<sup>ባቤ</sup>",
+       "am": "ሁሉ ኣራዊት በተገዛው ነበር",
+       "en": "It was back when all the beasts were in subjection."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ‘ከ’ line the first እም is labelled ከ but the second (before ኦሪት) is labelled only መነ: one ‘ከ’ serves both. The Amharic ከምትወድቅ is the 'than' of a comparison whose first half ('it is easier for heaven and earth to pass') is not quoted.",
+     "ti": "ኣብ መስመር ‘ከ’ እቲ ቀዳማይ እም ከ ተባሂሉ፣ እቲ ካልኣይ (ቅድሚ ኦሪት) ግን መነ ጥራይ፤ ሓደ ‘ከ’ ንኽልቲኦም የገልግል። ኣምሓርኛ ከምትወድቅ ናይ ምውድዳር 'ካብ' እዩ፤ እቲ ቀዳማይ ፍርቂ ('ሰማይን ምድርን ክሓልፉ ይቐልል') ኣይተጠቕሰን።",
+     "am": "በ‘ከ’ መስመር የመጀመሪያው እም ከ ተብሏል፣ ሁለተኛው (ከኦሪት በፊት) ግን መነ ብቻ፤ አንድ ‘ከ’ ለሁለቱም ያገለግላል። ከምትወድቅ የንጽጽር 'ከ' ነው፤ የመጀመሪያው ግማሽ ('ሰማይና ምድር ቢያልፉ ይቀላል') አልተጠቀሰም።"
+    }
+   ]
+  },
+  {
+   "id": "relation",
+   "title": "ይልቅ ፣ ተለይቶ ፣ ተመርጦ ፣ ወደ ፣ ሁኖ ፣ ከፍሎ",
+   "name": {
+    "en": "Comparison, separation and place",
+    "ti": "ምውድዳር፣ ምፍልላይን ቦታን",
+    "am": "ንጽጽር፣ መለየትና ቦታ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "Then እም read with a word that says how one thing stands to the others: ‘ይልቅ’ 'more than' (comparison), ‘ተለይቶ’ 'apart from', ‘ተመርጦ’ 'chosen out of', ‘ኣሻሽሎ’ 'raised clear of', ‘ከፍሎ’ 'taking a share of'; and of place: ‘ወደ’ 'to' and ‘ሁኖ’ 'being in'. The ‘ወደ’ reading surprises, since እም is 'from', but with ዐርገ 'go up' the teacher reads it 'to heaven'.",
+     "ti": "ድሕሪኡ እም ምስ ሓደ ነገር ምስ ካልኦት ከመይ ከም ዝቐውም ዝገልጽ ቃል ይንበብ፤ ‘ይልቅ’ 'ካብ … ንላዕሊ' (ምውድዳር)፣ ‘ተለይቶ’ 'ተፈልዩ'፣ ‘ተመርጦ’ 'ካብ መንጎ ተሓርዩ'፣ ‘ኣሻሽሎ’ 'ኣጽቢቑ'፣ ‘ከፍሎ’ 'ካብኡ ከፊሉ'፤ ናይ ቦታ ድማ ‘ወደ’ 'ናብ'ን ‘ሁኖ’ 'ኣብ … ኮይኑ'ን። ‘ወደ’ የገርም፣ እም 'ካብ' ስለ ዝኾነ፤ ምስ ዐርገ 'ደየበ' ግን መምህር 'ናብ ሰማይ' ኢሉ የንብቦ።",
+     "am": "ቀጥሎ እም አንድ ነገር ከሌሎቹ ጋር እንዴት እንደሚቆም በሚገልጽ ቃል ይነበባል፤ ‘ይልቅ’ (ንጽጽር)፣ ‘ተለይቶ’፣ ‘ተመርጦ’፣ ‘ኣሻሽሎ’፣ ‘ከፍሎ’፤ የቦታም ‘ወደ’ና ‘ሁኖ’። ‘ወደ’ ያስገርማል፣ እም 'ከ' ስለሆነ፤ ከዐርገ 'ወጣ' ጋር ግን መምህሩ 'ወደ ሰማይ' ብሎ ያነበዋል።"
+    },
+    {
+     "type": "examples",
+     "page": 23,
+     "items": [
+      {
+       "printed": "ማርያም <sup>ባቤ</sup>እም<sup>ይልቅመን</sup>ድንግል<sup>እምወደ</sup>ድንግለ<sup>የይእተለዋ</sup>ይእቲ<sup>ማእ</sup>",
+       "am": "ማርያም ከድንግል ይልቅ ድንግል ናት",
+       "en": "Mary is a virgin above virgins."
+      },
+      {
+       "printed": "ዐለወ<sup>ማእ</sup> ይሁዳ<sup>ባቤ</sup>እም<sup>ተለይቶመን</sup>ሐዋርያት<sup>እምወደ</sup>",
+       "am": "ይሁዳ ከሐዋርያት ተለይቶ ሄደ",
+       "en": "Judas broke away from the apostles."
+      },
+      {
+       "printed": "ተሰይመ<sup>ማእ</sup>ሊቀ<sup>የተሰተደ</sup> ጴጥሮስ<sup>ባቤ</sup>እም<sup>ተመርጦ መነ</sup>ሐዋርያት<sup>እምወደ</sup>",
+       "am": "ጴጥሮስ ከሐዋርያት ተመርጦ ኣለቃ ሆነ",
+       "en": "Peter, chosen out of the apostles, was made their head."
+      },
+      {
+       "printed": "ዐርገ<sup>ማእ</sup>እግዚኣብሔር <sup>ባቤ</sup>እም<sup>ወደ መነ</sup>ሰማይ<sup>እም ወደ</sup>",
+       "am": "ጌታ ወደ ሰማይ ወጣ",
+       "en": "The Lord went up to heaven."
+      },
+      {
+       "printed": "ነፀረ<sup>ማእ</sup>ኣብ<sup>ባቤ</sup>እም<sup>ሁኖ መነ</sup>ሰማይ<sup>እምወደ</sup>",
+       "am": "ኣባት በሰማይ ሁኖ አየ",
+       "en": "The Father looked down from heaven (being in heaven)."
+      },
+      {
+       "printed": "ገብር<sup>ባቤ</sup>ኄር<sup>የገብ ቅ</sup>ወሀበ<sup>ማእ</sup>እም<sup>ከፍሎ መነ</sup>ንዋዩ<sup>እምወደ</sup>ለ<sup>ተጠ</sup>ነዳያን<sup>ለወደ</sup>",
+       "am": "ቸረኛ ባርያ ከንብረቱ ከፍሎ ለችግረኞች ሰጠ",
+       "en": "A good servant gave the poor a share of his goods."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ‘ኣሻሽሎ’ line is left out of the examples: its label and word carry stray quote marks (እም<sup>‘ኣሻሽሎ</sup>’ኀጢኣት). As printed: ተወክፋ ለ ማርያም እም ኀጢኣት, Amharic /ከኀጢኣት ኣሻሽሎ ማርያምን ተቀበላት/, 'he received Mary, keeping her clear of sin'. In ማርያም ድንግለ, ድንግለ is labelled የይእ(ቲ) ተለዋ(ጭ): the word that stands in the predicate after ይእቲ 'she is'.",
+     "ti": "መስመር ‘ኣሻሽሎ’ ካብ ኣብነታት ተገዲፉ፤ ምልክቱን ቃሉን ዝጠፍኡ ምልክታት ጥቕሲ ኣለዎም (እም<sup>‘ኣሻሽሎ</sup>’ኀጢኣት)። ከም ዝተሓትመ፤ ተወክፋ ለ ማርያም እም ኀጢኣት፣ ኣምሓርኛ /ከኀጢኣት ኣሻሽሎ ማርያምን ተቀበላት/፣ 'ንማርያም ካብ ሓጢኣት ኣጽሪዩ ተቐበላ'። ኣብ ድንግለ ይእቲ፣ ድንግለ 'የይእ(ቲ) ተለዋ(ጭ)' ተባሂሉ፤ ድሕሪ ይእቲ 'ንሳ እያ' ዝቐውም ቃል።",
+     "am": "የ‘ኣሻሽሎ’ መስመር ከምሳሌዎቹ ቀርቷል፤ ምልክቱና ቃሉ የተሳሳቱ የጥቅስ ምልክቶች አሏቸው (እም<sup>‘ኣሻሽሎ</sup>’ኀጢኣት)። እንደ ታተመው፤ ተወክፋ ለ ማርያም እም ኀጢኣት፣ /ከኀጢኣት ኣሻሽሎ ማርያምን ተቀበላት/። በድንግለ ይእቲ ውስጥ ድንግለ 'የይእ(ቲ) ተለዋ(ጭ)' ተብሏል፤ ከይእቲ 'ናት' ጋር የሚቆመው ቃል።"
+    }
+   ]
+  },
+  {
+   "id": "zeim",
+   "title": "ዘ እም",
+   "name": {
+    "en": "ዘ with እም: the understood ተረክበ",
+    "ti": "ዘ ምስ እም፤ ዝርዳእ ተረክበ",
+    "am": "ዘ ከእም ጋር፤ የሚታሰበው ተረክበ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 23,
+     "text": "ዘ ከ እም ወድቆ ‘ተረክበ’ ፣’ይትረከብ’ ይወጣል፣"
+    },
+    {
+     "type": "text",
+     "en": "When ዘ falls together with እም, the verb ‘ተረክበ’ 'was found' (or ‘ይትረከብ’ 'is found') is understood: ዘ እም X is read 'that is found from X', i.e. 'from X'. So the Creed's ብርሃን ዘእምብርሃን is 'Light from Light', and here እም carries the label ተረክበ.",
+     "ti": "ዘ ምስ እም ብሓባር ክወድቕ እንከሎ፣ እቲ ግሲ ‘ተረክበ’ 'ተረኽበ' (ወይ ‘ይትረከብ’ 'ይርከብ') ይርድእ፤ ዘ እም X 'ካብ X ዝተረኽበ' ተባሂሉ ይንበብ። ስለዚ ናይ ሃይማኖተ ኣበው ብርሃን ዘእምብርሃን 'ብርሃን ካብ ብርሃን' እዩ፤ ኣብዚ እም ምልክት ተረክበ ይወስድ።",
+     "am": "ዘ ከእም ጋር አብሮ ሲወድቅ ‘ተረክበ’ 'ተገኘ' (ወይም ‘ይትረከብ’) የሚለው ግስ ይታሰባል፤ ዘ እም X 'ከX የተገኘ' ተብሎ ይነበባል። ስለዚህ የጸሎተ ሃይማኖቱ ብርሃን ዘእምብርሃን 'ከብርሃን የተገኘ ብርሃን' ነው፤ እዚህ እም ተረክበ የሚል ምልክት ይወስዳል።"
+    },
+    {
+     "type": "examples",
+     "page": 23,
+     "items": [
+      {
+       "printed": "ብርሃን<sup>ባቤ</sup>ዘ<sup>የብር</sup> <sup>ቅ</sup>እም<sup>ተረክበ</sup>ብርሃን<sup>እም ወደ</sup>",
+       "am": "ከብርሃን የተገኘ ብርሃን",
+       "en": "Light from Light."
+      },
+      {
+       "printed": "ኣምላክ<sup>ባቤ</sup>ዘ<sup>የኣም ቅ</sup>እም<sup>ተረክ</sup>ኣምላክ<sup>እምወደ</sup>",
+       "am": "ከኣምላክ የተገኘ ኣምላክ",
+       "en": "God from God."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ዘ is labelled የብር(ሃን) ቅ(ጽል) and የኣም(ላክ) ቅ(ጽል): with the understood verb the ዘ-phrase describes the first noun. In the second line the label ተረክ is ተረክበ cut short.",
+     "ti": "ዘ 'የብር(ሃን) ቅ(ጽል)'ን 'የኣም(ላክ) ቅ(ጽል)'ን ተባሂሉ፤ ምስቲ ዝርዳእ ግሲ እቲ ሓረግ ዘ ነቲ ቀዳማይ ስም ይገልጾ። ኣብቲ ካልኣይ መስመር ተረክ ዝተሓጸረ ተረክበ እዩ።",
+     "am": "ዘ 'የብር(ሃን) ቅ(ጽል)'ና 'የኣም(ላክ) ቅ(ጽል)' ተብሏል፤ ከሚታሰበው ግስ ጋር የዘ ሐረግ የመጀመሪያውን ስም ይገልጻል። በሁለተኛው መስመር ተረክ የተቆረጠ ተረክበ ነው።"
+    }
+   ]
+  },
+  {
+   "id": "measarya",
+   "title": "ማእሰርያ",
+   "name": {
+    "en": "እም as binder (ማእሰርያ)",
+    "ti": "እም ከም ማእሰርያ",
+    "am": "እም እንደ ማእሰርያ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 23,
+     "text": "እም ከ ኣንቀጽ ጠብቆ ማእሰርያ ይሆናል ፣"
+    },
+    {
+     "type": "text",
+     "en": "When እም stands hard against a verb in the ኣንቀጽ form (an imperfect such as መሰልነ in its clause form), it becomes the clause's binder (ማእሰርያ): the label is መመማ (ማእሰርያ … ), and the verb is labelled ኣንቀ. In the book's line ከመ 'like' opens the comparison and እም ties it to the verb: 'as when we had become like Sodom and Gomorrah'.",
+     "ti": "እም ምስ ግሲ ብኣንቀጽ መልክዕ ተጸጊዑ ክመጽእ እንከሎ፣ ናይቲ ሓረግ መእሰሪ (ማእሰርያ) ይኸውን፤ ምልክቱ መመማ እዩ፣ እቲ ግሲ ድማ ኣንቀ ይበሃል። ኣብቲ መስመር ከመ 'ከም' ነቲ ምውድዳር ይኸፍቶ፣ እም ድማ ምስቲ ግሲ የተኣሳስሮ፤ 'ከም ሰዶምን ገሞራን ምስ ኮንና'።",
+     "am": "እም ከአንቀጽ መልክ ግስ ጋር ጠብቆ ሲመጣ የሐረጉ ማእሰርያ ይሆናል፤ ምልክቱ መመማ ነው፣ ግሱም ኣንቀ ይባላል። በመስመሩ ከመ 'እንደ' ንጽጽሩን ይከፍታል፣ እም ደግሞ ከግሱ ጋር ያስረዋል፤ 'እንደ ሰዶምና ገሞራ በመሰልን'።"
+    },
+    {
+     "type": "note",
+     "en": "The book's line, left out of the examples because the label on ሰዶም (በወተጫ ‘እንደ’ወደ, 'the ወ-joined word that እንደ (ከመ) falls on') carries quote marks the checker cannot read: ከመ<sup>እንደ መን</sup>ሰዶም<sup>በወተጫ ‘እንደ’ወደ</sup>ወ<sup>ኣጫ</sup>ገሞራ እም<sup>መመማ</sup>መሰልነ<sup>ኣንቀ</sup> /እንደ ሰዶምና ገሞራ በመሰልን/ 'as when we had become like Sodom and Gomorrah' (Isaiah 1:9).",
+     "ti": "መስመር ናይቲ መጽሓፍ፣ ኣብ ሰዶም ዘሎ ምልክት (በወተጫ ‘እንደ’ወደ) ምልክታት ጥቕሲ ስለ ዘለዎ ካብ ኣብነታት ተገዲፉ፤ ከመ ሰዶም ወ ገሞራ እም መሰልነ /እንደ ሰዶምና ገሞራ በመሰልን/ 'ከም ሰዶምን ገሞራን ምስ ኮንና' (ኢሳ 1፥9)።",
+     "am": "የመጽሐፉ መስመር፣ በሰዶም ላይ ያለው ምልክት (በወተጫ ‘እንደ’ወደ) የጥቅስ ምልክቶች ስላሉት ከምሳሌዎቹ ቀርቷል፤ ከመ ሰዶም ወ ገሞራ እም መሰልነ /እንደ ሰዶምና ገሞራ በመሰልን/ (ኢሳ 1፥9)።"
+    }
+   ]
+  },
+  {
+   "id": "spelling",
+   "title": "እ",
+   "name": {
+    "en": "Spelling: እም shortened to እ",
+    "ti": "ኣጻሕፋ፤ እም ናብ እ ይሓጽር",
+    "am": "አጻጻፍ፤ እም ወደ እ ያጥራል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 24,
+     "text": "‘እም’ ‘ከመ’ ‘እስከ’ ‘ም’ ባለ መነሻ ቀለም የወደቀ እንደሆነ ‘ም’ን ትቶ ‘እ’ን ኣጥብቆ መጋጣጠሚያውን ኣጥብቆ ይሄዳሉ - እመለኮቱ ፣ እሙስና ፣ እሚናስ ፣ እማርያም ፣ እሜስ ፣ እምዝር ፣ እሞት ይላል፣ እምኔሆሙ ፣ እምኔሁ እያለ ደሞ ፪ቱ ይሄዳል።"
+    },
+    {
+     "type": "text",
+     "en": "A spelling rule. When እም falls before a word that begins with a letter of the ም row (መ, ሙ, ሚ, ማ, ሜ, ሞ …), the ም is dropped, the እ is joined to the word and the joint is read doubled (geminated): እም + መለኮቱ → እመለኮቱ, እም + ሙስና → እሙስና, እም + ማርያም → እማርያም, እም + ሞት → እሞት. With the suffixed forms እምኔሁ 'from him', እምኔሆሙ 'from them' both letters stay. The book says the same of ‘ከመ’ and ‘እስከ’ but gives no example for them.",
+     "ti": "ሕጊ ኣጻሕፋ። እም ቅድሚ ብፊደል ናይ ም ሰራዊት (መ፣ ሙ፣ ሚ፣ ማ፣ ሜ፣ ሞ …) ዝጅምር ቃል ክወድቕ እንከሎ፣ ም ይወድቕ፣ እ ምስቲ ቃል ይጽመድ፣ እቲ መላግቦ ድማ ጠቢቑ ይንበብ፤ እም + መለኮቱ → እመለኮቱ፣ እም + ሙስና → እሙስና፣ እም + ማርያም → እማርያም፣ እም + ሞት → እሞት። ምስ እምኔሁ 'ካብኡ'ን እምኔሆሙ 'ካባታቶም'ን ግን ክልቲኦም ፊደላት ይጸንሑ። እቲ መጽሓፍ ብዛዕባ ‘ከመ’ን ‘እስከ’ን ከምኡ ይብል፣ ኣብነት ግን ኣይህብን።",
+     "am": "የአጻጻፍ ሕግ። እም በም ሠራዊት ፊደል (መ፣ ሙ፣ ሚ፣ ማ፣ ሜ፣ ሞ …) ከሚጀምር ቃል በፊት ሲወድቅ ም ይቀራል፣ እ ከቃሉ ጋር ይጣበቃል፣ መገጣጠሚያውም ጠብቆ ይነበባል፤ እም + መለኮቱ → እመለኮቱ፣ እም + ሙስና → እሙስና፣ እም + ማርያም → እማርያም፣ እም + ሞት → እሞት። በእምኔሁ 'ከእሱ'ና በእምኔሆሙ 'ከእነርሱ' ግን ሁለቱም ፊደሎች ይቆያሉ። መጽሐፉ ስለ ‘ከመ’ና ‘እስከ’ም እንዲሁ ይላል፣ ምሳሌ ግን አይሰጥም።"
+    },
+    {
+     "type": "note",
+     "en": "እምዝር in the list does not begin with a ም-row letter and keeps its ም, so it does not fit the rule as stated; it may be a slip (questions). The pages also show the shortened form at work: እ<sup>መነ</sup>መንፈስከ and እ<sup>መነ</sup>መርዔትከ on p24 (in the ወ lesson).",
+     "ti": "ኣብቲ ዝርዝር ዘሎ እምዝር ብፊደል ም ሰራዊት ኣይጅምርን፣ ም’ውን ኣይወደቐን፤ ስለዚ ምስቲ ሕጊ ኣይሰማማዕን፣ ጌጋ ክኸውን ይኽእል (ሕቶታት ርአ)። እቲ ሕጹር መልክዕ ኣብ ገጽ 24 ይርአ፤ እ<sup>መነ</sup>መንፈስከ፣ እ<sup>መነ</sup>መርዔትከ (ኣብ ትምህርቲ ወ)።",
+     "am": "በዝርዝሩ ያለው እምዝር በም ሠራዊት ፊደል አይጀምርም፣ ምም አልቀረም፤ ስለዚህ ከሕጉ ጋር አይስማማም፣ ስሕተት ሊሆን ይችላል (ጥያቄዎችን ይመልከቱ)። አጭሩ መልክ በገጽ 24 ይታያል፤ እ<sup>መነ</sup>መንፈስከ፣ እ<sup>መነ</sup>መርዔትከ (በወ ትምህርት)።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-im-1",
+  "agebab-im-2",
+  "agebab-im-3",
+  "agebab-im-4"
+ ]
+}

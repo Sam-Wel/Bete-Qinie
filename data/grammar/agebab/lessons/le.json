@@ -1,0 +1,246 @@
+{
+ "id": "le",
+ "title": "ለ",
+ "name": {
+  "en": "The particle ለ",
+  "ti": "ኣገባብ ለ",
+  "am": "አገባብ ለ"
+ },
+ "pages": [
+  28,
+  29
+ ],
+ "summary": {
+  "en": "ለ is read by its label as ወደ, እንደ, ጋራ, ከ, በ or እየ, or by a named use: ኣቀባይ (receiver), ተጠቃሽ (object), ኣዳማጭ and አቀብሎ ሸሽ (silent openers), ደፊ and ዘርፍ ኣያጅ (owner), ይደልዎ (binder: 'is due'). The noun it falls on is labelled ለወደ.",
+  "ti": "ለ ብምልክታ ከም ወደ፣ እንደ፣ ጋራ፣ ከ፣ በ ወይ እየ ትፍታሕ፣ ወይ ብስም ዘለዎ ኣጠቓቕማ፤ ኣቀባይ፣ ተጠቃሽ፣ ኣዳማጭን አቀብሎ ሸሽን (ዘይንበባ ከፈትቲ)፣ ደፊን ዘርፍ ኣያጅን (ዋንነት)፣ ይደልዎ (ማእሰርያ፡ 'ይግባእ')። እቲ ዝወደቐቶ ስም ለወደ ይበሃል።",
+  "am": "ለ በምልክቷ እንደ ወደ፣ እንደ፣ ጋራ፣ ከ፣ በ ወይም እየ ትፈታለች፣ ወይም ስም ባለው አገልግሎት፤ ኣቀባይ፣ ተጠቃሽ፣ ኣዳማጭና አቀብሎ ሸሽ (የማይነበቡ ከፋቾች)፣ ደፊና ዘርፍ ኣያጅ (ባለቤትነት)፣ ይደልዎ (ማእሰርያ፡ 'ይገባል')። የወደቀችበት ስም ለወደ ይባላል።"
+ },
+ "sections": [
+  {
+   "id": "le-noun",
+   "title": "ለ",
+   "name": {
+    "en": "ለ before a noun: towards, like, to",
+    "ti": "ለ ቅድሚ ስም፡ ናብ፣ ከም፣ ን",
+    "am": "ለ ከስም በፊት፡ ወደ፣ እንደ፣ ለ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 28,
+     "text": "ለ"
+    },
+    {
+     "type": "text",
+     "en": "ለ is a one-letter particle written joined to the word after it. Like በ, its raised label does not name a role: it gives the Amharic word the teacher reads it as (ወደ, እንደ, ጋራ, ከ, በ, እየ) or a named use (ኣቀባይ, ተጠቃሽ, ኣዳማጭ, ደፊ, ዘርፍ ኣያጅ …). The noun it falls on is labelled ለወደ, 'the one ለ fell on'. To choose the reading, ask what ለ does in the sentence: does it point to a place, compare, mark who receives, mark the object, or tie an owner to a thing?",
+     "ti": "ለ ሓንቲ ፊደል ዘለዋ ኣገባብ እያ፣ ምስ ዝቕጽላ ቃል ተላጊባ ትጽሓፍ። ከም በ፣ እቲ ኣብ ልዕሊኣ ዘሎ ምልክት ስራሓ ኣይነግርን፤ መምህር ብኣምሓርኛ ብምንታይ ከም ዝፈትሓ ይነግር (ወደ፣ እንደ፣ ጋራ፣ ከ፣ በ፣ እየ) ወይ ስም ዘለዎ ኣጠቓቕማ (ኣቀባይ፣ ተጠቃሽ፣ ኣዳማጭ፣ ደፊ፣ ዘርፍ ኣያጅ …)። እቲ ዝወደቐቶ ስም ለወደ ይበሃል። ኣየናይ ትርጉም ምዃኑ ንምፍላጥ፣ ለ ኣብቲ ሓረግ እንታይ ትገብር ሕተት፤ ናብ ቦታ ድያ ተመልክት፣ ተመሳስል፣ ተቐባሊ ድያ ተርኢ፣ ተጠቃሲ ድያ፣ ወይስ ዋና ምስ ንብረቱ ተተሓሕዝ?",
+     "am": "ለ አንድ ፊደል ያላት አገባብ ናት፤ ከሚከተላት ቃል ጋራ ተጣብቃ ትጻፋለች። እንደ በ፣ በላይዋ ያለው ምልክት ሥራዋን አይናገርም፤ መምህሩ በአማርኛ በምን እንደሚፈታት ይነግራል (ወደ፣ እንደ፣ ጋራ፣ ከ፣ በ፣ እየ) ወይም ስም ያለው አገልግሎት (ኣቀባይ፣ ተጠቃሽ፣ ኣዳማጭ፣ ደፊ፣ ዘርፍ ኣያጅ …)። የወደቀችበት ስም ለወደ ይባላል። የትኛው ትርጉም እንደ ሆነ ለማወቅ ለ በዓረፍተ ነገሩ ምን እንደምታደርግ ጠይቅ፤ ወደ ቦታ ታመለክታለች፣ ታመሳስላለች፣ ተቀባዩን ታሳያለች፣ ተጠቃሹን ታመለክታለች፣ ወይስ ባለቤቱን ከንብረቱ ታያይዛለች?"
+    },
+    {
+     "type": "examples",
+     "page": 28,
+     "items": [
+      {
+       "lead": "ወደ -",
+       "printed": "ወኮነ<sup>ማእ</sup>ዐጽመ<sup>ባቤ</sup>ያዕቆብ<sup>ዘር</sup>እም<sup>ከመነ</sup>ግብጽ<sup>እምወደ</sup>ለ<sup>ወደ መንገሽገሻ</sup>ከነአን<sup>ለወደ</sup>",
+       "am": "የያዕቆብ ኣጥንት ከግብጽ ወደ ከነአን ተመለሰ",
+       "en": "Jacob's bones went back from Egypt to Canaan."
+      },
+      {
+       "lead": "እንደ -",
+       "printed": "ጽድቅ<sup>ባቤ</sup>ትኵነኒ<sup>ማእ</sup>ለ<sup>እንደ</sup>ጸሪቀ<sup>ለወደ</sup>ትክቶ<sup>ዘር</sup>",
+       "am": "ኡነት እንደ ደመ መርገም ትሁነኝ",
+       "en": "Let righteousness be to me like a soiled rag."
+      },
+      {
+       "lead": "ኣቀባይ -",
+       "printed": "ተውህቦ<sup>ማእ</sup>ምሕረት<sup>ባቤ</sup>ለ<sup>ኣቀባይ</sup>ሚካኤል<sup>ለወደ</sup>",
+       "am": "ለሚካኤል ምሕረት ተሰጠው",
+       "en": "Mercy was given to Michael."
+      },
+      {
+       "lead": "ተጠቃሽ -",
+       "printed": "ሰብሕዎ<sup>ማእ</sup>ለ<sup>ተጠቃሽ</sup>እግዚኣብሔር<sup>ለወደ</sup>",
+       "am": "እግዚኣብሄርን ኣመስግኑት",
+       "en": "Praise God."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ወደ: ለ points to where something goes (ለከነአን 'to Canaan'), often paired with እም 'from'; the label adds መንገሽገሻ, which I read as 'the place it leads to'. እንደ: ለ compares, like ከመ. ኣቀባይ 'receiver': the noun after ለ is the one who gets something (Amharic ለ…). ተጠቃሽ 'the one pointed at': ለ marks the object of the verb, read in Amharic with -ን (ሰብሕዎ ለእግዚኣብሔር 'praise God'). The verb already carries the object suffix (-ዎ), and ለ repeats it on the noun. In the እንደ line the Amharic ኡነት is printed for እውነት.",
+     "ti": "ወደ፡ ለ ናበይ ከም ዝኸይድ ተመልክት (ለከነአን 'ናብ ከነአን')፣ ብዙሕ ግዜ ምስ እም 'ካብ' ትመጽእ፤ እቲ ምልክት መንገሽገሻ ይውስኽ፣ 'ናብቲ ዝወስዶ ቦታ' ኢለ እንብቦ። እንደ፡ ለ ከም ከመ ተመሳስል። ኣቀባይ፡ ድሕሪ ለ ዘሎ ስም ነገር ዝቕበል እዩ። ተጠቃሽ፡ ለ ንተጠቃሲ ናይቲ ግሲ ተመልክት፣ ብኣምሓርኛ ብ -ን ይንበብ (ሰብሕዎ ለእግዚኣብሔር 'ንእግዚኣብሔር ኣመስግንዎ')። እቲ ግሲ ድሮ ናይ ተጠቃሲ መወዳእታ (-ዎ) ሒዙ ኣሎ፣ ለ ድማ ኣብቲ ስም ትደግሞ። ኣብ መስመር እንደ፣ ኣምሓርኛ ኡነት ተባሂሉ ተጻሒፉ፣ እውነት ንምባል እዩ።",
+     "am": "ወደ፡ ለ ወዴት እንደሚሄድ ታመለክታለች (ለከነአን 'ወደ ከነአን')፤ ብዙ ጊዜ ከእም 'ከ' ጋራ ትመጣለች፤ ምልክቱ መንገሽገሻ ይጨምራል፤ 'ወደሚወስድበት ቦታ' ብዬ አነበዋለሁ። እንደ፡ ለ እንደ ከመ ታመሳስላለች። ኣቀባይ፡ ከለ በኋላ ያለው ስም አንድ ነገር የሚቀበል ነው። ተጠቃሽ፡ ለ የግሱን ተጠቃሽ ታመለክታለች፤ በአማርኛ በ -ን ይነበባል (ሰብሕዎ ለእግዚኣብሔር 'እግዚአብሔርን አመስግኑት')። ግሱ የተጠቃሹን መድረሻ (-ዎ) አስቀድሞ ይዟል፤ ለ በስሙ ላይ ትደግመዋለች። በእንደ መስመር አማርኛው ኡነት ተብሎ ታትሟል፤ እውነት ለማለት ነው።"
+    }
+   ]
+  },
+  {
+   "id": "le-opener",
+   "title": "ኣዳማጭ ፣ አቀብሎ ሸሽ",
+   "name": {
+    "en": "ለ that only opens: ለእመ, ለይኩን",
+    "ti": "ለ ዝኸፍት ጥራይ፡ ለእመ፣ ለይኩን",
+    "am": "የምትከፍት ብቻ ለ፡ ለእመ፣ ለይኩን"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 28,
+     "items": [
+      {
+       "lead": "ኣዳማጭ -",
+       "printed": "ለ<sup>ኣዳማጭ</sup>እመ<sup>እንደኣስ</sup>ብከ<sup>ኣንቀ</sup>ሀብ<sup>ማእ</sup>ለ<sup>ተጠ</sup>ነዳይ",
+       "am": "ያለህ እንደሆንክ ለሽጋረኛ ስጥ",
+       "en": "If you have something, give to the poor."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "printed": "ለ<sup>ኣቀብሎሸሽ</sup>ይኩን<sup>ማእ</sup>ብርሃኑ<sup>ባቤ</sup>",
+       "am": "ብርሃን ይሁን",
+       "en": "Let there be light."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Here ለ has no noun to fall on. As ኣዳማጭ ('listener') it stands before another particle and adds nothing to the Amharic: ለእመ is read just as እመ 'if'. As አቀብሎ ሸሽ ('hand it on and run') it stands before a verb and passes straight to it: ለይኩን is read just as ይኩን 'let it be'. In both, the teacher reads the next word and skips ለ. The same line also shows ለ as ተጠ(ቃሽ) before ነዳይ. (The heading አቀብሎ ሸሽ is printed at the foot of p28; its example is at the top of p29.)",
+     "ti": "ኣብዚ ለ እትወድቀሉ ስም የብላን። ከም ኣዳማጭ ቅድሚ ካልእ ኣገባብ ትቐውም፣ ኣብ ኣምሓርኛ ድማ ዋላ ሓንቲ ኣይትውስኽን፤ ለእመ ከም እመ 'እንተ' ጥራይ ይንበብ። ከም አቀብሎ ሸሽ ቅድሚ ግሲ ትቐውም፣ ናብኡ ኣሕሊፋ ትሓልፍ፤ ለይኩን ከም ይኩን 'ይኹን' ጥራይ ይንበብ። ኣብ ክልቲኡ፣ መምህር ነቲ ዝቕጽል ቃል የንብብ፣ ንለ ይሓልፋ። ኣብቲ ሓደ መስመር ለ ቅድሚ ነዳይ ከም ተጠ(ቃሽ) ውን ትርከብ። (ርእሲ አቀብሎ ሸሽ ኣብ ታሕቲ ገጽ 28 ተጻሒፉ፣ ኣብነቱ ኣብ ላዕሊ ገጽ 29 እዩ።)",
+     "am": "እዚህ ለ የምትወድቅበት ስም የላትም። እንደ ኣዳማጭ ከሌላ አገባብ በፊት ትቆማለች፤ በአማርኛ ምንም አትጨምርም፤ ለእመ እንደ እመ 'ቢሆን' ብቻ ይነበባል። እንደ አቀብሎ ሸሽ ከግስ በፊት ትቆማለች፤ ለእርሱ አቀብላ ታልፋለች፤ ለይኩን እንደ ይኩን 'ይሁን' ብቻ ይነበባል። በሁለቱም መምህሩ የሚቀጥለውን ቃል ያነባል፤ ለን ያልፋታል። በዚያው መስመር ለ ከነዳይ በፊት እንደ ተጠ(ቃሽ) ትገኛለች። (የአቀብሎ ሸሽ ርእስ በገጽ 28 ግርጌ ታትሟል፤ ምሳሌው በገጽ 29 ራስ ላይ ነው።)"
+    }
+   ]
+  },
+  {
+   "id": "le-with",
+   "title": "ጋራ ፣ ከ ፣ በ",
+   "name": {
+    "en": "ለ read as ጋራ, ከ, በ",
+    "ti": "ለ ከም ጋራ፣ ከ፣ በ",
+    "am": "ለ እንደ ጋራ፣ ከ፣ በ"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "ጋራ -",
+       "printed": "ወኮነ<sup>ማእ</sup>ረፋቂስ<sup>ባቤ</sup>እንዘ <sup>ሲ</sup>\nይትጋደል<sup>ኣንቀ</sup>ለ<sup>ጋራ</sup>ረሙና<sup>ለወደ</sup>",
+       "am": "ረፋቂስ ከረሙና ጋራ ሲጋደል ዋለ",
+       "en": "Raphakis spent the day fighting with Remuna."
+      },
+      {
+       "lead": "ከ -",
+       "printed": "ወኮነ<sup>ማእ</sup>ኣካለ<sup>ባቤ</sup>ኢሳይያስ<sup>ዘር</sup>ለ<sup>ከ</sup>ክልኤ<sup>ለወደ</sup>",
+       "am": "የኢሳይያስ ሰውነት ከሁለት ተከፈለ",
+       "en": "Isaiah's body was split in two."
+      },
+      {
+       "lead": "በ -",
+       "printed": "ወመጽአ<sup>ማእ</sup>ረሃብ<sup>ባቤ</sup>ለ<sup>በማድ</sup>ብሔር<sup>ለወደ</sup>",
+       "am": "በአገር ረሃብ መጣ",
+       "en": "A famine came upon the land."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "With fighting verbs ለ gives the opponent (ጋራ 'with'). In ወኮነ … ለክልኤ, ኮነ ለክልኤ 'became into two' is read in Amharic as ከሁለት ተከፈለ, so ለ is read ከ. In ለብሔር ለ is read በ and labelled ማድ(ረጃ), the place where the event happens, as በ does on p26.",
+     "ti": "ምስ ግሲ ውግእ ለ ነቲ ተቓዋሚ ተርኢ (ጋራ 'ምስ')። ኣብ ወኮነ … ለክልኤ፣ ኮነ ለክልኤ 'ክልተ ኮነ' ብኣምሓርኛ ከሁለት ተከፈለ ይንበብ፣ ስለዚ ለ ከ ትፍታሕ። ኣብ ለብሔር ለ በ ትፍታሕ፣ ማድ(ረጃ) ድማ ትበሃል፤ እቲ ነገር ዝተፈጸመሉ ቦታ እያ፣ ከም በ ኣብ ገጽ 26።",
+     "am": "ከጠብ ግሶች ጋራ ለ ተቃዋሚውን ታሳያለች (ጋራ)። በወኮነ … ለክልኤ፣ ኮነ ለክልኤ 'ሁለት ሆነ' በአማርኛ ከሁለት ተከፈለ ይነበባል፤ ስለዚህ ለ ከ ተብላ ትፈታለች። በለብሔር ለ በ ተብላ ትፈታለች፤ ማድ(ረጃ) ትባላለች፤ ነገሩ የተፈጸመበትን ቦታ ታሳያለች፣ በገጽ 26 እንዳለችው በ።"
+    }
+   ]
+  },
+  {
+   "id": "le-owner",
+   "title": "ደፊ ፣ ዘርፍ ኣያጅ ፣ ይደልዎ",
+   "name": {
+    "en": "ለ of owning: 'of', 'is due to'",
+    "ti": "ለ ናይ ዋንነት፡ 'ናይ'፣ 'ይግባእ'",
+    "am": "የባለቤትነት ለ፡ 'የ'፣ 'ይገባል'"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "ደፊ -",
+       "printed": "ያሬድ<sup>ባቤ</sup>ማኅሌታይ<sup>ቅ</sup>ለ<sup>ደፊ</sup>እግዚኣብሔር<sup>የካህዘር</sup>ካህኑ<sup>መ.ማእ</sup>",
+       "am": "ማኅሌታይ ያሬድ የእግዚኣብሔር ካህን ነው",
+       "en": "Yared the hymn-singer is God's priest."
+      },
+      {
+       "lead": "ዘርፍ ኣያጅ -",
+       "printed": "ስግደቱ<sup>ባቤ</sup> ለ<sup>ዘርፍ ኣያጅ</sup>ኮቤዝ<sup>የስግዘር</sup>በዝሐ<sup>ማእ</sup>",
+       "am": "የኮቤዝ ስግደታት በዛ",
+       "en": "Kobez's prostrations were many."
+      },
+      {
+       "lead": "ይደልዎ -",
+       "printed": "ስብሐት<sup>ባቤ</sup>ለ<sup>ማእ</sup>ኣብ<sup>ለወደ</sup>",
+       "am": "ለኣባት ምስጋና ይገባል",
+       "en": "Praise is due to the Father."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "ለ also joins an owner to a thing: the thing comes first with a suffix pointing ahead (ካህኑ 'his priest', ስግደቱ 'his prostrations'), then ለ + the owner, read in Amharic with የ…. The owner is then labelled as the ዘርፍ of the thing (የካህዘር, የስግዘር). When ለ comes first and pushes the owner forward the book calls it ደፊ ('pusher'); when it comes after the thing and leads the owner to it, ዘርፍ ኣያጅ ('leader of the ዘርፍ'). As ይደልዎ ('is due') ለ is itself the binder (ማእ), one of the 15 of p9: ስብሐት ለኣብ 'praise belongs to the Father'.",
+     "ti": "ለ ንዋና ምስ ንብረቱ ውን ተተሓሕዝ፤ እቲ ንብረት ቀዲሙ ናብ ቅድሚት ዘመልክት መወዳእታ ሒዙ ይመጽእ (ካህኑ 'ካህኑ'፣ ስግደቱ 'ስግደቱ')፣ ደሓር ለ + ዋና፣ ብኣምሓርኛ ብ የ… ይንበብ። እቲ ዋና ድማ ዘርፍ ናይቲ ንብረት ተባሂሉ ይምለኽ (የካህዘር፣ የስግዘር)። ለ ቀዲማ ንዋና ናብ ቅድሚት ክትደፍእ ከላ ደፊ ትበሃል፤ ድሕሪ እቲ ንብረት መጺኣ ንዋና ናብኡ ክትመርሖ ከላ ዘርፍ ኣያጅ። ከም ይደልዎ ለ ባዕላ ማእሰርያ (ማእ) እያ፣ ሓንቲ ካብቶም ፲፭ ናይ ገጽ 9፤ ስብሐት ለኣብ 'ምስጋና ንኣብ ይግባእ'።",
+     "am": "ለ ባለቤትን ከንብረቱ ታያይዛለች፤ ንብረቱ ወደ ፊት የሚያመለክት መድረሻ ይዞ ቀድሞ ይመጣል (ካህኑ፣ ስግደቱ)፤ ከዚያ ለ + ባለቤቱ፣ በአማርኛ በየ… ይነበባል። ባለቤቱም የንብረቱ ዘርፍ ተብሎ ይመለከታል (የካህዘር፣ የስግዘር)። ለ ቀድማ ባለቤቱን ወደ ፊት ስትገፋ ደፊ ትባላለች፤ ከንብረቱ በኋላ መጥታ ባለቤቱን ወደ እርሱ ስትመራ ዘርፍ ኣያጅ። እንደ ይደልዎ ለ ራሷ ማእሰርያ (ማእ) ናት፤ ከገጽ 9 ፲፭ቱ አንዷ፤ ስብሐት ለኣብ 'ለአብ ምስጋና ይገባል'።"
+    }
+   ]
+  },
+  {
+   "id": "le-verb",
+   "title": "እየ ፣ በጽሐ፣ይበጽሕ ፣ የዝርዝር ዘርፍ ኣያጅ",
+   "name": {
+    "en": "ለለ 'each time', ለ as 'reaching', and ለ after a pronoun",
+    "ti": "ለለ 'ነፍሲ ወከፍ ግዜ'፣ ለ ከም 'ምብጻሕ'፣ ለ ድሕሪ ተውላጠ ስም",
+    "am": "ለለ 'በእያንዳንዱ ጊዜ'፣ ለ እንደ 'መድረስ'፣ ለ ከተውላጠ ስም በኋላ"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "እየ -",
+       "printed": "ለለ<sup>እየ</sup>ሞተ<sup>ኣንቀ</sup>ጊዮርጊስ<sup>ባቤ</sup>ተንሥአ<sup>ማእ</sup>፯<sup>ኣገባብ</sup>\n<sup>ያወጣል</sup>ጊዜ",
+       "am": "ጊዮርጊስ እየሞተ ሰባት ጊዜ ተነሣ",
+       "en": "Each time George died, he rose again: seven times."
+      },
+      {
+       "lead": "በጽሐ፣ይበጽሕ -",
+       "printed": "ሐመ<sup>ማእ</sup>ዘ<sup>ባቤ</sup>ለ<sup>ኣንቀ</sup>ሞት<sup>ለወደ</sup>",
+       "am": "ለሞት የሚያደርስ ታመመ",
+       "en": "He fell ill with a sickness that leads to death."
+      },
+      {
+       "lead": "የዝርዝር ዘርፍ ኣያጅ -",
+       "printed": "ሎቱ<sup>ኣቀባ</sup>ለ<sup>ኣቀራራቢዘር ኣያ</sup> ጴጥሮስ<sup>ለወደ</sup>፣\nከማሁ<sup>መንጸ</sup>ለ<sup>ኣቀዘርኣያ</sup>ጴጥሮስ<sup>ከመወጣመንጸ</sup>",
+       "am": "ለራሱ ለጴጥሮስ፣ እንዲያው ለጴጥሮስ",
+       "en": "To Peter himself; likewise, to Peter."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Doubled, ለለ opens a clause and is read እየ: ለለ ሞተ 'each time he died'. The label on ጊዜ, ኣገባብ ያወጣል, seems to say that ፯ ጊዜ 'seven times' comes out of the particle. In ሐመ ዘ ለሞት, ለ itself is labelled ኣንቀ: it stands for a verb 'reach' (በጽሐ, ይበጽሕ), so ዘለሞት is read 'which brings to death'. In the last line ለ follows a pronoun with a suffix (ሎቱ 'to him', ከማሁ 'like him') and names who is meant: ሎቱ ለጴጥሮስ 'to him, to Peter'.",
+     "ti": "ተደጊማ ለለ ሓረግ ትኸፍት፣ እየ ድማ ትፍታሕ፤ ለለ ሞተ 'ኣብ ዝሞተሉ ግዜ ዘበለ'። እቲ ኣብ ጊዜ ዘሎ ምልክት ኣገባብ ያወጣል፣ ፯ ጊዜ ካብቲ ኣገባብ ከም ዝወጽእ ዝነግር ይመስል። ኣብ ሐመ ዘ ለሞት፣ ለ ባዕላ ኣንቀ ተባሂላ፤ ኣብ ክንዲ ግሲ 'በጽሐ፣ ይበጽሕ' ትቐውም፣ ስለዚ ዘለሞት 'ናብ ሞት ዘብጽሕ' ይንበብ። ኣብቲ ናይ መወዳእታ መስመር ለ ድሕሪ መወዳእታ ዘለዎ ተውላጠ ስም (ሎቱ 'ንዕኡ'፣ ከማሁ 'ከምኡ') መጺኣ መን ምዃኑ ትፍልጥ፤ ሎቱ ለጴጥሮስ 'ንዕኡ ንጴጥሮስ'።",
+     "am": "ተደግማ ለለ ዓረፍተ ነገር ትከፍታለች፣ እየ ተብላም ትፈታለች፤ ለለ ሞተ 'በሞተ ቁጥር'። በጊዜ ላይ ያለው ምልክት ኣገባብ ያወጣል፣ ፯ ጊዜ ከአገባቡ እንደሚወጣ የሚናገር ይመስላል። በሐመ ዘ ለሞት፣ ለ ራሷ ኣንቀ ተብላለች፤ በግስ 'በጽሐ፣ ይበጽሕ' ፋንታ ትቆማለች፤ ስለዚህ ዘለሞት 'ለሞት የሚያደርስ' ይነበባል። በመጨረሻው መስመር ለ መድረሻ ካለው ተውላጠ ስም (ሎቱ 'ለእርሱ'፣ ከማሁ 'እንደ እርሱ') በኋላ መጥታ ማን እንደሆነ ትለያለች፤ ሎቱ ለጴጥሮስ 'ለእርሱ ለጴጥሮስ'።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-le-1: ለለ እየ line: is ኣገባብ ያወጣል on ፯/ጊዜ one label meaning '(the number) comes out of the particle', or a teacher's remark?",
+  "agebab-le-2: እንደ line: is ጸሪቀ ትክቶ the 'soiled rag' of Isa 64:6 (the book glosses it ደመ መርገም), and is ኡነት a slip for እውነት?",
+  "agebab-le-3: label መንገሽገሻ on ለ (ወደ line): what does it mean exactly?"
+ ]
+}

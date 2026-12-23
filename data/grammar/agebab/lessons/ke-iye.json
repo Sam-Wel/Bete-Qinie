@@ -1,0 +1,531 @@
+{
+ "id": "ke-iye",
+ "title": "ከ፣ እየ፣ ያህል፣ እንጂ",
+ "name": {
+  "en": "Particles read ‘ከ’, ‘እየ’, ‘ያህል’ and ‘እንጂ’",
+  "ti": "ብ‘ከ’፣ ‘እየ’፣ ‘ያህል’ን ‘እንጂ’ን ዝትርጎሙ ኣገባባት",
+  "am": "በ‘ከ’፣ ‘እየ’፣ ‘ያህል’ና ‘እንጂ’ የሚተረጎሙ አገባቦች"
+ },
+ "pages": [
+  20,
+  21
+ ],
+ "summary": {
+  "en": "Particles read ‘ከ’ open an 'if, once' clause (እመ, እም with ዘ or ከመ, ሶበ, ኀበ, መንገለ) or give a noun's 'of, from' (ውስተ, a construct word, ለ); ‘ኪ’, ‘ካ’ and ‘ክ’ are the same ከ fused with the Amharic verb. ‘እየ’ says one action goes with another (ለለ, እስመ, ከመ ከመ, ኀበ ኀበ, በበ, እንተ, አምጣነ, እንዘ, ዘዘ); ‘ያህል’ gives a measure (ዐቅመ, መጠነ, አምጣነ, በዘ); ‘እንጂ’ sets the truth against a denial (እንበለ, ዳዕሙ, ባሕቱ, ወ, ኣኮ … ወ, ኣላ).",
+  "ti": "ብ‘ከ’ ዝትርጎሙ ኣገባባት ናይ 'እንተ፣ ምስ' ንኡስ ሓረግ ይኸፍቱ (እመ፣ እም ምስ ዘ ወይ ከመ፣ ሶበ፣ ኀበ፣ መንገለ) ወይ ናይ ስም 'ካብ' ይህቡ (ውስተ፣ ተናባቢ ቃል፣ ለ)፤ ‘ኪ’፣ ‘ካ’ን ‘ክ’ን እቲ ሓደ ከ ምስ ኣምሓርኛ ግሲ ተጸምዩ እዩ። ‘እየ’ ሓደ ተግባር ምስ ካልእ ከም ዝኸይድ ይነግር (ለለ፣ እስመ፣ ከመ ከመ፣ ኀበ ኀበ፣ በበ፣ እንተ፣ አምጣነ፣ እንዘ፣ ዘዘ)፤ ‘ያህል’ መለክዒ ይህብ (ዐቅመ፣ መጠነ፣ አምጣነ፣ በዘ)፤ ‘እንጂ’ ንሓቂ ኣንጻር ዝተኣበየ የቐምጥ (እንበለ፣ ዳዕሙ፣ ባሕቱ፣ ወ፣ ኣኮ … ወ፣ ኣላ)።",
+  "am": "በ‘ከ’ የሚተረጎሙ አገባቦች የ'ቢ፣ ከ… በኋላ' ንኡስ ሐረግ ይከፍታሉ (እመ፣ እም ከዘ ወይም ከከመ ጋር፣ ሶበ፣ ኀበ፣ መንገለ) ወይም የስም 'ከ'ን ይሰጣሉ (ውስተ፣ ተናባቢ ቃል፣ ለ)፤ ‘ኪ’፣ ‘ካ’ና ‘ክ’ ያው ከ ከአማርኛው ግስ ጋር ተዋሕዶ ነው። ‘እየ’ አንድ ድርጊት ከሌላው ጋር አብሮ እንደሚሄድ ይናገራል (ለለ፣ እስመ፣ ከመ ከመ፣ ኀበ ኀበ፣ በበ፣ እንተ፣ አምጣነ፣ እንዘ፣ ዘዘ)፤ ‘ያህል’ መለኪያ ይሰጣል (ዐቅመ፣ መጠነ፣ አምጣነ፣ በዘ)፤ ‘እንጂ’ እውነቱን ከተካደው ጋር ያቆማል (እንበለ፣ ዳዕሙ፣ ባሕቱ፣ ወ፣ ኣኮ … ወ፣ ኣላ)።"
+ },
+ "sections": [
+  {
+   "id": "ke",
+   "title": "ከ የሚሆኑ ኣገባቦች",
+   "name": {
+    "en": "Particles read as ‘ከ’",
+    "ti": "ብ‘ከ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ከ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 19,
+     "text": "ከ የሚሆኑ ኣገባቦች፣ እመ="
+    },
+    {
+     "type": "text",
+     "en": "Now the book turns to particles that a teacher reads with Amharic ‘ከ’. ‘ከ’ has two uses here. Most often it means 'if, once, since': it opens a clause (so the particle is labelled ከ አስ(ፊ) and its verb is አንቀ), and the main verb (ማእ) comes after it. Less often it is the 'from, of, out of' of a noun: ከነቢያት 'of the prophets', ከውሀ 'with water', ከሁለት 'in two'.\n\nThe first is እመ: እመ … ሐነጸ 'if he builds'.",
+     "ti": "ሕጂ እቲ መጽሓፍ መምህር ብኣምሓርኛ ‘ከ’ ናብ ዝትርጉሞም ኣገባባት ይሰጋገር። ‘ከ’ ኣብዚ ክልተ ኣጠቓቕማ ኣለዎ። ብዙሕ ግዜ 'እንተ…፣ ምስ…' ማለት እዩ፤ ንኡስ ሓረግ ይኸፍት (ስለዚ እቲ ኣገባብ 'ከ አስ(ፊ)' ይበሃል፣ ግሲኡ ድማ 'አንቀ')፣ ቀንዲ ግሲ (ማእ) ድማ ድሕሪኡ ይመጽእ። ሓደ ሓደ ግዜ ድማ ምስ ስም 'ካብ፣ ካብ መንጎ' ማለት እዩ፤ ከነቢያት 'ካብ ነብያት'፣ ከውሀ 'ምስ ማይ'፣ ከሁለት 'ኣብ ክልተ'።\n\nእቲ ቀዳማይ እመ እዩ፤ እመ … ሐነጸ 'እንተ ሰሪሑ'።",
+     "am": "አሁን መጽሐፉ መምህር በአማርኛ ‘ከ’ ብሎ ወደሚተረጉማቸው አገባቦች ይሸጋገራል። ‘ከ’ እዚህ ሁለት አጠቃቀም አለው። ብዙ ጊዜ 'ቢ…፣ ከ… በኋላ' ማለት ነው፤ ንኡስ ሐረግ ይከፍታል (ስለዚህ አገባቡ 'ከ አስ(ፊ)' ይባላል፣ ግሱም 'አንቀ')፣ ዋናው ግስ (ማእ) ደግሞ ከኋላው ይመጣል። አንዳንድ ጊዜ ደግሞ ከስም ጋር 'ከ… ውስጥ፣ ከ…' ማለት ነው፤ ከነቢያት፣ ከውሀ፣ ከሁለት።\n\nየመጀመሪያው እመ ነው፤ እመ … ሐነጸ 'ከአነፀ'።"
+    },
+    {
+     "type": "examples",
+     "page": 19,
+     "items": [
+      {
+       "printed": "እመ<sup>ከኣስፊ</sup>እግዚኣብሔር<sup>የኣስባቤ</sup>ሐነጸ<sup>አንቀ</sup>ቤተ<sup>የሐነተደ</sup>ከንቶ<sup>የኢይከተደ</sup>ኢይከውን<sup>ማእ</sup>ፃማሆሙ<sup>ባቤ</sup> ለ<sup>ዘርፍኣያያዥ</sup>ሐራፅያን<sup>ዘር</sup>",
+       "am": "እግዚኣብሔር ቤትን ከኣነፀ የፈጩ ድካማቸው ብላሽን ኣይሆንም",
+       "en": "If the Lord builds the house, the toil of the grinders is not in vain."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "እም፣ ዘ ና ከመ በር ከፋች ያደርጋል -"
+    },
+    {
+     "type": "note",
+     "en": "እም can also give ‘ከ’, but not alone: it takes ዘ or ከመ as a door-opener (በርከፋች), and the clause hangs on that. In the example እም is labelled ከ, ከመ is በርከ(ፋች), and the verb ወሀብከነ is አንቀ. The main verb የአክለነ 'it is enough for us' closes the sentence; ዝንቱ ሀብት 'this wealth' is its ባቤ.",
+     "ti": "እም’ውን ‘ከ’ ክህብ ይኽእል፣ በይኑ ግን ኣይኮነን፤ ዘ ወይ ከመ ከም በር ከፋች ይወስድ፣ እቲ ንኡስ ሓረግ ድማ ኣብኡ ይንጠልጠል። ኣብቲ ኣብነት እም 'ከ'፣ ከመ 'በርከ(ፋች)'፣ እቲ ግሲ ወሀብከነ ድማ 'አንቀ' ተባሂሎም። ቀንዲ ግሲ የአክለነ 'ይኣኽለና' ንሓረግ ይዓጽዎ፤ ዝንቱ ሀብት 'እዚ ሃብቲ' ድማ ባቤኡ እዩ።",
+     "am": "እምም ‘ከ’ ሊሰጥ ይችላል፤ ብቻውን ግን አይደለም፤ ዘን ወይም ከመን እንደ በር ከፋች ይወስዳል፣ ንኡስ ሐረጉም በእሱ ላይ ይንጠለጠላል። በምሳሌው እም 'ከ'፣ ከመ 'በርከ(ፋች)'፣ ግሱ ወሀብከነ ደግሞ 'አንቀ' ተብለዋል። ዋናው ግስ የአክለነ 'ይበቃናል' ዓረፍተ ነገሩን ይዘጋል፤ ዝንቱ ሀብት 'ይህ ሀብት' ባቤው ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "printed": "እም<sup>ከ</sup>ከመ<sup>በርከፋ</sup>ወሀብከነ<sup>አንቀ</sup>ሲሳየነ<sup>የወሀተደ</sup>ዘ<sup>ዘርኣያ</sup>ዕለት<sup>የሲዘር</sup>ወ<sup>ኣጫ</sup>ኣራዘነ<sup>ተደ</sup>ዘ<sup>ዘርኣያ</sup> ዓመት<sup>የዓራዘር</sup>ዝንቱ<sup>ኣጸፋ</sup>ሀብት<sup>ባቤ</sup>የአክለነ<sup>ማእ</sup>ኦ<sup>ኣጓ</sup>እግዚኣ<sup>የኣስባቤ</sup>ኲሉ<sup>ቅ</sup>ፍጥረት<sup>የእግዘር</sup>",
+       "am": "የሁሉ ፍጥረት ጌታ ሆይ የዐመት ልብስ የዕለት ምግብ ከሰጠኸን ይህ ሀብት ይበቃናል",
+       "en": "O Lord of all creation, if you have given us the food of the day and the clothing of the year, this wealth is enough for us."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "ሶበ, ኀበ and መንገለ also open a ‘ከ’ clause and are labelled ከ አስ(ፊ). With ሶበ the clause is a condition ('if'). With ኀበ and መንገለ, which by themselves mean 'where, towards', the ‘ከ’ comes out together with ዘንድ: ሖረ ኀበ ዘ ፈቀደ is read 'ከወደደ ዘንድ ሄደ', 'he went where he wished'. Both take ዘ as the door-opener (በርከ).",
+     "ti": "ሶበ፣ ኀበን መንገለን’ውን ናይ ‘ከ’ ንኡስ ሓረግ ይኸፍቱ፣ 'ከ አስ(ፊ)' ድማ ይበሃሉ። ምስ ሶበ እቲ ሓረግ ውዕል (ኩነት) እዩ፤ 'እንተ…'። ኀበን መንገለን ብበይኖም 'ናብቲ…፣ ናብ…' ማለት ስለ ዝኾኑ፣ እቲ ‘ከ’ ምስ ዘንድ ተጸምዩ ይወጽእ፤ ሖረ ኀበ ዘ ፈቀደ 'ከወደደ ዘንድ ሄደ' ተባሂሉ ይንበብ፣ ማለት 'ናብቲ ዝደለዮ ከደ'። ክልቲኦም ዘ ከም በር ከፋች (በርከ) ይወስዱ።",
+     "am": "ሶበ፣ ኀበና መንገለም የ‘ከ’ ንኡስ ሐረግ ይከፍታሉ፣ 'ከ አስ(ፊ)' ይባላሉ። በሶበ ሐረጉ ሁኔታ ነው፤ 'ቢ…፣ ከ… ከሆነ'። ኀበና መንገለ ብቻቸውን 'ወደ…' ማለት ስለሆኑ ‘ከ’ው ከዘንድ ጋር ተጣምሮ ይወጣል፤ ሖረ ኀበ ዘ ፈቀደ 'ከወደደ ዘንድ ሄደ' ተብሎ ይነበባል። ሁለቱም ዘን እንደ በር ከፋች (በርከ) ይወስዳሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "lead": "ሶበ =",
+       "printed": "ሶበ<sup>ከኣስፊ</sup>ጻድቅ<sup>የኣስባቤ</sup>እም<sup>በ‘መነ</sup>’ዕፁብ<sup>እምወደ</sup>ይድኅን<sup>ኣንቀ</sup>ኀጥእ<sup>ባቤ</sup>ወ<sup>ኣጫ</sup> ዓማፂ<sup>ባቤ</sup>በኣይቴ<sup>ኣጓ</sup>ያስተርኢ<sup>ዘንአንቀ</sup>ሀለዎ<sup>ማእ</sup>",
+       "am": "ጻድቅ በጭንቅ የሚድን ከሆነ ኀጢኣተኛ ዓመጸኛ በወዴት ይገለጥ ዘንድ አለው",
+       "en": "If the righteous is saved with difficulty, where will the sinner and the wicked appear?"
+      },
+      {
+       "lead": "ኀበ =",
+       "printed": "ሖረ<sup>ማእ</sup>ኀበ<sup>ከ</sup> <sup>ኣስፊ</sup>ዘ<sup>በርከ</sup>ፈቀደ<sup>አንቀ</sup> /",
+       "am": "ከወደደ ዘንድ ሄደ",
+       "en": "He went where he wished."
+      },
+      {
+       "lead": "መንገለ =",
+       "printed": "ሖረ<sup>ማእ</sup>መንገለ<sup>ኣስ</sup>ዘ<sup>በርከ</sup>ፈቀደ<sup>ኣንቀ</sup>",
+       "am": "ከወደደ ዘንድ ሄደ",
+       "en": "He went where he wished."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ሶበ line the label on እም reads በ‘መነ and the next word is ’ዕፁብ: the two stray marks are kept as printed. እም ዕፁብ 'with difficulty' is read like በ መንገድ 'by way of', and ዕፁብ is its እምወደ. In the ኀበ line the second label of ኀበ (ኣስፊ) is printed on the next line.",
+     "ti": "ኣብቲ ናይ ሶበ መስመር ኣብ እም ዘሎ ምልክት በ‘መነ ተባሂሉ፣ እቲ ዝቕጽል ቃል ድማ ’ዕፁብ ተጻሒፉ፤ እዘን ክልተ ዝጠፍኣ ምልክታት ከም ዝተሓትማ ተሓዲገን። እም ዕፁብ 'ብጸገም' ማለት እዩ፣ ዕፁብ ድማ እምወደ እዩ። ኣብቲ ናይ ኀበ መስመር እቲ ካልኣይ ምልክት ናይ ኀበ (ኣስፊ) ኣብ ዝቕጽል መስመር ተሓቲሙ።",
+     "am": "በሶበ መስመር በእም ላይ ያለው ምልክት በ‘መነ ተብሎ፣ ቀጣዩ ቃል ደግሞ ’ዕፁብ ተጽፏል፤ እነዚህ ሁለት የተሳሳቱ ምልክቶች እንደ ታተሙ ተቀምጠዋል። እም ዕፁብ 'በጭንቅ' ማለት ነው፤ ዕፁብ እምወደ ነው። በኀበ መስመር የኀበ ሁለተኛው ምልክት (ኣስፊ) በቀጣዩ መስመር ታትሟል።"
+    },
+    {
+     "type": "text",
+     "en": "The last three give the ‘ከ’ of a noun, 'of, from, with'. ውስተ 'in' is read ከ in ሳኦልኒ ውስተ ነቢያት 'Saul too is of (one of) the prophets'. A ተናባቢ ቀለም, a word in the construct (bound) form, can carry it too: ሐሊብ ቱስሐ ማይ 'milk mixed with water', where ቱስሐ is bound to ማይ and is read 'ከውሀ የተጨመረ'. And ለ is read ከ in ኮነ … ለ ክልኤ 'became two', that is, was split in two.",
+     "ti": "እቶም ናይ መወዳእታ ሰለስተ ናይ ስም ‘ከ’ ይህቡ፤ 'ካብ፣ ምስ'። ውስተ 'ኣብ' ኣብ ሳኦልኒ ውስተ ነቢያት 'ሳኦል’ውን ካብ ነብያት እዩ' ከ ተባሂሉ ይንበብ። ተናባቢ ቀለም፣ ማለት ምስ ዝቕጽሎ ስም ዝተኣሰረ ቃል፣ እውን ክጾሮ ይኽእል፤ ሐሊብ ቱስሐ ማይ 'ማይ ዝተሓወሶ ጸባ'፣ ኣብዚ ቱስሐ ምስ ማይ ተኣሲሩ 'ከውሀ የተጨመረ' ተባሂሉ ይንበብ። ለ’ውን ኣብ ኮነ … ለ ክልኤ 'ክልተ ኮነ'፣ ማለት ኣብ ክልተ ተመቕለ፣ ከ ተባሂሉ ይንበብ።",
+     "am": "የመጨረሻዎቹ ሦስቱ የስም ‘ከ’ን ይሰጣሉ። ውስተ 'በ… ውስጥ' በሳኦልኒ ውስተ ነቢያት 'ሳኦልም ከነቢያት ነው' ከ ተብሎ ይነበባል። ተናባቢ ቀለም፣ ማለትም ከሚከተለው ስም ጋር የተሳሰረ ቃል፣ እሱንም ሊሸከም ይችላል፤ ሐሊብ ቱስሐ ማይ፣ እዚህ ቱስሐ ከማይ ጋር ተናብቦ 'ከውሀ የተጨመረ' ተብሎ ይነበባል። ለም በኮነ … ለ ክልኤ 'ከሁለት ሆነ'፣ ማለትም ለሁለት ተከፈለ፣ ከ ተብሎ ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "lead": "ውስተ -",
+       "printed": "ወይቤሉ<sup>ማእ</sup>ሳኦልኒ<sup>የውስ ባቤ</sup>ውስተ<sup>የይቤ ተሳ</sup>ነቢያት<sup>ውስወደ</sup>",
+       "am": "ሳኦልንም ከነቢያት ነው አሉ",
+       "en": "They said: Saul too is one of the prophets."
+      },
+      {
+       "lead": "ተናባቢ ቀለም ፣",
+       "printed": "ሐሊብ<sup>ባቤ</sup>ቱስሐ<sup>ከወጣ</sup>ማይ<sup>የቱስዘር</sup>",
+       "am": "ከውሀ የተጨመረ ወተት",
+       "en": "Milk mixed with water."
+      },
+      {
+       "lead": "ለ -",
+       "printed": "ወኮነ<sup>ማእ</sup>አካለ<sup>ባቤ</sup>ኤልያስ<sup>ዘር</sup>ለ<sup>ከ</sup>ክልኤ<sup>ለወደ</sup>",
+       "am": "የኤልያስ ኣካል ከሁለት ሆነ /ተከፈለ",
+       "en": "Elijah's body became two (it was divided)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ki",
+   "title": "‘ኪ’ የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ኪ’",
+    "ti": "ብ‘ኪ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ኪ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 20,
+     "text": "‘ኪ’ የሚሆኑ አገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "‘ኪ’ is the ‘ከ’ of comparison fused with the verb that follows: the book's Amharic writes ባለ ጠጋ … ኪገባ, 'than a rich man entering'. The only example is the camel and the needle: እንተ is labelled ኪ መንገ(ድ), the passage 'through' the needle's eye, while እም before ባዕል is the መነ of comparison, 'more than'. The verb ይቀልል 'it is easier' is ማእ and በአተ ገመል 'a camel's entering' is its ባቤ.",
+     "ti": "‘ኪ’ ናይ ምውድዳር ‘ከ’ ምስ ዝቕጽሎ ግሲ ተጸምዩ እዩ፤ እቲ ኣምሓርኛ ናይቲ መጽሓፍ ባለ ጠጋ … ኪገባ ይብል፣ 'ሃብታም ካብ ዝኣቱ'። ሓደ ኣብነት ጥራይ ኣሎ፣ ናይ ገመልን መርፍእን፤ እንተ 'ኪ መንገ(ድ)' ተባሂሉ፣ ብዓይኒ መርፍእ ምሕላፍ ማለት እዩ፣ እም ኣብ ቅድሚ ባዕል ድማ ናይ ምውድዳር መነ እዩ፣ 'ካብ… ንላዕሊ'። ይቀልል 'ይቐልል' ማእ እዩ፣ በአተ ገመል 'ምእታው ገመል' ድማ ባቤኡ።",
+     "am": "‘ኪ’ የማነጻጸሪያው ‘ከ’ ከሚከተለው ግስ ጋር ተዋሕዶ ነው፤ የመጽሐፉ አማርኛ ባለ ጠጋ … ኪገባ ይላል፣ 'ባለ ጠጋ ከሚገባ'። ምሳሌው አንድ ብቻ ነው፣ የገመልና የመርፌ፤ እንተ 'ኪ መንገ(ድ)' ተብሏል፣ በመርፌ ዓይን ማለፍ ማለት ነው፤ ከባዕል በፊት ያለው እም ደግሞ የማነጻጸሪያ መነ ነው፣ 'ከ… ይልቅ'። ይቀልል 'ይቀላል' ማእ ነው፤ በአተ ገመል 'የገመል መግባት' ባቤው ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "printed": "ይቀልል<sup>ማእ</sup>በአተ<sup>ባቤ</sup>ገመል<sup>ዘር</sup>እንተ<sup>ኪመንገ</sup>ስቍረተ<sup>እንተወደ</sup>መርፍእ<sup>የስቍዘር</sup>እም<sup>መነ</sup>ባዕል<sup>ባቤ</sup>በዊ አ<sup>እምወደ</sup>መንግሥተ<sup>የበዊዘር</sup>ሰማያት<sup>ዘር</sup>",
+       "am": "ባለ ጠጋ ወደ መንግሥተ ሰማይ ኪገባ ገመል በመርፌ ዓይን መግባት ይቀላል",
+       "en": "It is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of heaven."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The word በዊአ 'entering' is split across two lines in the book (በዊ / አ), and its label እምወደ sits after the second half.",
+     "ti": "እቲ ቃል በዊአ 'ምእታው' ኣብቲ መጽሓፍ ኣብ ክልተ መስመር ተመቒሉ (በዊ / አ)፣ ምልክቱ እምወደ ድማ ድሕሪ እቲ ካልኣይ ፍርቂ ተቐሚጡ።",
+     "am": "በዊአ 'መግባት' የሚለው ቃል በመጽሐፉ በሁለት መስመር ተከፍሏል (በዊ / አ)፤ ምልክቱ እምወደም ከሁለተኛው ግማሽ በኋላ ተቀምጧል።"
+    }
+   ]
+  },
+  {
+   "id": "ka",
+   "title": "”ካ” የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ካ’",
+    "ti": "ብ‘ካ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ካ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 20,
+     "text": "”ካ” የሚሆኑ አገባቦች፣ በ አሉታ ኢ ወይ አማርኛ አሉታ እም"
+    },
+    {
+     "type": "text",
+     "en": "‘ካ’ is ‘ከ’ meeting a verb that begins with አ in Amharic: ከ + አገኘ gives ካገኘ, and ከ + the negative አል- gives ካልጠበቀ, ካላመናችሁኝ. That is why the heading speaks of the negative: in Ge'ez a ‘ካ’ clause often has the negative ኢ (ኢዐቀበ, ኢተኣምኑኒ), or the negative appears only in the Amharic. The particles are the same ones as for ‘ከ’: እም with ከመ, እመ, ሶበ, ኀበ and መንገለ, labelled ካ, and their verb is again አንቀ.",
+     "ti": "‘ካ’ እቲ ‘ከ’ ኣብ ኣምሓርኛ ብ'አ' ምስ ዝጅምር ግሲ ክራኸብ እዩ፤ ከ + አገኘ ካገኘ ይኸውን፣ ከ + ኣሉታዊ አል- ድማ ካልጠበቀ፣ ካላመናችሁኝ። ስለዚ እቲ ኣርእስቲ ብዛዕባ ኣሉታ ይዛረብ፤ ብግእዝ ናይ ‘ካ’ ሓረግ ብዙሕ ግዜ ኣሉታ ኢ ኣለዎ (ኢዐቀበ፣ ኢተኣምኑኒ)፣ ወይ እቲ ኣሉታ ኣብ ኣምሓርኛ ጥራይ ይርከብ። እቶም ኣገባባት ከምቶም ናይ ‘ከ’ እዮም፤ እም ምስ ከመ፣ እመ፣ ሶበ፣ ኀበን መንገለን፣ 'ካ' ይበሃሉ፣ ግሲኦም ድማ ከም ቀደሙ 'አንቀ' እዩ።",
+     "am": "‘ካ’ ‘ከ’ በአማርኛ በ'አ' ከሚጀምር ግስ ጋር ሲገናኝ ነው፤ ከ + አገኘ ካገኘ ይሆናል፣ ከ + አሉታው አል- ደግሞ ካልጠበቀ፣ ካላመናችሁኝ። ስለዚህ ርእሱ ስለ አሉታ ይናገራል፤ በግእዝ የ‘ካ’ ሐረግ ብዙ ጊዜ አሉታ ኢ አለው (ኢዐቀበ፣ ኢተኣምኑኒ)፣ ወይም አሉታው በአማርኛው ብቻ ይገኛል። አገባቦቹ እንደ ‘ከ’ዎቹ ናቸው፤ እም ከከመ ጋር፣ እመ፣ ሶበ፣ ኀበና መንገለ፣ 'ካ' ይባላሉ፤ ግሳቸውም እንደ ቀድሞው 'አንቀ' ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "printed": "ጻድቅ<sup>ባቤ</sup>እም<sup>ካ</sup>ከመ<sup>በርከ</sup>ረከበ<sup>ኣንቀ</sup>ንስቲተ<sup>የረተደ</sup>ይትፍፌሣሕ<sup>ማእ</sup>",
+       "am": "ጻድቅ ትንሽ ካገኘ ደስ ይሰኛል",
+       "en": "The righteous man, if he finds a little, rejoices."
+      },
+      {
+       "lead": "እመ -",
+       "printed": "እመ<sup>ካ</sup> እግዚኣብሔር<sup>የኣስባቤ</sup>ኢዐቀበ<sup>አንቀ</sup>ሀገረ<sup>የኢዐተደ</sup>ከንቶ<sup>ለወጣ</sup>ይተግሁ<sup>ማእ</sup>እለ<sup>ቅ</sup>ይሔልዉ<sup>ባቤ</sup>",
+       "am": "እግዚኣብሔር አገርን ካልጠበቀ የሚነሩ ብላሽ ይተጉ",
+       "en": "Unless the Lord guards the city, the watchmen keep awake in vain."
+      },
+      {
+       "lead": "ሶበ -",
+       "printed": "ወሶበ<sup>ካ</sup>እንዘ ዘ በ ምድር እነግረክሙ ኢተኣምኑኒ<sup>ኣንቀ</sup> እፎ እንከ<sup>አጓ</sup>ተአምኑኒ<sup>ማእ</sup>እመ<sup>በ</sup> ነገርኩክሙ<sup>ኣንቀ</sup>ዘ በ ሰማያት",
+       "am": "በምድር ያለ ሊነግራችሁ ካላመናችሁኝ በሰማያት ያለ በነገርኋችሁ እንዴት ታምኑኛላችሁ",
+       "en": "If you do not believe me when I tell you earthly things, how will you believe me if I tell you heavenly things?"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Two slips are kept as printed: ይትፍፌሣሕ, probably for ይትፌሣሕ (issues.md, 31), and in the ሶበ line only some words carry labels (እንዘ ዘ በ ምድር እነግረክሙ and ዘ በ ሰማያት have none). In that line the second condition, እመ ነገርኩክሙ 'if I tell you', is labelled only በ: the book's Amharic reads it በነገርኋችሁ.",
+     "ti": "ክልተ ጌጋታት ከም ዝተሓትሙ ተሓዲጎም፤ ይትፍፌሣሕ፣ ምናልባት ንይትፌሣሕ (issues.md፣ 31)፣ ኣብቲ ናይ ሶበ መስመር ድማ ገለ ቃላት ጥራይ ምልክት ኣለዎም (እንዘ ዘ በ ምድር እነግረክሙን ዘ በ ሰማያትን ምልክት የብሎምን)። ኣብቲ መስመር እቲ ካልኣይ ኩነት፣ እመ ነገርኩክሙ 'እንተ ነጊረኩም'፣ 'በ' ጥራይ ተባሂሉ፤ ኣምሓርኛ ናይቲ መጽሓፍ በነገርኋችሁ ይብሎ።",
+     "am": "ሁለት ስህተቶች እንደ ታተሙ ተቀምጠዋል፤ ይትፍፌሣሕ፣ ምናልባት ለይትፌሣሕ (issues.md፣ 31)፤ በሶበ መስመር ደግሞ አንዳንድ ቃላት ብቻ ምልክት አላቸው (እንዘ ዘ በ ምድር እነግረክሙና ዘ በ ሰማያት ምልክት የላቸውም)። በዚያ መስመር ሁለተኛው ሁኔታ፣ እመ ነገርኩክሙ፣ 'በ' ብቻ ተብሏል፤ የመጽሐፉ አማርኛ በነገርኋችሁ ይለዋል።"
+    },
+    {
+     "type": "text",
+     "en": "With ኀበ the same sentence can hold two clauses: እም ኀበ ኀለዉ 'from where they are' (here እም carries the label መንጸ, the starting point, and ኀበ is the door-opener) and ኀበ ኀለወ እግዚኣብሔር 'to where the Lord is' (ኀበ as መንገ, the way to). Both come out as ‘ካ’ in Amharic: ካሉበት, ካለው ዘንድ.",
+     "ti": "ምስ ኀበ ሓደ ሓረግ ክልተ ንኡሳን ሓረጋት ክሕዝ ይኽእል፤ እም ኀበ ኀለዉ 'ካብ ዘለውዎ' (ኣብዚ እም 'መንጸ' ማለት መበገሲ ተባሂሉ፣ ኀበ ድማ በር ከፋች እዩ)፣ ኀበ ኀለወ እግዚኣብሔር ድማ 'ናብ እግዚኣብሔር ዘለዎ' (ኀበ ከም 'መንገ'፣ ናብ ዝኸዱሉ)። ክልቲኦም ብኣምሓርኛ ‘ካ’ ኮይኖም ይወጹ፤ ካሉበት፣ ካለው ዘንድ።",
+     "am": "በኀበ አንድ ዓረፍተ ነገር ሁለት ንኡሳን ሐረጎች ሊይዝ ይችላል፤ እም ኀበ ኀለዉ 'ካሉበት' (እዚህ እም 'መንጸ' ማለትም መነሻ ተብሏል፤ ኀበ ደግሞ በር ከፋች ነው)፣ ኀበ ኀለወ እግዚኣብሔር ደግሞ 'ጌታቸው ካለው ዘንድ' (ኀበ እንደ 'መንገ'፣ መድረሻ)። ሁለቱም በአማርኛ ‘ካ’ ሆነው ይወጣሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "lead": "ኀበ -",
+       "printed": "ይሐውሩ<sup>ማእ</sup>አርድእት<sup>ባቤ</sup>እም<sup>መንጸ</sup>ኀበ<sup>በርከ</sup>ኀለዉ<sup>አንቀ</sup>ኀበ<sup>መንገ</sup>ኀለወ<sup>ኣንቀ</sup>እግዚኣብሔር<sup>የሀለባቤ</sup>",
+       "am": "ተማሪዎች ካሉበት ጌታቸው ካለው ዘንድ ይሄዳሉ",
+       "en": "The disciples go from where they are to where their Lord is."
+      },
+      {
+       "lead": "መንገለ፣",
+       "printed": "መንገለ<sup>ከ</sup>ዘ<sup>በርከ</sup>ሀሎ<sup>አንቀ</sup>አዳም<sup>የአስባቤ</sup>ሀለወት<sup>ማእ</sup>ሔዋን<sup>ባቤ</sup>",
+       "am": "ሔዋን አዳም ካለበት ዘንድ አለች",
+       "en": "Eve is where Adam is."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Under the ‘ካ’ heading, መንገለ is labelled ከ, not ካ; the Amharic still has ካለበት.",
+     "ti": "ኣብ ትሕቲ ኣርእስቲ ‘ካ’፣ መንገለ 'ከ' እምበር 'ካ' ኣይተባህለን፤ እቲ ኣምሓርኛ ግን ካለበት ይብል።",
+     "am": "በ‘ካ’ ርእስ ሥር መንገለ 'ከ' እንጂ 'ካ' አልተባለም፤ አማርኛው ግን ካለበት ይላል።"
+    }
+   ]
+  },
+  {
+   "id": "kI",
+   "title": "”ክ” የሚሆኑ ኣገባቦች",
+   "name": {
+    "en": "Particles read as ‘ክ’",
+    "ti": "ብ‘ክ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ክ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 20,
+     "text": "”ክ” የሚሆኑ ኣገባቦች"
+    },
+    {
+     "type": "text",
+     "en": "‘ክ’ is ‘ከ’ shortened before a verb, here ክታደርግ. The one example is the lazy servant: እም … ትረሲ is labelled ክ አስ(ፊ), and the master asks why, instead of making one talent two, he loved to bury it. The main verb አፍቀርከ 'you loved' is ማእ, and ደፊነ 'burying' is its object (የአፍቀ ተደ).",
+     "ti": "‘ክ’ ኣብ ቅድሚ ግሲ ዝሓጸረ ‘ከ’ እዩ፤ ኣብዚ ክታደርግ። እቲ ሓደ ኣብነት ናይቲ ሃካይ ባርያ እዩ፤ እም … ትረሲ 'ክ አስ(ፊ)' ተባሂሉ፣ እቲ ጎይታ ድማ 'ሓንቲ መክሊት ክልተ ክትገብራ ክንሰለካ፣ ስለምንታይ ክትቐብራ ፈቲኻ' ይብሎ። ቀንዲ ግሲ አፍቀርከ 'ፈቲኻ' ማእ እዩ፣ ደፊነ 'ምቕባር' ድማ ተደራጊኡ (የአፍቀ ተደ)።",
+     "am": "‘ክ’ ከግስ በፊት ያጠረ ‘ከ’ ነው፤ እዚህ ክታደርግ። ምሳሌው አንድ ብቻ ነው፣ የታካቹ ባርያ፤ እም … ትረሲ 'ክ አስ(ፊ)' ተብሏል፤ ጌታውም አንዱን መክሊት ሁለት ከማድረግ ይልቅ ለምን መቅበርን ወደድህ ይለዋል። ዋናው ግስ አፍቀርከ 'ወደድህ' ማእ ነው፤ ደፊነ 'መቅበር' ተደራጊው ነው (የአፍቀ ተደ)።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "lead": "እም -",
+       "printed": "ኦ<sup>አጓ</sup>ሀካይ<sup>የገብቅ</sup>ገብር<sup>ባቤ</sup>እም<sup>ክአስ</sup>ትረሲ<sup>አንቀ1</sup>፩ደ<sup>የመክቅ</sup>መክሊተ<sup>የትረተደ</sup>ክልኤተ<sup>የመክቅ</sup>አፍቀርከ<sup>ማእ</sup> ደፊነ<sup>የአፍቀተደ</sup>፩ደ<sup>የመክቅ</sup>መክሊተ<sup>የደፊተደ</sup>",
+       "am": "ታካች ባርያ ሆይ እንዴት መክሊትን ሁለት ክታደርግ እንዴት መክሊትን መቅበርን ወደድህ",
+       "en": "O lazy servant, instead of making one talent two, how is it that you loved to bury the one talent?"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The label on ትረሲ is printed አንቀ1, with a stray 1 (issues.md, 32); it is read as አንቀ.",
+     "ti": "እቲ ኣብ ትረሲ ዘሎ ምልክት አንቀ1 ተባሂሉ ተሓቲሙ፣ ሓንቲ ዝጠፍኣት 1 ኣላቶ (issues.md፣ 32)፤ ከም አንቀ ይንበብ።",
+     "am": "በትረሲ ላይ ያለው ምልክት አንቀ1 ተብሎ ታትሟል፤ የተሳሳተ 1 አለበት (issues.md፣ 32)፤ እንደ አንቀ ይነበባል።"
+    }
+   ]
+  },
+  {
+   "id": "iye",
+   "title": "“እየ” የሚሆኑ ኣገባቦች",
+   "name": {
+    "en": "Particles read as ‘እየ’",
+    "ti": "ብ‘እየ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘እየ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 20,
+     "text": "“እየ” የሚሆኑ ኣገባቦች፣ ለለ -"
+    },
+    {
+     "type": "text",
+     "en": "Amharic ‘እየ’ says that one action goes along with another, again and again or step by step: እየ ሞተ 'each time he died', እያደረገ 'while doing', እየ ቀረበ 'as it drew near'. Many particles are read this way, and most of them open a clause (labelled እየ አስ, with the verb as አንቀ). Several are doubled forms, and the doubling itself gives the 'each, step by step' sense: ለለ, ከመ ከመ, ኀበ ኀበ, በበ, ዘዘ. With doubled ከመ ከመ and ኀበ ኀበ the first word is labelled አዳማ, a strengthener, and only the second is the እየ.",
+     "ti": "ኣምሓርኛ ‘እየ’ ሓደ ተግባር ምስ ካልእ ከም ዝኸይድ ይነግር፣ ደጋጊሙ ወይ ብብቕሩብ፤ እየ ሞተ 'ኣብ ዝሞተሉ ዘበለ'፣ እያደረገ 'እናገበረ'፣ እየ ቀረበ 'እናቐረበ'። ብዙሓት ኣገባባት ብኸምዚ ይትርጎሙ፣ መብዛሕትኦም ድማ ንኡስ ሓረግ ይኸፍቱ ('እየ አስ' ይበሃሉ፣ ግሲኦም 'አንቀ')። ገሊኦም ዝተደገሙ ቅርጽታት እዮም፣ እቲ ምድጋም ባዕሉ ድማ ትርጉም 'ነፍሲ ወከፍ፣ ብብቕሩብ' ይህብ፤ ለለ፣ ከመ ከመ፣ ኀበ ኀበ፣ በበ፣ ዘዘ። ኣብ ከመ ከመን ኀበ ኀበን እቲ ቀዳማይ 'አዳማ' (ኣድማቒ) ይበሃል፣ እቲ ካልኣይ ጥራይ እዩ እየ።",
+     "am": "አማርኛው ‘እየ’ አንድ ድርጊት ከሌላው ጋር አብሮ እንደሚሄድ ይናገራል፤ ደጋግሞ ወይም በጥቂት በጥቂት፤ እየ ሞተ፣ እያደረገ፣ እየ ቀረበ። ብዙ አገባቦች እንዲህ ይተረጎማሉ፤ አብዛኞቹ ንኡስ ሐረግ ይከፍታሉ ('እየ አስ' ይባላሉ፣ ግሳቸው 'አንቀ')። አንዳንዶቹ የተደገሙ ቅርጾች ናቸው፤ መደገሙ ራሱ 'እያንዳንዱ፣ በጥቂት በጥቂት' የሚል ትርጉም ይሰጣል፤ ለለ፣ ከመ ከመ፣ ኀበ ኀበ፣ በበ፣ ዘዘ። በከመ ከመና በኀበ ኀበ የመጀመሪያው 'አዳማ' (አድማቂ) ይባላል፤ ሁለተኛው ብቻ ነው እየ።"
+    },
+    {
+     "type": "examples",
+     "page": 20,
+     "items": [
+      {
+       "printed": "ለለ<sup>እየ አስ</sup>ሞተ<sup>አንቀ</sup>ጊዮርጊስ<sup>ባቤ</sup>ተንሥአ<sup>ማእ</sup>፯ተ<sup>የተንባቤ</sup>ጊዜ<sup>አማርኛአካታች</sup>",
+       "am": "ጊዮርጊስ እየ ሞተ ሰባት ጊዜ ተነሣ",
+       "en": "Each time George died, he rose again: seven times."
+      },
+      {
+       "lead": "እስመ -",
+       "printed": "እስመ<sup>እየ</sup>ዘ<sup>አንቀ</sup> <sup>ወገን</sup>ኢያሱ<sup>የዘዘር</sup>ካሌብ<sup>ባቤ</sup>ወረሰ<sup>ማእ</sup>ገባዖን<sup>የወረተደ</sup>",
+       "am": "ካሌብ የኢያሱ ወገን እየ ሆነ ገባዖንን ወረሰ",
+       "en": "Caleb, being of Joshua's side, inherited Gibeon."
+      },
+      {
+       "lead": "ከመ ከመ -",
+       "printed": "ከመ<sup>አዳማ</sup>ከመ<sup>እየ አስ</sup>ይቀርብ<sup>አንቀ</sup>ዓመቲሁ<sup>የአስባቤ</sup>አአምረከ<sup>ማእ</sup>ወ<sup>አዳጋ</sup>ከመ<sup>አዳማ</sup>ከመ<sup>እየ አስ</sup>ይበጽሕ<sup>አንቀ</sup> ጊዜሁ<sup>የአስባቤ</sup>እሌብወከ<sup>ማእ</sup>",
+       "am": "ዓመቱ እየ ቀረበ አውቀኻለሁ ጊዜውም እየ ደረሰ አስበኻለሁ",
+       "en": "As the year draws near I know you, and as the time arrives I understand you."
+      },
+      {
+       "lead": "ኀበ ኀበ -",
+       "printed": "ቤተ<sup>ባቤ</sup>ሳኦል<sup>የቤዘር</sup> ኀበ<sup>አዳማ</sup>ኀበ<sup>እየ</sup>ይሐጽጽ<sup>አንቀ</sup>ሖረ<sup>ማእ</sup>ወ<sup>አዳጋ</sup>ቤተ<sup>ባቤ</sup>ዳዊት<sup>የቤዘር</sup>ኀበ<sup>አዳማ</sup>ኀበ<sup>እየ አስ</sup>ይጸንዕ<sup>አንቀ</sup>ሖረ<sup>ማእ</sup>",
+       "am": "የሳኦል ቤት እየ ጎደለ ሄደ የዳዊት ቤት ግን እየ ጠና ሄደ",
+       "en": "The house of Saul kept growing weaker, but the house of David kept growing stronger."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ለለ line ጊዜ is labelled አማርኛ አካታች: the Amharic 'times' (ሰባት ጊዜ) that goes with the number ፯ተ. In the ኀበ ኀበ line ወ is አዳጋ, and the book's Amharic gives it as ግን 'but'. In the እስመ line ዘ is labelled አንቀ ወገን (the second half printed on the next line): ዘ stands in for the clause's verb, 'being of the side of'.",
+     "ti": "ኣብቲ ናይ ለለ መስመር ጊዜ 'አማርኛ አካታች' ተባሂሉ፤ ምስቲ ቁጽሪ ፯ተ ዝኸይድ ኣምሓርኛ 'ጊዜ' (ሰባት ጊዜ) እዩ። ኣብቲ ናይ ኀበ ኀበ መስመር ወ 'አዳጋ' እዩ፣ ኣምሓርኛ ናይቲ መጽሓፍ ድማ ግን ይብሎ። ኣብቲ ናይ እስመ መስመር ዘ 'አንቀ ወገን' ተባሂሉ (እቲ ካልኣይ ፍርቂ ኣብ ዝቕጽል መስመር ተሓቲሙ)፤ ዘ ኣብ ክንዲ ግሲ ናይቲ ሓረግ ይቐውም፣ 'ናይ ወገን … ኮይኑ'።",
+     "am": "በለለ መስመር ጊዜ 'አማርኛ አካታች' ተብሏል፤ ከቁጥሩ ፯ተ ጋር የሚሄደው የአማርኛው 'ጊዜ' (ሰባት ጊዜ) ነው። በኀበ ኀበ መስመር ወ 'አዳጋ' ነው፤ የመጽሐፉ አማርኛ ግን ብሎታል። በእስመ መስመር ዘ 'አንቀ ወገን' ተብሏል (ሁለተኛው ግማሽ በቀጣዩ መስመር ታትሟል)፤ ዘ በሐረጉ ግስ ቦታ ይቆማል፣ 'የ… ወገን ሆኖ'።"
+    },
+    {
+     "type": "text",
+     "en": "The rest: በበ 'each according to' governs a noun (ሀብቱ is its በበወደ), and so does ዘዘ 'each its own'. እንተ, አምጣነ and እንዘ open a clause. እንዘ is the most common of all: እንዘ ይገብር 'while doing'.",
+     "ti": "እቶም ዝተረፉ፤ በበ 'ነፍሲ ወከፍ ከከም…' ስም ይገዝእ (ሀብቱ በበወደ እዩ)፣ ዘዘ 'ነፍሲ ወከፍ ናቱ' እውን ከምኡ። እንተ፣ አምጣነን እንዘን ንኡስ ሓረግ ይኸፍቱ። እንዘ ካብ ኩሎም ዝበዝሐ እዩ፤ እንዘ ይገብር 'እናገበረ'።",
+     "am": "የቀሩት፤ በበ 'እያንዳንዱ እንደ…' ስም ይገዛል (ሀብቱ በበወደ ነው)፤ ዘዘ 'እያንዳንዱ የራሱ'ም እንዲሁ። እንተ፣ አምጣነና እንዘ ንኡስ ሐረግ ይከፍታሉ። እንዘ ከሁሉ የበዛው ነው፤ እንዘ ይገብር 'እያደረገ'።"
+    },
+    {
+     "type": "examples",
+     "page": 21,
+     "items": [
+      {
+       "lead": "በበ -",
+       "printed": "ኵሉ<sup>የሰብቅ</sup>ሰብእ<sup>ባቤ</sup>ይኀድር<sup>ማእ</sup>በበ<sup>እ</sup> <sup>አስ</sup>ሀብቱ<sup>በበወደ</sup>",
+       "am": "ሁሉ ሰው እየ ሃብቱ ያድራል",
+       "en": "Every man lives each by his own means."
+      },
+      {
+       "lead": "እንተ -",
+       "printed": "ነፍስ<sup>ባቤ</sup>ርኅብት<sup>የነፍቅ</sup>እንተ<sup>እየአስ</sup>ጸግበት<sup>አንቀ</sup>ተአኵተከ<sup>ማእ</sup>",
+       "am": "የተራበች ነፍስ እየ ጠገበች ታመስግነህ",
+       "en": "Let the hungry soul, as it is filled, praise you."
+      },
+      {
+       "lead": "አምጣነ -",
+       "printed": "የሐምዩ<sup>ማእ</sup>ሰብእ<sup>ባቤ</sup> ለ<sup>ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>አምጣነ<sup>እየአስ</sup>ይሁብ<sup>አንቀ</sup>ሲሳዮ<sup>የይሁተደ</sup>ወ<sup>አዳማ</sup>ልብሶ<sup>ተደ</sup>",
+       "am": "ሰው ልብሱን ምግቡን እየ ሰጠዉ እግዚኣብሔርን ያማል",
+       "en": "Man speaks ill of God even while God gives him his food and clothing."
+      },
+      {
+       "lead": "እንዘ -",
+       "printed": "ዐርገ<sup>ማእ</sup>እግዚእነ<sup>ባቤ</sup>ሰማየ<sup>የዐርተደ</sup>እንዘ<sup>እየ</sup> <sup>አስ</sup>ይገብር<sup>አንቀ</sup>ተአምረ<sup>የይገተደ</sup>ወ<sup>አጫ</sup>መንክረ<sup>ተደ</sup>",
+       "am": "ጌታችን ተአምርና መንክርን እያደረገ ወደ ሰማይ ወጣ",
+       "en": "Our Lord ascended into heaven, working signs and wonders."
+      },
+      {
+       "lead": "ዘዘ -",
+       "printed": "ለ<sup>ደፊ</sup>ኵሉ<sup>የዕቅ</sup>ዕፅ<sup>የፍሬቅ</sup>ፍሬሁ<sup>ባቤ</sup>ዘዘ<sup>እየ መንጸ</sup>ዚአሁ<sup>የፍሬዝርዝ</sup>",
+       "am": "ለሁሉ እንጨት ፍሬው እየራሱ",
+       "en": "To every tree its fruit, each of its own kind."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ዘዘ line the closing slash is printed twice (/ /). Note too that አምጣነ comes back below under ‘ያህል’: the same particle is read 'while' here and 'as much as' there.",
+     "ti": "ኣብቲ ናይ ዘዘ መስመር እቲ መዕጸዊ ሕንጻጽ ክልተ ግዜ ተሓቲሙ (/ /)። አምጣነ ኣብ ታሕቲ ኣብ ትሕቲ ‘ያህል’ ከም ዝምለስ ኣስተውዕሉ፤ እቲ ሓደ ኣገባብ ኣብዚ 'እናኾነ'፣ ኣብኡ ድማ 'ዝኣክል' ተባሂሉ ይትርጎም።",
+     "am": "በዘዘ መስመር መዝጊያው ሕዝባር ሁለት ጊዜ ታትሟል (/ /)። አምጣነ ከታች በ‘ያህል’ ሥር እንደሚመለስ ልብ በሉ፤ ያው አገባብ እዚህ 'እየ'፣ እዚያ 'ያህል' ተብሎ ይተረጎማል።"
+    }
+   ]
+  },
+  {
+   "id": "yahil",
+   "title": "‘ያህል’ የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ያህል’",
+    "ti": "ብ‘ያህል’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ያህል’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 21,
+     "text": "‘ያህል’ የሚሆኑ አገባቦች፣ ዐቅመ -"
+    },
+    {
+     "type": "text",
+     "en": "‘ያህል’ means 'as much as, as long as', a measure. ዐቅመ 'the measure of', መጠነ 'the amount of', አምጣነ and በዘ give it. ዐቅመ, መጠነ and አምጣነ take ዘ as the door-opener (በርከ); በዘ already has ዘ in it. The verb after them is አንቀ, and the main verb often repeats the same verb: ነግሠ … ዐቅመ ዘ ነግሠ 'he reigned as long as (David) reigned'.",
+     "ti": "‘ያህል’ 'ዝኣክል፣ ክሳብ' ማለት እዩ፣ መለክዒ። ዐቅመ 'ዓቐን'፣ መጠነ 'መጠን'፣ አምጣነን በዘን ይህብዎ። ዐቅመ፣ መጠነን አምጣነን ዘ ከም በር ከፋች (በርከ) ይወስዱ፤ በዘ ግን ዘ ኣብ ውሽጡ ኣሎ። ድሕሪኦም ዘሎ ግሲ 'አንቀ' እዩ፣ ቀንዲ ግሲ ድማ ብዙሕ ግዜ ነቲ ሓደ ግሲ ይደግሞ፤ ነግሠ … ዐቅመ ዘ ነግሠ 'ዳዊት ዝነገሰሉ ዝኣክል ነገሰ'።",
+     "am": "‘ያህል’ 'የሚያክል፣ ያክል' ማለት ነው፤ መለኪያ። ዐቅመ 'ዓቅም'፣ መጠነ 'መጠን'፣ አምጣነና በዘ ይሰጡታል። ዐቅመ፣ መጠነና አምጣነ ዘን እንደ በር ከፋች (በርከ) ይወስዳሉ፤ በዘ ግን ዘ በውስጡ አለ። ከእነሱ በኋላ ያለው ግስ 'አንቀ' ነው፤ ዋናው ግስም ብዙ ጊዜ ያንኑ ግስ ይደግማል፤ ነግሠ … ዐቅመ ዘ ነግሠ 'ዳዊት የነገሠ ያህል ነገሠ'።"
+    },
+    {
+     "type": "examples",
+     "page": 21,
+     "items": [
+      {
+       "printed": "ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>ዐቅመ<sup>ያህልአስ</sup>ዘ<sup>በርከ</sup>ነግሠ<sup>ኣንቀ</sup>ዳዊት<sup>የአስባቤ</sup>",
+       "am": "ሰሎሞን ዳዊት የነገሠ ያህል ነገሠ",
+       "en": "Solomon reigned as long as David reigned."
+      },
+      {
+       "lead": "መጠነ -",
+       "printed": "ንሣእ<sup>ማእ</sup>መጠነ<sup>ያህል</sup>ዘ<sup>በርከ</sup>ወሀበከ<sup>አንቀ</sup>",
+       "am": "የሰጠህን ያህል ውሰድ",
+       "en": "Take as much as he gave you."
+      },
+      {
+       "lead": "አምጣነ -",
+       "printed": "አምጣነ<sup>ያህልአስ</sup>ዘ<sup>በርከ</sup>ይትቀነይ<sup>አንቀ</sup>ይቀኒ<sup>ማእ</sup>ኵሉ<sup>የኄቅ</sup>ገብር<sup>ባቤ</sup>ኄር<sup>የገብቅ</sup>",
+       "am": "ሁሉ ቸረኛ ባርያ የሚገዛ ያህል ይገዛል",
+       "en": "Every good servant serves as much as he is made to serve."
+      },
+      {
+       "lead": "በዘ -",
+       "printed": "በዘ<sup>ያህል</sup> ወሀበከ<sup>አንቀ</sup>ሀብ",
+       "am": "የሰጠህ ያህል ስጠው",
+       "en": "Give him as much as he gave you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inji",
+   "title": "እንጂ የሚሆኑ ኣገባቦች",
+   "name": {
+    "en": "Particles read as ‘እንጂ’",
+    "ti": "ብ‘እንጂ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘እንጂ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 21,
+     "text": "እንጂ የሚሆኑ ኣገባቦች፣ እንበለ -"
+    },
+    {
+     "type": "text",
+     "en": "‘እንጂ’ is 'but rather': it sets a true statement against a denied one. So the sentence always has a negative, ኢ (labelled ኣሉታ) on the verb or ኣኮ 'it is not', and then a particle labelled እንጂ: እንበለ, ዳዕሙ, ባሕቱ, ወ, or ኣላ. In Ge'ez the denied part usually comes first and the true part after the particle. Amharic puts እንጂ at the end of the true part: ሰውን ሊያድን እንጂ, ጻድቅ ነው እንጂ, and it often moves that part to the front.\n\nWith ኣኮ the subject sits between ኣኮ and its noun, and the noun after ኣኮ is labelled የኣኮ ተለዋ(ጭ); the true noun after the particle is labelled መመ ማእ, as the main predicate.",
+     "ti": "‘እንጂ’ 'እምበር' ማለት እዩ፤ ሓቂ ዝኾነ ነገር ኣንጻር ዝተኣበየ ነገር የቐምጥ። ስለዚ እቲ ሓረግ ኩሉ ግዜ ኣሉታ ኣለዎ፤ ኣብ ግሲ ዘሎ ኢ ('ኣሉታ' ዝበሃል) ወይ ኣኮ 'ኣይኮነን'፣ ደሓር 'እንጂ' ዝበሃል ኣገባብ፤ እንበለ፣ ዳዕሙ፣ ባሕቱ፣ ወ፣ ወይ ኣላ። ብግእዝ እቲ ዝተኣበየ ክፋል ብዙሕ ግዜ ቀዲሙ ይመጽእ፣ እቲ ሓቀኛ ድማ ድሕሪ እቲ ኣገባብ። ኣምሓርኛ ግን እንጂ ኣብ መወዳእታ ናይቲ ሓቀኛ ክፋል የቐምጦ፤ ሰውን ሊያድን እንጂ፣ ጻድቅ ነው እንጂ፣ ብዙሕ ግዜ ድማ ነቲ ክፋል ናብ ቅድሚ የምጽኦ።\n\nምስ ኣኮ፣ እቲ ባቤ ኣብ መንጎ ኣኮን ስሙን ይኣቱ፣ እቲ ድሕሪ ኣኮ ዘሎ ስም ድማ 'የኣኮ ተለዋ(ጭ)' ይበሃል፤ እቲ ድሕሪ ኣገባብ ዘሎ ሓቀኛ ስም ድማ 'መመ ማእ'፣ ከም ቀንዲ ዝንገረሉ፣ ይበሃል።",
+     "am": "‘እንጂ’ ትክክለኛውን ነገር ከተካደው ነገር ጋር ያቆማል። ስለዚህ ዓረፍተ ነገሩ ሁልጊዜ አሉታ አለው፤ በግሱ ላይ ያለው ኢ ('ኣሉታ' የሚባለው) ወይም ኣኮ 'አይደለም'፣ ከዚያም 'እንጂ' የሚባል አገባብ፤ እንበለ፣ ዳዕሙ፣ ባሕቱ፣ ወ ወይም ኣላ። በግእዝ የተካደው ክፍል ብዙ ጊዜ ቀድሞ ይመጣል፣ ትክክለኛው ደግሞ ከአገባቡ በኋላ። አማርኛ ግን እንጂን በትክክለኛው ክፍል መጨረሻ ያደርገዋል፤ ሰውን ሊያድን እንጂ፣ ጻድቅ ነው እንጂ፤ ብዙ ጊዜም ያንን ክፍል ወደ ፊት ያመጣዋል።\n\nበኣኮ ባቤው በኣኮና በስሙ መካከል ይገባል፤ ከኣኮ በኋላ ያለው ስም 'የኣኮ ተለዋ(ጭ)' ይባላል፤ ከአገባቡ በኋላ ያለው ትክክለኛው ስም ደግሞ እንደ ዋና ተሳቢ 'መመ ማእ' ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 21,
+     "items": [
+      {
+       "printed": "ኢ<sup>ኣሉታ</sup>ተሰቅለ<sup>ማእ</sup>ወልድ<sup>ባቤ</sup>ከመ<sup>ኣዳማ</sup>ያድኅን<sup>ዘንኣን</sup> መላእክተ<sup>የያድ</sup> <sup>ተደ</sup>እንበለ<sup>እንጂ</sup>ያድኅን<sup>ዘንኣን</sup>ሰብአ<sup>የያድ ተደ</sup>",
+       "am": "ወልድ መላእክትን ሊያድን ዘንድ ኣልተሰቀለም ሰውን ሊያድን እንጂ",
+       "en": "The Son was not crucified to save the angels, but to save man."
+      },
+      {
+       "lead": "ዳዕሙ -",
+       "printed": "ኣኮ<sup>ማእ</sup>ኃጥእ<sup>የኣኮተለዋ</sup>መርቆሬዎስ<sup>ባቤ</sup>ዳዕሙ<sup>እንጂ</sup>ጻድቅ<sup>መመ ማእ</sup>",
+       "am": "መርቆሬዎስ ጻድቅ ነው እንጂ ኃጥእ ኣይደለም",
+       "en": "Merkorewos is not a sinner but a righteous man."
+      },
+      {
+       "lead": "ባሕቱ፣",
+       "printed": "ኢ<sup>ኣሉታ</sup>ቀተለ<sup>ኣን</sup>መርቆሬዎስ<sup>ባቤ</sup>ሰብአ<sup>የቀተተደ</sup>ባሕቱ<sup>እንጂ</sup>ቀተለ<sup>ማእ</sup>ኣርዌ<sup>የቀተተደ</sup>",
+       "am": "መርቆሬዎስ ሰውን ኣልገደለም ኣርዌን ገደለ እንጂ",
+       "en": "Merkorewos did not kill a man; he killed a beast."
+      },
+      {
+       "lead": "ወ -",
+       "printed": "ዓይን<sup>የቦባቤ</sup>ቦሙ<sup>ማእ</sup>ወ<sup>እንጂ</sup>ኢይሬእዩ<sup>ኣን</sup>",
+       "am": "ኣያዩም ኣንጂ ዓይንስ ኣላቸው",
+       "en": "They have eyes, but they do not see."
+      },
+      {
+       "lead": "ኣኮ -",
+       "printed": "ኣኮ<sup>ማእ</sup>ኪራም<sup>የኣኮተለዋ</sup>መርቆሬዎስ<sup>ባቤ</sup>ወ<sup>እንጂ</sup>ኣብርሃም<sup>መመ ማእ</sup>",
+       "am": "መርቆሬዎስ ኪራም ኣይደለም ኣብርሃም ነው እንጂ",
+       "en": "Merkorewos is not Kiram but Abraham."
+      },
+      {
+       "lead": "ኣላ -",
+       "printed": "ኢታብኣነ<sup>ማእ</sup>እግዚኦ<sup>ባቤ</sup>ውስተ<sup>ወደኣስ</sup>መንሱት<sup>ውስተወደ</sup>ኣላ<sup>እንጂኣስ</sup>ኣድኅነነ<sup>ማእ</sup>ወ<sup>ፈጽሞ</sup>ባልሐነ<sup>ማእ</sup>እም<sup>ከ</sup>ኵሉ እኩይ",
+       "am": "ከክፉ ሁሉ ፈጽመህ ኣድነን እንጂ ኣቤቱ ወደ ፈተና ኣታግባን",
+       "en": "Lord, do not lead us into temptation, but save us and deliver us from all evil."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Under ኣኮ the particle is really ወ again: ኣኮ is the negative, and ወ before ኣብርሃም carries the label እንጂ. In the ወ line the Amharic prints ኣንጂ for እንጂ; it is kept. In the ኣላ line ወ before ባልሐነ is labelled ፈጽሞ, which the Amharic gives as ፈጽመህ 'fully'.",
+     "ti": "ኣብ ትሕቲ ኣኮ እቲ ኣገባብ ብሓቂ ወ እዩ፤ ኣኮ እቲ ኣሉታ እዩ፣ ኣብ ቅድሚ ኣብርሃም ዘሎ ወ ድማ ምልክት 'እንጂ' ኣለዎ። ኣብቲ ናይ ወ መስመር እቲ ኣምሓርኛ ንእንጂ ኣንጂ ኢሉ ሓቲምዎ፤ ከም ዘለዎ ተሓዲጉ። ኣብቲ ናይ ኣላ መስመር ኣብ ቅድሚ ባልሐነ ዘሎ ወ 'ፈጽሞ' ተባሂሉ፣ ኣምሓርኛ ድማ ፈጽመህ ይብሎ።",
+     "am": "በኣኮ ሥር አገባቡ በእውነቱ ወ ነው፤ ኣኮ አሉታው ነው፤ ከኣብርሃም በፊት ያለው ወ 'እንጂ' የሚል ምልክት አለው። በወ መስመር አማርኛው እንጂን ኣንጂ ብሎ አትሞታል፤ እንዳለ ተቀምጧል። በኣላ መስመር ከባልሐነ በፊት ያለው ወ 'ፈጽሞ' ተብሏል፤ አማርኛውም ፈጽመህ ይለዋል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-ke-iye-1",
+  "agebab-ke-iye-2",
+  "agebab-ke-iye-3"
+ ]
+}

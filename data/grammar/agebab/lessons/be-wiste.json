@@ -1,0 +1,375 @@
+{
+ "id": "be-wiste",
+ "title": "በ፣ ኦ፣ ውስተ፣ መንገለ",
+ "name": {
+  "en": "በ, ኦ, ውስተ and መንገለ",
+  "ti": "በ፣ ኦ፣ ውስተን መንገለን",
+  "am": "በ፣ ኦ፣ ውስተ እና መንገለ"
+ },
+ "pages": [
+  26,
+  27
+ ],
+ "summary": {
+  "en": "Four particles whose label gives the Amharic reading. በ is read as ዘንድ, ወደ, ያለ, ጊዜ, እንደ, ለ, ላይ, ጋራ, ኣድሮ, ታይቶ, ኣብሮ or as a named use (ተራዳኝ, ማድረጃ, መንጸርያ, ኬሉታ). ኦ is a name of God, a cry of wonder, or a cry of woe. ውስተ and መንገለ are place words ('into', 'towards') that also take the readings of other particles; the word after them is labelled ውስወደ and መንገወደ.",
+  "ti": "ኣርባዕተ ኣገባባት፣ ምልክቶም ብኣምሓርኛ ብምንታይ ከም ዝፍትሑ ዝነግር። በ ከም ዘንድ፣ ወደ፣ ያለ፣ ጊዜ፣ እንደ፣ ለ፣ ላይ፣ ጋራ፣ ኣድሮ፣ ታይቶ፣ ኣብሮ ወይ ከም ስም ዘለዎ ኣጠቓቕማ (ተራዳኝ፣ ማድረጃ፣ መንጸርያ፣ ኬሉታ) ትፍታሕ። ኦ ስም ኣምላኽ፣ ኣድናቖት ወይ ናይ ወይለኻ ድምጺ እያ። ውስተን መንገለን ናይ ቦታ ቃላት እዮም ('ናብ ውሽጢ'፣ 'ናብ')፣ ትርጉም ካልኦት ኣገባባት'ውን ይወስዱ፤ እቲ ድሕሪኦም ዘሎ ቃል ውስወደን መንገወደን ይበሃል።",
+  "am": "ምልክታቸው በአማርኛ በምን እንደሚፈቱ የሚናገር አራት አገባቦች። በ እንደ ዘንድ፣ ወደ፣ ያለ፣ ጊዜ፣ እንደ፣ ለ፣ ላይ፣ ጋራ፣ ኣድሮ፣ ታይቶ፣ ኣብሮ ወይም ስም ያለው አገልግሎት (ተራዳኝ፣ ማድረጃ፣ መንጸርያ፣ ኬሉታ) ሆና ትፈታለች። ኦ የአምላክ ስም፣ አድናቆት ወይም የወዮታ ድምፅ ናት። ውስተ እና መንገለ የቦታ ቃላት ናቸው ('ወደ ውስጥ'፣ 'ወደ')፤ የሌሎች አገባቦችንም ትርጉም ይወስዳሉ፤ ከኋላቸው ያለው ቃል ውስወደ እና መንገወደ ይባላል።"
+ },
+ "sections": [
+  {
+   "id": "be",
+   "title": "በ ፣ ዘንድ",
+   "name": {
+    "en": "በ and its many readings",
+    "ti": "በ ምስ ብዙሓት ትርጉማቱ",
+    "am": "በ እና ብዙ ትርጉሞቹ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 26,
+     "text": "በ ፣ ዘንድ"
+    },
+    {
+     "type": "text",
+     "en": "በ is a one-letter particle written joined to the word after it (በኵሉ, በምድረ, በሥጋ). Like ወ, its raised label does not name a role such as ማእ or ባቤ: it gives the Amharic word the teacher reads it as — ዘንድ, ወደ, ያለ, ጊዜ, እንደ, ለ, ላይ, ጋራ, ኣድሮ, ታይቶ, ኣብሮ — or a named use: ተራዳኝ, ማድረጃ, መንጸርያ, ኬሉታ. The word that follows is labelled በወደ ('fallen on by በ'). To choose the reading, ask what በ does to the verb: where, towards where, when, like what, with whom, through whom.",
+     "ti": "በ ሓንቲ ፊደል ዘለዋ ኣገባብ እያ፣ ምስ ዝቕጽላ ቃል ተላጊባ ትጽሓፍ (በኵሉ፣ በምድረ፣ በሥጋ)። ከም ወ፣ እቲ ኣብ ልዕሊኣ ዘሎ ምልክት ከም ማእ ወይ ባቤ ስራሓ ኣይነግርን፤ መምህር ብኣምሓርኛ ብምንታይ ከም ዝፈትሓ ይነግር — ዘንድ፣ ወደ፣ ያለ፣ ጊዜ፣ እንደ፣ ለ፣ ላይ፣ ጋራ፣ ኣድሮ፣ ታይቶ፣ ኣብሮ — ወይ ስም ዘለዎ ኣጠቓቕማ፤ ተራዳኝ፣ ማድረጃ፣ መንጸርያ፣ ኬሉታ። እቲ ዝቕጽላ ቃል በወደ ('በ ዝወደቐቶ') ይበሃል። ኣየናይ ትርጉም ምዃኑ ንምፍላጥ፣ በ ንግሲ እንታይ ትገብረሉ ሕተት፤ ኣበይ፣ ናበይ፣ መዓስ፣ ከም እንታይ፣ ምስ መን፣ ብመን።",
+     "am": "በ አንድ ፊደል ያላት አገባብ ናት፤ ከሚከተላት ቃል ጋራ ተጣብቃ ትጻፋለች (በኵሉ፣ በምድረ፣ በሥጋ)። እንደ ወ፣ በላይዋ ያለው ምልክት እንደ ማእ ወይም ባቤ ሥራዋን አይናገርም፤ መምህሩ በአማርኛ በምን እንደሚፈታት ይነግራል — ዘንድ፣ ወደ፣ ያለ፣ ጊዜ፣ እንደ፣ ለ፣ ላይ፣ ጋራ፣ ኣድሮ፣ ታይቶ፣ ኣብሮ — ወይም ስም ያለው አገልግሎት፤ ተራዳኝ፣ ማድረጃ፣ መንጸርያ፣ ኬሉታ። የሚከተላት ቃል በወደ ('በ የወደቀችበት') ይባላል። የትኛው ትርጉም እንደ ሆነ ለማወቅ በ ለግሱ ምን እንደምታደርግ ጠይቅ፤ የት፣ ወዴት፣ መቼ፣ እንደ ምን፣ ከማን ጋራ፣ በማን።"
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "lead": "በ ፣ ዘንድ -",
+       "printed": "እግዚኣብሔር<sup>ባቤ</sup>ይሴባሕ<sup>ማእ</sup>በ<sup>ዘንድ</sup>ኵሉ<sup>በ ወደ</sup>",
+       "am": "እግዚኣብሔር በሁሉ ዘንድ ይመሰገናል",
+       "en": "God is praised by all."
+      },
+      {
+       "lead": "ወደ -",
+       "printed": "መኑ<sup>ባቤ</sup> ይመርሐኒ<sup>ማእ</sup>በ<sup>ወደማድ</sup>ምድረ<sup>በወደ</sup>ግብጽ<sup>የምድ ዘ</sup>",
+       "am": "ወደ ግብጽ ምድር ማን ይመራኛል",
+       "en": "Who will lead me into the land of Egypt?"
+      },
+      {
+       "lead": "ጊዜ -",
+       "printed": "በ<sup>ጊዜ</sup>ዕርገቱ<sup>በወደ</sup>ለ<sup>ዘር ኣያ</sup>ክርስቶስ<sup>ዘር</sup> ይትፌሥሑ<sup>ማእ</sup>መላእክት<sup>ባቤ</sup>",
+       "am": "በክርስቶስ መውጣት ጊዜ መላእክት ደስ ይሰኛሉ",
+       "en": "At Christ's ascension the angels rejoice."
+      },
+      {
+       "lead": "እንደ -",
+       "printed": "ጽድቅ<sup>ባቤ</sup>በ<sup>እንደ ኣስ</sup>ወልታ <sup>በወደ</sup> የዓውደከ<sup>ማእ</sup>",
+       "am": "እውነት እንደ ጋሻ ጦር ይከብሃል",
+       "en": "Truth will surround you like a shield."
+      },
+      {
+       "lead": "ለ -",
+       "printed": "ይትናጸሩ<sup>ማእ</sup>ገጸ<sup>ኣማርኛ ኣካታች</sup>በ<sup>ለ</sup>ገጽ<sup>በወደ</sup>",
+       "am": "ፊት ለፊት ይታዩ",
+       "en": "Let them see each other face to face."
+      },
+      {
+       "lead": "ላይ -",
+       "printed": "ወድቀ<sup>ማእ</sup>አሚሳይ<sup>ባቤ</sup>በ<sup>ላይ መንጸ</sup>ደም<sup>በወደ</sup>",
+       "am": "አሚሳይ በደም ላይ ወደቀ",
+       "en": "Amasa fell in the blood."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ‘ያለ’ reading makes በ part of a description: አቡነ ዘበሰማያት 'our Father who is in heaven'. Here ዘ (labelled ሰሚ) carries the 'who', and በ is read ያለህ, 'being in'. With በ ‘ጊዜ’ the word after it is a verbal noun with a possessor (ዕርገቱ ለክርስቶስ 'the ascending of Christ'), which gives the time of the main verb. With ‘ለ’ in ገጸ በገጽ the book calls the first ገጸ ኣማርኛ ኣካታች: the pair is simply read as the Amharic idiom ፊት ለፊት.",
+     "ti": "ትርጉም ‘ያለ’ ንበ ክፋል መግለጺ ይገብራ፤ አቡነ ዘበሰማያት 'ኣብ ሰማያት ዘሎኻ ኣቦና'። ኣብዚ ዘ (ሰሚ ተባሂሉ) ነቲ 'ዘሎ' ይስከም፣ በ ድማ ያለህ ተባሂላ ትፍታሕ። በ ‘ጊዜ’ ክትከውን ከላ እቲ ዝቕጽላ ቃል ዋና ዘለዎ ግሳዊ ስም እዩ (ዕርገቱ ለክርስቶስ 'ዕርገት ክርስቶስ')፣ ንሱ ድማ ግዜ ናይቲ ቀንዲ ግሲ ይነግር። ኣብ ገጸ በገጽ (‘ለ’) እቲ መጽሓፍ ነቲ ቀዳማይ ገጸ ኣማርኛ ኣካታች ይብሎ፤ እቲ ጽምዲ ብቐሊሉ ከም ኣምሓርኛ ኣበሃህላ ፊት ለፊት ይንበብ።",
+     "am": "‘ያለ’ የሚለው ትርጉም በን የገላጭ ክፍል ያደርጋታል፤ አቡነ ዘበሰማያት 'በሰማያት ያለህ ኣባታችን'። እዚህ ዘ (ሰሚ ተብሎ) 'ያለ'ን ይሸከማል፤ በ ደግሞ ያለህ ተብላ ትፈታለች። በ ‘ጊዜ’ ስትሆን የሚከተላት ቃል ባለቤት ያለው የግስ ስም ነው (ዕርገቱ ለክርስቶስ 'የክርስቶስ ዕርገት')፤ እርሱም የዋናውን ግስ ጊዜ ይናገራል። በገጸ በገጽ (‘ለ’) መጽሐፉ የመጀመሪያውን ገጸ ኣማርኛ ኣካታች ይለዋል፤ ጥንዱ በቀላሉ እንደ አማርኛው አነጋገር ፊት ለፊት ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "lead": "ያለ -",
+       "printed": "አቡነ<sup>የባቤ</sup>\n<sup>ሰሚ</sup>ዘ<sup>የኣቡ ቅ</sup>በ<sup>ያለህ አንቀ</sup> ሰማያት<sup>በወደ</sup>ይትቀደስ<sup>ማእ</sup>ስምከ<sup>ባቤ</sup>",
+       "am": "በሰማይ ያለህ ኣባታችን ስምህ ይቀደስ",
+       "en": "Our Father who art in heaven, hallowed be thy name."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Next come the named uses. ተራዳኝ ('helper'): before another particle or a clause, በ adds nothing of its own; it only helps: በኣመ ቆመ 'when he stood', በከመ ቆመ 'as he stood'. ማድረጃ: በቀዳሚ 'in the beginning', where በ turns ቀዳሚ into an adverb of time. መንጸርያ: doubled, በበ means 'each, every' — በበ ጊዜሁ 'each in its time' (Amharic እየ). ጋራ: 'together with' (በአእላፍ 'with thousands'). ኬሉታ: 'making it into', describing the state in which the action is done.",
+     "ti": "ቀጺሎም እቶም ስም ዘለዎም ኣጠቓቕማታት ይመጹ። ተራዳኝ ('ሓጋዚ')፤ ቅድሚ ካልእ ኣገባብ ወይ ንኡስ ሓረግ ክትመጽእ ከላ በ ናታ ትርጉም ኣይትውስኽን፣ ትሕግዝ ጥራይ፤ በኣመ ቆመ 'ደው ምስ በለ'፣ በከመ ቆመ 'ከም ደው ዝበለ'። ማድረጃ፤ በቀዳሚ 'ኣብ መጀመርታ'፣ ኣብዚ በ ንቀዳሚ ናይ ግዜ ተውሳኸ ግሲ ትገብሮ። መንጸርያ፤ ተደጊማ በበ 'ነፍሲ ወከፍ' ማለት እያ — በበ ጊዜሁ 'ብብግዚኡ' (ብኣምሓርኛ እየ)። ጋራ፤ 'ምስ' (በአእላፍ 'ምስ ኣእላፍ')። ኬሉታ፤ 'ገይሩ'፣ እቲ ተግባር ብኸመይ ኩነታት ከም ዝግበር ይገልጽ።",
+     "am": "ቀጥሎ ስም ያላቸው አገልግሎቶች ይመጣሉ። ተራዳኝ ('ረዳት')፤ ከሌላ አገባብ ወይም ንኡስ ሐረግ በፊት ስትመጣ በ የራሷን ትርጉም አትጨምርም፣ ትረዳለች ብቻ፤ በኣመ ቆመ 'በቆመ ጊዜ'፣ በከመ ቆመ 'እንደ ቆመ'። ማድረጃ፤ በቀዳሚ 'በመጀመሪያ'፣ እዚህ በ ቀዳሚን የጊዜ ተውሳከ ግስ ታደርገዋለች። መንጸርያ፤ ተደግማ በበ 'እያንዳንዱ' ማለት ናት — በበ ጊዜሁ 'እየ ጊዜው'። ጋራ፤ 'ከ… ጋራ' (በአእላፍ 'ከእልፎች ጋራ')። ኬሉታ፤ 'አድርጎ'፣ ድርጊቱ በምን ሁኔታ እንደሚፈጸም ይገልጻል።"
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "lead": "ማድረጃ፣",
+       "printed": "በ<sup>በ ማድ</sup>ቀዳሚ<sup>በወደ</sup>ገብረ<sup>ማእ</sup>እግዚኣብሔር<sup>ባቤ</sup>ሰማየ ወ<sup>ኣጫ</sup> ምድረ",
+       "am": "እግዚኣብሔር በፊት ሰማይና ምድርን ፈጠረ",
+       "en": "In the beginning God created heaven and earth."
+      },
+      {
+       "lead": "ጋራ -",
+       "printed": "እግዚኣብሔር<sup>ባቤ</sup> ይመጽእ<sup>ማእ</sup>በ<sup>ጋራ ማድ</sup>አእላፍ<sup>በወደ</sup>",
+       "am": "እግዚኣብሔር ከእልፎች ጋራ ይመጣል",
+       "en": "The Lord comes with thousands."
+      },
+      {
+       "lead": "ኬሉታ -",
+       "printed": "ዔሉ<sup>ማእ</sup>በ<sup>ኣድርጎ</sup>ሐሜለት<sup>በወደ</sup>ወ<sup>ኣዳጋ</sup>በ <sup>ኬሉታ</sup>ዘበድወ<sup>በወደ</sup>ጠሊ<sup>ዘር</sup>",
+       "am": "መጠምጠምያ አድርገው ዞሩ የፍየል ኣቋማዳ ኣድርገው ዞሩ",
+       "en": "They went about wrapped in sheepskins and goatskins."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "The last three readings — ኣድሮ, ታይቶ, ኣብሮ — say how someone acts through or with another: God's Word preached 'dwelling in' the prophets, Christ taught 'appearing in' the flesh, the Jews came 'together'. The book closes the list with ቦሙ, ቦቱ, ባቲ: በ with a pronoun suffix ('in them, in him, in her'), read the same way, up to ለአበው.",
+     "ti": "እተን ዳሕሮት ሰለስተ ትርጉማት — ኣድሮ፣ ታይቶ፣ ኣብሮ — ሓደ ብኻልእ ወይ ምስ ካልእ ከመይ ከም ዝገብር ይነግራ፤ እግዚእነ ኣብ ነቢያት ሓዲሩ ሰበኸ፣ ብሥጋ ተራእዩ መሃረ፣ ኣይሁድ ብሓባር መጹ። እቲ መጽሓፍ ነቲ ዝርዝር ብቦሙ፣ ቦቱ፣ ባቲ ይዛዝሞ፤ በ ምስ ናይ ተውላጠ ስም መወዳእታ ('ብኣታቶም፣ ብኡ፣ ብኣ')፣ ብተመሳሳሊ ይፍታሕ፣ ክሳብ ለአበው።",
+     "am": "የመጨረሻዎቹ ሦስት ትርጉሞች — ኣድሮ፣ ታይቶ፣ ኣብሮ — አንዱ በሌላው ወይም ከሌላው ጋራ እንዴት እንደሚሠራ ይናገራሉ፤ ጌታችን በነቢያት አድሮ ሰበከ፣ በሥጋ ታይቶ አስተማረ፣ አይሁድ አብረው መጡ። መጽሐፉ ዝርዝሩን በቦሙ፣ ቦቱ፣ ባቲ ይዘጋዋል፤ በ ከተውላጠ ስም መድረሻ ጋራ ('በእነርሱ፣ በእርሱ፣ በእርሷ')፣ በዚያው መንገድ ይፈታል፣ እስከ ለአበው።"
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "lead": "አድሮ -",
+       "printed": "ሰበከ<sup>ማእ</sup>እግዚእነ<sup>ባቤ</sup>በ <sup>ኣድሮ ማድ</sup>ነቢያት<sup>በወደ</sup>ሥጋዌሁ<sup>የሰበ ተደ</sup>",
+       "am": "ጌታችን በነቢያት ኣድሮ ሰው መሆኑን ኣስተማረ",
+       "en": "Our Lord, dwelling in the prophets, preached his incarnation."
+      },
+      {
+       "lead": "ታይቶ -",
+       "printed": "መሀረ<sup>ማእ</sup>እግዚእነ<sup>ባቤ</sup> ወንጌለ<sup>የመሀ ተደ</sup>በ<sup>ታይቶ</sup>ሥጋ<sup>በወደ</sup>",
+       "am": "ጌታችን በሥጋ ታይቶ ወንጌልን አስተማረ",
+       "en": "Our Lord, appearing in the flesh, taught the Gospel."
+      },
+      {
+       "lead": "አብሮ -",
+       "printed": "መጽኡ<sup>ማእ</sup>አይሁድ<sup>ባቤ</sup>በ<sup>ኣብሮ ማድ</sup> ኣሐተኔ<sup>በ ወደ</sup>",
+       "am": "አይሁድ አብሮው በአንድነት መጡ",
+       "en": "The Jews came all together."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 26,
+     "text": "ቦሙ - ቦቱ - ባቲ… .. እስከ ለአበው እንዲል ይፈታል"
+    }
+   ]
+  },
+  {
+   "id": "o",
+   "title": "ኦ ፣ ስመ አምላክ",
+   "name": {
+    "en": "ኦ: a name of God, a cry of wonder, a call",
+    "ti": "ኦ፤ ስም ኣምላኽ፣ ኣድናቖት፣ ጻውዒት",
+    "am": "ኦ፤ የአምላክ ስም፣ አድናቆት፣ ጥሪ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 26,
+     "text": "ኦ ፣ ስመ አምላክ"
+    },
+    {
+     "type": "text",
+     "en": "ኦ has three readings. As ስመ አምላክ it is a name of God and stands as the subject (ባቤ): 'God created the world'. As አጓላማሽ ('the one that makes a word grow') it is the exclamation 'how…!' before an adjective: ኦ ዕሙቅ 'how deep!'. As ማእሰርያ it is the main word of the sentence itself, a cry of woe or address: ኦ ይሁዳ 'woe to you, Judas'.",
+     "ti": "ኦ ሰለስተ ትርጉም ኣለዋ። ከም ስመ አምላክ ስም ኣምላኽ እያ፣ ከም ባቤ ድማ ደው ትብል፤ 'ኣምላኽ ዓለም ፈጠረ'። ከም አጓላማሽ ቅድሚ ቅጽል 'ክንደይ…!' ዝብል ኣድናቖት እያ፤ ኦ ዕሙቅ 'ክንደይ ዕሙቕ!'። ከም ማእሰርያ ድማ ባዕላ ቀንዲ ቃል ናይቲ ሓረግ እያ፣ ናይ ሓዘን ወይ ጻውዒት ድምጺ፤ ኦ ይሁዳ 'ወይለኻ ይሁዳ'።",
+     "am": "ኦ ሦስት ትርጉም አላት። እንደ ስመ አምላክ የአምላክ ስም ናት፤ ባቤ ሆና ትቆማለች፤ 'አምላክ ዓለምን ፈጠረ'። እንደ አጓላማሽ ከቅጽል በፊት 'ምንኛ…!' የሚል አድናቆት ናት፤ ኦ ዕሙቅ 'ምን ጥልቅ ነው!'። እንደ ማእሰርያ ደግሞ ራሷ የዓረፍተ ነገሩ ዋና ቃል ናት፣ የወዮታ ወይም የጥሪ ድምፅ፤ ኦ ይሁዳ 'ይሁዳ ሆይ ወዮልህ'።"
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "lead": "ስመ አምላክ -",
+       "printed": "ኦ<sup>ባቤ</sup>ፈጠረ<sup>ማእ</sup>ዓለመ<sup>የፈጠ ተደ</sup>",
+       "am": "አምላክ ዓለምን ፈጠረ",
+       "en": "God created the world."
+      },
+      {
+       "lead": "አጓላማሽ -",
+       "printed": "ኦ<sup>ኣጓ</sup>ዕሙቅ<sup>ማእ</sup>ብዕለ<sup>ባቤ</sup> ጥበቡ<sup>ዘር</sup>ለ<sup>ዘርኣያ</sup>እግዚኣብሔር<sup>የጥበ ዘር</sup>",
+       "am": "የእግዚኣብሔር ብልኀትነት ብልጥግነት ምን ጥልቅ ነው",
+       "en": "O the depth of the riches of the wisdom of God!"
+      },
+      {
+       "lead": "ማእሰርያ -",
+       "printed": "ኦ<sup>ማእ</sup>ይሁዳ <sup>ባቤ</sup>ዘ<sup>የይሁቅ</sup>ሤጥከ<sup>ኣንቀ</sup>እግዚእከ<sup>የሤጥ ተደ</sup>",
+       "am": "ጌታህን የሸጥህ ይሁዳ ሆይ ወዮልህ",
+       "en": "Woe to you, Judas, who sold your Lord!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wiste",
+   "title": "ውስተ፣ ወደ",
+   "name": {
+    "en": "ውስተ: into, inside, on, among",
+    "ti": "ውስተ፤ ናብ፣ ውሽጢ፣ ኣብ ልዕሊ፣ ማእከል",
+    "am": "ውስተ፤ ወደ፣ ውስጥ፣ ላይ፣ መኻከል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 26,
+     "text": "ውስተ፣ ወደ"
+    },
+    {
+     "type": "text",
+     "en": "ውስተ is a full word, not a prefix, and the noun after it is labelled ውስወደ ('fallen on by ውስተ'). Its basic sense is place: 'to, into' (ወደ) and 'inside' (ውስጥ). The book gives it under two headings: first on p26–27 (ወደ, ውስጥ, ልክ), then again on p27 after ሰ (በ, ላይ, ከ, መኻከል, ጋራ, ን, ያለ).",
+     "ti": "ውስተ ምሉእ ቃል እዩ፣ ቅድመ-ቃል ኣይኮነን፤ እቲ ድሕሪኡ ዘሎ ስም ውስወደ ('ውስተ ዝወደቖ') ይበሃል። መሰረታዊ ትርጉሙ ቦታ እዩ፤ 'ናብ' (ወደ)ን 'ውሽጢ' (ውስጥ) ን። እቲ መጽሓፍ ብኽልተ ኣርእስቲ የቕርቦ፤ መጀመርታ ኣብ ገጽ 26–27 (ወደ፣ ውስጥ፣ ልክ)፣ ደሓር ከኣ ኣብ ገጽ 27 ድሕሪ ሰ (በ፣ ላይ፣ ከ፣ መኻከል፣ ጋራ፣ ን፣ ያለ)።",
+     "am": "ውስተ ሙሉ ቃል ነው፣ መነሻ ቅጥያ አይደለም፤ ከኋላው ያለው ስም ውስወደ ('ውስተ የወደቀበት') ይባላል። መሠረታዊ ትርጉሙ ቦታ ነው፤ 'ወደ' እና 'ውስጥ'። መጽሐፉ በሁለት ርእስ ያቀርበዋል፤ መጀመሪያ በገጽ 26–27 (ወደ፣ ውስጥ፣ ልክ)፣ ቀጥሎም በገጽ 27 ከሰ በኋላ (በ፣ ላይ፣ ከ፣ መኻከል፣ ጋራ፣ ን፣ ያለ)።"
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "lead": "ውስተ፣ ወደ -",
+       "printed": "ሐዋርያት<sup>ባቤ</sup>ጸውዑ<sup>ማእ</sup>አሕዛበ<sup>የጸው ተደ</sup>ውስተ<sup>ወደ መንጸ</sup>ንሥሐ<sup>ውስወደ</sup>",
+       "am": "ሐዋርያት ወገኖች ወደ ንሥሐ ጠሩ",
+       "en": "The apostles called the nations to repentance."
+      },
+      {
+       "lead": "ውስጥ -",
+       "printed": "ተሰጥመ<sup>ማእ</sup>ውስተ<sup>ውስጥ</sup>ባሕር<sup>ውስ ወደ</sup>",
+       "am": "ከባሕር ውስጥ ገባ",
+       "en": "He sank into the sea."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Under ‘ልክ’ the book prints a line with መጠነ, not ውስተ: መጠነ ወሀበከ ሀብ 'give as much as he gave you'. መጠነ belongs to the next lesson; here it seems to show the 'measure' sense (ልክ) that the book attaches to this heading. The ‘(አፈር)’ beside ልክ is unclear.",
+     "ti": "ኣብ ትሕቲ ‘ልክ’ እቲ መጽሓፍ ብውስተ ዘይኮነስ ብመጠነ ዘሎ መስመር የቕርብ፤ መጠነ ወሀበከ ሀብ 'ክንደቲ ዝሃበካ ሃብ'። መጠነ ናይቲ ዝቕጽል ትምህርቲ እዩ፤ ኣብዚ ነቲ መጽሓፍ ምስዚ ኣርእስቲ ዘተኣሳሰሮ ናይ 'መጠን' (ልክ) ትርጉም ዘርኢ ይመስል። እቲ ኣብ ጥቓ ልክ ዘሎ ‘(አፈር)’ ብሩህ ኣይኮነን።",
+     "am": "በ‘ልክ’ ሥር መጽሐፉ በውስተ ሳይሆን በመጠነ ያለ መስመር ያቀርባል፤ መጠነ ወሀበከ ሀብ 'የሰጠህን ያህል ስጥ'። መጠነ የሚቀጥለው ትምህርት ነው፤ እዚህ መጽሐፉ ከዚህ ርእስ ጋራ ያያያዘውን የ'መጠን' (ልክ) ትርጉም የሚያሳይ ይመስላል። ከልክ አጠገብ ያለው ‘(አፈር)’ ግልጽ አይደለም።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "መጠነ<sup>ልክ ኣስ</sup>ወሀበከ<sup>አንቀ</sup>ሀብ<sup>ማእ</sup>",
+       "am": "የሰጠህ ያህል ስጥ",
+       "en": "Give as much as he gave you."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 27,
+     "text": "ውስተ በ"
+    },
+    {
+     "type": "text",
+     "en": "In the second list ውስተ takes the readings of other particles: ‘በ’ (at a place: on Calvary), ‘ላይ’ (on: he mounted a horse), ‘ከ’ (among, one of: is Saul also among the prophets?), ‘መኻከል’ (in the midst of), ‘ጋራ’ (with), ‘ን’ (marking the object: they pierced my kidneys) and ‘ያለ’ (those who are in Sheol).",
+     "ti": "ኣብቲ ካልኣይ ዝርዝር ውስተ ትርጉም ካልኦት ኣገባባት ይወስድ፤ ‘በ’ (ኣብ ቦታ፤ ኣብ ቀራንዮ)፣ ‘ላይ’ (ኣብ ልዕሊ፤ ኣብ ፈረስ ተወጢሑ)፣ ‘ከ’ (ካብ ማእከል፣ ሓደ ካብኦም፤ ሳኦልከ ካብ ነቢያት ድዩ?)፣ ‘መኻከል’ (ኣብ ማእከል)፣ ‘ጋራ’ (ምስ)፣ ‘ን’ (ንዝተገብረሉ ዘመልክት፤ ኩሊተይ ወጊኦምኒ) ከምኡ'ውን ‘ያለ’ (እቶም ኣብ ሲኦል ዘለዉ)።",
+     "am": "በሁለተኛው ዝርዝር ውስተ የሌሎች አገባቦችን ትርጉም ይወስዳል፤ ‘በ’ (በቦታ፤ በቀራንዮ)፣ ‘ላይ’ (በፈረስ ላይ ተጫነ)፣ ‘ከ’ (ከመኻከል፣ ከእነርሱ አንዱ፤ ሳኦል ከነቢያት ነውን?)፣ ‘መኻከል’ (በመኻከል)፣ ‘ጋራ’ (ከ… ጋራ)፣ ‘ን’ (ተደራጊውን የሚያመለክት፤ ኵላሊቶቼን ወጉኝ) እና ‘ያለ’ (በሲኦል ያሉ)።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "lead": "ውስተ በ -",
+       "printed": "ውስተ<sup>በ</sup>ቀራንዮ<sup>ውስወደ</sup>ተሰቅለ<sup>ማእ</sup>",
+       "am": "በቀራንዮ ተሰቀለ",
+       "en": "He was crucified on Calvary."
+      },
+      {
+       "lead": "ላይ-",
+       "printed": "ተጽዕነ<sup>ማእ</sup>ውስተ<sup>ላይ</sup>ፈረስ<sup>ውስወደ</sup>",
+       "am": "ከፈረስ ላይ ተጫነ",
+       "en": "He mounted the horse."
+      },
+      {
+       "lead": "ከ -",
+       "printed": "ሳኦልኒ<sup>ባቤ</sup>ውስተ<sup>ከመንጸ</sup>ነቢያትኑ<sup>ውስወደ</sup>",
+       "am": "ሳኦል ከነቢያት ነው",
+       "en": "Is Saul too among the prophets?"
+      },
+      {
+       "lead": "ን -",
+       "printed": "ወረገዙኒ<sup>ማእ</sup>ውስተ<sup>ን መንጸ</sup>ኵልያትየ<sup>ውስወደ</sup>",
+       "am": "ኵልያቶቼን ወጉኝ",
+       "en": "They pierced my kidneys."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Three lines are not given as examples. ‘መኻከል’: ሀሎ ውስተ እንስሳ ('he is among the animals') has no Amharic. ‘ጋራ’ is followed only by a row of dashes, a place left for an example. ‘ያለ’: እለ ውስተ ሲኦል ያዕርፉ ባቲ /ከሲኦል ያሉ በርሱዋ ያሳርፉ ዘንድ/ ('so that those in Sheol may rest in her') is printed with its labels run into the text (ኣንቀሲኦልውስወደ), so the labels cannot be placed.",
+     "ti": "ሰለስተ መስመራት ከም ኣብነት ኣይቀረቡን። ‘መኻከል’፤ ሀሎ ውስተ እንስሳ ('ኣብ ማእከል እንስሳ ኣሎ') ኣምሓርኛ የብሉን። ድሕሪ ‘ጋራ’ መስርዕ ሰረዛት ጥራይ ኣሎ፣ ንኣብነት ዝተገደፈ ቦታ። ‘ያለ’፤ እለ ውስተ ሲኦል ያዕርፉ ባቲ /ከሲኦል ያሉ በርሱዋ ያሳርፉ ዘንድ/ ('እቶም ኣብ ሲኦል ዘለዉ ብኣኣ ምእንቲ ከዕርፉ') ምልክታቱ ምስ ጽሑፍ ተሓዊሱ (ኣንቀሲኦልውስወደ) ስለ ዝተሓትመ፣ ምልክታቱ ኣብ ቦትኦም ክቕመጡ ኣይክእሉን።",
+     "am": "ሦስት መስመሮች እንደ ምሳሌ አልቀረቡም። ‘መኻከል’፤ ሀሎ ውስተ እንስሳ ('በእንስሳ መኻከል አለ') አማርኛ የለውም። ከ‘ጋራ’ በኋላ የሰረዝ ረድፍ ብቻ አለ፣ ለምሳሌ የተተወ ቦታ። ‘ያለ’፤ እለ ውስተ ሲኦል ያዕርፉ ባቲ /ከሲኦል ያሉ በርሱዋ ያሳርፉ ዘንድ/ ምልክቶቹ ከጽሑፉ ጋራ ተደባልቀው (ኣንቀሲኦልውስወደ) ስለ ታተሙ፣ ምልክቶቹን በቦታቸው ማስቀመጥ አይቻልም።"
+    }
+   ]
+  },
+  {
+   "id": "mengele",
+   "title": "መንገለ ፡ ወደ",
+   "name": {
+    "en": "መንገለ: towards, near, in respect of, from",
+    "ti": "መንገለ፤ ናብ፣ ኣብ ጥቓ፣ ብወገን፣ ካብ",
+    "am": "መንገለ፤ ወደ፣ ዘንድ፣ በ፣ ከ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 27,
+     "text": "መንገለ ፡ ወደ"
+    },
+    {
+     "type": "text",
+     "en": "መንገለ ('side, direction') works like ውስተ, and its noun is labelled መንገወደ. Read ‘ወደ’ it gives direction: 'he came to Ethiopia'. Read ‘ዘንድ’ it means 'near, with': Enoch was hidden with God. Read ‘በ’ it means 'in respect of': Jacob is your brother according to the flesh. Read ‘ከ’ before a ዘ-clause it means 'to where': he went where he wished.",
+     "ti": "መንገለ ('ወገን፣ ኣንፈት') ከም ውስተ ይሰርሕ፣ እቲ ስሙ ድማ መንገወደ ይበሃል። ‘ወደ’ ክፍታሕ ከሎ ኣንፈት ይነግር፤ 'ናብ ኢትዮጵያ መጸ'። ‘ዘንድ’ ክፍታሕ ከሎ 'ኣብ ጥቓ፣ ምስ' ማለት እዩ፤ ሄኖክ ኣብ ጥቓ ኣምላኽ ተሰወረ። ‘በ’ ክፍታሕ ከሎ 'ብወገን' ማለት እዩ፤ ያዕቆብ ብሥጋ ሓውኻ እዩ። ‘ከ’ ቅድሚ ዘ-ሓረግ ክፍታሕ ከሎ 'ናብቲ… ዝኾነ' ማለት እዩ፤ ናብቲ ዝደለዮ ከደ።",
+     "am": "መንገለ ('ወገን፣ አቅጣጫ') እንደ ውስተ ይሠራል፤ ስሙም መንገወደ ይባላል። ‘ወደ’ ሲፈታ አቅጣጫ ይናገራል፤ 'ወደ ኢትዮጵያ መጣ'። ‘ዘንድ’ ሲፈታ 'አጠገብ' ማለት ነው፤ ሄኖክ በአምላክ ዘንድ ተሰወረ። ‘በ’ ሲፈታ 'በኩል' ማለት ነው፤ ያዕቆብ በሥጋ ወንድምህ ነው። ‘ከ’ ከዘ-ሐረግ በፊት ሲፈታ 'ወደ… ወደ ሆነበት' ማለት ነው፤ ወደ ወደደው ሄደ።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "lead": "መንገለ ፡ ወደ -",
+       "printed": "መጽአ<sup>ማእ</sup>ገብረመንፈስቅዱስ<sup>ባቤ</sup>መንገለ<sup>ወደ መንጸ</sup>ኢትዮጵያ<sup>መንገወደ</sup>",
+       "am": "ገብረመንፈስቅዱስ ወደ ኢትዮጵያ መጣ",
+       "en": "Gebre Menfes Qidus came to Ethiopia."
+      },
+      {
+       "lead": "ዘንድ -",
+       "printed": "ተሠወረ<sup>ማእ</sup>ሄኖክ<sup>ባቤ</sup>መንገለ<sup>ዘንድ ኣስ</sup>ኣሥመሮ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>",
+       "am": "ሄኖክ ኣምላክን ደስ ካሰኘው ዘንድ ተሸሸገ",
+       "en": "Enoch was hidden away with God, whom he had pleased."
+      },
+      {
+       "lead": "በ -",
+       "printed": "ያዕቆብ<sup>ባቤ</sup>ጻድቅ<sup>ቅ</sup>መንገለ<sup>በ መንጸ</sup>ሥጋ<sup>መንገወደ</sup>እሁከ<sup>መ.ማእ</sup>",
+       "am": "ኡነተኛ ያዕቆብ በሥጋ ወንድምህ ነው",
+       "en": "Righteous Jacob is your brother according to the flesh."
+      },
+      {
+       "lead": "ከ -",
+       "printed": "ሖረ<sup>ማእ</sup>መንገለ<sup>ከ ኣስ</sup>ዘ<sup>በርከ</sup>ፈቀደ<sup>ኣንቀ</sup>",
+       "am": "ከወደደ ዘንድ ሄደ",
+       "en": "He went where he wished."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-be-wiste-1: The second ውስተ list (ውስተ በ … ያለ) is printed on p27 among እንዘ/እስመ/ሰ and ኣምጣነ; I put it in this lesson. Should it stay here or go with inze-kama?",
+  "agebab-be-wiste-2: Under ውስተ ‘ልክ(አፈር)’ the example uses መጠነ, not ውስተ. Is ‘(አፈር)’ a slip, and does the line belong to ውስተ or to መጠነ?",
+  "agebab-be-wiste-3: ውስተ ‘ያለ’ line: labels run into the text (ኣንቀሲኦልውስወደ). Which labels were meant?",
+  "agebab-be-wiste-4: In the ተራዳኝ line /በቆየ ጊዜ/ glosses በኣመ ቆመ; ቆመ means 'stood' (በቆመ ጊዜ). Is በቆየ a slip?"
+ ]
+}

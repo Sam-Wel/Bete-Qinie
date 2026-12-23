@@ -1,0 +1,430 @@
+{
+ "id": "sa-be",
+ "title": "ሳ፣ ስ፣ በ",
+ "name": {
+  "en": "Particles read as ሳ, ስ and በ",
+  "ti": "ብሳ፣ ብስን ብበን ዝትርጎሙ ኣገባባት",
+  "am": "ሳ፣ ስ እና በ የሚሆኑ አገባቦች"
+ },
+ "pages": [
+  18,
+  19,
+  20
+ ],
+ "summary": {
+  "en": "The book goes on sorting the particles by the Amharic letter that translates them. ሳ 'while' (እንዘ, ኣምጣነ) and, with a negative, 'before, without' (ቅድመ, እንበለ, ኢ). ስ 'when' (እንዘ) or the stress ending -ስ (ሰ, ወ). በ in two groups: with a verb it is the unreal condition 'had …, would have …' (እመ/ሶበ … እም); with a noun it is the preposition 'in, at, by' (ኣመ, እንተ, ዘ, ጊዜ, ውስተ, በ, መንገለ, ኀበ, ለ). Last come its forms ቢ 'if', ባ 'if not' and ብ 'if you'.",
+  "ti": "እቲ መጽሓፍ ነቶም ኣገባባት ብዝትርጉሞም ናይ ኣምሓርኛ ፊደል ምምዳብ ይቕጽል። ሳ 'ከሎ' (እንዘ፣ ኣምጣነ)፣ ምስ ኣሉታ ድማ 'ቅድሚ፣ ብዘይ' (ቅድመ፣ እንበለ፣ ኢ)። ስ 'ምስ' (እንዘ) ወይ ኣትኩሮ ዝህብ '-ስ' (ሰ፣ ወ)። በ ኣብ ክልተ ጉጅለ፤ ምስ ግሲ ዘይተፈጸመ ኩነት እዩ፣ 'እንተ ዝ… ም… ነይሩ' (እመ/ሶበ … እም)፤ ምስ ስም ድማ መስተዋድድ 'ኣብ፣ ብ' (ኣመ፣ እንተ፣ ዘ፣ ጊዜ፣ ውስተ፣ በ፣ መንገለ፣ ኀበ፣ ለ)። ኣብ መወዳእታ ቅርጽታቱ ቢ 'እንተ'፣ ባ 'እንተ ዘይ'፣ ብ 'እንተ … ኢኻ' ይመጹ።",
+  "am": "መጽሐፉ አገባቦቹን በሚተረጉማቸው የአማርኛ ፊደል መመደቡን ይቀጥላል። ሳ 'ሳለ' (እንዘ፣ ኣምጣነ)፣ ከአሉታ ጋር ደግሞ 'ሳይ' (ቅድመ፣ እንበለ፣ ኢ)። ስ 'ስ-' በግስ መጀመሪያ (እንዘ) ወይም አጽንዖት የሚሰጠው '-ስ' (ሰ፣ ወ)። በ በሁለት ቡድን፤ ከግስ ጋር ያልተፈጸመ ሁኔታ ነው፣ 'ቢ… ኖሮ በ… ነበር' (እመ/ሶበ … እም)፤ ከስም ጋር ደግሞ መስተዋድዱ 'በ' (ኣመ፣ እንተ፣ ዘ፣ ጊዜ፣ ውስተ፣ በ፣ መንገለ፣ ኀበ፣ ለ)። በመጨረሻ መልኮቹ ቢ፣ ባ እና ብ ይመጣሉ።"
+ },
+ "sections": [
+  {
+   "id": "sa",
+   "title": "“ሳ” የሚሆኑ ኣገባቦች",
+   "name": {
+    "en": "Particles read as ሳ 'while, before, without'",
+    "ti": "ብ'ሳ' ዝትርጎሙ ኣገባባት",
+    "am": "'ሳ' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 18,
+     "text": "“ሳ” የሚሆኑ ኣገባቦች"
+    },
+    {
+     "type": "text",
+     "en": "These particles are translated with the Amharic prefix ሳ: ሳለ 'while (he) was', and with a negative ሳይ 'before, without (doing)'. The particle comes before a verb or a predicate noun, and that word becomes an አንቀጽ, a dependent clause, so the particle is its አስረጂ. The label shows both things at once: ሳ ኣስፊ, 'the ሳ-making አስረጂ'. The sentence keeps its own ማእሰርያ, the main verb that follows.\n\nHow to spot it: the Amharic line has ሳ- (ሳለን, ሳለ, ሳይወለድ, ሳታውቅ, ሳያስብ). With እንዘ and ኣምጣነ it is positive ('while'); with ቅድመ, እንበለ and ኢ the Amharic is negative ('before', 'without').",
+     "ti": "እዞም ኣገባባት ብናይ ኣምሓርኛ 'ሳ' እዮም ዝትርጎሙ፤ 'ሳለ' (ከሎ፣ እናሃለወ)፣ ምስ ኣሉታ ድማ 'ሳይ' (ከይ…፣ ቅድሚ ምግባሩ)። ኣገባብ ቅድሚ ግስ ወይ ቅድሚ ኣንቀጽ ዝኾነ ስም ይመጽእ፣ እቲ ቃል ድማ ኣንቀጽ ይኸውን፤ ስለዚ እቲ ኣገባብ ኣስረጂኡ እዩ። ምልክቱ ክልቲኡ ብሓደ የርኢ፤ 'ሳ ኣስፊ'። ሓረጉ ግን ናይ ገዛእ ርእሱ ማእሰርያ፣ ማለት ቀንዲ ግሲ፣ የብሉ።\n\nከመይ ትፈልጦ፤ ኣብቲ ኣምሓርኛ ትርጉም 'ሳ-' ኣሎ (ሳለን፣ ሳለ፣ ሳይወለድ፣ ሳታውቅ፣ ሳያስብ)። ምስ እንዘን ኣምጣነን ኣወንታዊ እዩ ('ከሎ')፤ ምስ ቅድመ፣ እንበለን ኢን ግን ኣሉታዊ እዩ ('ቅድሚ'፣ 'ብዘይ')።",
+     "am": "እነዚህ አገባቦች በአማርኛው 'ሳ' ይተረጎማሉ፤ 'ሳለ'፣ ከአሉታ ጋር ደግሞ 'ሳይ'። አገባቡ ከግስ ወይም አንቀጽ ከሆነ ስም በፊት ይመጣል፤ ያ ቃል አንቀጽ ይሆናል፤ ስለዚህ አገባቡ አስረጂው ነው። ምልክቱ ሁለቱንም በአንድ ያሳያል፤ 'ሳ ኣስፊ'። ዓረፍተ ነገሩ ግን የራሱ ማእሰርያ፣ ማለትም ዋናው ግስ፣ አለው።\n\nእንዴት ይታወቃል፤ በአማርኛው ትርጉም 'ሳ-' አለ (ሳለን፣ ሳለ፣ ሳይወለድ፣ ሳታውቅ፣ ሳያስብ)። ከእንዘና ከኣምጣነ ጋር አዎንታዊ ነው ('ሳለ')፤ ከቅድመ፣ ከእንበለና ከኢ ጋር ግን አሉታዊ ነው ('ሳይ'፣ 'ሳያ-')።"
+    },
+    {
+     "type": "examples",
+     "page": 18,
+     "items": [
+      {
+       "lead": "እንዘ =",
+       "printed": "እንዘ<sup>ሳኣስፊ</sup>ኀጥኣን<sup>ኣንቀ</sup>ንሕነ<sup>የተሳባቤ</sup>ተሣሃለነ<sup>ማእ</sup>በ<sup>ማድ</sup>ሞተ<sup>በወደቀ</sup>ወልዱ<sup>ዘር</sup>",
+       "am": "ኃጢኣተኞች ሳለን በልጁ ሞት ይቅር ኣለን",
+       "en": "While we were sinners, he had mercy on us through the death of his Son."
+      },
+      {
+       "lead": "ኣምጣነ=",
+       "printed": "ኢይትናገሩ<sup>ማእ</sup>ደቂቅ<sup>ባቤ</sup>ኣምጣነ<sup>ሳኣሰፊ</sup>ሀሎ<sup>ኣንቀ</sup>ሊቅ<sup>የሀሎባቤ</sup>",
+       "am": "ሊቅ ሳለ ልጆች ኣይናገሩም",
+       "en": "While the master is present, the children do not speak."
+      },
+      {
+       "lead": "ቅድመ =",
+       "printed": "እም<sup>መነ</sup>ቅድመ<sup>ሳኣስ</sup>ይትወለድ<sup>ኣንቀ</sup>ኣብርሃም<sup>የይትወባቤ</sup>ሀሎኩ<sup>ማእ</sup>ኣነ<sup>ባቤ</sup>",
+       "am": "ኣብርሃም ሳይወለድ እኔ ነበርኩ",
+       "en": "Before Abraham was born, I was."
+      },
+      {
+       "lead": "ኢ =",
+       "printed": "ኢ<sup>ሳ</sup> <sup>ኣስ</sup>ተዘኪሮ<sup>ኣንቀ</sup>አበሳ<sup>ተደ</sup>ዚኣነ<sup>ዘር</sup>ኢሀደገነ<sup>ማእ</sup>ፍጹመ<sup>አጓ</sup>ንማስን<sup>ዘንአን</sup>",
+       "am": "በደላችን ሳያስብ ፈጽመን እንጠፋ ዘንድ ኣልተወንም",
+       "en": "Not holding our sins in mind, he did not leave us to perish utterly."
+      },
+      {
+       "printed": "ኢ<sup>ሳ መንጸ</sup>ተፈሊጠነ<sup>ቦዝአ</sup>ኢንሑር<sup>ማእ</sup>",
+       "am": "ሳን ለያይ አንሂድ (በኣንድ ላይ እንዋል)",
+       "en": "Let us not go off apart from each other (let us stay together)."
+      },
+      {
+       "printed": "ኢ<sup>ሳ</sup>ይንግሥ<sup>ዘንአ</sup>ዳዊት<sup>ባቤ</sup>ተዋረዱ<sup>ማእ</sup> ሕዝብ<sup>ባቤ</sup>",
+       "am": "ዳዊት ሳይነግስ ወገኖች ተዋረዱ",
+       "en": "Before David became king, the people were brought low."
+      },
+      {
+       "lead": "ሰ =",
+       "printed": "ኣይቴ<sup>ኀበወጣ</sup>ተሓውር<sup>ኣንቀ</sup>ኀበ<sup>ወዴትመንገ</sup>ኣይቴ<sup>ኀበወደ</sup>ሰ<sup>ሳመንጸ</sup>ታመሥጥ<sup>ማእ</sup>",
+       "am": "ወዴት ትሄዳለህ ወዴትስ ታመልጣለህ",
+       "en": "Where are you going, and where will you escape to?",
+       "question": "agebab-sa-be-2"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ኢ is the plain negative. Before a verb in this use the Amharic gives ሳይ-/ሳያ- ('before, without'), and the label adds the verb's type: ቦዝአ (ቦዝ አንቀጽ, ተፈሊጠነ) or ዘንአ (ዘንድ አንቀጽ, ይንግሥ). The book's እንበለ example (ወለደት ማርያም ኣምላከ እንበለ ታእምር ብእሴ, 'Mary gave birth to God without knowing a man') is left out of the list: ኣምላከ is labelled የይትተደ, object of a ይት… verb that is not in the sentence (see agebab-sa-be-1). The printed ሳን ለያይ is ሳንለያይ, split by the typist; it is kept as typed. The ሰ example is filed under ሳ and labelled ሳ መንጸ, but its Amharic shows ስ (ወዴትስ); see agebab-sa-be-2.",
+     "ti": "ናይ እንበለ ኣብነት (ወለደት ማርያም ኣምላከ እንበለ ታእምር ብእሴ፣ 'ማርያም ሰብኣይ ከይፈለጠት ንኣምላኽ ወለደት') ካብቲ ዝርዝር ወጺኡ፤ ኣምላከ 'የይትተደ' ተባሂሉ፣ ናይ ኣብቲ ሓረግ ዘየሎ ይት… ግሲ ተደራጊ ኮይኑ (agebab-sa-be-1 ርአ)። ኢ ቀጥታ ኣሉታ እዩ። ኣብዚ ጥቕሚ ቅድሚ ግሲ ክመጽእ ከሎ፣ ኣምሓርኛ 'ሳይ-/ሳያ-' ይህብ፣ ምልክቱ ድማ ዓይነት እቲ ግሲ ይውስኽ፤ ቦዝአ (ቦዝ ኣንቀጽ፣ ተፈሊጠነ) ወይ ዘንአ (ዘንድ ኣንቀጽ፣ ይንግሥ)። 'ሳን ለያይ' ኢሉ ዝተጻሕፈ 'ሳንለያይ' እዩ፣ እቲ ጸሓፊ ፈላልዩዎ፤ ከም ዝተጻሕፈ ተሪፉ። ናይ ሰ ኣብነት ኣብ ትሕቲ ሳ ተሰሪዑ 'ሳ መንጸ' ተባሂሉ፣ ኣምሓርኛኡ ግን ስ የርኢ (ወዴትስ)፤ agebab-sa-be-2 ርአ።",
+     "am": "የእንበለ ምሳሌ (ወለደት ማርያም ኣምላከ እንበለ ታእምር ብእሴ፣ 'ማርያም ወንድን ሳታውቅ ኣምላክን ወለደች') ከዝርዝሩ ወጥቷል፤ ኣምላከ 'የይትተደ' ተብሏል፣ በዓረፍተ ነገሩ የሌለ የይት… ግስ ተደራጊ ሆኖ (agebab-sa-be-1ን ተመልከት)። ኢ ቀጥተኛ አሉታ ነው። በዚህ አገባብ ከግስ በፊት ሲመጣ አማርኛው 'ሳይ-/ሳያ-' ይሰጣል፤ ምልክቱም የግሱን ዓይነት ይጨምራል፤ ቦዝአ (ቦዝ አንቀጽ፣ ተፈሊጠነ) ወይም ዘንአ (ዘንድ አንቀጽ፣ ይንግሥ)። 'ሳን ለያይ' ተብሎ የተጻፈው 'ሳንለያይ' ነው፤ ጸሓፊው ለያይቶታል፤ እንደ ተጻፈ ቀርቷል። የሰ ምሳሌ በሳ ሥር ተመድቦ 'ሳ መንጸ' ተብሏል፤ አማርኛው ግን ስ ያሳያል (ወዴትስ)፤ agebab-sa-be-2ን ተመልከት።"
+    }
+   ]
+  },
+  {
+   "id": "si",
+   "title": "“ስ” የሚሆኑ ኣገባቦች",
+   "name": {
+    "en": "Particles read as ስ 'when' or '-s'",
+    "ti": "ብ'ስ' ዝትርጎሙ ኣገባባት",
+    "am": "'ስ' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 18,
+     "text": "“ስ” የሚሆኑ ኣገባቦች"
+    },
+    {
+     "type": "text",
+     "en": "The Amharic ስ does two jobs here. As a prefix on a verb it means 'when': እንዘ before a verb is then translated ስ (ስትሰቀሉ 'when you were crucified'), labelled ስ ኣስ, the ስ-making አስረጂ. As an ending on a word it is the stress '-s, and as for …': the enclitic ሰ and the joining ወ bring it (ወርቅስ 'as for gold', ከፊትህስ 'and from your face'). Then the particle is not an አስረጂ; it is labelled ዋዌ or አዳጋሚ, the word that repeats the pattern of the clause before.",
+     "ti": "ኣብዚ ናይ ኣምሓርኛ 'ስ' ክልተ ስራሕ ኣለዎ። ኣብ መጀመርታ ግሲ እንተ መጺኡ 'ምስ፣ ኣብ ግዜ' ማለት እዩ፤ እንዘ ቅድሚ ግሲ 'ስ' ይትርጎም (ስትሰቀሉ፣ 'ክትስቐሉ ከለኹም')፣ ምልክቱ ድማ 'ስ ኣስ' እዩ። ኣብ መወዳእታ ቃል እንተ መጺኡ ግን ኣትኩሮ ዝህብ '-ስ' እዩ፣ 'እቲ … ድማ'፤ እዚ ብሰን ብመላግቦ ወን ይመጽእ (ወርቅስ፣ ከፊትህስ)። ሽዑ እቲ ኣገባብ ኣስረጂ ኣይኮነን፤ ዋዌ ወይ ኣዳጋሚ ይበሃል፣ ነቲ ቅድሚኡ ዘሎ ሓረግ ዝደግም።",
+     "am": "እዚህ የአማርኛው 'ስ' ሁለት ሥራ አለው። በግስ መጀመሪያ ሲገባ 'ጊዜ' ማለት ነው፤ እንዘ ከግስ በፊት 'ስ' ይተረጎማል (ስትሰቀሉ)፤ ምልክቱም 'ስ ኣስ' ነው። በቃል መጨረሻ ሲገባ ግን አጽንዖት የሚሰጠው '-ስ' ነው፤ ይህ በሰና በአያያዡ ወ ይመጣል (ወርቅስ፣ ከፊትህስ)። ያን ጊዜ አገባቡ አስረጂ አይደለም፤ ዋዌ ወይም አዳጋሚ ይባላል፤ ከበፊቱ ያለውን ሐረግ የሚደግም።"
+    },
+    {
+     "type": "examples",
+     "page": 18,
+     "items": [
+      {
+       "lead": "እንዘ =",
+       "printed": "ሐዋርያት<sup>ባቤ</sup>እንዘ<sup>ስ ኣስ</sup>ትሰቀሉ<sup>ኣንቀ</sup>ኢፈራኅክሙ<sup>ማእ</sup>",
+       "am": "ሐዋርያት ሆይ ስትሰቀሉ ኣልፈራችሁም",
+       "en": "Apostles, when you were crucified you were not afraid."
+      },
+      {
+       "printed": "ኦ<sup>አጓ</sup>መነኮስ<sup>ባቤ</sup> ለምንት<sup>ኣንቀ</sup>ታስተጋብእ<sup>ማእ</sup>ወርቀ<sup>ተደ</sup>ወርቅ<sup>የዋዌባቤ</sup>ሰ<sup>ዋዌ</sup>ኢ<sup>በዋዌአዳጋ</sup>ይደልወከ<sup>ማእ</sup>",
+       "am": "መነኮስ ሆይ ለምንድ ወርቅን ትሰበስባለህ ወርቅስ እንኳን ኣይገባህም",
+       "en": "Monk, why do you gather gold? Gold is not even fitting for you."
+      },
+      {
+       "lead": "ወ =",
+       "printed": "ኣይቴኑ<sup>ኀበወጣ</sup>አሐውር<sup>ማእ</sup>እም<sup>መነ</sup>መንፈስከ<sup>እምወደ</sup>ወ<sup>ስ አዳጋ</sup>አይቴ<sup>ኀበወጣመንገ</sup>እጐይይ<sup>ማእ</sup> እም<sup>መነ</sup>ቅድመ<sup>በርከ</sup>ገጽከ<sup>እምወደ</sup>",
+       "am": "ከመንፈስህ ወዴት እሄዳለሁ ከፊትህስ ወዴት እሸሻለሁ",
+       "en": "Where shall I go from your Spirit, and where shall I flee from your face?"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The second example has no lead in the book: it is the ሰ example of ስ, after እንዘ. ሰ is labelled ዋዌ and the ኢ after it በዋዌ አዳጋ. In the ወ example ቅድመ, a particle, carries the label በርከ (በር ከፋች); it is kept as printed.",
+     "ti": "እቲ ካልኣይ ኣብነት ኣብ መጽሓፍ መእተዊ የብሉን፤ ድሕሪ እንዘ ዝመጽእ ናይ ሰ ኣብነት እዩ። ሰ 'ዋዌ' ተባሂሉ፣ ድሕሪኡ ዘሎ ኢ ድማ 'በዋዌ ኣዳጋ'። ኣብ ናይ ወ ኣብነት ቅድመ፣ ኣገባብ ክነሱ፣ 'በርከ' (በር ከፋች) ዝብል ምልክት ሒዙ፤ ከም ዝተጻሕፈ ተሪፉ።",
+     "am": "ሁለተኛው ምሳሌ በመጽሐፉ መግቢያ የለውም፤ ከእንዘ ቀጥሎ የሚመጣው የሰ ምሳሌ ነው። ሰ 'ዋዌ' ተብሏል፤ ከእሱ በኋላ ያለው ኢ ደግሞ 'በዋዌ አዳጋ'። በወ ምሳሌ ቅድመ፣ አገባብ ሆኖ ሳለ፣ 'በርከ' (በር ከፋች) የሚል ምልክት ይዟል፤ እንደ ተጻፈ ቀርቷል።"
+    }
+   ]
+  },
+  {
+   "id": "be-verb",
+   "title": "“በ” የሚሆኑ ኣገባቦች ኣንቀጽ የሚያስቀሩ",
+   "name": {
+    "en": "በ with a verb: 'had …, would have …'",
+    "ti": "በ ምስ ግሲ፤ 'እንተ … ነይሩ'",
+    "am": "በ ከግስ ጋር፤ 'ቢ… በ… ነበር'"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 18,
+     "text": "“በ” የሚሆኑ ኣገባቦች ኣንቀጽ የሚያስቀሩ፣"
+    },
+    {
+     "type": "text",
+     "en": "The book now splits the particles read as በ in two, as it did for ስለ and እንደ. The first group is followed by a verb (ኣንቀጽ የሚያስቀሩ). Here በ is the Amharic of a condition that did not happen: በሰገደ … ነበር 'had he bowed', በጸደቀ ነበር 'he would have been justified'.\n\nThe pattern has two halves. The 'if' half is opened by እመ, ሶበ or ወ and labelled ኣስፊ (often በ ኣስፊ); its verb is the አንቀጽ. The 'then' half is opened by እም, and its verb is the sentence's ማእሰርያ; that is why እም is labelled በ ማእ or (በ)መመ ማእ: it marks the binder, and the Amharic gives it በ … ነበር. In short: እመ/ሶበ + past = 'if (he) had'; እም + past = 'would have'.",
+     "ti": "እቲ መጽሓፍ ሕጂ ነቶም ብ'በ' ዝትርጎሙ ኣገባባት፣ ከምቲ ኣብ ስለን እንደን ዝገበሮ፣ ኣብ ክልተ ይመቕሎም። እቲ ቀዳማይ ጉጅለ ግሲ ይስዕቦ (ኣንቀጽ የሚያስቀሩ)። ኣብዚ 'በ' ናይ ኣምሓርኛ ዘይተፈጸመ ኩነት እዩ፤ 'በሰገደ … ነበር' (እንተ ዝሰግድ ነይሩ)፣ 'በጸደቀ ነበር' (ምጸደቐ ነይሩ)።\n\nእዚ ኣገባብ ክልተ ፍርቂ ኣለዎ። ናይ 'እንተ' ፍርቂ ብእመ፣ ሶበ ወይ ወ ይኽፈት፣ 'ኣስፊ' (ብዙሕ ግዜ 'በ ኣስፊ') ይበሃል፣ ግሲኡ ድማ ኣንቀጽ እዩ። ናይ ውጽኢት ፍርቂ ብእም ይኽፈት፣ ግሲኡ ድማ ማእሰርያ ናይቲ ሓረግ እዩ፤ ስለዚ እዩ እም 'በ ማእ' ወይ '(በ)መመ ማእ' ዝበሃል። ብሓጺሩ፤ እመ/ሶበ + ሓላፊ = 'እንተ ዝ…'፤ እም + ሓላፊ = 'ም… ነይሩ'።",
+     "am": "መጽሐፉ አሁን 'በ' የሚሆኑትን አገባቦች፣ በስለና በእንደ እንዳደረገው፣ ለሁለት ይከፍላቸዋል። የመጀመሪያው ቡድን ግስ ይከተለዋል (ኣንቀጽ የሚያስቀሩ)። እዚህ 'በ' ያልተፈጸመ ሁኔታን የሚያሳይ የአማርኛ 'በ … ነበር' ነው፤ 'በሰገደ … በጸደቀ ነበር'።\n\nይህ አገባብ ሁለት ግማሽ አለው። የ'ቢ' ግማሹ በእመ፣ በሶበ ወይም በወ ይከፈታል፤ 'ኣስፊ' (ብዙ ጊዜ 'በ ኣስፊ') ይባላል፤ ግሱም አንቀጽ ነው። የውጤቱ ግማሽ በእም ይከፈታል፤ ግሱም የዓረፍተ ነገሩ ማእሰርያ ነው፤ ስለዚህ ነው እም 'በ ማእ' ወይም '(በ)መመ ማእ' የሚባለው። ባጭሩ፤ እመ/ሶበ + ኃላፊ = 'ቢ… ኖሮ'፤ እም + ኃላፊ = 'በ… ነበር'።"
+    },
+    {
+     "type": "examples",
+     "page": 18,
+     "items": [
+      {
+       "lead": "እመ =",
+       "printed": "እመ<sup>ኣስፊ</sup>ሰገደ<sup>ኣን</sup>እም<sup>በመመ ማእ</sup>ጸድቀ<sup>ኣንቀ</sup>ሰብእ<sup>ባቤ</sup>",
+       "am": "ሰው በሰገደ በጸደቀ ነበር",
+       "en": "Had man bowed down, he would have been justified."
+      },
+      {
+       "lead": "እም፣",
+       "printed": "እም<sup>ኣስፊ</sup>ቀራንዮ<sup>ኣንቀ</sup>ኵሉ<sup>የሰብቅ</sup>ሰብእ<sup>ባቤ</sup>ለ<sup>ኣቀባ</sup>እግዚኣብሔር<sup>ለወደ</sup>እም<sup>በ ማእ</sup>ቀነየ<sup>ኣንቀ</sup>ኲሉ<sup>የኣራ ቅ</sup>ኣራዊተ<sup>የቀነ</sup>",
+       "am": "ሁሉም ሰው በቀራንዮ ለእግዚኣብሔር በተገዛ ሁሉ አራዊት በገዛ ነበር",
+       "en": "Had all people submitted to God at Calvary, they would have ruled over all the beasts.",
+       "question": "agebab-sa-be-3"
+      },
+      {
+       "lead": "ሶበ =",
+       "printed": "ሶበ<sup>በ</sup> <sup>ኣስፊ</sup>ሰትየ<sup>ኣንቀ</sup>እም<sup>መመ ማእ</sup>ሰክረ<sup>ኣንቀ</sup>",
+       "am": "ቢጠጣ በሰከረ ነበር",
+       "en": "Had he drunk, he would have become drunk."
+      },
+      {
+       "lead": "ወ =",
+       "printed": "ሰምዐ<sup>ማእ</sup> ወ<sup>በ ኣስፊ</sup>ተርእየ<sup>ኣንቀ</sup>",
+       "am": "በታየ መሰከረ",
+       "en": "He bore witness to what was seen."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 19,
+     "items": [
+      {
+       "lead": "ኢ =",
+       "printed": "ድኅከ<sup>ማእ</sup>ኤልያስ<sup>ባቤ</sup>ሐሴቦናዊ<sup>የኤል ቅ</sup>ኢ<sup>በ ኣስ</sup>ድኅከ‘<sup>ኢወደቀ</sup>እስመ<sup>ስለኣስፊ</sup>በ<sup>ማድ</sup>ሐሴቦን<sup>በ ወደ</sup>ስኅከ<sup>ኣንቀ</sup>",
+       "am": "ሐሴቦናዊ ኤልያስ በሐሴቦን በተንቧቸ ስለ ሻበተ ተንቧቸ",
+       "en": "A word-play on Elijah of Heshbon, built on ድኅከ / ስኅከ; we cannot yet give a sure English for it.",
+       "question": "agebab-sa-be-4"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ሶበ is printed with its two labels on two lines (በ, then ኣስፊ); they are one label, በ ኣስፊ. The ሶበ Amharic gives ቢጠጣ, not በጠጣ: the 'if' half can also be read ቢ, which is the next part of the book. In the እም example the labels are as printed: ቀራንዮ, a place name, is labelled ኣንቀ, and the line seems to lack a verb; see agebab-sa-be-3. The ኢ example is a pun the Amharic does not make plain, and ድኅከ carries a stray ‘ in the copy; see agebab-sa-be-4.",
+     "ti": "ሶበ ክልተ ምልክታት ብኽልተ መስመር ሒዙ (በ፣ ድሕሪኡ ኣስፊ)፤ ሓደ ምልክት እዩ፣ 'በ ኣስፊ'። ናይ ሶበ ኣምሓርኛ 'ቢጠጣ' እዩ ዝብል እምበር 'በጠጣ' ኣይኮነን፤ ናይ 'እንተ' ፍርቂ ብ'ቢ'ውን ክትርጎም ይኽእል፣ እዚ ድማ ቀጺሉ ዝመጽእ ክፍሊ እዩ። ኣብ ናይ እም ኣብነት ምልክታት ከም ዝተጻሕፉ እዮም፤ ቀራንዮ ስም ቦታ ክነሱ 'ኣንቀ' ተባሂሉ፣ እቲ መስመር ግሲ ዝጎደሎ ይመስል፤ agebab-sa-be-3 ርአ። ናይ ኢ ኣብነት ኣምሓርኛኡ ዘየብርሆ ጸወታ ቃላት እዩ፣ ድኅከ ድማ ኣብቲ ቅዳሕ ዘይምልከት ‘ ሒዙ፤ agebab-sa-be-4 ርአ።",
+     "am": "ሶበ ሁለት ምልክቶቹን በሁለት መስመር ይዟል (በ፣ ከዚያ ኣስፊ)፤ አንድ ምልክት ነው፣ 'በ ኣስፊ'። የሶበ አማርኛ 'ቢጠጣ' ነው እንጂ 'በጠጣ' አይደለም፤ የ'ቢ' ግማሹ በ'ቢ'ም ሊተረጎም ይችላል፤ ይህም የሚቀጥለው ክፍል ነው። በእም ምሳሌ ምልክቶቹ እንደ ተጻፉ ናቸው፤ ቀራንዮ የቦታ ስም ሆኖ 'ኣንቀ' ተብሏል፤ መስመሩም ግስ የጐደለው ይመስላል፤ agebab-sa-be-3ን ተመልከት። የኢ ምሳሌ አማርኛው ያላብራራው የቃላት ጨዋታ ነው፤ ድኅከም በቅጂው ትርፍ ‘ ይዟል፤ agebab-sa-be-4ን ተመልከት።"
+    }
+   ]
+  },
+  {
+   "id": "be-noun",
+   "title": "ኣንቀጽን የሚያስቀሩ(ማእሰርያ የማያወድቁ) ፲፫",
+   "name": {
+    "en": "በ with a noun: 'in, at, on, by'",
+    "ti": "በ ምስ ስም፤ 'ኣብ፣ ብ'",
+    "am": "በ ከስም ጋር፤ 'በ' መስተዋድድ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 19,
+     "text": "ኣንቀጽን የሚያስቀሩ(ማእሰርያ የማያወድቁ) ፲፫ ናቸው።"
+    },
+    {
+     "type": "text",
+     "en": "The second group is followed by a noun, not a verb, so no ማእሰርያ falls: the main verb of the sentence stays the binder. Here በ is the ordinary Amharic preposition 'in, at, on, by' (በፍርድ ቀን, በመንገድ, በቤት). The particle is labelled በ መንጸ (መንጸርያ, the pointer at the noun), sometimes በ መንገ (መንገሽገሻ), and the noun after it is labelled with the particle's name and ወደ/ወደቀ: 'the word ኣመ falls on', ኣመ ወደ.\n\nThe book says there are ፲፫ of these. It gives ኣመ, እንተ, ዘ, ጊዜ, ውስተ, በ, መንገለ, ኀበ and ለ, then the ተናባቢ ቀለም, the 'construct' ending of a noun that alone gives በ (ክሉለ ወልታ 'covered with a shield'), and last the words that take both ገቢር and ተገብሮ, which also give በ.",
+     "ti": "እቲ ካልኣይ ጉጅለ ስም እምበር ግሲ ኣይስዕቦን፤ ስለዚ ማእሰርያ ኣይወድቕን፣ ቀንዲ ግሲ ናይቲ ሓረግ ማእሰርያ ኮይኑ ይጸንሕ። ኣብዚ በ ናይ ኣምሓርኛ ልሙድ መስተዋድድ እዩ፣ 'ኣብ፣ ብ' (በፍርድ ቀን፣ በመንገድ፣ በቤት)። እቲ ኣገባብ 'በ መንጸ' (መንጸርያ፣ ነቲ ስም ዘመልክት)፣ ሓደ ሓደ ግዜ 'በ መንገ' (መንገሽገሻ) ይበሃል፤ ድሕሪኡ ዘሎ ስም ድማ ብስም እቲ ኣገባብን ብወደ/ወደቀን ይምለኸት፤ 'ኣመ ዝወደቖ'፣ ኣመ ወደ።\n\nእቲ መጽሓፍ ፲፫ እዮም ይብል። ኣመ፣ እንተ፣ ዘ፣ ጊዜ፣ ውስተ፣ በ፣ መንገለ፣ ኀበን ለን ይህብ፣ ደሓር ተናባቢ ቀለም፣ ማለት በይኑ 'በ' ዝህብ ናይ ስም ምትንባብ መወዳእታ (ክሉለ ወልታ፣ 'ብዋልታ ዝተሸፈነ')፣ ኣብ መወዳእታ ድማ ገቢርን ተገብሮን ዝኣትዉ ቃላት፣ ንሳቶም'ውን በ የውጽኡ።",
+     "am": "ሁለተኛው ቡድን ስም እንጂ ግስ አይከተለውም፤ ስለዚህ ማእሰርያ አይወድቅም፤ ዋናው ግስ የዓረፍተ ነገሩ ማእሰርያ ሆኖ ይቆያል። እዚህ በ የተለመደው የአማርኛ መስተዋድድ ነው (በፍርድ ቀን፣ በመንገድ፣ በቤት)። አገባቡ 'በ መንጸ' (መንጸርያ፣ ስሙን የሚጠቁም)፣ አንዳንዴ 'በ መንገ' (መንገሽገሻ) ይባላል፤ ከእሱ በኋላ ያለው ስም ደግሞ በአገባቡ ስምና በወደ/ወደቀ ይሰየማል፤ 'ኣመ የወደቀበት'፣ ኣመ ወደ።\n\nመጽሐፉ ፲፫ ናቸው ይላል። ኣመ፣ እንተ፣ ዘ፣ ጊዜ፣ ውስተ፣ በ፣ መንገለ፣ ኀበና ለን ይሰጣል፤ ቀጥሎ ተናባቢ ቀለም፣ ማለትም ብቻውን 'በ' የሚያወጣው የስም መናበቢያ መድረሻ (ክሉለ ወልታ፣ 'በጋሻ የተከለለ')፤ በመጨረሻም ገቢርና ተገብሮ የሚከቱ ቃላት፣ እነርሱም በ ያወጣሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 19,
+     "items": [
+      {
+       "lead": "ኣመ =",
+       "printed": "ኣመ<sup>በመንገ</sup>ዕለተ<sup>ኣመ ወደ</sup>ፍዳ<sup>ዘር</sup>",
+       "am": "በፍርድ ቀን",
+       "en": "on the day of judgement"
+      },
+      {
+       "printed": "ኣመ<sup>በመንገ</sup>ዕለተ<sup>ኣመወደ</sup>ደይን<sup>ዘር</sup>",
+       "am": "በደይን ቀን",
+       "en": "on the day of judgement (ደይን)"
+      },
+      {
+       "lead": "እንተ =",
+       "printed": "ሖረ<sup>ማእ</sup>እንተ<sup>በ መን</sup>ፍኖት<sup>እንተ ወደቀ</sup>",
+       "am": "በመንገድ ሄደ",
+       "en": "He went by the road."
+      },
+      {
+       "lead": "ዘ =",
+       "printed": "ነበረ<sup>ማእ</sup>ዘ<sup>በ መን</sup>ኦሪት<sup>ዘወደ</sup>",
+       "am": "በኣልጋ ተቀመጠ",
+       "en": "He sat on the bed.",
+       "question": "agebab-sa-be-5"
+      },
+      {
+       "lead": "ጊዜ =",
+       "printed": "ጊዜ<sup>በ መንጸ</sup>ስሱ<sup>የሰዐቅ</sup>ሰዐት<sup>ጊዜ ወደ</sup>",
+       "am": "በስድስት ሰዐት",
+       "en": "at the sixth hour"
+      },
+      {
+       "lead": "ውስተ =",
+       "printed": "ውስተ<sup>በ መንጸ</sup>ቤት<sup>ውስተ ወደ</sup>ኀደረ<sup>ማእ</sup>",
+       "am": "በቤት ኣደረ",
+       "en": "He spent the night in the house."
+      },
+      {
+       "lead": "መንገለ =",
+       "printed": "ያዕቆብ<sup>ባቤ</sup>ጻድቅ<sup>የያዕ</sup> <sup>ቅ</sup>መንገለ<sup>በመንጸ</sup>ሥጋ <sup>መንገ ወደ</sup>እኁከ<sup>መመ ማእ</sup>",
+       "am": "እውነተኛ ያዕቆብ በሥጋ ወንድምህ ነው",
+       "en": "James the Just is your brother in the flesh."
+      },
+      {
+       "lead": "ኀበ =",
+       "printed": "ሀሎ<sup>ማእ</sup>ኀበ<sup>መንጸ</sup>ኆኅት<sup>ኀበ ወደ</sup>",
+       "am": "በደጃፍ ኣለ",
+       "en": "He is at the door."
+      },
+      {
+       "lead": "ለ =",
+       "printed": "ወኮነ<sup>ማእ</sup>ረኀብ<sup>ባቤ</sup>ለ<sup>በ መንጸ</sup>ብሔር<sup>ለ ወደቀ</sup>",
+       "am": "በኣገር ረኀብ ሆነ",
+       "en": "There was a famine in the land."
+      },
+      {
+       "lead": "ተናባቢ ቀለም፣",
+       "printed": "ክሉለ<sup>መመማእ</sup> ወልታ <sup>በወጣበት</sup>",
+       "am": "በጋሻ ተጋረደ",
+       "en": "He was screened with a shield."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "ገቢር ና ተገብሮ የሚከቱ ፣ ነበረ ዐውደ፣መባዱ፣ተሰሎንቄ፣ደማስቆ እያለ’በ’ያወጣል።"
+    },
+    {
+     "type": "text",
+     "en": "The last rule: a noun that can take both ገቢር and ተገብሮ endings gives በ by itself, after a verb such as ነበረ: ነበረ ዐውደ 'he stayed in the courtyard', and so with መባዱ, ተሰሎንቄ, ደማስቆ ('in Thessalonica', 'in Damascus'). No particle is needed; the place noun alone means 'in'.",
+     "ti": "እታ ናይ መወዳእታ ሕጊ፤ ገቢርን ተገብሮን ክቕበል ዝኽእል ስም፣ ድሕሪ ከም ነበረ ዝኣመሰለ ግሲ፣ በይኑ 'በ' የውጽእ፤ 'ነበረ ዐውደ' (ኣብ ቀጽሪ ተቐመጠ)፣ ከምኡ'ውን መባዱ፣ ተሰሎንቄ፣ ደማስቆ ('ኣብ ተሰሎንቄ'፣ 'ኣብ ደማስቆ')። ኣገባብ ኣየድልን፤ ስም ቦታ በይኑ 'ኣብ' ማለት እዩ።",
+     "am": "የመጨረሻው ሕግ፤ ገቢርና ተገብሮ መቀበል የሚችል ስም፣ እንደ ነበረ ካለ ግስ በኋላ፣ ብቻውን 'በ' ያወጣል፤ 'ነበረ ዐውደ' (በአደባባይ ተቀመጠ)፣ እንዲሁም መባዱ፣ ተሰሎንቄ፣ ደማስቆ ('በተሰሎንቄ'፣ 'በደማስቆ')። አገባብ አያስፈልግም፤ የቦታው ስም ብቻውን 'በ' ማለት ነው።"
+    },
+    {
+     "type": "note",
+     "en": "The heading reads ኣንቀጽን የሚያስቀሩ, but the rule is that no verb follows; and the book counts ፲፫ while about eleven are shown. Both are kept as printed; see agebab-sa-be-6. In the ዘ example the noun is printed ኦሪት 'the Law' while the Amharic says በኣልጋ 'on a bed'; see agebab-sa-be-5. The ኀበ particle is labelled only መንጸ. The book's በ example (ኣኀዜ ዓለም በእራኁ, በእጁ ዓለምን የያዘ, 'who holds the world in his hand') is left out of the list: its label on በ is printed በቁቀማድ and cannot be read.",
+     "ti": "ኣርእስቱ 'ኣንቀጽን የሚያስቀሩ' ይብል፣ ሕጊ ግን ግሲ ከም ዘይስዕብ እዩ፤ እቲ መጽሓፍ ድማ ፲፫ ይብል፣ እቶም ዝተራእዩ ግን ኣስታት ዓሰርተው ሓደ እዮም። ክልቲኦም ከም ዝተጻሕፉ ተሪፎም፤ agebab-sa-be-6 ርአ። ኣብ ናይ ዘ ኣብነት እቲ ስም 'ኦሪት' ተጻሒፉ፣ ኣምሓርኛ ግን 'በኣልጋ' (ኣብ ዓራት) ይብል፤ agebab-sa-be-5 ርአ። ኀበ 'መንጸ' ጥራይ ተባሂሉ። ናይ በ ኣብነት (ኣኀዜ ዓለም በእራኁ፣ 'ዓለም ብኢዱ ዝሓዘ') ካብቲ ዝርዝር ወጺኡ፤ ኣብ በ ዘሎ ምልክት 'በቁቀማድ' ተጻሒፉ ክንበብ ኣይከኣለን።",
+     "am": "ርእሱ 'ኣንቀጽን የሚያስቀሩ' ይላል፤ ሕጉ ግን ግስ እንደማይከተል ነው፤ መጽሐፉም ፲፫ ይላል፤ የሚታዩት ግን ወደ አሥራ አንድ ናቸው። ሁለቱም እንደ ተጻፉ ቀርተዋል፤ agebab-sa-be-6ን ተመልከት። በዘ ምሳሌ ስሙ 'ኦሪት' ተጽፏል፤ አማርኛው ግን 'በኣልጋ' ይላል፤ agebab-sa-be-5ን ተመልከት። ኀበ 'መንጸ' ብቻ ተብሏል። የበ ምሳሌ (ኣኀዜ ዓለም በእራኁ፣ 'በእጁ ዓለምን የያዘ') ከዝርዝሩ ወጥቷል፤ በበ ላይ ያለው ምልክት 'በቁቀማድ' ተብሎ ስለ ተጻፈ ሊነበብ አልቻለም።"
+    }
+   ]
+  },
+  {
+   "id": "bi-ba-bi",
+   "title": "‘ቢ’፣ ‘ባ’፣ ‘ብ’ የሚሆኑ አገባቦች",
+   "name": {
+    "en": "ቢ, ባ, ብ: 'if', 'if not'",
+    "ti": "ቢ፣ ባ፣ ብ፤ 'እንተ'፣ 'እንተ ዘይ'",
+    "am": "ቢ፣ ባ፣ ብ፤ 'ቢ'፣ 'ባ'"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 19,
+     "text": "‘ቢ’ የሚሆኑ አገባቦች ፪ ናቸው፣"
+    },
+    {
+     "type": "text",
+     "en": "Three more forms of the same በ: the vowel of the Amharic prefix changes with what follows.\n- ቢ 'if' (ቢመጣ 'if he comes'): እመ and ሶበ, labelled ቢ ኣስፊ. The book counts two.\n- ባ 'if … not' and 'would not have': ባ is በ + the negative (ባይመለስ, ባልሞተ). Before a negative verb (ኢይነሥሕ, ኢሞተ, ኢተወልደ) እመ, ሶበ and እም read ባ. As with በ, እም marks the 'then' half and is the ማእሰርያ (ባ መመ ማእ).\n- ብ 'if you': the ቢ prefix before the 2nd person ት (ብትጠብቅ 'if you keep'), with እመ; ሶበ works the same.",
+     "ti": "ሰለስተ ካልኦት ቅርጽታት ናይቲ በ፤ እቲ ድምጺ ናይ ኣምሓርኛ መቕድም ብዝስዕቦ ይቕየር።\n- ቢ 'እንተ' (ቢመጣ፣ 'እንተ መጺኡ')፤ እመን ሶበን፣ 'ቢ ኣስፊ' ተባሂሎም። እቲ መጽሓፍ ክልተ ይቖጽር።\n- ባ 'እንተ ዘይ…' ከምኡ'ውን 'ም ዘይ… ነይሩ'፤ ባ ማለት በ + ኣሉታ እዩ (ባይመለስ፣ ባልሞተ)። ቅድሚ ኣሉታዊ ግሲ (ኢይነሥሕ፣ ኢሞተ፣ ኢተወልደ) እመ፣ ሶበን እምን ብ'ባ' ይትርጎሙ። ከምቲ ኣብ በ፣ እም ነቲ ናይ ውጽኢት ፍርቂ የመልክት፣ ማእሰርያ ድማ እዩ (ባ መመ ማእ)።\n- ብ 'እንተ … ኢኻ'፤ እቲ 'ቢ' ቅድሚ ካልኣይ መጠን 'ት' (ብትጠብቅ፣ 'እንተ ሓሊኻ')፣ ምስ እመ፤ ሶበ'ውን ከምኡ እዩ።",
+     "am": "ሦስት ሌሎች የዚሁ በ መልኮች፤ የአማርኛው ቅድመ ቅጥያ ድምፅ በተከታዩ ይለወጣል።\n- ቢ (ቢመጣ)፤ እመና ሶበ፣ 'ቢ ኣስፊ' ተብለው። መጽሐፉ ሁለት ይቆጥራል።\n- ባ 'ባይ…' እና 'ባል… ነበር'፤ ባ ማለት በ + አሉታ ነው (ባይመለስ፣ ባልሞተ)። ከአሉታዊ ግስ በፊት (ኢይነሥሕ፣ ኢሞተ፣ ኢተወልደ) እመ፣ ሶበና እም በ'ባ' ይተረጎማሉ። እንደ በ ሁሉ፣ እም የውጤቱን ግማሽ ያሳያል፤ ማእሰርያም ነው (ባ መመ ማእ)።\n- ብ፤ 'ቢ' ከሁለተኛ መደብ 'ት' በፊት (ብትጠብቅ)፣ ከእመ ጋር፤ ሶበም እንዲሁ ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 19,
+     "items": [
+      {
+       "lead": "እመ =",
+       "printed": "እመ<sup>ቢኣስፊ</sup> መሐለ<sup>ኣንቀ</sup>እግዚኣብሔር<sup>የኣስፊ ባቤ</sup> ለ<sup>ኣቀ</sup>ኣዳም<sup>ለወደ</sup>",
+       "am": "እግዚኣብሔር ለኣዳም በማለለት",
+       "en": "when God swore to Adam",
+       "question": "agebab-sa-be-7"
+      },
+      {
+       "lead": "ሶበ =",
+       "printed": "ሶበ<sup>ቢ ኣስፊ</sup> ይመጽእ<sup>ኣንቀ</sup>እግዚኣብሔር<sup>የኣስፊ</sup> <sup>ባቤ</sup>በ<sup>ማድ</sup>ግርማ<sup>በወደ</sup>መንግሥቱ<sup>የግር ዘር</sup>ትርዕድ<sup>ማእ</sup>ምድር <sup>ባቤ</sup>",
+       "am": "እግዚኣብሔር በመንግሥቱ ግርማ ቢመጣ ምድር ታንቀጠቅጣለች",
+       "en": "When God comes in the majesty of his kingdom, the earth trembles."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "‘ባ’ የሚሆኑ አገባቦች፣"
+    },
+    {
+     "type": "examples",
+     "page": 19,
+     "items": [
+      {
+       "lead": "እመ=",
+       "printed": "እመ<sup>ባኣስፊ</sup>ኢይነሥሕ<sup>ኣንቀ</sup>ኀጥእ<sup>ባቤ</sup>እም<sup>በመንጸ</sup>ኀጢኣቱ<sup>እምወደ</sup>ኢይጸድቅ<sup>ማእ</sup>",
+       "am": "ኀጢኣተኛ ሰው ከኀጢኣቱ ባይመለስ ኣይጸድቅም",
+       "en": "If a sinner does not turn from his sin, he will not be justified."
+      },
+      {
+       "lead": "እም፣",
+       "printed": "ሶበሰ<sup>በመንጸ</sup>ኀሎከ<sup>ኣንቀ</sup>ዝየ<sup>በወጣ</sup>እም<sup>ባ</sup> <sup>መመማእ</sup>ኢሞተ<sup>ኣንቀ</sup>እኁየ<sup>ባቤ</sup>",
+       "am": "ከዚህ ኑረህ ቢትሆንስ ወንድሜ ባልሞተ ነበር",
+       "en": "If you had been here, my brother would not have died."
+      },
+      {
+       "printed": "እም<sup>ባ መመ</sup>ኀየሶ<sup>ኣንቀ</sup>ሶበ<sup>ባ</sup> <sup>ኣስፊ</sup>ኢተወልደ<sup>ኣንቀ</sup>ለ<sup>ኣቀባ</sup>ውእቱ<sup>የብእ ቅ</sup>ብእሲ<sup>ለወደቀ</sup>",
+       "am": "ለይህ ሰው ባልተወለደ በተሻለው ነበር",
+       "en": "It would have been better for that man if he had not been born."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "‘ብ’ የሚሆኑ አገባቦች፣"
+    },
+    {
+     "type": "examples",
+     "page": 19,
+     "items": [
+      {
+       "lead": "እመ =",
+       "printed": "ተክለሃይማኖት<sup>የኣስፊ ባቤ</sup>ኣቡነ<sup>የተክ ቅ</sup>እመ<sup>ብ ኣስፊ</sup>ዐቀብከ<sup>ኣንቀ</sup>ግብረ<sup>የዐቀ</sup> <sup>ተደ</sup>መላእክት<sup>የግብዘር</sup>ወሀበከ <sup>ማእ</sup>እግዚኣብሔር<sup>የወሀ ባቤ</sup>፮ተ<sup>የኣክ ቅ</sup>ኣክናፈ<sup>የወሀ ተደ</sup>",
+       "am": "ኣባታችን ተክለሃይማኖት ሆይ እግዚኣብሔር የመላእክት ሥራ ብትጠብቅ ስድስት ክንፎች ሰጠህ",
+       "en": "Our father Tekle Haymanot, since you kept the work of the angels, God gave you six wings."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "ሶበ = ሶበም እንደ እመ ነው።"
+    },
+    {
+     "type": "note",
+     "en": "In the ሶበ example (ባ) the line opens with the 'then' half, እም … ኀየሶ, and the 'if' half follows; the order of the halves is free. In the እም example ሶበሰ (ሶበ + ሰ) opens the 'if' half, while the labelled ባ is on እም. The first ቢ example has no main clause, and its Amharic says በማለለት, not ቢ-; see agebab-sa-be-7.",
+     "ti": "ኣብ ናይ ሶበ (ባ) ኣብነት እቲ መስመር ብናይ ውጽኢት ፍርቂ (እም … ኀየሶ) ይጅምር፣ ናይ 'እንተ' ፍርቂ ድማ ይስዕብ፤ ስርዓት ናይቶም ፍርቅታት ነጻ እዩ። ኣብ ናይ እም ኣብነት ሶበሰ (ሶበ + ሰ) ነቲ ናይ 'እንተ' ፍርቂ ይኸፍት፣ እቲ 'ባ' ዝብል ምልክት ግን ኣብ እም እዩ። እቲ ቀዳማይ ናይ ቢ ኣብነት ቀንዲ ሓረግ የብሉን፣ ኣምሓርኛኡ ድማ 'በማለለት' እምበር 'ቢ-' ኣይብልን፤ agebab-sa-be-7 ርአ።",
+     "am": "በሶበ (ባ) ምሳሌ መስመሩ በውጤቱ ግማሽ (እም … ኀየሶ) ይጀምራል፤ የ'ቢ' ግማሹ ይከተላል፤ የግማሾቹ ቅደም ተከተል ነጻ ነው። በእም ምሳሌ ሶበሰ (ሶበ + ሰ) የ'ቢ' ግማሹን ይከፍታል፤ 'ባ' የሚለው ምልክት ግን በእም ላይ ነው። የመጀመሪያው የቢ ምሳሌ ዋና ሐረግ የለውም፤ አማርኛውም 'በማለለት' ይላል እንጂ 'ቢ-' አይልም፤ agebab-sa-be-7ን ተመልከት።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-sa-be-1",
+  "agebab-sa-be-2",
+  "agebab-sa-be-3",
+  "agebab-sa-be-4",
+  "agebab-sa-be-5",
+  "agebab-sa-be-6",
+  "agebab-sa-be-7"
+ ]
+}

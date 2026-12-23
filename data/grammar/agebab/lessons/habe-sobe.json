@@ -1,0 +1,369 @@
+{
+ "id": "habe-sobe",
+ "title": "ግዕዝ፣ ኀበ፣ ሶበ፣ እመ",
+ "name": {
+  "en": "The bare ግዕዝ noun, ኀበ, ሶበ and እመ",
+  "ti": "ግዕዝ ስም፣ ኀበ፣ ሶበን እመን",
+  "am": "የግዕዝ ስም፣ ኀበ፣ ሶበና እመ"
+ },
+ "pages": [
+  25
+ ],
+ "summary": {
+  "en": "A noun ending in ግዕዝ (-ä) carries a particle's sense with no particle: read ለ, ስለ, በ, ን, እንደ, ወደ, ጋራ, ጊዜ, ሁኖ, ኣድርጎ, ከ, ና, ኛ, ነት. ኀበ is 'to, before, at', and before a verb 'once, where, ever more, until'. ሶበ 'when' and እመ 'if' open clauses; with a following እም both make 'had …, would have …'.",
+  "ti": "ብግዕዝ (-ኧ) ዝውዳእ ስም ብዘይ ኣገባብ ትርጉም ኣገባብ ይስከም፤ ለ፣ ስለ፣ በ፣ ን፣ እንደ፣ ወደ፣ ጋራ፣ ጊዜ፣ ሁኖ፣ ኣድርጎ፣ ከ፣ ና፣ ኛ፣ ነት ተባሂሉ ይንበብ። ኀበ 'ናብ፣ ኣብ ቅድሚ፣ ኣብ' እዩ፣ ቅድሚ ግሲ ድማ 'ምስ፣ ኣብቲ፣ እናኸደ፣ ክሳብ'። ሶበ 'ምስ' ን እመ 'እንተ' ን ንኡስ ሓረግ ይኸፍቱ፤ እም እንተሰዒብዎም 'እንተዝ … ምኾነ' ይገብሩ።",
+  "am": "በግዕዝ (-ኧ) የሚጨርስ ስም ያለ አገባብ የአገባብን ትርጉም ይይዛል፤ ለ፣ ስለ፣ በ፣ ን፣ እንደ፣ ወደ፣ ጋራ፣ ጊዜ፣ ሁኖ፣ ኣድርጎ፣ ከ፣ ና፣ ኛ፣ ነት ተብሎ ይነበባል። ኀበ 'ወደ፣ ዘንድ፣ በ' ነው፣ ከግስ በፊት ደግሞ 'ከ፣ የ፣ እየ፣ እስከ'። ሶበ 'ጊዜ'ና እመ 'ቢ፣ ከ' ሐረግ ይከፍታሉ፤ እም ሲከተላቸው 'ቢ … በ … ነበር' ያሰኛሉ።"
+ },
+ "sections": [
+  {
+   "id": "geez",
+   "title": "ግዕዝ",
+   "name": {
+    "en": "The bare ግዕዝ noun read as a particle",
+    "ti": "ግዕዝ ስም ከም ኣገባብ",
+    "am": "የግዕዝ ስም እንደ አገባብ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 25,
+     "text": "ግዕዝ ፣ ለ -"
+    },
+    {
+     "type": "text",
+     "en": "A noun that ends in the first order (ግዕዝ, the -ä ending, as in ነዳየ, ሰብአ, ቀትረ) can stand with no particle at all and still carry the sense of one. The teacher reads it with the Amharic word the sentence needs: ለ, ስለ, በ, ን, እንደ, ወደ, ጋራ, ጊዜ, ሁኖ, ኣድርጎ, ከ, ና, ኛ, ነት. The label says so: ‘ለ ወጣ’, ‘ስለ ወጣ’ … 'it comes out as ለ, as ስለ'. Where the meaning is that of a Ge'ez particle, the label may name the particle itself: ‘ኀበ ወጣ’ (read ወደ), ‘ምስለ ወጣ’ (read ጋራ).\n\nHow to spot it: a ግዕዝ-ending noun next to a verb that already has its subject and object, with nothing in front of it. Ask what Amharic word makes the sentence run, and that is its reading.",
+     "ti": "ስም ብግዕዝ (ብ -ኧ ዝውዳእ፣ ከም ነዳየ፣ ሰብአ፣ ቀትረ) ዝኾነ፣ ዋላ ሓደ ኣገባብ ኣብ ቅድሚኡ እንተዘይሃለወ፣ ትርጉም ኣገባብ ይስከም። መምህር ብዝድለ ኣምሓርኛ ቃል የንብቦ፤ ለ፣ ስለ፣ በ፣ ን፣ እንደ፣ ወደ፣ ጋራ፣ ጊዜ፣ ሁኖ፣ ኣድርጎ፣ ከ፣ ና፣ ኛ፣ ነት። እቲ ምልክት ድማ ‘ለ ወጣ’፣ ‘ስለ ወጣ’ … ይብል፤ 'ከም ለ፣ ከም ስለ ይወጽእ' ማለት እዩ። ትርጉሙ ናይ ግእዝ ኣገባብ እንተኾይኑ፣ እቲ ምልክት ነቲ ኣገባብ ባዕሉ ይጠቅሶ፤ ‘ኀበ ወጣ’ (ወደ ተባሂሉ ይንበብ)፣ ‘ምስለ ወጣ’ (ጋራ)።\n\nከመይ ትፈልጦ፤ ግሲ ተዋሳኢኡን ተደራጊኡን ረኺቡ ከሎ፣ ብግዕዝ ዝወድእ ስም ብዘይ ኣገባብ ኣብ ጎኑ እንተሎ፣ እቲ ሓረግ ብኣየናይ ኣምሓርኛ ቃል ከም ዝቐንዕ ሕተት፤ እቲ ንባቡ ንሱ እዩ።",
+     "am": "በግዕዝ (በ -ኧ ድምፅ) የሚጨርስ ስም (ነዳየ፣ ሰብአ፣ ቀትረ) ምንም አገባብ ከፊቱ ሳይኖር የአገባብን ትርጉም ይሸከማል። መምህሩ ዓረፍተ ነገሩ በሚፈልገው የአማርኛ ቃል ያነበዋል፤ ለ፣ ስለ፣ በ፣ ን፣ እንደ፣ ወደ፣ ጋራ፣ ጊዜ፣ ሁኖ፣ ኣድርጎ፣ ከ፣ ና፣ ኛ፣ ነት። ምልክቱም ‘ለ ወጣ’፣ ‘ስለ ወጣ’ … ይላል፤ 'ለ ሆኖ፣ ስለ ሆኖ ይወጣል' ማለት ነው። ትርጉሙ የግእዝ አገባብ ሲሆን ምልክቱ አገባቡን ራሱን ይጠራል፤ ‘ኀበ ወጣ’ (ወደ ተብሎ ይነበባል)፣ ‘ምስለ ወጣ’ (ጋራ)።\n\nእንዴት ይለያል፤ ግሱ ባለቤቱንና ተደራጊውን አግኝቶ፣ በግዕዝ የሚጨርስ ስም ያለ አገባብ አጠገቡ ካለ፣ ዓረፍተ ነገሩ በየትኛው የአማርኛ ቃል እንደሚቀና ጠይቅ፤ ንባቡ እሱ ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "ይምሕክ<sup>ማእ</sup>ነዳየ<sup>ለ ወጣ</sup>ወ<sup>ኣዳጋ</sup>ምስኪነ<sup>ለ ወደ</sup>",
+       "am": "ለሽጋረኛና ምስኪን ይራራል",
+       "en": "He has pity on the poor and the needy."
+      },
+      {
+       "printed": "ሞተ<sup>ማእ</sup>ኣምላክ<sup>ባቤ</sup> ሰብአ<sup>ስለ ወጣ</sup>",
+       "am": "ኣምላክ ስለ ሰው ሞተ",
+       "en": "God died for the sake of man."
+      },
+      {
+       "printed": "ነበረ<sup>ማእ</sup>ዓውደ<sup>በ ወጣ</sup>ሶቤሃ<sup>ኣጓ</sup>",
+       "am": "ያን ጊዜ በኣደባባይ ነበረ",
+       "en": "At that time he was in the courtyard."
+      },
+      {
+       "printed": "ሐነፀ<sup>ማእ</sup>ቤተ<sup>የሐነ ተደ</sup>",
+       "am": "ቤትን ሠራ",
+       "en": "He built a house."
+      },
+      {
+       "printed": "ተትሕተ<sup>ማእ</sup>ገብረ<sup>እንደ ወጣ</sup>",
+       "am": "እንደ ባርያ ሆነ",
+       "en": "He humbled himself like a servant."
+      },
+      {
+       "printed": "ኢይበውእ<sup>ማእ</sup>መቅሰፍት<sup>ባቤ</sup>ቤተከ<sup>ኀበ ወጣ</sup>",
+       "am": "መቅሰፍት ወደ ቤትህ ኣይገባም",
+       "en": "No plague shall come into your house."
+      },
+      {
+       "printed": "ተኈለቈ<sup>ማእ</sup>ዓማጽያነ<sup>ምስለ ወጣ</sup>ወ<sup>ኣዳጋ</sup>ጊጉያነ<sup>ምስለ ወጣ</sup>",
+       "am": "ከሳቱና ከበደለኞች ጋራ ተቈጠረ",
+       "en": "He was counted with the wrongdoers and the transgressors."
+      },
+      {
+       "printed": "ተእኅዘ<sup>ኣንቀ</sup>ወ<sup>ኬሉታ</sup>ተሰቅለ<sup>ማእ</sup>ቀትረ<sup>ጊዜ ወጣ</sup>",
+       "am": "በቀትር ጊዜ ተይዞ ተሰቀለ",
+       "en": "At noon he was seized and crucified."
+      },
+      {
+       "printed": "መጽአ<sup>ማእ</sup>ሰይጣን<sup>ባቤ</sup>መነኰሰ<sup>ሁኖ ወጣ</sup>",
+       "am": "ሰይጣን መነኰስ ሁኖ መጣ",
+       "en": "Satan came disguised as a monk."
+      },
+      {
+       "printed": "ፈነዎ<sup>ማእ</sup>ለ<sup>ኣቀባይ</sup>ገብርኤል<sup>ለወደ</sup>ላእከ<sup>ኣድርጎ ወጣ</sup>",
+       "am": "ለገብርኤል መልእክተኛ ኣድርጎ ላከው",
+       "en": "He sent Gabriel as his messenger."
+      },
+      {
+       "printed": "ተሌለየ<sup>ማእ</sup>ሰብአ<sup>ከ</sup> <sup>ወጣ</sup>",
+       "am": "ከሰው ተለየ",
+       "en": "He kept himself apart from people."
+      },
+      {
+       "printed": "ተሠይመ<sup>ማእ</sup>ቀሲሰ<sup>ና ወጣ</sup>",
+       "am": "ቅስና ተሾመ",
+       "en": "He was ordained to the priesthood."
+      },
+      {
+       "printed": "ነበረ<sup>ማእ</sup>እኩየ<sup>ኛ ወጣ ያኅል ወጣ</sup>ምሉአ<sup>የነበ</sup> <sup>ተደ</sup>ዕድሜሁ<sup>ዘር</sup>",
+       "am": "ዕድሜው ሙሉ ያኅል ክፋተኛ ነበረ",
+       "en": "All his life he lived as a wicked man."
+      },
+      {
+       "printed": "ተሠይመ<sup>ማእ</sup>ቀሲሰ<sup>ነትወጣ</sup>",
+       "am": "ቅስነት ተሾመ",
+       "en": "He was ordained to the priesthood."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Points to notice. In the ለ line, ምስኪነ is labelled ‘ለ ወደ’ where its twin ነዳየ has ‘ለ ወጣ’; both are read ለ. The ‘ን’ line shows the plainest case: the ግዕዝ ending is simply the object (labelled የሐነ ተደ, 'object of ሐነፀ'), read with Amharic -ን. In the ‘ኛ’ line one word, እኩየ, carries two readings at once, ‘ኛ’ and ‘ያኅል’ ('a wicked one, as much as …'). The same ቀሲሰ gives ቅስና or ቅስነት: the book shows that the abstract endings ‘ና’ and ‘ነት’ come out of the ግዕዝ form too.",
+     "ti": "ዘስተብህሉ ነገራት። ኣብ መስመር ለ፣ ነዳየ ‘ለ ወጣ’ ክጸሓፍ ከሎ ምስኪነ ‘ለ ወደ’ ተጻሒፉ፤ ክልቲኦም ግን ለ ተባሂሎም ይንበቡ። መስመር ‘ን’ እቲ ዝቐለለ ኣርእስቲ የርኢ፤ ግዕዝ መወዳእታ ተደራጊ ጥራይ እዩ (የሐነ ተደ፣ 'ተደራጊ ሐነፀ')፣ ብኣምሓርኛ -ን ይንበብ። ኣብ መስመር ‘ኛ’ ሓደ ቃል እኩየ ክልተ ንባብ ሓቢሩ ይስከም፤ ‘ኛ’ን ‘ያኅል’ን። እቲ ሓደ ቀሲሰ ቅስና ወይ ቅስነት ይኸውን፤ መወዳእታታት ‘ና’ን ‘ነት’ን እውን ካብ ግዕዝ ከም ዝወጹ የርኢ።",
+     "am": "የሚታዩ ነገሮች። በለ መስመር ነዳየ ‘ለ ወጣ’ ሲባል ምስኪነ ‘ለ ወደ’ ተብሎ ታትሟል፤ ሁለቱም ግን ለ ተብለው ይነበባሉ። የ‘ን’ መስመር ቀላሉን ያሳያል፤ የግዕዝ መጨረሻው ተደራጊ ብቻ ነው (የሐነ ተደ፣ 'የሐነፀ ተደራጊ')፣ በአማርኛ -ን ይነበባል። በ‘ኛ’ መስመር አንዱ ቃል እኩየ ሁለት ንባብ በአንድ ይይዛል፤ ‘ኛ’ና ‘ያኅል’። አንዱ ቀሲሰ ቅስና ወይም ቅስነት ይሆናል፤ ‘ና’ና ‘ነት’ የሚሉት መድረሻዎችም ከግዕዝ እንደሚወጡ ያሳያል።"
+    }
+   ]
+  },
+  {
+   "id": "habe",
+   "title": "ኀበ",
+   "name": {
+    "en": "ኀበ: to, before, at, until",
+    "ti": "ኀበ፤ ናብ፣ ኣብ ቅድሚ፣ ክሳብ",
+    "am": "ኀበ፤ ወደ፣ ዘንድ፣ እስከ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 25,
+     "text": "ኀበ ፣ ወደ -"
+    },
+    {
+     "type": "text",
+     "en": "ኀበ is 'to, toward, at, with (someone)'. Its plain readings are ‘ወደ’ 'to' and ‘ዘንድ’ 'in the presence of', and with a following noun it opens the phrase (label መንጸ). It can also be read ‘በ’ 'at'. The noun it governs is labelled ኀበ ወደ.",
+     "ti": "ኀበ 'ናብ፣ ኣብ፣ ጥቓ' ማለት እዩ። ቀንዲ ንባባቱ ‘ወደ’ 'ናብ' ን ‘ዘንድ’ 'ኣብ ቅድሚ' ን እዮም፤ ስም ተኸቲልዎ ክመጽእ ከሎ ሓረግ ይኸፍት (ምልክት መንጸ)። ‘በ’ 'ኣብ' ተባሂሉ እውን ይንበብ። እቲ ዝገዝኦ ስም ‘ኀበ ወደ’ ይበሃል።",
+     "am": "ኀበ 'ወደ፣ ዘንድ፣ አጠገብ' ማለት ነው። ዋና ንባቦቹ ‘ወደ’ና ‘ዘንድ’ ናቸው፤ ስም ሲከተለው ሐረግ ይከፍታል (ምልክቱ መንጸ)። ‘በ’ ተብሎም ይነበባል። የሚገዛው ስም ‘ኀበ ወደ’ ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "አልቦ<sup>ማእ</sup>ዘ<sup>ቦጭ ባቤ</sup>ይክል<sup>ኣንቀ</sup>መጺአ<sup>የይክልተደ</sup>ኀበ<sup>መንጸ</sup>ኣብ<sup>ኀበወደ</sup>",
+       "am": "ወደ ኣባት መምጣት የሚችል የለም",
+       "en": "No one can come to the Father."
+      },
+      {
+       "printed": "መሥዋዕተ<sup>ባቤ</sup>ረሲዐን<sup>ዘርፍ</sup>ርኲስ<sup>መ.ማእ</sup>በ<sup>ማድ</sup>ኀበ<sup>ዘንድ</sup>እግዚኣብሔር<sup>ኀበወደ</sup>",
+       "am": "የከዳተኞች መሥዋዕት በእግዚኣብሔር ዘንድ የረከሰ ነው",
+       "en": "The sacrifice of the wicked is unclean before God."
+      },
+      {
+       "printed": "ኣእምሩ<sup>ማእ</sup>ከመ<sup>እንደ ኣስፊ</sup>ቀርበ<sup>ኣንቀ</sup>ወ<sup>ኣዳጋ</sup>ሀሎ<sup>ኣንቀ</sup>ኀበ<sup>በ</sup> <sup>ማድ</sup>ኆኅት<sup>በወደ</sup>",
+       "am": "እንደ ቀረበ በደጅም እንዳለ እወቁ",
+       "en": "Know that he is near, that he is at the door."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Before a verb ኀበ is a door-opener (ኣስፊ, ‘ኣስፈጻሚ’): it turns the verb into a clause, read ‘ከ’ 'once, when … has', ‘የ’ 'the (place) where', or, doubled, ‘እየ’ 'ever more'. In the ‘እየ’ line the first ኀበ is labelled ኣዳማጭ: it only repeats, and the pair together gives the gradual sense.",
+     "ti": "ቅድሚ ግሲ ኀበ ኣስፊ ኮይኑ ነቲ ግሲ ናብ ንኡስ ሓረግ ይቕይሮ፤ ‘ከ’ 'ምስ …'፣ ‘የ’ 'እቲ … ዝበሎ (ቦታ)'፣ ወይ ተደጊሙ ‘እየ’ 'እናኸደ'። ኣብ መስመር ‘እየ’ እቲ ቀዳማይ ኀበ ‘ኣዳማጭ’ ተባሂሉ ኣሎ፤ ዝደግም ጥራይ እዩ፣ ክልቲኦም ሓቢሮም ድማ 'ብብቕሩብ እናበዝሐ' የርድኡ።",
+     "am": "ከግስ በፊት ኀበ ኣስፊ ሆኖ ግሱን ንኡስ ሐረግ ያደርገዋል፤ ‘ከ’ 'ከ … በኋላ'፣ ‘የ’ 'የ … ው (ቦታ)'፣ ወይም ተደግሞ ‘እየ’ 'እየ … ሄደ'። በ‘እየ’ መስመር የመጀመሪያው ኀበ ‘ኣዳማጭ’ ተብሏል፤ መድገም ብቻ ነው፣ ሁለቱ በአንድ ላይ 'እየጨመረ' የሚለውን ይሰጣሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "ኀበ<sup>ከ ኣስፊ</sup>ሖረ<sup>ኀበ ወደ</sup>",
+       "am": "ከሄደ",
+       "en": "Once he had gone."
+      },
+      {
+       "printed": "ኀበ<sup>የ</sup> <sup>ኣስፊ</sup>ቆመ<sup>ኣንቀ</sup>እግረ<sup>የኣስ ባቤ</sup>እግዚእነ<sup>ዘር</sup>",
+       "am": "የጌታችን እግር የቆመው",
+       "en": "The place where our Lord's feet stood."
+      },
+      {
+       "printed": "ቤተ<sup>ባቤ</sup>ዳዊት<sup>ዘር</sup>ኀበ <sup>ኣዳማጭ</sup>ኀበ<sup>እየ</sup> <sup>ኣስ</sup>ይጸንዕ<sup>ኣንቀ</sup>ሖረ<sup>ማእ</sup>",
+       "am": "የዳዊት ቤት እየጠና ሄደ",
+       "en": "The house of David grew stronger and stronger."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 25,
+     "text": "(በየ አገባቡ- ሲ- ባ- ስ ተብሎ ይፈታል)"
+    },
+    {
+     "type": "text",
+     "en": "The book adds that this doubled ኀበ ኀበ is read, as each construction needs, with ‘ሲ’, ‘ባ’ or ‘ስ’ as well (e.g. 'as it grew strong'). Last, after እስከ 'until', ኀበ is a door-opener (በርከፋ) and the pair makes 'until …'. Then a line typed without raised labels gives ኀበ as ‘ድረስ’ 'as far as' in 'from border to border'.",
+     "ti": "እቲ መጽሓፍ፣ እዚ ተደጋጊሙ ዝመጽእ ኀበ ኀበ ከከም ኣገባቡ ብ‘ሲ’፣ ‘ባ’ ወይ ‘ስ’ እውን ከም ዝፍታሕ ይውስኽ። ኣብ መወዳእታ፣ ድሕሪ እስከ 'ክሳብ'፣ ኀበ በር ከፋች (በርከፋ) ይኸውን፣ ክልቲኦም 'ክሳብ …' ይገብሩ። ብድሕሪኡ ምልክታት ብዘይ ምልዓል ዝተጻሕፈ መስመር ኀበ ‘ድረስ’ ኮይኑ 'ካብ ዶብ ክሳብ ዶብ' የርኢ።",
+     "am": "መጽሐፉ ይህ የተደገመ ኀበ ኀበ እንደየአገባቡ በ‘ሲ’፣ ‘ባ’ ወይም ‘ስ’ እንደሚፈታ ይጨምራል። በመጨረሻ ከእስከ በኋላ ኀበ በር ከፋች (በርከፋ) ይሆናል፣ ሁለቱ 'እስከ … ድረስ' ያሰኛሉ። ከዚያ ምልክቶቹ ከፍ ሳይሉ የተጻፉበት መስመር ኀበን ‘ድረስ’ ሆኖ 'ከድንበር እስከ ድንበር' ያሳያል።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "እስከ<sup>ኣስ</sup> ኀበ<sup>በርከፋ</sup>ይብል<sup>ኣንቀ</sup>እስከ<sup>ኣስ</sup>ኀበ<sup>በርከፋ</sup>ይበጽሕ<sup>ኣንቀ</sup>",
+       "am": "እስኪል እስከ ድረስ",
+       "en": "Until he says, until he arrives."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 25,
+     "text": "ድረስ፣ እም ከ መነ አድማስ እምወደ ኀበ ድረስ አድማስ ኀበወደ /ከ ድንበር እስከ ድንበር ድረስ/"
+    },
+    {
+     "type": "note",
+     "en": "In this last line the labels are typed at full size inside the line: read እም<sup>ከ መነ</sup> አድማስ<sup>እምወደ</sup> ኀበ<sup>ድረስ</sup> አድማስ<sup>ኀበወደ</sup>, 'from horizon to horizon'. The Amharic of the እስከ line, እስከ ድረስ, reads as if a word were missing (እስኪደርስ ድረስ?); it is left as printed.",
+     "ti": "ኣብዚ መወዳእታ መስመር ምልክታት ኣብ ውሽጢ እቲ መስመር ብምሉእ ዓቐን ተጻሒፎም፤ ከም እም<sup>ከ መነ</sup> አድማስ<sup>እምወደ</sup> ኀበ<sup>ድረስ</sup> አድማስ<sup>ኀበወደ</sup> ኣንብቦ፣ 'ካብ ዶብ ክሳብ ዶብ'። ኣምሓርኛ ናይ መስመር እስከ፣ 'እስከ ድረስ'፣ ሓደ ቃል ዝጎደሎ ይመስል (እስኪደርስ ድረስ?)፤ ከምቲ ዝተሓትመ ተሪፉ።",
+     "am": "በዚህ የመጨረሻ መስመር ምልክቶቹ በመስመሩ ውስጥ በሙሉ መጠን ተጽፈዋል፤ እም<sup>ከ መነ</sup> አድማስ<sup>እምወደ</sup> ኀበ<sup>ድረስ</sup> አድማስ<sup>ኀበወደ</sup> ተብሎ ይነበብ፣ 'ከድንበር እስከ ድንበር'። የእስከ መስመሩ አማርኛ 'እስከ ድረስ' ቃል የጎደለው ይመስላል (እስኪደርስ ድረስ?)፤ እንደ ታተመ ቀርቷል።"
+    }
+   ]
+  },
+  {
+   "id": "sobe",
+   "title": "ሶበ",
+   "name": {
+    "en": "ሶበ: when, if, until",
+    "ti": "ሶበ፤ ምስ፣ እንተ፣ ክሳብ",
+    "am": "ሶበ፤ ጊዜ፣ ቢ፣ እስኪ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 25,
+     "text": "ሶበ ፣ ጊዜ - ሶበሁ"
+    },
+    {
+     "type": "text",
+     "en": "ሶበ is 'when'. It always stands before a verb as door-opener (ኣስ), and is read ‘ጊዜ’ 'at the time when'; the book adds it is also read ‘በ’, ‘ቢ’, ‘ባ’, ‘ብ’ (bA-, bi- forms of the Amharic verb: ባነሣን ጊዜ).",
+     "ti": "ሶበ 'ምስ፣ ኣብ ግዜ' ማለት እዩ። ኩሉ ግዜ ቅድሚ ግሲ ከም ኣስ ይቐውም፣ ‘ጊዜ’ ተባሂሉ ይንበብ፤ እቲ መጽሓፍ ‘በ’፣ ‘ቢ’፣ ‘ባ’፣ ‘ብ’ ተባሂሉ እውን ከም ዝንበብ ይውስኽ (ባነሣን ጊዜ)።",
+     "am": "ሶበ 'ጊዜ' ማለት ነው። ሁልጊዜ ከግስ በፊት እንደ ኣስ ይቆማል፣ ‘ጊዜ’ ተብሎ ይነበባል፤ መጽሐፉ ‘በ’፣ ‘ቢ’፣ ‘ባ’፣ ‘ብ’ ተብሎም እንደሚነበብ ይጨምራል (ባነሣን ጊዜ)።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "ሶበሁ<sup>ጊዜ ኣስ</sup>አንሣእነ<sup>ኣንቀ</sup>እደዊነ<sup>ተደ</sup>",
+       "am": "እጆቻችን ባነሣን ጊዜ",
+       "en": "When we lifted up our hands."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 25,
+     "text": "ሶበ ሰትየ እምሰክረ(ቢ- ባ- ብ)ይሆናል /ቢጠጣ በሰከረ ነበር"
+    },
+    {
+     "type": "text",
+     "en": "When a second verb follows with እም, ሶበ … እም … makes an unreal condition: 'had he drunk, he would have got drunk'. ሶበ is then read ‘ቢ’, and the እም clause ‘በ … ነበር’. Next ሶበ is read ‘ከ’ / ‘ካ’ 'if' (a real condition), ‘እንደ’ 'that', and after እስከ it makes 'until'.",
+     "ti": "ካልእ ግሲ ብእም እንተሰዒቡ፣ ሶበ … እም … ዘይተፈጸመ ኩነት ይገብር፤ 'እንተዝሰቲ ምሰኸረ ነይሩ'። ሽዑ ሶበ ‘ቢ’ ይንበብ፣ እቲ ናይ እም ሓረግ ድማ ‘በ … ነበር’። ቀጺሉ ሶበ ‘ከ’ / ‘ካ’ 'እንተ' (ዝኽእል ኩነት)፣ ‘እንደ’ 'ከም'፣ ድሕሪ እስከ ድማ 'ክሳብ' ይንበብ።",
+     "am": "ሌላ ግስ በእም ከተከተለ ሶበ … እም … ያልተፈጸመ ሁኔታን ይሰጣል፤ 'ቢጠጣ በሰከረ ነበር'። ያን ጊዜ ሶበ ‘ቢ’ ይነበባል፣ የእም ሐረጉ ደግሞ ‘በ … ነበር’። ቀጥሎ ሶበ ‘ከ’ / ‘ካ’ (ሊሆን የሚችል ሁኔታ)፣ ‘እንደ’፣ ከእስከ በኋላም 'እስኪ … ድረስ' ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "ሶበ<sup>ከ ኣስ</sup>ጻድቅ<sup>የኣስ</sup> <sup>ባቤ</sup>እም<sup>መነ</sup>ዕጹብ<sup>እምወደ</sup>ይድኅን<sup>ኣንቀ</sup>ኃጥእ ወ ኣጫ ዐማጺ(በወ ተጫ ባቤ) በ<sup>ዘንድ</sup>አይቴ<sup>በወደ</sup>ያስተርኢ<sup>ዘንድ</sup>ሀለዎ<sup>ማእ</sup>",
+       "am": "እውነተኛ በጭንቅ የሚድን ከሆነ ኃጢኣተኛ በወዴት ዘንድ ይታይ ዘንድ አለበት",
+       "en": "If the righteous is scarcely saved, where will the sinner and the ungodly appear?"
+      },
+      {
+       "printed": "ሶበ<sup>እንደኣስ</sup>እትናገር<sup>ኣንቀ</sup>ጽድቀ<sup>የእትናተደ</sup>ሰማዕትየ<sup>መ.ማእ</sup>እግዚኣብሔር<sup>ባቤ</sup>",
+       "am": "እውነትን እንደ ሚናገር እግዚኣብሔር ምስክርየ ነው",
+       "en": "God is my witness that I speak the truth."
+      },
+      {
+       "printed": "እስከ<sup>ኣስፊ</sup>ሶበ<sup>በርከፋ</sup>ይመጽእ<sup>ኣንቀ</sup>",
+       "am": "እስኪ መጣ ድረስ",
+       "en": "Until he comes."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ‘ከ’ line the typist put the labels of ኃጥእ ወ ዐማጺ in the line itself (ኃጥእ ወ<sup>ኣጫ</sup> ዐማጺ, both labelled በወ ተጫ ባቤ: two subjects joined by ወ). In the ‘እንደ’ line እትናገር is 'I speak' and the Amharic ሚናገር stands for እምናገር; ምስክርየ keeps the Ge'ez -የ 'my'.",
+     "ti": "ኣብ መስመር ‘ከ’ ጸሓፊ ምልክታት ኃጥእ ወ ዐማጺ ኣብ ውሽጢ መስመር ኣእትይዎም (ኃጥእ ወ<sup>ኣጫ</sup> ዐማጺ፣ ክልቲኦም በወ ተጫ ባቤ፤ ብወ ዝተኣሳሰሩ ክልተ ባለቤት)። ኣብ መስመር ‘እንደ’ እትናገር 'ኣነ እዛረብ' እዩ፣ ኣምሓርኛ ሚናገር ድማ ንእምናገር ይውክል፤ ምስክርየ ናይ ግእዝ -የ 'ናተይ' ሒዙ።",
+     "am": "በ‘ከ’ መስመር ጸሐፊው የኃጥእ ወ ዐማጺን ምልክቶች በመስመሩ ውስጥ አስገብቷል (ኃጥእ ወ<sup>ኣጫ</sup> ዐማጺ፣ ሁለቱም በወ ተጫ ባቤ፤ በወ የተያያዙ ሁለት ባለቤቶች)። በ‘እንደ’ መስመር እትናገር 'እናገራለሁ' ነው፣ አማርኛው ሚናገር እምናገርን ይወክላል፤ ምስክርየ የግእዙን -የ 'የእኔ' ይዟል።"
+    }
+   ]
+  },
+  {
+   "id": "ime",
+   "title": "እመ",
+   "name": {
+    "en": "እመ: if, however much, whether",
+    "ti": "እመ፤ እንተ፣ ዋላ፣ ምናልባሽ",
+    "am": "እመ፤ ቢ፣ ከ፣ ምንም፣ ምናልባት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 25,
+     "text": "እመ ፣ (በ- ቢ- ባ- ብ)"
+    },
+    {
+     "type": "text",
+     "en": "እመ is 'if'. Like ሶበ it is a door-opener before a verb. Followed by an እም clause it gives the unreal condition, read ‘በ’ / ‘ቢ’ / ‘ባ’ / ‘ብ’ … ነበር: 'had he bowed, he would have been justified'. The እም that answers it is labelled ‘በ መመ ማእ’, the 'would have' half that binds the sentence. In the Sodom line it is written እ, joined to the word before (ገሞራእ), because the next verb starts with መ.",
+     "ti": "እመ 'እንተ' ማለት እዩ። ከም ሶበ ቅድሚ ግሲ ኣስፊ እዩ። ናይ እም ሓረግ እንተሰዒብዎ ዘይተፈጸመ ኩነት ይህብ፣ ‘በ’ / ‘ቢ’ / ‘ባ’ / ‘ብ’ … ነበር ተባሂሉ ይንበብ፤ 'እንተዝሰግድ ምጸደቐ ነይሩ'። እቲ ዝምልሶ እም ‘በ መመ ማእ’ ይበሃል። ኣብ መስመር ሰዶም፣ እቲ ዝቕጽል ግሲ ብመ ስለ ዝጅምር፣ እ ተባሂሉ ምስ ዝቐደሞ ቃል ተላጊቡ ተጻሒፉ (ገሞራእ)።",
+     "am": "እመ 'ቢ፣ ከ' ማለት ነው። እንደ ሶበ ከግስ በፊት ኣስፊ ነው። የእም ሐረግ ሲከተለው ያልተፈጸመ ሁኔታን ይሰጣል፣ ‘በ’ / ‘ቢ’ / ‘ባ’ / ‘ብ’ … ነበር ተብሎ ይነበባል፤ 'በሰገደ በጸደቀ ነበር'። የሚመልሰው እም ‘በ መመ ማእ’ ይባላል። በሰዶም መስመር የሚቀጥለው ግስ በመ ስለሚጀምር እ ተብሎ ከቀደመው ቃል ጋር ተጣብቆ ተጽፏል (ገሞራእ)።"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "እመ<sup>በ ኣስፊ</sup>ሰገደ<sup>ኣንቀ</sup>እም<sup>በ መመ ማእ</sup>ጸድቀ<sup>ኣንቀ</sup>",
+       "am": "በሰገደ በጸደቀ ነበር",
+       "en": "Had he bowed down, he would have been justified."
+      },
+      {
+       "printed": "ከመ<sup>እንደመን</sup>ሰዶም<sup>ከመ ወደ</sup>ወ<sup>ኣጫ</sup> ገሞራእ<sup>በመመ. ማእ</sup>መሰልነ<sup>ኣንቀ</sup>",
+       "am": "እንደ ሰዶምና ገሞራ በመሰልን",
+       "en": "We would have been like Sodom and Gomorrah."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Without እም after it, እመ is a real condition, read ‘ከ’ / ‘ካ’ 'if'. It is also read ‘ምንም’ 'however much' (as እመኒ, with -ኒ 'even'), and ‘ምናልባት … እንደሆነ’ 'whether perhaps'. These lines run over onto the next page, before the lesson on በ begins. (In the last one, ሐቅለ is again a ግዕዝ noun, read ወደ.)",
+     "ti": "ድሕሪኡ እም እንተዘይብሉ፣ እመ ዝኽእል ኩነት እዩ፣ ‘ከ’ / ‘ካ’ 'እንተ' ተባሂሉ ይንበብ። ‘ምንም’ 'ዋላ ክንደይ' (ከም እመኒ፣ ብ -ኒ 'ዋላ')፣ ‘ምናልባት … እንደሆነ’ 'ምናልባሽ … እንተኾይኑ' ተባሂሉ እውን ይንበብ። እዞም መስመራት ቅድሚ ትምህርቲ በ ናብ ዝቕጽል ገጽ ይሓልፉ። (ኣብቲ መወዳእታ ሐቅለ ደጊሙ ግዕዝ ስም ኮይኑ ወደ ይንበብ።)",
+     "am": "እም ካልተከተለው እመ ሊሆን የሚችል ሁኔታ ነው፣ ‘ከ’ / ‘ካ’ ተብሎ ይነበባል። ‘ምንም’ (እመኒ ሆኖ፣ በ -ኒ)፣ ‘ምናልባት … እንደሆነ’ ተብሎም ይነበባል። እነዚህ መስመሮች የበ ትምህርት ከመጀመሩ በፊት ወደሚቀጥለው ገጽ ይሻገራሉ። (በመጨረሻው ሐቅለ እንደገና የግዕዝ ስም ሆኖ ወደ ይነበባል።)"
+    },
+    {
+     "type": "examples",
+     "page": 25,
+     "items": [
+      {
+       "printed": "እመ<sup>ከ</sup> <sup>ኣስ</sup>እግዚኣብሔር<sup>የኣስ ባቤ</sup>ሐነፀ<sup>ኣንቀ</sup>ቤተ<sup>የሐነ ተደ</sup> ከንቶ<sup>የኢይከ ተደ</sup>ኢይከውን<sup>ማእ</sup>ጻማሆሙ<sup>ባቤ</sup>ለ<sup>ዘር ኣያ</sup>ሐናፅያን<sup>ዘር</sup>",
+       "am": "እግዚኣብሔር ቤትን ከሠራ የሠሪዎች ድካም ብላሽ ኣይሆንም",
+       "en": "If the Lord builds the house, the builders' labour is not in vain."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 26,
+     "items": [
+      {
+       "printed": "ኢይክል<sup>ማእ</sup>ሰብእ<sup>ባቤ</sup>ያእምር<sup>ዘንኣንቀ</sup>ዕለተ<sup>የያእ ተደ</sup>ሞቱ<sup>ዘር</sup>እመኒ<sup>ምንም ኣስ</sup>ያበዝሕ<sup>ኣንቀ</sup>ጥበበ<sup>የያበ ተደ</sup>",
+       "am": "ሰው ምንም ጥበብን ቢያበዛ የሞቱ ቀን ያውቅ ዘንድ ኣይችልም",
+       "en": "However much wisdom a man gains, he cannot know the day of his death."
+      },
+      {
+       "printed": "ንፃእ<sup>ማእ</sup>ሐቅለ<sup>ወደ</sup> <sup>ወጣ</sup>ወ<sup>ኣዳጋ</sup>ንርኣይ<sup>ማእ</sup>ለ<sup>ኣዳማ</sup> እመ<sup>እንደሆነ</sup>ጸገየ<sup>ኣንቀ</sup>ወይን<sup>የኣስ ባቤ</sup>",
+       "am": "ምናልባት ወይን ኣብቦ እንደ ሆነ ልናይ ወደ በረሀ እንውጣ",
+       "en": "Let us go out to the field and see whether the vine has blossomed."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": []
+}

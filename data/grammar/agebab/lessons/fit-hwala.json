@@ -1,0 +1,423 @@
+{
+ "id": "fit-hwala",
+ "title": "ፊት፣ መካከል፣ ኋላ፣ እስከ፣ ኬሉታ",
+ "name": {
+  "en": "Before, between, after, until, and 'having done'",
+  "ti": "ቅድሚ፣ ማእከል፣ ድሕሪ፣ ክሳዕን ኬሉታን",
+  "am": "ፊት፣ መካከል፣ ኋላ፣ እስከና ኬሉታ"
+ },
+ "pages": [
+  21,
+  22
+ ],
+ "summary": {
+  "en": "The book goes on listing Ge'ez particles by the Amharic word they give. ፊት 'before' (ቅድመ, ፍጽመ, ገጸ), መካከል 'among' (ማእከለ, ውስተ), ኋላ 'after' (ድኅረ, እምዘ, ከዋላ, ወ), እስከ 'until' (እስከ, ኀበ), and ኬሉታ, the 'having done, being as' use (ምስለ, በ, ኢ, ወ, ዘ, እንዘ, or a bare noun in any vowel order). Last come the particles that give the object ending ን (ለ, ላዕለ, በ, ውስተ, ዘ).",
+  "ti": "እቲ መጽሓፍ ኣገባባት ግእዝ ብመሰረት ዝህብዎ ቃል ኣምሓርኛ ምዝርዛር ይቕጽል። ፊት 'ቅድሚ' (ቅድመ፣ ፍጽመ፣ ገጸ)፣ መካከል 'ማእከል' (ማእከለ፣ ውስተ)፣ ኋላ 'ድሕሪ' (ድኅረ፣ እምዘ፣ ከዋላ፣ ወ)፣ እስከ 'ክሳዕ' (እስከ፣ ኀበ)፣ ከምኡ'ውን ኬሉታ 'ገይሩ፣ ኮይኑ' (ምስለ፣ በ፣ ኢ፣ ወ፣ ዘ፣ እንዘ፣ ወይ ስም በይኑ)። ኣብ መወዳእታ ናይ ተቐባሊ ምልክት 'ን' ዝህቡ ኣገባባት (ለ፣ ላዕለ፣ በ፣ ውስተ፣ ዘ) ይመጹ።",
+  "am": "መጽሐፉ የግእዝ አገባቦችን በሚሰጡት የአማርኛ ቃል መዘርዘሩን ይቀጥላል። ፊት (ቅድመ፣ ፍጽመ፣ ገጸ)፣ መካከል (ማእከለ፣ ውስተ)፣ ኋላ (ድኅረ፣ እምዘ፣ ከዋላ፣ ወ)፣ እስከ (እስከ፣ ኀበ)፣ እና ኬሉታ 'አድርጎ፣ ሆኖ' (ምስለ፣ በ፣ ኢ፣ ወ፣ ዘ፣ እንዘ፣ ወይም ብቻውን የቆመ ስም)። በመጨረሻ የተቀባይ ምልክት 'ን' የሚሰጡ አገባቦች (ለ፣ ላዕለ፣ በ፣ ውስተ፣ ዘ) ይመጣሉ።"
+ },
+ "sections": [
+  {
+   "id": "fit",
+   "title": "ፊት",
+   "name": {
+    "en": "Particles that mean 'before, in front'",
+    "ti": "ፊት ዝብል ትርጉም ዘለዎም ኣገባባት",
+    "am": "'ፊት' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 21,
+     "text": "ፊት የሚሆኑ ኣገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "Three Ge'ez words carry the Amharic meaning ፊት, 'front, before': ቅድመ, ፍጽመ and ገጸ. In the raised labels the word is marked ፊት, often with መንጸ (it points to the word after it) or with the role it plays in the verb (ተደ, the object).\n\nቅድመ works two ways. Alone after a verb it is an adverb, 'ahead': ሖረ ቅድመ, 'he went ahead'. Before a noun it is a particle, 'in front of': ቅድመ መርቆሬዎስ, 'before Mercurius'; then the noun after it is labelled ቅድመወደ, 'the word ቅድመ falls on'.\n\nፍጽመ and ገጸ are nouns ('front', 'face') used as objects of the verb, so their labels are ...ተደ.",
+     "ti": "ኣብ ግእዝ ናይ ኣምሓርኛ 'ፊት' (ቅድሚት፣ ቅድሚ) ትርጉም ዝህቡ ሰለስተ ቃላት ኣለዉ፤ ቅድመ፣ ፍጽመን ገጸን። ኣብ ልዕሊ ቃል ዝጽሓፍ ምልክት 'ፊት' ይበሃል፤ መብዛሕትኡ ምስ መንጸ (ናብቲ ዝቕጽል ቃል ከም ዘመልክት) ወይ ምስቲ ኣብ ግስ ዘለዎ ተራ (ተደ) ይመጽእ።\n\nቅድመ ብኽልተ መንገዲ ይሰርሕ። ድሕሪ ግስ በይኑ እንተመጸ 'ንቕድሚት' ማለት እዩ፤ ሖረ ቅድመ 'ቀዲሙ ከደ'። ቅድሚ ስም እንተመጸ ግን 'ኣብ ቅድሚ' ማለት እዩ፤ ቅድመ መርቆሬዎስ 'ኣብ ቅድሚ መርቆሬዎስ'፤ ሽዑ እቲ ዝቕጽል ስም ቅድመወደ ይበሃል።\n\nፍጽመን ገጸን ('ቅድሚት'፣ 'ገጽ') ከም ተደ (ተቐባሊ ግስ) ይኣትዉ።",
+     "am": "በግእዝ የአማርኛውን 'ፊት' ትርጉም የሚሰጡ ሦስት ቃላት አሉ፤ ቅድመ፣ ፍጽመና ገጸ። ከቃሉ በላይ የሚጻፈው ምልክት 'ፊት' ነው፤ ብዙ ጊዜ ከመንጸ (ወደሚከተለው ቃል እንደሚያመለክት) ወይም በግሡ ውስጥ ካለው ሚና (ተደ) ጋር ይመጣል።\n\nቅድመ በሁለት መንገድ ይሠራል። ከግሥ በኋላ ብቻውን ሲመጣ 'ቀድሞ፣ ወደፊት' ማለት ነው፤ ሖረ ቅድመ 'ቀድሞ ሄደ'። ከስም በፊት ሲመጣ ግን 'በ… ፊት' ማለት ነው፤ ቅድመ መርቆሬዎስ 'በመርቆሬዎስ ፊት'፤ ያን ጊዜ የሚከተለው ስም ቅድመወደ ይባላል።\n\nፍጽመና ገጸ ('ፊት'፣ 'ገጽ') እንደ ተደ (የግሡ ተቀባይ) ይገባሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 21,
+     "items": [
+      {
+       "lead": "ቅድመ -",
+       "printed": "ሖረ<sup>ማእ</sup>ቅድመ<sup>የሖረተደ</sup>",
+       "am": "ፊት(በፊት) ሄደ",
+       "en": "He went ahead (in front)."
+      },
+      {
+       "printed": "ቅድመ<sup>ፊት መንጸ</sup>መርቆሬዎስ<sup>ቅድመወደ</sup>ቆመ<sup>ማእ</sup>ገብር<sup>ባቤ</sup>ኄር<sup>የገብ ቅ</sup>",
+       "am": "ቸረኛ ባርያ በመርቆሬዎስ ፊት ቆመ",
+       "en": "The good servant stood before Mercurius."
+      },
+      {
+       "lead": "ፍጽመ -",
+       "printed": "አዐቅብ<sup>ማእ</sup>ፍጽመ<sup>ፊትየአዐተደ</sup>ወ<sup>ኣጫ</sup>ከዋላ<sup>የአዐተደ</sup>",
+       "am": "ኋላና ፊት እጠብቃለሁ",
+       "en": "I keep watch in front and behind."
+      },
+      {
+       "lead": "ገጸ -",
+       "printed": "ይሬኢ<sup>ማእ</sup>ገጸ<sup>የይሬተደ</sup>",
+       "am": "ፊት ያያል",
+       "en": "He looks at the face."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ፍጽመ line the word for 'behind' is printed ከዋላ, the same word the book gives again under ኋላ (p22). The printed labels stay as they are.",
+     "ti": "ኣብ መስመር ፍጽመ 'ድሕሪት' ዝብል ቃል ከዋላ ተባሂሉ ተጻሒፉ ኣሎ፤ እዚ ቃል እቲ መጽሓፍ ኣብ ትሕቲ 'ኋላ' (ገጽ 22) ዳግማይ ዝህቦ እዩ።",
+     "am": "በፍጽመ መስመር 'ኋላ' የሚለው ቃል ከዋላ ተብሎ ተጽፏል፤ ይህ ቃል መጽሐፉ በ'ኋላ' ሥር (ገጽ 22) እንደገና የሚሰጠው ነው።"
+    }
+   ]
+  },
+  {
+   "id": "mekakel",
+   "title": "መኻከል",
+   "name": {
+    "en": "Particles that mean 'between, among'",
+    "ti": "ማእከል ዝብል ትርጉም ዘለዎም ኣገባባት",
+    "am": "'መኻከል' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 21,
+     "text": "‘መኻከል’ የሚሆኑ ኣገባቦች ፣"
+    },
+    {
+     "type": "text",
+     "en": "Two words give 'among, in the middle of': ማእከለ and ውስተ.\n\nማእከለ is really a noun, 'middle', so it can take a possessive ending: ማእከሌነ, 'our middle', that is 'among us'. Its label reads መኻከል with ተረ ንኡ ኣገ, a ንኡስ አገባብ (a small particle) standing in the sentence.\n\nውስተ usually means 'into' (see ወደ), but before a group, as in ውስተ እንስሳ, it means 'among the animals'. The word after it is labelled ውስተወደ.",
+     "ti": "ክልተ ቃላት 'ማእከል፣ ኣብ መንጎ' ዝብል ትርጉም ይህቡ፤ ማእከለን ውስተን።\n\nማእከለ ብመሰረቱ ስም ('ማእከል') ስለ ዝኾነ፣ ናይ ዋንነት መወዳእታ ክቕበል ይኽእል፤ ማእከሌነ 'ኣብ መንጎና'። ምልክቱ 'መኻከል' ምስ ተረ ንኡ ኣገ እዩ፤ ማለት ንኡስ ኣገባብ።\n\nውስተ መብዛሕትኡ 'ናብ ውሽጢ' ማለት እዩ (ርአ 'ወደ')፤ ቅድሚ ብዙሓት እንተመጸ ግን፣ ከም ውስተ እንስሳ፣ 'ኣብ መንጎ እንስሳ' ማለት ይኸውን። እቲ ዝቕጽል ቃል ውስተወደ ይበሃል።",
+     "am": "ሁለት ቃላት 'መካከል' የሚል ትርጉም ይሰጣሉ፤ ማእከለና ውስተ።\n\nማእከለ በመሠረቱ ስም ('መካከል') ስለሆነ የባለቤትነት መድረሻ ሊቀበል ይችላል፤ ማእከሌነ 'መካከላችን'። ምልክቱ 'መኻከል' ከተረ ንኡ ኣገ ጋር ነው፤ ማለትም ንኡስ አገባብ።\n\nውስተ ብዙ ጊዜ 'ወደ ውስጥ' ማለት ነው (በ'ወደ' ተመልከት)፤ ከብዙዎች በፊት ሲመጣ ግን፣ እንደ ውስተ እንስሳ፣ 'በእንስሳ መካከል' ማለት ይሆናል። የሚከተለው ቃል ውስተወደ ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 21,
+     "items": [
+      {
+       "lead": "ማእከለ ፣",
+       "printed": "ሀሎ<sup>ማእ</sup>ማእከሌነ<sup>መኻከ ተረ ንኡ ኣገ</sup>መርቆሬዎስ<sup>ባቤ</sup>",
+       "am": "መርቆሬዎስ መኻከላችን ኣለ",
+       "en": "Mercurius is among us."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 22,
+     "items": [
+      {
+       "lead": "ውስተ -",
+       "printed": "ይከውን<sup>ማእ</sup>ከመ<sup>እንደ መን</sup>ኣንበሳ<sup>ከመወደ</sup>ውስተ<sup>መኻከል</sup>እንስሳ<sup>ውስተወደ</sup>",
+       "am": "በእንስሳ መኻከል ኣንደ ኣንበሳ ይሆናል",
+       "en": "Among the animals he will be like a lion."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The heading ማእከለ is printed at the foot of p21 and its example at the top of p22.",
+     "ti": "ኣርእስቲ ማእከለ ኣብ ታሕቲ ገጽ 21፣ ኣብነቱ ድማ ኣብ ላዕሊ ገጽ 22 ተጻሒፉ ኣሎ።",
+     "am": "የማእከለ ርእስ በገጽ 21 ግርጌ፣ ምሳሌው ደግሞ በገጽ 22 ራስ ላይ ተጽፏል።"
+    }
+   ]
+  },
+  {
+   "id": "hwala",
+   "title": "ኋላ",
+   "name": {
+    "en": "Particles that mean 'after, behind'",
+    "ti": "ድሕሪ ዝብል ትርጉም ዘለዎም ኣገባባት",
+    "am": "'ኋላ' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 22,
+     "text": "‘ኋላ’ የሚሆኑ ኣገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "Four words give ኋላ, 'after, behind': ድኅረ, እምዘ, ከዋላ and ወ.\n\nድኅረ can take an ending like a noun (ድኅሬሁ, 'behind him/it'), and then it is a ንኡስ አገባብ meaning ኋላ. With እም before it, እም ድኅረ + verb means 'after (something happened)': 'after David reigned, Solomon reigned'. Here ድኅረ is labelled ኋላ ኣስ, because it links a whole clause (its verb is the clause's ኣን/ኣንቀ).\n\nእምዘ + verb does the same job in one word: 'after his camels had drunk'. ከዋላ alone after a verb is 'later'.\n\nEven ወ 'and' can mean 'after', when it joins a ቦዝ verb to the main clause: ወኀሊፎሙ, 'and when they had gone'.",
+     "ti": "ኣርባዕተ ቃላት 'ድሕሪ' ዝብል ትርጉም ይህቡ፤ ድኅረ፣ እምዘ፣ ከዋላን ወን።\n\nድኅረ ከም ስም መወዳእታ ክቕበል ይኽእል (ድኅሬሁ 'ድሕሪኡ')፣ ሽዑ ንኡስ ኣገባብ 'ኋላ' ይኸውን። እም ቅድሚኡ እንተመጸ፣ እም ድኅረ + ግስ 'ድሕሪ … ምዃኑ' ማለት እዩ፤ 'ዳዊት ድሕሪ ምንጋሱ ሰሎሞን ነገሰ'። ኣብዚ ድኅረ 'ኋላ ኣስ' ይበሃል፣ ምኽንያቱ ንሙሉእ ንኡስ ሓረግ ስለ ዘተኣሳስር።\n\nእምዘ + ግስ ነዚ ብሓደ ቃል ይገብሮ፤ 'ኣግማሉ ድሕሪ ምስታዮም'። ከዋላ በይኑ ድሕሪ ግስ 'ደሓር' ማለት እዩ።\n\nወ'ውን ምስ ቦዝ ግስ እንተተኣሳሰረ 'ድሕሪ' ዝብል ትርጉም ይህብ፤ ወኀሊፎሙ 'ድሕሪ ምሕላፎም'።",
+     "am": "አራት ቃላት 'ኋላ' የሚል ትርጉም ይሰጣሉ፤ ድኅረ፣ እምዘ፣ ከዋላና ወ።\n\nድኅረ እንደ ስም መድረሻ ሊቀበል ይችላል (ድኅሬሁ 'ኋላው')፤ ያን ጊዜ ንኡስ አገባብ 'ኋላ' ይሆናል። እም ከፊቱ ሲገባ፣ እም ድኅረ + ግስ 'ከ… በኋላ' ማለት ነው፤ 'ዳዊት ከነገሠ በኋላ ሰሎሞን ነገሠ'። እዚህ ድኅረ 'ኋላ ኣስ' ይባላል፤ ሙሉ ንኡስ ዓረፍተ ነገርን ስለሚያያይዝ ነው።\n\nእምዘ + ግስ ይህንኑ በአንድ ቃል ያደርጋል፤ 'ግመሎቹ ከረኩ በኋላ'። ከዋላ ብቻውን ከግሥ በኋላ 'ኋላ፣ ቆይቶ' ማለት ነው።\n\nወ እንኳ ከቦዝ ግስ ጋር ሲያያዝ 'በኋላ' የሚል ትርጉም ይሰጣል፤ ወኀሊፎሙ 'ካለፉ በኋላ'።"
+    },
+    {
+     "type": "examples",
+     "page": 22,
+     "items": [
+      {
+       "lead": "ድኅረ -",
+       "printed": "ዝናም<sup>ባቤ</sup>ኀለፈ<sup>ኣንቀ</sup>ወ<sup>ኬሉታ</sup>ገብአ<sup>ማእ</sup>ድኅሬሁ<sup>ንኡ ኣገ ‘ኋላ’</sup>",
+       "am": "ዝናም ኣልፎ ወደኋላው ተመለሰ",
+       "en": "The rain passed over and turned back."
+      },
+      {
+       "printed": "እም<sup>መነ</sup>ድኅረ<sup>ኋላ ኣስ</sup>ነግሠ<sup>ማእ</sup>ዳዊት<sup>የኣስ ባቤ</sup>ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>",
+       "am": "ዳዊት ከነገሠ በኋላ ሰሎሞን ነገሠ",
+       "en": "After David had reigned, Solomon reigned."
+      },
+      {
+       "lead": "እምዘ -",
+       "printed": "እምዘ<sup>በኋላኣስ</sup> ረወዩ<sup>ኣን</sup>ኣግማሊሁ<sup>የኣስባቤ</sup>ሖረ<sup>ማእ</sup>ኢያቡር<sup>ባቤ</sup>ውስተ<sup>ወደኣስ</sup>ቤተ<sup>ውስወደ</sup>ቤቱኤል<sup>ዘር</sup>",
+       "am": "ኢያቡር ግመሎቹ ከረኩ በኋላ ወደ ቤቱኤል ቤት ሄደ",
+       "en": "After his camels had drunk their fill, Iyabur went to the house of Bethuel."
+      },
+      {
+       "lead": "ከዋላ -",
+       "printed": "ይመጽእ<sup>ማእ</sup>ከዋላ<sup>ኋላ</sup>",
+       "am": "ኋላ ይመጣል",
+       "en": "He will come later."
+      },
+      {
+       "lead": "ወ -",
+       "printed": "ወ<sup>ኋላ</sup>ኀሊፎሙ<sup>ቦዝኣንቀ</sup>ኣርዳኢ<sup>የኀሊ ባቤ</sup>ሁ<sup>ዝርዝር</sup>ለ<sup>ዘር ኣያያ</sup>ዮሐንስ<sup>የኣርዘር</sup>አኀዘ<sup>ማእ</sup>ይቤሎሙ<sup>ዘንኣን</sup>ለ<sup>ተጠ</sup>ኣኅዛብ<sup>ለወደ</sup>በእንተ<sup>ስለ</sup> <sup>መን</sup>ዮሐንስ<sup>በእንወደ</sup>",
+       "am": "የዮሐንስ ተማሪዎች ካለፉ በኋላ ወገኖችን ስለ ዮሐንስ ኣላቸው(ተናገራቸው)",
+       "en": "After John's disciples had gone, he began to speak to the crowds about John."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the first ድኅረ line the ወ is labelled ኬሉታ: ኀለፈ ወገብአ is read 'having passed, it turned back'. This is the ኬሉታ use taught at the end of this lesson.",
+     "ti": "ኣብ ቀዳማይ መስመር ድኅረ እቲ ወ 'ኬሉታ' ተባሂሉ ኣሎ፤ ኀለፈ ወገብአ 'ሓሊፉ ተመልሰ' ተባሂሉ ይንበብ። እዚ ኣብ መወዳእታ እዚ ትምህርቲ ዝመጽእ ኣጠቓቕማ ኬሉታ እዩ።",
+     "am": "በመጀመሪያው የድኅረ መስመር ወ 'ኬሉታ' ተብሏል፤ ኀለፈ ወገብአ 'አልፎ ተመለሰ' ተብሎ ይነበባል። ይህ በዚህ ትምህርት መጨረሻ የሚመጣው የኬሉታ አገባብ ነው።"
+    }
+   ]
+  },
+  {
+   "id": "iske",
+   "title": "እስከ",
+   "name": {
+    "en": "Particles that mean 'until, as far as'",
+    "ti": "ክሳዕ ዝብል ትርጉም ዘለዎም ኣገባባት",
+    "am": "'እስከ' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 22,
+     "text": "እስከ የሚሆኑ ኣገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "እስከ means 'until' (in time) and 'as far as' (in place). Before a verb it is joined to it by ኣመ, 'when': እስከ ኣመ ነትገ, 'until the time it dried up'. The Amharic says it as እስከ … ድረስ.\n\nኀበ, usually 'to, where', can also mean 'as far as' before a place: ኀበ ኣድማስ, 'to the ends of the earth'. In both, the label እስከ መን shows the particle pointing to the word after it.",
+     "ti": "እስከ ብግዜ 'ክሳዕ'፣ ብቦታ ድማ 'ክሳብ … ' ማለት እዩ። ቅድሚ ግስ ብኣመ ('እንተለ ግዜ') ይተኣሳሰር፤ እስከ ኣመ ነትገ 'ክሳዕ ዝነቅጽ'። ኣምሓርኛ 'እስከ … ድረስ' ኢሉ ይገልጾ።\n\nኀበ፣ መብዛሕትኡ 'ናብ'፣ ቅድሚ ቦታ እንተመጸ 'ክሳብ' ክኸውን ይኽእል፤ ኀበ ኣድማስ 'ክሳብ ወሰን ምድሪ'። ኣብ ክልቲኡ 'እስከ መን' ዝብል ምልክት ናብቲ ዝቕጽል ቃል ከም ዘመልክት የርኢ።",
+     "am": "እስከ በጊዜ 'እስከ … ድረስ'፣ በቦታም 'እስከ' ማለት ነው። ከግሥ በፊት በኣመ ('ጊዜ') ይያያዛል፤ እስከ ኣመ ነትገ 'እስኪጎድል ድረስ'።\n\nኀበ፣ ብዙ ጊዜ 'ወደ'፣ ከቦታ በፊት ሲመጣ 'እስከ' ሊሆን ይችላል፤ ኀበ ኣድማስ 'እስከ ዓለም ዳርቻ'። በሁለቱም 'እስከ መን' የሚለው ምልክት ወደሚከተለው ቃል እንደሚያመለክት ያሳያል።"
+    },
+    {
+     "type": "examples",
+     "page": 22,
+     "items": [
+      {
+       "lead": "እስከ -",
+       "printed": "ኢተመይጠ<sup>ማእ</sup>ቋዕ<sup>ባቤ</sup>እስከ<sup>እስከ መን</sup>ኣመ<sup>እስከወደ</sup>ነትገ<sup>ኣን</sup>ማየ<sup>የነትባቤ</sup>ኣይኅ<sup>የማየ ዘር</sup>",
+       "am": "ቍራ ማይ ኣይኅ እስከ ይጐድል ድረስ ኣልተመለሰም",
+       "en": "The raven did not come back until the flood waters had gone down."
+      },
+      {
+       "printed": "ኣዳም<sup>ባቤ</sup>ወ<sup>ኣጫ</sup>ሔዋን <sup>ባቤ</sup>ኢረከቡ<sup>ማእ</sup>ግዕዛነ<sup>የኢረተደ</sup>እስከ<sup>እስከ መን</sup>ኣመ<sup>እስ ወደ</sup>ተሰቅለ<sup>ኣን</sup>እግዚእነ<sup>የተሰ ባቤ</sup>",
+       "am": "ኣዳምና ሔዋን ጌታችን እስከ ይሰቀል ድረስ ኣርነትን ኣላገኙም",
+       "en": "Adam and Eve did not find freedom until our Lord was crucified."
+      },
+      {
+       "lead": "ኀበ -",
+       "printed": "ኀበ<sup>እስከ መን</sup>ኣድማስ<sup>ኀበወደ</sup>",
+       "am": "እስከ ኣድማስ",
+       "en": "As far as the ends of the earth."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kelluta",
+   "title": "ኬሉታ",
+   "name": {
+    "en": "ኬሉታ: 'having done, being as'",
+    "ti": "ኬሉታ፤ 'ገይሩ፣ ኮይኑ'",
+    "am": "ኬሉታ፤ 'አድርጎ፣ ሆኖ'"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 22,
+     "text": "‘ኬሉታ’ የሚሆኑ ኣገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "ኬሉታ is the name for words that give the Amharic ending -ቶ/-ኦ, 'having done, being, with': ታምሞ ሞተ, 'he fell ill and died' (literally 'having fallen ill, he died'). The ኬሉታ part describes the state or the action that goes with the main verb. Its label is ኬሉታ or short ኬሉ.\n\nThe book gives six particles that make it: ምስለ ('with': 'you came with swords'), በ ('wearing'), ኢ (with a noun: 'being neither disciple nor angel'), ወ between two verbs (ሐመ ወሞተ), ዘ before a verb (ዘኣስተባዝኀ, 'by multiplying') and እንዘ before a verb ('while working wonders').",
+     "ti": "ኬሉታ ማለት ናይ ኣምሓርኛ '-ቶ/-ኦ' ትርጉም ዝህቡ ቃላት እዩ፤ ማለት 'ገይሩ፣ ኮይኑ፣ ሒዙ'። ታምሞ ሞተ 'ሓሚሙ ሞተ'። እቲ ኬሉታ ነቲ ምስ ቀንዲ ግስ ዝኸይድ ኩነታት ወይ ተግባር ይገልጽ። ምልክቱ 'ኬሉታ' ወይ ብሓጺሩ 'ኬሉ' እዩ።\n\nእቲ መጽሓፍ ሽዱሽተ ኣገባባት ይህብ፤ ምስለ ('ሒዝኩም'፤ 'ሴፍ ሒዝኩም መጻእኩም')፣ በ ('ተኸዲኖም')፣ ኢ (ምስ ስም፤ 'ተማሃራይ ኮይኑ ወይ መልኣኽ ኮይኑ')፣ ወ ኣብ መንጎ ክልተ ግሲ (ሐመ ወሞተ)፣ ዘ ቅድሚ ግስ (ዘኣስተባዝኀ 'ኣብዚሑ') ከምኡ'ውን እንዘ ቅድሚ ግስ ('ተኣምራት እናገበረ')።",
+     "am": "ኬሉታ የአማርኛውን '-ቶ/-ኦ' ትርጉም የሚሰጡ ቃላት ስም ነው፤ ማለትም 'አድርጎ፣ ሆኖ፣ ይዞ'። ታምሞ ሞተ። ኬሉታው ከዋናው ግስ ጋር አብሮ ያለውን ሁኔታ ወይም ድርጊት ይገልጻል። ምልክቱ 'ኬሉታ' ወይም በአጭሩ 'ኬሉ' ነው።\n\nመጽሐፉ ስድስት አገባቦችን ይሰጣል፤ ምስለ ('ይዛችሁ')፣ በ ('አድርገው')፣ ኢ (ከስም ጋር፤ 'ተማሪ ሆኖ መልአክም ሆኖ')፣ ወ በሁለት ግሶች መካከል (ሐመ ወሞተ)፣ ዘ ከግሥ በፊት (ዘኣስተባዝኀ 'አበዛዝቶ') እና እንዘ ከግሥ በፊት ('ተአምር እያደረገ')።"
+    },
+    {
+     "type": "examples",
+     "page": 22,
+     "items": [
+      {
+       "lead": "ምስለ -",
+       "printed": "መጻእክሙ<sup>ማእ</sup>ትእኅዙኒ<sup>ዘን ኣን</sup>ምስለ<sup>ኬሉታ</sup>መጣብሕ<sup>ምስ ወደ</sup>",
+       "am": "ትይዙኝ ዘንድ ሽተሎችን ይዛችሁ መጣችሁ",
+       "en": "You came with swords to seize me."
+      },
+      {
+       "lead": "በ -",
+       "printed": "ዔሉ<sup>ማእ</sup> በ<sup>ኬሉታ</sup>ሐሜለት<sup>በወደ</sup>ወ<sup>ኣዳጋ</sup>በ<sup>ማድ</sup>ዘብድወ<sup>በወደ</sup>ጠሊ<sup>ዘር</sup>",
+       "am": "መጠምጠምያ ኣድርገው ዞሩ የፊየል ቆዳንም ኣድርገው ዞሩ",
+       "en": "They went about wrapped in cloths and in goatskins."
+      },
+      {
+       "lead": "ኢ -",
+       "printed": "ኢ<sup>ኬሉ</sup>ረድእ<sup>የኢተለ</sup>ወ<sup>ኣዳጋ</sup>ኢ<sup>ኬሉ</sup>መልኣክ<sup>የኢተለ</sup>አድኀነ<sup>ማእ</sup>ዓለመ<sup>የአድተደ</sup>",
+       "am": "ተማሪ ሁኖ መልኣክም ሁኖ ዓለምን ያዳነ የለም",
+       "en": "No one saved the world as a disciple, nor as an angel."
+      },
+      {
+       "lead": "ወ -",
+       "printed": "ሐመ<sup>ኣን</sup>ወ<sup>ኬሉ</sup>ሞተ<sup>ማእ</sup>",
+       "am": "ታምሞ ሞተ",
+       "en": "He fell ill and died."
+      },
+      {
+       "lead": "ዘ -",
+       "printed": "ያዕቆብ<sup>የኣስተባቤ</sup>ዘ<sup>ኬሉ</sup>ኣስተባዝኀ<sup>ኣን</sup>መልአ<sup>ማእ</sup>ምድረ<sup>የመልተደ</sup>",
+       "am": "ያዕቆብ ኣበዛዝቶ ምድርን ሞላ",
+       "en": "Jacob multiplied and filled the land."
+      },
+      {
+       "lead": "እንዘ -",
+       "printed": "ዐርገ<sup>ማእ</sup>ሰማያተ<sup>ኀበወጣ</sup>እንዘ<sup>ኬሉ</sup>ይገብር<sup>ኣን</sup>ተኣምረ<sup>የይገተደ</sup>ወ<sup>ኣጫ</sup>መንክረ<sup>የይገተደ</sup>",
+       "am": "መደነቅን ተኣምርን አድርጎ ወደ ሰማያት ወጣ",
+       "en": "Working signs and wonders, he went up to the heavens."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 22,
+     "text": "ገቢር አንቀጽ(ግእዝ) ፣"
+    },
+    {
+     "type": "text",
+     "en": "Then the book shows that a plain noun or adjective can be ኬሉታ with no particle at all: it simply stands before the verb and means 'being …'. The book sorts these by the vowel order (ግእዝ, ካዕብ, ሣልስ …) of the word's last letter: ክቡረ ends in ረ (ግእዝ), ሕያዉ in ዉ (ካዕብ), ከይሲ in ሲ (ሣልስ), ነጋሤ in ሤ (ሐምስ), ዕንዚራ in ራ (ራብዕ) and መሰንቆ in ቆ (ሳብዕ). So a ኬሉታ word can end in any order; the order alone does not mark it. ሳድስ is not given.",
+     "ti": "ድሕሪኡ እቲ መጽሓፍ ስም ወይ ቅጽል ብዘይ ኣገባብ ኬሉታ ክኸውን ከም ዝኽእል የርኢ፤ ቅድሚ ግስ ደው ኢሉ 'ኮይኑ' ማለት ይኸውን። ብመሰረት ናይ መወዳእታ ፊደል ቃል (ግእዝ፣ ካዕብ፣ ሣልስ …) ይመድቦም፤ ክቡረ ብረ (ግእዝ)፣ ሕያዉ ብዉ (ካዕብ)፣ ከይሲ ብሲ (ሣልስ)፣ ነጋሤ ብሤ (ሐምስ)፣ ዕንዚራ ብራ (ራብዕ)፣ መሰንቆ ድማ ብቆ (ሳብዕ) ይዛዘሙ። ስለዚ ቃል ኬሉታ ብዝኾነ ቅርጺ ክዛዘም ይኽእል። ሳድስ ኣይተዋህበን።",
+     "am": "ከዚያም መጽሐፉ ስም ወይም ቅጽል ያለ አገባብ ኬሉታ ሊሆን እንደሚችል ያሳያል፤ ከግሡ በፊት ቆሞ 'ሆኖ' ማለት ይሆናል። በቃሉ የመጨረሻ ፊደል ቤት (ግእዝ፣ ካዕብ፣ ሣልስ …) ይመድባቸዋል፤ ክቡረ በረ (ግእዝ)፣ ሕያዉ በዉ (ካዕብ)፣ ከይሲ በሲ (ሣልስ)፣ ነጋሤ በሤ (ሐምስ)፣ ዕንዚራ በራ (ራብዕ)፣ መሰንቆ ደግሞ በቆ (ሳብዕ) ያልቃሉ። ስለዚህ የኬሉታ ቃል በማንኛውም ቤት ሊያልቅ ይችላል። ሳድስ አልተሰጠም።"
+    },
+    {
+     "type": "examples",
+     "page": 22,
+     "items": [
+      {
+       "lead": "ግእዝ -",
+       "printed": "ክቡረ<sup>ኬሉ</sup>ነግሠ<sup>ማእ</sup>ኢየሩቤል<sup>ባቤ</sup>",
+       "am": "ኢዮርቤል ከብሮ ነገሠ",
+       "en": "Iyorbel reigned in honour."
+      },
+      {
+       "lead": "ካዕብ -",
+       "printed": "ሕያዉ<sup>ኬሉ</sup>ተንሥአ<sup>ማእ</sup>",
+       "am": "ድኖ ተነሣ (ተነሣ)",
+       "en": "He rose alive."
+      },
+      {
+       "lead": "ሣልስ -",
+       "printed": "ከይሲ<sup>ኬሉ</sup>ነግሠ<sup>ማእ</sup>ሄሮድስ<sup>ባቤ</sup>",
+       "am": "ሄሮድስ እባብ ሁኖ ነገሠ",
+       "en": "Herod reigned as a serpent."
+      },
+      {
+       "lead": "ሐምስ -",
+       "printed": "ነጋሤ<sup>ኬሉ</sup>በ<sup>ማእ</sup>ሳሌም<sup>በወደ</sup>ዳዊት<sup>ባቤ</sup>",
+       "am": "ዳዊት በሳሌም ነገሠ",
+       "en": "David was king in Salem."
+      },
+      {
+       "lead": "ሳብዕ -",
+       "printed": "ዕንዚራ<sup>፩</sup>/መሰንቆ<sup>፪ ኬሉ</sup>ተዋነየ<sup>ማእ</sup>",
+       "am": "በገና አድርጎ ተጫወተ",
+       "en": "He played on the harp."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Spellings stay as printed: the Ge'ez line has ኢየሩቤል, the Amharic ኢዮርቤል. In the ሐምስ line ማእ stands over በ, not over a verb (በ is one of the binders, 'is in'). In the last line ፩ and ፪ number two choices, ዕንዚራ (ራብዕ) or መሰንቆ (ሳብዕ); the heading prints ራብዕ ፣ ሳብዕ together.",
+     "ti": "ኣጻሕፋ ከምቲ ዝተሓትመ ይጸንሕ፤ ኣብ ግእዝ ኢየሩቤል፣ ኣብ ኣምሓርኛ ኢዮርቤል። ኣብ መስመር ሐምስ 'ማእ' ኣብ ልዕሊ በ እዩ ዘሎ (በ ሓደ ካብ ማእሰርያታት እዩ፤ 'ኣብ … ኣሎ')። ኣብ ናይ መወዳእታ መስመር ፩ን ፪ን ክልተ ምርጫታት ይቖጽሩ፤ ዕንዚራ (ራብዕ) ወይ መሰንቆ (ሳብዕ)።",
+     "am": "አጻጻፉ እንደታተመው ይቆያል፤ በግእዙ ኢየሩቤል፣ በአማርኛው ኢዮርቤል። በሐምስ መስመር 'ማእ' ያለው በበ ላይ ነው (በ ከማእሰርያዎች አንዱ ነው፤ 'በ… አለ')። በመጨረሻው መስመር ፩ እና ፪ ሁለት አማራጮችን ይቆጥራሉ፤ ዕንዚራ (ራብዕ) ወይም መሰንቆ (ሳብዕ)።"
+    }
+   ]
+  },
+  {
+   "id": "ne",
+   "title": "ን",
+   "name": {
+    "en": "Particles that give the object ending -ን",
+    "ti": "ናይ ተቐባሊ ምልክት '-ን' ዝህቡ ኣገባባት",
+    "am": "'ን' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 22,
+     "text": "‘ን’ የሚሆኑ አገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "In Amharic the object of a verb takes -ን (እግዚአብሔርን). In Ge'ez several particles in front of the object do that job, and the book labels them ን: ለ, ላዕለ, በ, ውስተ and ዘ. Each still has its own picture ('to', 'upon', 'in', 'into', 'of'), but after verbs like praise, sin against, see or pierce, the Amharic simply puts -ን on the noun.\n\nWith ዘ the object is a thing owned: ዘእግዚአብሔር, 'what is God's', so the Amharic is የእግዚአብሔርን.",
+     "ti": "ኣብ ኣምሓርኛ ተቐባሊ ግስ '-ን' ይቕበል (እግዚአብሔርን)። ኣብ ግእዝ ግን ቅድሚ እቲ ተቐባሊ ዝኣትዉ ኣገባባት ነዚ ስራሕ ይሰርሑ፤ እቲ መጽሓፍ 'ን' ኢሉ ይጽውዖም፤ ለ፣ ላዕለ፣ በ፣ ውስተን ዘን። ነፍሲ ወከፎም ናቱ ትርጉም ('ን'፣ 'ኣብ ልዕሊ'፣ 'ብ'፣ 'ናብ ውሽጢ'፣ 'ናይ') ኣለዎ፤ ድሕሪ ከም ኣመስግኑ፣ በደልኩ፣ ረኣየ፣ ወግኡ ዝኣመሰሉ ግሲ ግን ኣምሓርኛ ንስሙ '-ን' ጥራይ ይውስኸሉ።\n\nምስ ዘ እቲ ተቐባሊ ናይ ሰብ ንብረት እዩ፤ ዘእግዚአብሔር 'ናይ እግዚአብሔር'፣ ስለዚ ብኣምሓርኛ 'የእግዚአብሔርን' ይበሃል።",
+     "am": "በአማርኛ የግሥ ተቀባይ '-ን' ይቀበላል (እግዚአብሔርን)። በግእዝ ግን ከተቀባዩ በፊት የሚገቡ አገባቦች ይህንን ሥራ ይሠራሉ፤ መጽሐፉ 'ን' ብሎ ይጠራቸዋል፤ ለ፣ ላዕለ፣ በ፣ ውስተና ዘ። እያንዳንዳቸው የራሳቸው ትርጉም ('ለ'፣ 'ላይ'፣ 'በ'፣ 'ወደ ውስጥ'፣ 'የ') አላቸው፤ ከእንደ አመስግኑ፣ በደልሁ፣ አየ፣ ወጉ ካሉ ግሶች በኋላ ግን አማርኛው ለስሙ '-ን' ብቻ ይጨምራል።\n\nከዘ ጋር ተቀባዩ የአንድ ሰው ገንዘብ ነው፤ ዘእግዚአብሔር 'የእግዚአብሔር'፣ ስለዚህ በአማርኛ 'የእግዚአብሔርን' ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 22,
+     "items": [
+      {
+       "lead": "ለ -",
+       "printed": "ሰብሕዎ<sup>ማእ</sup>ለ<sup>ን ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>",
+       "am": "እግዚኣብሔርን ኣመስግኑት",
+       "en": "Praise the Lord."
+      },
+      {
+       "lead": "ላዕለ",
+       "printed": "አበስኩ<sup>ማእ</sup>ላዕለ<sup>ን</sup> <sup>መን</sup>እግዚኣብሔር<sup>ላዕወደ</sup>",
+       "am": "እግዚኣብሔርን በደልሁ",
+       "en": "I have sinned against God."
+      },
+      {
+       "lead": "በ -",
+       "printed": "ወርእየት<sup>ማእ</sup>ዐይንየ<sup>ባቤ</sup>በ<sup>ን ኣስ</sup> ጸላእትየ<sup>በወደ</sup>",
+       "am": "ዐይኔ ጠላቶቼን አየች",
+       "en": "And my eye has seen my enemies."
+      },
+      {
+       "lead": "ውስተ -",
+       "printed": "ረገዙኒ<sup>ማእ</sup>ውስተ<sup>ን መን</sup>ኵልያትየ<sup>ውስወደ</sup>",
+       "am": "ኵልያቴን ወጉኝ",
+       "en": "They pierced my kidneys."
+      },
+      {
+       "lead": "ዘ -",
+       "printed": "ሀቡ<sup>ማእ</sup>ዘ <sup>የሀተደ</sup>እግዚኣብሔር<sup>የዘዘር</sup>ለ<sup>አቀ</sup>እግዚኣብሔር<sup>ለወደ</sup>ወ<sup>አዳጋ</sup>ዘ<sup>የሀቡ ተደ</sup>ቄሣር<sup>የዘዘር</sup>ለ<sup>አቀ</sup>ቄሣር<sup>ለወደ</sup>",
+       "am": "የእግዚኣብሔርን ለእግዚኣብሔር ስጡ፣ የቄሣርንም ለቄሣር ስጡ",
+       "en": "Give to God what is God's, and to Caesar what is Caesar's."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The book prints this group after ኬሉታ with no lesson of its own, so it is kept here. In the ዘ line ዘ is labelled by its role (ተደ, the object) rather than ን; the ን shows only in the Amharic የእግዚኣብሔርን.",
+     "ti": "እዚ ጉጅለ ድሕሪ ኬሉታ ብዘይ ናቱ ትምህርቲ ስለ ዝተጻሕፈ ኣብዚ ተቐሚጡ። ኣብ መስመር ዘ፣ ዘ ብ'ን' ዘይኮነስ ብተራኡ (ተደ) እዩ ተመልኪቱ፤ 'ን' ኣብ ኣምሓርኛ 'የእግዚኣብሔርን' ጥራይ ይርአ።",
+     "am": "ይህ ክፍል ከኬሉታ በኋላ የራሱ ትምህርት ሳይኖረው ስለታተመ እዚህ ተቀምጧል። በዘ መስመር ዘ በ'ን' ሳይሆን በሚናው (ተደ) ተለክቷል፤ 'ን' የሚታየው በአማርኛው 'የእግዚኣብሔርን' ብቻ ነው።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-fit-hwala-1",
+  "agebab-fit-hwala-2",
+  "agebab-fit-hwala-3"
+ ]
+}

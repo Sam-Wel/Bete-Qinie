@@ -1,0 +1,226 @@
+{
+ "id": "qine",
+ "title": "ቅኔ",
+ "name": {
+  "en": "What ቅኔ means",
+  "ti": "ቅኔ እንታይ ማለት እዩ",
+  "am": "ቅኔ ምን ማለት ነው"
+ },
+ "pages": [
+  1
+ ],
+ "summary": {
+  "en": "The book opens with a question: what does ቅኔ mean? Its answer: 'praise' (ምስጋና) or 'dominion' (ግዛት), and it proves each meaning with a verse where the verb ቀነየ is used. Then it says ቅኔ is likened to nine things, from a ladder to a rope.",
+  "ti": "እቲ መጽሓፍ ብሕቶ ይጅምር፤ ቅኔ እንታይ ማለት እዩ? መልሱ፡ 'ምስጋና' ወይ 'ግዛት' እዩ፤ ነፍሲ ወከፍ ትርጉም ድማ ግስ ቀነየ ብዝተጠቕመሉ ጥቕሲ የረጋግጾ። ደሓር ቅኔ ብትሽዓተ ነገራት ከም ዝምሰል ይነግር፤ ካብ መሳልል ክሳብ ገመድ።",
+  "am": "መጽሐፉ በጥያቄ ይጀምራል፤ ቅኔ ምን ማለት ነው? መልሱ፡ 'ምስጋና' ወይም 'ግዛት' ነው፤ እያንዳንዱን ትርጉም ቀነየ የሚለው ግስ በገባበት ጥቅስ ያስረዳል። ከዚያም ቅኔ በዘጠኝ ነገሮች እንደሚመሰል ይናገራል፤ ከመሰላል እስከ ገመድ።"
+ },
+ "sections": [
+  {
+   "id": "opening",
+   "title": "በስመ አብ",
+   "name": {
+    "en": "The opening blessing",
+    "ti": "መኽፈቲ ቡራኬ",
+    "am": "የመክፈቻ ቡራኬ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 1,
+     "text": "በስመኣብ ወወልድ ወመንፈስ ቅዱስ ኣሓዱ ኣምላክ ኣሜን"
+    },
+    {
+     "type": "book",
+     "page": 1,
+     "text": "ንዌጥን በረዲኤተ አግዚኣብሔር ጽሒፈ መጽሓፈ ኣገባብ ።"
+    },
+    {
+     "type": "text",
+     "en": "Like every church book, this one opens with the blessing: 'In the name of the Father, the Son and the Holy Spirit, one God, Amen.' Then: 'With the help of God we begin to write the Book of አገባብ.' ንዌጥን is 'we begin' (from ወጠነ), ጽሒፈ 'to write' is the ንኡስ አንቀጽ of ጸሐፈ, and መጽሓፈ is in ግዕዝ because it is the object of ጽሒፈ.",
+     "ti": "ከም ኩሉ መጽሓፍ ቤተ ክርስቲያን፣ እዚ'ውን ብቡራኬ ይጅምር፤ 'ብስም ኣብ ወወልድ ወመንፈስ ቅዱስ ሓደ ኣምላኽ ኣሜን።' ቀጺሉ፤ 'ብሓገዝ እግዚኣብሔር መጽሓፍ ኣገባብ ክንጽሕፍ ንጅምር።' ንዌጥን 'ንጅምር' እዩ (ካብ ወጠነ)፣ ጽሒፈ 'ምጽሓፍ' ንኡስ አንቀጽ ናይ ጸሐፈ እዩ፣ መጽሓፈ ድማ ናይ ጽሒፈ ተደራጊ ስለ ዝኾነ ብግዕዝ ይውድእ።",
+     "am": "እንደ ማንኛውም የቤተ ክርስቲያን መጽሐፍ፣ ይህም በቡራኬ ይከፈታል፤ 'በአብ በወልድ በመንፈስ ቅዱስ ስም፣ አንድ አምላክ፣ አሜን።' ቀጥሎም፤ 'በእግዚአብሔር ርዳታ የአገባብን መጽሐፍ መጻፍ እንጀምራለን።' ንዌጥን 'እንጀምራለን' ነው (ከወጠነ)፣ ጽሒፈ 'መጻፍ' የጸሐፈ ንኡስ አንቀጽ ነው፣ መጽሓፈ ደግሞ የጽሒፈ ተደራጊ ስለሆነ በግዕዝ ይጨርሳል።"
+    },
+    {
+     "type": "note",
+     "en": "Spellings as printed: በረዲኤተ (usually በረድኤተ) and አግዚኣብሔር with አ (usually እግዚአብሔር).",
+     "ti": "ኣጻሕፋ ከምቲ ዝተጻሕፈ፤ በረዲኤተ (ብልምዲ በረድኤተ) ከምኡ'ውን አግዚኣብሔር ብአ (ብልምዲ እግዚአብሔር)።",
+     "am": "አጻጻፉ እንደ ተጻፈ፤ በረዲኤተ (በተለምዶ በረድኤተ) እና አግዚኣብሔር በአ (በተለምዶ እግዚአብሔር)።"
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "title": "ቅኔ ማለት",
+   "name": {
+    "en": "Praise and dominion",
+    "ti": "ምስጋናን ግዛትን",
+    "am": "ምስጋናና ግዛት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 1,
+     "text": "ጥያቄ፣ ቅኔ ማለት ምን ማለት ነው? ቅኔ ማለት ‘ምስጋና’ ወይም ‘ግዛት’ ማለት ነው።"
+    },
+    {
+     "type": "text",
+     "en": "ቅኔ is a noun from the Ge'ez verb ቀነየ, which means both 'to serve' and 'to subdue, to rule over'. So the book gives the word two meanings: ምስጋና, the praise and service offered to God, and ግዛት, dominion, the hold a master has over a servant.\n\nIt does not just state this: for each meaning it quotes a verse where the verb itself appears.",
+     "ti": "ቅኔ ካብ ግእዝ ግስ ቀነየ ዝመጸ ስም እዩ፤ ቀነየ ድማ 'ኣገልገለ' ከምኡ'ውን 'ገዝአ፣ ኣግዝአ' ማለት እዩ። ስለዚ እቲ መጽሓፍ ነዚ ቃል ክልተ ትርጉም ይህቦ፤ ምስጋና፣ ማለት ንእግዚኣብሔር ዝቐርብ ውዳሰን ኣገልግሎትን፤ ግዛት ድማ፣ ጐይታ ኣብ ልዕሊ ባርያኡ ዘለዎ ስልጣን።\n\nብቓል ጥራይ ኣይገደፎን፤ ንነፍሲ ወከፍ ትርጉም እቲ ግስ ዝተረኽበሉ ጥቕሲ ይጠቕስ።",
+     "am": "ቅኔ ከግእዙ ግስ ቀነየ የወጣ ስም ነው፤ ቀነየ ደግሞ 'አገለገለ' እንዲሁም 'ገዛ፣ አስገዛ' ማለት ነው። ስለዚህ መጽሐፉ ለቃሉ ሁለት ትርጉም ይሰጠዋል፤ ምስጋና፣ ማለትም ለእግዚአብሔር የሚቀርብ ውዳሴና አገልግሎት፤ ግዛት ደግሞ፣ ጌታ በአገልጋዩ ላይ ያለው ሥልጣን።\n\nዝም ብሎ አይናገርም፤ ለእያንዳንዱ ትርጉም ግሱ የገባበትን ጥቅስ ይጠቅሳል።"
+    },
+    {
+     "type": "book",
+     "page": 1,
+     "text": "ምስጋና ለማለት ‘ተቀነዩ ለእግዚኣብሔር በፍርኀት’ ሲል ይገግኛል።(መዝ ፪፣፲፩)"
+    },
+    {
+     "type": "text",
+     "en": "Psalm 2:11, 'Serve the Lord with fear.' Here ተቀነዩ is a command to all: give yourselves to God's service. Serving God is praising Him, so ቅኔ in this sense is praise.",
+     "ti": "መዝሙር ፪፥፲፩፣ 'ንእግዚኣብሔር ብፍርሃት ኣገልግልዎ።' ኣብዚ ተቀነዩ ትእዛዝ እዩ፤ ንኣገልግሎት እግዚኣብሔር ተወፈዩ ማለት እዩ። ንእግዚኣብሔር ምግልጋል ከኣ ምምስጋኑ እዩ፤ ስለዚ ብኸምዚ ትርጉም ቅኔ ምስጋና እዩ።",
+     "am": "መዝሙር ፪፥፲፩፣ 'ለእግዚአብሔር በፍርሃት ተገዙ።' እዚህ ተቀነዩ ትእዛዝ ነው፤ ለእግዚአብሔር አገልግሎት ራሳችሁን ስጡ ማለት ነው። እግዚአብሔርን ማገልገል ደግሞ ማመስገን ነው፤ ስለዚህ በዚህ ትርጉም ቅኔ ምስጋና ነው።"
+    },
+    {
+     "type": "note",
+     "en": "ይገግኛል is a typing slip for ይገኛል 'is found', as the next sentence has it (issues.md, item 2). It is kept as printed.",
+     "ti": "ይገግኛል ናይ ጽሕፈት ጌጋ እዩ፤ ከም ኣብቲ ዝቕጽል ሓረግ ይገኛል ('ይርከብ') ክኸውን ነይሩ (issues.md፣ ፪)። ከም ዝተሓትመ ተገዲፉ ኣሎ።",
+     "am": "ይገግኛል የትየባ ስሕተት ነው፤ በሚቀጥለው ዓረፍተ ነገር እንዳለው ይገኛል መሆን ነበረበት (issues.md፣ ፪)። እንደታተመ ተትቷል።"
+    },
+    {
+     "type": "book",
+     "page": 1,
+     "text": "ግዛት ለማለት ደግሞ ‘ቀነዮሙ ሞት ለእለሂ ኣበሱ ወለእለሂ ኢኣበሱ’ ሲል ይገኛል።(ሮም፣፭፡፲፬)።"
+    },
+    {
+     "type": "text",
+     "en": "Romans 5:14, 'Death ruled over those who sinned and over those who did not sin.' Here ቀነዮሙ means 'subdued them, held them in its power': death is the master and all people are under it. So ቅኔ in this sense is dominion.",
+     "ti": "ሮሜ ፭፥፲፬፣ 'ሞት ነቶም ዝበደሉን ነቶም ዘይበደሉን ገዝኦም።' ኣብዚ ቀነዮሙ 'ኣግዚኦም፣ ኣብ ትሕቲ ስልጣኑ ኣእትዩዎም' ማለት እዩ፤ ሞት ጐይታ ኮይኑ ኩሉ ሰብ ኣብ ትሕቲኡ እዩ። ስለዚ ብኸምዚ ትርጉም ቅኔ ግዛት እዩ።",
+     "am": "ሮሜ ፭፥፲፬፣ 'ሞት የበደሉትንም ያልበደሉትንም ገዛቸው።' እዚህ ቀነዮሙ 'አስገዛቸው፣ በሥልጣኑ ሥር አደረጋቸው' ማለት ነው፤ ሞት ጌታ ሆኖ ሰው ሁሉ ከሥሩ ነው። ስለዚህ በዚህ ትርጉም ቅኔ ግዛት ነው።"
+    }
+   ]
+  },
+  {
+   "id": "similes",
+   "title": "ቅኔ በ ፱ ይመሰላል",
+   "name": {
+    "en": "Nine likenesses of ቅኔ",
+    "ti": "ቅኔ ብትሽዓተ ይምሰል",
+    "am": "ቅኔ በዘጠኝ ይመሰላል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 1,
+     "text": "ቅኔ በ ፱ ይመሰላል፣ እርሳቸው ደግሞ ፩ ሰዋስው ፪ ድልድል ፫ ተራራ ፬ መርከብ ፭ ጐደና ፮ ገበያ ፯ መስተዋት ፰ መብራት ፱ ገመድ ናቸው።"
+    },
+    {
+     "type": "text",
+     "en": "The church schools teach ቅኔ through pictures. The book lists nine things ቅኔ is likened to, but only names them; it does not say how each one fits. Most are things that carry, join or show the way: a ladder and a bridge lead you across or up, a ship carries, a road leads, a mirror and a lamp let you see, a rope binds. The lesson leaves the meaning of each picture to the teacher, as the book does.",
+     "ti": "ኣብያተ ትምህርቲ ቤተ ክርስቲያን ንቅኔ ብምስልታት ይምህርዎ። እቲ መጽሓፍ ቅኔ ዝምሰለሎም ትሽዓተ ነገራት ይዝርዝር፣ ስሞም ጥራይ ግን ይህብ፤ ነፍሲ ወከፍ ብኸመይ ከም ዝሰማማዕ ኣይገልጽን። መብዛሕትኦም ዘሰጋግሩ፣ ዘራኽቡ ወይ መገዲ ዘርእዩ እዮም፤ መሳልልን ድልድልን የሰጋግሩ ወይ የደይቡ፣ መርከብ ትስከም፣ መገዲ ይመርሕ፣ መስትያትን መብራህትን የርእዩ፣ ገመድ ይኣስር። ከምቲ መጽሓፍ፣ ትርጉም ነፍሲ ወከፍ ምስሊ ንመምህር ይግደፍ።",
+     "am": "የቤተ ክርስቲያን ትምህርት ቤቶች ቅኔን በምሳሌዎች ያስተምሩታል። መጽሐፉ ቅኔ የሚመሰልባቸውን ዘጠኝ ነገሮች ይዘረዝራል፤ ግን ስማቸውን ብቻ ይሰጣል፤ እያንዳንዱ እንዴት እንደሚስማማ አይገልጽም። አብዛኞቹ የሚያሻግሩ፣ የሚያገናኙ ወይም መንገድ የሚያሳዩ ናቸው፤ መሰላልና ድልድይ ያሻግራሉ ወይም ያወጣሉ፣ መርከብ ትሸከማለች፣ መንገድ ይመራል፣ መስታወትና መብራት ያሳያሉ፣ ገመድ ያስራል። እንደ መጽሐፉ፣ የእያንዳንዱ ምሳሌ ትርጉም ለመምህሩ ይተዋል።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "",
+      {
+       "en": "Likened to",
+       "ti": "ዝምሰለሉ",
+       "am": "የሚመሰልበት"
+      },
+      {
+       "en": "Meaning",
+       "ti": "ትርጉም",
+       "am": "ትርጉም"
+      }
+     ],
+     "rows": [
+      [
+       "፩",
+       "ሰዋስው",
+       {
+        "en": "a ladder",
+        "ti": "መሳልል",
+        "am": "መሰላል"
+       }
+      ],
+      [
+       "፪",
+       "ድልድል",
+       {
+        "en": "a bridge",
+        "ti": "ድልድል",
+        "am": "ድልድይ"
+       }
+      ],
+      [
+       "፫",
+       "ተራራ",
+       {
+        "en": "a mountain",
+        "ti": "ጎቦ",
+        "am": "ተራራ"
+       }
+      ],
+      [
+       "፬",
+       "መርከብ",
+       {
+        "en": "a ship",
+        "ti": "መርከብ",
+        "am": "መርከብ"
+       }
+      ],
+      [
+       "፭",
+       "ጐደና",
+       {
+        "en": "a road",
+        "ti": "ጽርግያ፣ መገዲ",
+        "am": "መንገድ"
+       }
+      ],
+      [
+       "፮",
+       "ገበያ",
+       {
+        "en": "a market",
+        "ti": "ዕዳጋ",
+        "am": "ገበያ"
+       }
+      ],
+      [
+       "፯",
+       "መስተዋት",
+       {
+        "en": "a mirror",
+        "ti": "መስትያት",
+        "am": "መስታወት"
+       }
+      ],
+      [
+       "፰",
+       "መብራት",
+       {
+        "en": "a lamp",
+        "ti": "መብራህቲ",
+        "am": "መብራት"
+       }
+      ],
+      [
+       "፱",
+       "ገመድ",
+       {
+        "en": "a rope",
+        "ti": "ገመድ",
+        "am": "ገመድ"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-qine-1"
+ ]
+}

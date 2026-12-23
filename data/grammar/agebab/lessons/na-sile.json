@@ -1,0 +1,346 @@
+{
+ "id": "na-sile",
+ "title": "ና፣ ስለ",
+ "name": {
+  "en": "Particles read ‘ና’ and ‘ስለ’",
+  "ti": "ብ‘ና’ን ብ‘ስለ’ን ዝትርጎሙ ኣገባባት",
+  "am": "በ‘ና’ና በ‘ስለ’ የሚተረጎሙ አገባቦች"
+ },
+ "pages": [
+  15,
+  16
+ ],
+ "summary": {
+  "en": "The book sorts particles by the Amharic word they are read with. Five are read ‘ና’: እስመ, አምጣነ and ኣኮኑ 'for, since', ሰ in '… let alone …', and ወ 'and'. Sixteen are read ‘ስለ’ 'because of', in three groups: eight that take ዘ and open a reason clause (በእንተ ዘ …), three that open it straight onto a past verb (እስመ ርእየ …), and five that govern a noun, 'in return for' (ቤዛ ኣዳም). Last, በእንተ + a person means 'so that he is pleased, or not'.",
+  "ti": "እቲ መጽሓፍ ነቶም ኣገባባት ብዝትርጎምሉ ናይ ኣምሓርኛ ቃል ይመድቦም። ሓሙሽተ ብ‘ና’ ይትርጎሙ፤ እስመ፣ አምጣነን ኣኮኑን 'ምኽንያቱ'፣ ሰ ኣብ '… ይትረፍ'ሲ …'፣ ወ ድማ 'ን'። ዓሰርተ ሽዱሽተ ብ‘ስለ’ ይትርጎሙ፣ ኣብ ሰለስተ ጉጅለ፤ ሸሞንተ ዘ ሒዞም ናይ ምኽንያት ንኡስ ሓረግ ዝኸፍቱ (በእንተ ዘ …)፣ ሰለስተ ብቐጥታ ናብ ሓላፊ ግሲ ዝኸፍቱ (እስመ ርእየ …)፣ ሓሙሽተ ድማ ንስም ዝገዝኡ 'ኣብ ክንዲ' (ቤዛ ኣዳም)። ኣብ መወዳእታ በእንተ ምስ ሰብ 'ምእንቲ ኽሕጎስ ወይ ከይሕጎስ' ማለት እዩ።",
+  "am": "መጽሐፉ አገባቦችን በሚተረጎሙበት የአማርኛ ቃል ይመድባቸዋል። አምስቱ በ‘ና’ ይተረጎማሉ፤ እስመ፣ አምጣነና ኣኮኑ 'ምክንያቱም'፣ ሰ በ'… ይቅርና …'፣ ወ ደግሞ 'እና'። አሥራ ስድስቱ በ‘ስለ’ ይተረጎማሉ፤ በሦስት ምድብ፤ ስምንቱ ዘን ይዘው የምክንያት ንኡስ ሐረግ የሚከፍቱ (በእንተ ዘ …)፣ ሦስቱ በቀጥታ ወደ ኃላፊ ግስ የሚከፍቱ (እስመ ርእየ …)፣ አምስቱ ደግሞ ስምን የሚገዙ 'በ… ፈንታ' (ቤዛ ኣዳም)። በመጨረሻ በእንተ ከሰው ጋር 'ደስ እንዲለው ወይም እንዳይለው' ማለት ነው።"
+ },
+ "sections": [
+  {
+   "id": "na",
+   "title": "‘ና’ የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ና’",
+    "ti": "ብ‘ና’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ና’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 15,
+     "text": "‘ና’ የሚሆኑ አገባቦች ፭ ናቸው ፣"
+    },
+    {
+     "type": "text",
+     "en": "The book now sorts particles by the Amharic word a teacher gives for them when reading a Ge'ez line aloud. Five are read as ‘ና’. Amharic ‘ና’ has two jobs, and both are here: at the end of a clause it means 'for, since' (ይቆማሉና 'for they stand'), and between two nouns it means 'and' (ሚካኤልና ገብርኤል). እስመ, አምጣነ and ኣኮኑ give the first, ሰ gives ‘ይቅርና’ 'let alone', and ወ gives the second.\n\nIn the labels, a particle that opens its own clause is marked አስ (አስረጂ), and the verb of that clause is አንቀ, not ማእ: the sentence is still bound by its main verb. So እስመ<sup>ና አስ</sup> reads: 'this word means ና, and it opens a clause'.",
+     "ti": "እቲ መጽሓፍ ሕጂ ነቶም ኣገባባት፣ መምህር ንግእዝ ሓረግ ክትርጉም ከሎ ብዝህቦም ናይ ኣምሓርኛ ቃል ይመድቦም። ሓሙሽተ ብ‘ና’ ይትርጎሙ። ናይ ኣምሓርኛ ‘ና’ ክልተ ስራሕ ኣለዎ፣ ክልቲኡ ድማ ኣብዚ ኣሎ፤ ኣብ መወዳእታ ሓረግ 'ምኽንያቱ' ማለት እዩ (ይቆማሉና 'ስለ ዝቖሙ')፣ ኣብ መንጎ ክልተ ስማት ድማ 'ን' ማለት እዩ (ሚካኤልና ገብርኤል 'ሚካኤልን ገብርኤልን')። እስመ፣ አምጣነን ኣኮኑን ነቲ ቀዳማይ፣ ሰ ‘ይቅርና’ ('ይትረፍ'ሲ)፣ ወ ድማ ነቲ ካልኣይ ይህቡ።\n\nኣብቶም ምልክታት፣ ናይ ገዛእ ርእሱ ንኡስ ሓረግ ዝኸፍት ኣገባብ 'አስ' (አስረጂ) ይበሃል፣ ግሲ ናይቲ ንኡስ ሓረግ ድማ 'አንቀ' እምበር 'ማእ' ኣይኮነን፤ ሓረግ ዝእሰር ብቀንዲ ግሱ እዩ። ስለዚ እስመ<sup>ና አስ</sup> 'እዚ ቃል ና ማለት እዩ፣ ንኡስ ሓረግ ድማ ይኸፍት' ተባሂሉ ይንበብ።",
+     "am": "መጽሐፉ አሁን አገባቦችን መምህር የግእዝን ሐረግ ሲተረጉም በሚሰጣቸው የአማርኛ ቃል ይመድባቸዋል። አምስቱ በ‘ና’ ይተረጎማሉ። የአማርኛው ‘ና’ ሁለት ሥራ አለው፤ ሁለቱም እዚህ አሉ፤ በሐረግ መጨረሻ 'ምክንያቱም' ማለት ነው (ይቆማሉና)፣ በሁለት ስሞች መካከል ደግሞ 'እና' ማለት ነው (ሚካኤልና ገብርኤል)። እስመ፣ አምጣነና ኣኮኑ የመጀመሪያውን፣ ሰ ‘ይቅርና’ን፣ ወ ደግሞ ሁለተኛውን ይሰጣሉ።\n\nበምልክቶቹ፣ የራሱን ንኡስ ሐረግ የሚከፍት አገባብ 'አስ' (አስረጂ) ይባላል፤ የዚያ ንኡስ ሐረግ ግስ ደግሞ 'አንቀ' እንጂ 'ማእ' አይደለም፤ ዓረፍተ ነገሩ የሚታሰረው በዋናው ግስ ነው። ስለዚህ እስመ<sup>ና አስ</sup> 'ይህ ቃል ና ማለት ነው፣ ንኡስ ሐረግም ይከፍታል' ተብሎ ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 15,
+     "items": [
+      {
+       "lead": "፩, እስመ -",
+       "printed": "ብጹዓን<sup>መማእ</sup>ጻድቃን<sup>ባቤ</sup>እስመ<sup>ና አስ</sup>እሙንቱ<sup>የጻድ አጸፋ</sup>ይቀውሙ<sup>አንቀ</sup>በ<sup>ማድ</sup>የማነ<sup>በወደ</sup>ክርስቶስ<sup>ዘር</sup>",
+       "am": "ጻድቃን የተመሰገኑ ናቸው በክርስቶስ ቀኝ ይቆማሉና የተመሰገኑ ናቸው",
+       "en": "Blessed are the righteous, for they will stand at the right hand of Christ."
+      },
+      {
+       "lead": "፪, አምጣነ -",
+       "printed": "ሰማዕት<sup>ባቤ</sup>ኢ<sup>አሉታ</sup>ይፈርሁ<sup>ማእ</sup>ሞተ<sup>የኢፈተደ</sup>ሥጋ<sup>የሞተዘር</sup>አምጣነ<sup>አስ</sup>ይሬእይዋ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>መንግሥተ<sup>ለወደ</sup>ሰማያት<sup>ዘር</sup>",
+       "am": "ምስክሮች የሥጋ ሞትን አይፈሩም በተስፋ የሰማያት መንግሥትን ያዩዋታልና",
+       "en": "The martyrs do not fear the death of the body, for in hope they see the kingdom of heaven."
+      },
+      {
+       "lead": "፫ ኣኮኑ -",
+       "printed": "ኣኮኑ<sup>ና አስ</sup>ልዑል<sup>የእግዚ ቅ</sup>እግዚኣብሔር<sup>ባቤ</sup>ይሴባሕ<sup>ማእ</sup>በ<sup>ተራዳኝ</sup>ኀበ<sup>ዘንድ</sup>ልዑላን<sup>ኀበወደ</sup>",
+       "am": "እግዚኣብሔር ታላቅ ነውና በታላላቆች ዘንድ ይመሰገናል",
+       "en": "Since God is exalted, he is praised among the exalted ones."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "In all three the ‘ና’ clause gives the reason, and the main verb binds the sentence. The first sentence has no verb: ብጹዓን 'blessed (are)' closes it, so it is labelled መማእ, a መመርመሪያ ማእሰርያ (see ማእሰርያ, p9). The Amharic repeats 'የተመሰገኑ ናቸው' at the end, the way a teacher turns the line back to its binder. እሙንቱ 'they' is labelled the አጸፋ of ጻድቃን: it takes the subject up again inside the clause. In the third, ኣኮኑ comes first and the reason (God is exalted) has no verb of its own; ልዑል is labelled the ቅጽል of እግዚ(ኣብሔር), and the ‘ነው’ is supplied in the Amharic.",
+     "ti": "ኣብ ሰለስቲኦም፣ እቲ ብ‘ና’ ዝኽፈት ንኡስ ሓረግ ምኽንያት ይህብ፣ ቀንዲ ግሲ ድማ ንሓረግ ይኣስሮ። ቀዳማይ ሓረግ ግሲ የብሉን፤ ብጹዓን ይዓጽዎ፣ ስለዚ 'መማእ' (መመርመሪያ ማእሰርያ) ተባሂሉ ተመልኪቱ (ርአ ማእሰርያ፣ ገጽ 9)። እቲ ኣምሓርኛ ኣብ መወዳእታ 'የተመሰገኑ ናቸው' ይደግሞ፣ ከምቲ መምህር ንሓረግ ናብ ማእሰርያኡ ዝመልሶ። እሙንቱ 'ንሳቶም' ናይ ጻድቃን አጸፋ ተባሂሉ፤ ነቲ ባለቤት ኣብቲ ንኡስ ሓረግ ይደግሞ። ኣብቲ ሳልሳይ፣ ኣኮኑ ቅድሚት ይመጽእ፣ እቲ ምኽንያት (እግዚኣብሔር ልዑል ምዃኑ) ግሲ የብሉን፤ ልዑል ናይ እግዚ(ኣብሔር) ቅጽል ተባሂሉ፣ 'ነው' ድማ ኣብ ኣምሓርኛ ይውሰኽ።",
+     "am": "በሦስቱም፣ በ‘ና’ የሚከፈተው ንኡስ ሐረግ ምክንያቱን ይሰጣል፤ ዋናው ግስ ደግሞ ዓረፍተ ነገሩን ያስራል። የመጀመሪያው ሐረግ ግስ የለውም፤ ብጹዓን ይዘጋዋል፤ ስለዚህ 'መማእ' (መመርመሪያ ማእሰርያ) ተብሎ ተመልክቷል (ማእሰርያን ገጽ 9 ይመልከቱ)። አማርኛው መምህር ሐረጉን ወደ ማእሰርያው እንደሚመልሰው በመጨረሻ 'የተመሰገኑ ናቸው' ብሎ ይደግማል። እሙንቱ 'እነርሱ' የጻድቃን አጸፋ ተብሏል፤ ባለቤቱን በንኡሱ ሐረግ ውስጥ መልሶ ይጠራዋል። በሦስተኛው ኣኮኑ ፊት ይመጣል፤ ምክንያቱ (እግዚኣብሔር ልዑል መሆኑ) የራሱ ግስ የለውም፤ ልዑል የእግዚ(ኣብሔር) ቅጽል ተብሏል፤ 'ነው' በአማርኛው ይጨመራል።"
+    },
+    {
+     "type": "book",
+     "page": 15,
+     "text": "ና ሲሆን ፫ ነገር ይዞ ነው፣ ፩ ኢ ፣ አልቦ ፣ አኮ ማእሰርያ ኣድርጎ፣"
+    },
+    {
+     "type": "text",
+     "en": "፬ ሰ. The enclitic ሰ is read ‘ና’ only in one build, ‘… let alone …’ (Amharic ይቅርና), and the book gives three conditions for it. ፩ The sentence is bound by a negative: ኢ, አልቦ or አኮ, and 'this' is said ዝንቱ, not ዝ. ፪ It takes the ትእዛዝ (jussive) of a verb of being left or being much: በዝሐ, ጸንሐ, ተረስዐ, ተኀድገ, ተርፈ (here ይትርፍ 'let it be left aside'). ፫ Or you put in ይኩን (with a ተገብሮ verb) or ይትረሰይ (with a ገቢር verb), and you make the second half stronger with ጥቀ 'even'.\n\nIn the example the negative ኢፈጸሙ binds, ዝንቱ ሰ ይትርፍ 'let this be left aside', and ጥቀ … ኢፈጸሙ says the second, bigger failure. The second ኢፈጸሙ is labelled አዳማ: it repeats the binder.",
+     "ti": "፬ ሰ። እቲ ኣብ መወዳእታ ቃል ዝልጠፍ ሰ ብ‘ና’ ዝትርጎም ኣብ ሓደ ኣቀማምጣ ጥራይ እዩ፤ '… ይትረፍ'ሲ …' (ኣምሓርኛ ይቅርና)፣ እቲ መጽሓፍ ድማ ሰለስተ ኩነታት ይህብ። ፩ ሓረግ ብኣሉታ ይእሰር፤ ኢ፣ አልቦ ወይ አኮ፣ 'እዚ' ድማ ዝ ዘይኮነስ ዝንቱ ይበሃል። ፪ ናይ ምትራፍ ወይ ምብዛሕ ግሲ ብትእዛዝ ይሕዝ፤ በዝሐ፣ ጸንሐ፣ ተረስዐ፣ ተኀድገ፣ ተርፈ (ኣብዚ ይትርፍ 'ይትረፍ')። ፫ ወይ ድማ ይኩን (ምስ ተገብሮ ግሲ) ወይ ይትረሰይ (ምስ ገቢር ግሲ) ተእትው፣ ነቲ ካልኣይ ፍርቂ ድማ ብጥቀ 'እኳ' ተጋንኖ።\n\nኣብቲ ኣብነት ኣሉታዊ ኢፈጸሙ ይኣስር፣ ዝንቱ ሰ ይትርፍ 'እዚ'ሲ ይትረፍ'፣ ጥቀ … ኢፈጸሙ ድማ ነቲ ዝዓበየ ጉድለት ይነግር። እቲ ካልኣይ ኢፈጸሙ 'አዳማ' ተባሂሉ፤ ነቲ ማእሰርያ ይደግሞ።",
+     "am": "፬ ሰ። በቃል መጨረሻ የሚጣበቀው ሰ በ‘ና’ የሚተረጎመው በአንድ አወቃቀር ብቻ ነው፤ '… ይቅርና …'፤ መጽሐፉም ሦስት ሁኔታዎችን ይሰጣል። ፩ ዓረፍተ ነገሩ በአሉታ ይታሰራል፤ ኢ፣ አልቦ ወይም አኮ፤ 'ይህ' ደግሞ ዝ ሳይሆን ዝንቱ ይባላል። ፪ የመቅረት ወይም የመብዛት ግስን በትእዛዝ ይይዛል፤ በዝሐ፣ ጸንሐ፣ ተረስዐ፣ ተኀድገ፣ ተርፈ (እዚህ ይትርፍ 'ይቅር')። ፫ ወይም ይኩን (ከተገብሮ ግስ ጋር) ወይም ይትረሰይ (ከገቢር ግስ ጋር) አስገብተህ ሁለተኛውን አጋማሽ በጥቀ 'እንኳን' ታጋንነዋለህ።\n\nበምሳሌው አሉታው ኢፈጸሙ ያስራል፤ ዝንቱ ሰ ይትርፍ 'ይህስ ይቅር'፤ ጥቀ … ኢፈጸሙ ደግሞ የበለጠውን ጉድለት ይናገራል። ሁለተኛው ኢፈጸሙ 'አዳማ' ተብሏል፤ ማእሰርያውን ይደግማል።"
+    },
+    {
+     "type": "examples",
+     "page": 15,
+     "items": [
+      {
+       "printed": "ኢፈጸሙ<sup>ማእ</sup>አይሁድ<sup>ባቤ</sup> ሕገ<sup>የኢፈተደ</sup>ወንጌል<sup>ዘር</sup>ዝንቱ<sup>የይትር ባቤ</sup>ሰ<sup>ዋዌ አደራ</sup> ይትርፍ<sup>አንቀ</sup>ሕገ<sup>የኢፈ</sup> <sup>ተደ</sup>ኦሪት<sup>ዘር</sup>ጥቀ<sup>አጓ</sup>ኢፈጸሙ<sup>አዳማ</sup>",
+       "am": "አይሁድ የወንጌል ሕግን አልፈጸሙም ይህስ ይቅርና የኦሪት ሕግን እንኳን አልፈጸሙም",
+       "en": "The Jews did not keep the law of the Gospel; let alone that, they did not even keep the law of the Torah.",
+       "question": "agebab-na-sile-1"
+      },
+      {
+       "lead": "፭ ወ ፣",
+       "printed": "ሚካኤል<sup>ባቤ</sup>ወ<sup>አጫ</sup>ገብርኤል<sup>ባቤ</sup>መጽኡ<sup>ማእ</sup>",
+       "am": "ሚካኤልና ገብርኤል መጡ",
+       "en": "Michael and Gabriel came."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "፭ ወ as አጫፋሪ, 'joiner', is the ‘ና’ of 'and': it links two nouns that share one verb, and both are labelled ባቤ. (Before a verb, ወ is read otherwise; those uses come later in the book.)",
+     "ti": "፭ ወ ከም አጫፋሪ፣ ናይ 'ን' (ምትእስሳር) ‘ና’ እዩ፤ ሓደ ግሲ ዝካፈሉ ክልተ ስማት የራኽብ፣ ክልቲኦም ድማ 'ባቤ' ተባሂሎም። (ቅድሚ ግሲ ዝመጽእ ወ ብኻልእ ይትርጎም፤ እቲ ኣጠቓቕማ ኣብ ቀጺሉ ዘሎ ክፍሊ መጽሓፍ ይመጽእ።)",
+     "am": "፭ ወ እንደ አጫፋሪ የ'እና' ‘ና’ ነው፤ አንድ ግስ የሚጋሩ ሁለት ስሞችን ያገናኛል፤ ሁለቱም 'ባቤ' ተብለዋል። (ከግስ በፊት የሚመጣው ወ በሌላ ይተረጎማል፤ ያ አጠቃቀም በመጽሐፉ ኋላ ይመጣል።)"
+    }
+   ]
+  },
+  {
+   "id": "sile-ze",
+   "title": "‘ስለ’ ፩ ‘ዘ’ን ይዘው",
+   "name": {
+    "en": "‘ስለ’ (1): with ዘ",
+    "ti": "‘ስለ’ (፩)፡ ምስ ዘ",
+    "am": "‘ስለ’ (፩)፡ ከዘ ጋር"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 15,
+     "text": "“ስለ” የሚሆኑ አገባቦች፣ ፩ ማእሰርያን የሚያስቀሩ(አንቀጽ የሚያስቀሩ)፣"
+    },
+    {
+     "type": "text",
+     "en": "Sixteen particles are read ‘ስለ’ 'because of, for the sake of', in three groups. The first eight open a clause of reason, and the ዘ after them is the በር ከፋች, the 'door-opener': particle + ዘ + verb, 'because (he) …'. The verb after ዘ is labelled አንቀ, so it is not the binder; the binder is the main verb after the clause. That is what the heading means by 'they keep the verb from binding (they make it an አንቀጽ)'.\n\nOnly five of the eight have their own example. ፫ ህየንተ, ፬ ፍዳ and ፭ እንበይነ are given with ditto marks: they work like በይነ before them.",
+     "ti": "ብ‘ስለ’ 'ብሰንኪ፣ ምእንቲ' ዝትርጎሙ ዓሰርተ ሽዱሽተ ኣገባባት ኣለዉ፣ ኣብ ሰለስተ ጉጅለታት። እቶም ቀዳሞት ሸሞንተ ናይ ምኽንያት ንኡስ ሓረግ ይኸፍቱ፣ ድሕሪኦም ዝመጽእ ዘ ድማ በር ከፋች ('ማዕጾ ከፋቲ') እዩ፤ ኣገባብ + ዘ + ግሲ፣ 'ስለ ዝ…'። እቲ ድሕሪ ዘ ዘሎ ግሲ 'አንቀ' ተባሂሉ፣ ስለዚ ማእሰርያ ኣይኮነን፤ ማእሰርያ ድሕሪ እቲ ንኡስ ሓረግ ዘሎ ቀንዲ ግሲ እዩ። እቲ ኣርእስቲ 'ማእሰርያ ከይኸውን ዝገብሩ (ኣንቀጽ ዝገብሩ)' ዝብሎ ድማ እዚ እዩ።\n\nካብቶም ሸሞንተ ሓሙሽተ ጥራይ ናይ ገዛእ ርእሶም ኣብነት ኣለዎም። ፫ ህየንተ፣ ፬ ፍዳን ፭ እንበይነን ብናይ 'ከምኡ' ምልክታት ጥራይ ተዋሂቦም፤ ከምቲ ቅድሚኦም ዘሎ በይነ ይሰርሑ።",
+     "am": "በ‘ስለ’ 'በምክንያት፣ ለ… ሲል' የሚተረጎሙ አሥራ ስድስት አገባቦች አሉ፤ በሦስት ምድብ። የመጀመሪያዎቹ ስምንቱ የምክንያት ንኡስ ሐረግ ይከፍታሉ፤ ከእነርሱ በኋላ የሚመጣው ዘ በር ከፋች ነው፤ አገባብ + ዘ + ግስ፣ 'ስለ …'። ከዘ በኋላ ያለው ግስ 'አንቀ' ተብሏል፤ ስለዚህ ማእሰርያ አይደለም፤ ማእሰርያው ከንኡሱ ሐረግ በኋላ ያለው ዋናው ግስ ነው። ርእሱ 'ማእሰርያን የሚያስቀሩ (አንቀጽ የሚያስቀሩ)' የሚለው ይህን ነው።\n\nከስምንቱ የራሳቸው ምሳሌ ያላቸው አምስቱ ብቻ ናቸው። ፫ ህየንተ፣ ፬ ፍዳና ፭ እንበይነ በድግግሞሽ ምልክት ብቻ ተሰጥተዋል፤ እንደ ቀድሞው በይነ ይሠራሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 15,
+     "items": [
+      {
+       "lead": "በእንተ -",
+       "printed": "ዮም<sup>አጓ</sup>ንወድሳ<sup>ማእ</sup> ለ<sup>ተጠ</sup>ማርያም<sup>ለወደ</sup> በእንተ<sup>ስለ አስ</sup>ዘ<sup>በርከ</sup>ተወልደ<sup>አንቀ</sup>እምኔሃ<sup>ተረፈንኡስአገባብ</sup>እግዜብሔር<sup>የቃልቅ</sup>ቃል<sup>ባቤ</sup>",
+       "am": "እግዜብሔር ቃል ከርስዋ ስለ ተወለደ ዛሬ ማርያምን እናመስግናት",
+       "en": "Today let us praise Mary, because God the Word was born of her."
+      },
+      {
+       "lead": "፪ በይነ -",
+       "printed": "በይነ<sup>ስለ አስ</sup>ዘ<sup>በርከ</sup>ርእየ<sup>አንቀ</sup>አንከረ<sup>ማእ</sup>",
+       "am": "ስለ አየ አደነቀ",
+       "en": "Because he saw, he marvelled."
+      },
+      {
+       "lead": "፮ መጠነ -",
+       "printed": "መጠነ<sup>አስ</sup>ዘ<sup>በርከ</sup>ነግሠ<sup>አንቀ</sup>ዳዊት<sup>የአስ</sup> <sup>ባቤ</sup>ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>",
+       "am": "ዳዊት ስለ ነገሠ ሰሎሞን ነገሠ",
+       "en": "Because David reigned, Solomon reigned."
+      },
+      {
+       "lead": "፯ ዓቅመ -",
+       "printed": "ዓቅመ<sup>ስለ አስ</sup> ዘ<sup>በርከ</sup>ነግሠ<sup>አንቀ</sup>ዳዊት<sup>የአስባቤ</sup>ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>",
+       "am": "ዳዊት ስለ ነገሠ ሎሞን ነገሠ",
+       "en": "Because David reigned, Solomon reigned.",
+       "issue": "27"
+      },
+      {
+       "lead": "፰ በቀለ -",
+       "printed": "በቀለ<sup>አስ</sup>ዘ<sup>በርከ</sup>ተበቀልከኒ<sup>አንቀ</sup>ይትበቀልከ<sup>ማእ</sup>እግዚአብሔር<sup>ባቤ</sup>",
+       "am": "ስለ ተበቀልከኝ እግዜብሔር ይትበቀልክህ",
+       "en": "Because you took vengeance on me, God will take vengeance on you.",
+       "question": "agebab-na-sile-2"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Read the labels: the particle is አስ, ዘ is በርከ, the verb is አንቀ, and the subject of that inner verb is የአስባቤ, 'the subject of the አስ clause' (ዳዊት), not the subject of the sentence (ሰሎሞን). እምኔሃ 'from her' is labelled ተረፈ ንኡስ አገባብ: the particle እም with the ending -ኔሃ 'her'. In the በቀለ line the Amharic ends with ይትበቀልክህ, a half-Ge'ez form, where plain Amharic would say ይበቀልሃል; it is kept as printed.",
+     "ti": "ነቶም ምልክታት ኣንብብዎም፤ እቲ ኣገባብ 'አስ'፣ ዘ 'በርከ'፣ እቲ ግሲ 'አንቀ'፣ ባለቤት ናይቲ ውሽጣዊ ግሲ ድማ 'የአስባቤ' ማለት 'ባለቤት ናይቲ አስ ንኡስ ሓረግ' (ዳዊት) እዩ፣ ናይቲ ሓረግ ባለቤት (ሰሎሞን) ኣይኮነን። እምኔሃ 'ካብኣ' 'ተረፈ ንኡስ አገባብ' ተባሂሉ፤ ኣገባብ እም ምስ መወዳእታ -ኔሃ 'ንሳ'። ኣብቲ ናይ በቀለ ሓረግ እቲ ኣምሓርኛ ብይትበቀልክህ ይዛዘም፤ ፍርቁ ግእዝ ዝኾነ ቅርጺ እዩ፣ ንጹህ ኣምሓርኛ 'ይበቀልሃል' ምበለ፤ ከምቲ ዝተሓትመ ተሓዲጉ።",
+     "am": "ምልክቶቹን አንብቧቸው፤ አገባቡ 'አስ'፣ ዘ 'በርከ'፣ ግሱ 'አንቀ'፣ የውስጠኛው ግስ ባለቤት ደግሞ 'የአስባቤ'፣ ማለትም 'የአስ ንኡስ ሐረጉ ባለቤት' (ዳዊት) ነው፤ የዓረፍተ ነገሩ ባለቤት (ሰሎሞን) አይደለም። እምኔሃ 'ከእርሷ' 'ተረፈ ንኡስ አገባብ' ተብሏል፤ እም አገባብ ከ-ኔሃ 'እርሷ' መድረሻ ጋር። በበቀለ ሐረግ አማርኛው በይትበቀልክህ ያልቃል፤ ግማሹ ግእዝ የሆነ መልክ ነው፤ ቀጥተኛ አማርኛ 'ይበቀልሃል' ይል ነበር፤ እንደታተመ ተጠብቋል።"
+    },
+    {
+     "type": "book",
+     "page": 15,
+     "text": "ን ይዞው አንቀጽ የሚያስቀሩ ይህች ነው።"
+    }
+   ]
+  },
+  {
+   "id": "sile-noze",
+   "title": "‘ስለ’ ፪ ‘ዘ’ን ሳይዙ",
+   "name": {
+    "en": "‘ስለ’ (2): without ዘ, with a past verb",
+    "ti": "‘ስለ’ (፪)፡ ብዘይ ዘ፣ ምስ ሓላፊ ግሲ",
+    "am": "‘ስለ’ (፪)፡ ያለ ዘ፣ ከኃላፊ ግስ ጋር"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 16,
+     "text": "ን ሳይዙ በሓላፊ የሚገቡ፣"
+    },
+    {
+     "type": "text",
+     "en": "Three more open a reason clause too, but with no ዘ: the past verb follows the particle at once. እስመ and አምጣነ were also among the ‘ና’ particles; read before a past verb that opens the sentence, the teacher gives ‘ስለ’ instead.",
+     "ti": "ሰለስተ ካልኦት'ውን ናይ ምኽንያት ንኡስ ሓረግ ይኸፍቱ፣ ግን ብዘይ ዘ፤ እቲ ሓላፊ ግሲ ብቐጥታ ድሕሪ እቲ ኣገባብ ይመጽእ። እስመን አምጣነን ኣብቶም ናይ ‘ና’ ኣገባባት'ውን ነይሮም፤ ቅድሚ ሓላፊ ግሲ ኣብ መጀመርታ ሓረግ ክመጹ ከለዉ ግን መምህር ‘ስለ’ ይብሎም።",
+     "am": "ሌሎች ሦስትም የምክንያት ንኡስ ሐረግ ይከፍታሉ፤ ግን ያለ ዘ፤ ኃላፊው ግስ ወዲያው ከአገባቡ በኋላ ይመጣል። እስመና አምጣነ በ‘ና’ አገባቦችም ውስጥ ነበሩ፤ በሐረግ መጀመሪያ ከኃላፊ ግስ በፊት ሲመጡ ግን መምህሩ ‘ስለ’ ይላቸዋል።"
+    },
+    {
+     "type": "examples",
+     "page": 16,
+     "items": [
+      {
+       "lead": "፱ እስመ -",
+       "printed": "እስመ<sup>ስለ አስ</sup>ርእየ<sup>አንቀ</sup>አንከረ<sup>ማእ</sup>",
+       "am": "ስለ አየ ተደነቀ",
+       "en": "Because he saw, he marvelled."
+      },
+      {
+       "lead": "፲ አምጣነ -",
+       "printed": "አምጣነ<sup>ስለ አስ</sup>ነግሠ<sup>አንቀ</sup>ዳዊት<sup>የአስባቤ</sup>ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>",
+       "am": "ዳዊት ስለ ነገሠ ሰሎሞን ነገሠ",
+       "en": "Because David reigned, Solomon reigned."
+      },
+      {
+       "lead": "በዘ -",
+       "printed": "በዘ<sup>ስለ</sup> <sup>አስ</sup>ርኢነ<sup>አንቀ</sup>ሰማዕተ<sup>የይከተደ</sup>ንከውን<sup>ማእ</sup>",
+       "am": "ስለ አየን ምስክሮችን እንሆናለን",
+       "en": "Because we have seen, we shall be witnesses."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Set these beside the ዘ group: መጠነ ዘ ነግሠ ዳዊት and አምጣነ ነግሠ ዳዊት say the same thing; only the door-opener is missing. In በዘ the ዘ is already part of the particle (በ + ዘ). ሰማዕተ 'witnesses' is in the accusative because ኮነ 'to become' takes its complement that way; the label calls it the ተደራጊ of ንከውን. The Amharic 'ምስክሮችን' copies that ending word for word.",
+     "ti": "ነዚኣቶም ምስ ጉጅለ ዘ ኣነጻጽሮም፤ መጠነ ዘ ነግሠ ዳዊትን አምጣነ ነግሠ ዳዊትን ሓደ ነገር እዮም ዝብሉ፤ ዝጎደለ እቲ በር ከፋች ጥራይ እዩ። ኣብ በዘ እቲ ዘ ድሮ ኣካል ናይቲ ኣገባብ እዩ (በ + ዘ)። ሰማዕተ 'ምስክራት' ብተደራጊ ቅርጺ እዩ፣ ምኽንያቱ ኮነ ንመመላእታኡ ከምኡ ስለ ዝሕዞ፤ እቲ ምልክት ናይ ንከውን ተደራጊ ይብሎ። እቲ ኣምሓርኛ 'ምስክሮችን' ነቲ መወዳእታ ቃል ብቓል ይቕድሖ።",
+     "am": "እነዚህን ከዘ ምድብ ጋር አወዳድሯቸው፤ መጠነ ዘ ነግሠ ዳዊት እና አምጣነ ነግሠ ዳዊት አንድ ነገር ይላሉ፤ የጎደለው በር ከፋቹ ብቻ ነው። በበዘ ዘ ቀድሞውኑ የአገባቡ ክፍል ነው (በ + ዘ)። ሰማዕተ 'ምስክሮች' በተደራጊ መልክ ነው፤ ኮነ ማሟያውን እንዲህ ስለሚይዝ፤ ምልክቱ የንከውን ተደራጊ ይለዋል። አማርኛው 'ምስክሮችን' ብሎ ያንን መድረሻ ቃል በቃል ይገለብጠዋል።"
+    }
+   ]
+  },
+  {
+   "id": "sile-noun",
+   "title": "‘ስለ’ ፫ ማእሰርያን የማያወድቁ",
+   "name": {
+    "en": "‘ስለ’ (3): before a noun",
+    "ti": "‘ስለ’ (፫)፡ ቅድሚ ስም",
+    "am": "‘ስለ’ (፫)፡ ከስም በፊት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 16,
+     "text": "፫ አንቀጽን የሚያስቀሩ(ማእሰርያን የማያወድቁ)፣"
+    },
+    {
+     "type": "text",
+     "en": "The last five do not open a clause. They govern a noun, like a preposition, so they are labelled መንጸ (መንጸርያ), and the noun is labelled with the particle's first letters + ወደ, 'where (the particle) fell': ተውላ‑ወደ, ዓስ‑ወደ, ቤዛ‑ወደ, ዓይነ‑ወደ, ዕሤ‑ወደ. No አንቀጽ follows them, and the sentence keeps its own binder; that is the heading's 'they leave out the አንቀጽ and do not bring down the ማእሰርያ'. Most of them are nouns at root: ተውላጠ 'exchange', ዓስብ 'wage', ቤዛ 'ransom', ዓይን 'eye', ዕሤት 'reward'. So ‘ስለ’ here is 'in return for, as the price of'.",
+     "ti": "እቶም ዳሕረዎት ሓሙሽተ ንኡስ ሓረግ ኣይኸፍቱን። ከም መስተዋድድ ንስም ይገዝኡ፣ ስለዚ 'መንጸ' (መንጸርያ) ተባሂሎም፣ እቲ ስም ድማ ብቀዳሞት ፊደላት ናይቲ ኣገባብ + ወደ 'እቲ ኣገባብ ዝወደቐሉ' ተመልኪቱ፤ ተውላ‑ወደ፣ ዓስ‑ወደ፣ ቤዛ‑ወደ፣ ዓይነ‑ወደ፣ ዕሤ‑ወደ። ድሕሪኦም ኣንቀጽ የለን፣ እቲ ሓረግ ድማ ናቱ ማእሰርያ ይሕዝ፤ እቲ ኣርእስቲ 'ኣንቀጽ ዘትርፉ (ማእሰርያ ዘይወድቁ)' ዝብሎ እዚ እዩ። መብዛሕትኦም ብመሰረቶም ስማት እዮም፤ ተውላጠ 'ምልዋጥ'፣ ዓስብ 'ዓስቢ'፣ ቤዛ 'በጃ'፣ ዓይን 'ዓይኒ'፣ ዕሤት 'ዓስቢ፣ ዋጋ'። ስለዚ ኣብዚ ‘ስለ’ 'ኣብ ክንዲ፣ ከም ዋጋ' ማለት እዩ።",
+     "am": "የመጨረሻዎቹ አምስቱ ንኡስ ሐረግ አይከፍቱም። እንደ መስተዋድድ ስምን ይገዛሉ፤ ስለዚህ 'መንጸ' (መንጸርያ) ተብለዋል፤ ስሙም በአገባቡ የመጀመሪያ ፊደላት + ወደ 'አገባቡ የወደቀበት' ተመልክቷል፤ ተውላ‑ወደ፣ ዓስ‑ወደ፣ ቤዛ‑ወደ፣ ዓይነ‑ወደ፣ ዕሤ‑ወደ። ከእነርሱ በኋላ አንቀጽ የለም፤ ዓረፍተ ነገሩም የራሱን ማእሰርያ ይይዛል፤ ርእሱ 'አንቀጽን የሚያስቀሩ (ማእሰርያን የማያወድቁ)' የሚለው ይህን ነው። አብዛኞቹ በሥራቸው ስሞች ናቸው፤ ተውላጠ 'ለውጥ'፣ ዓስብ 'ደመወዝ'፣ ቤዛ 'ቤዛ፣ ዋጋ'፣ ዓይን 'ዓይን'፣ ዕሤት 'ዋጋ፣ ብድራት'። ስለዚህ እዚህ ‘ስለ’ 'በ… ፈንታ፣ በ… ዋጋ' ማለት ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 16,
+     "items": [
+      {
+       "lead": "፲፪.",
+       "printed": "ተውላጠ<sup>ስለ መንጸ</sup>ወርቅ<sup>ተውላወደ</sup>",
+       "am": "ስለ ወርቅ",
+       "en": "In exchange for gold."
+      },
+      {
+       "lead": "፲፫ ዓስበ -",
+       "printed": "ዓስበ<sup>መንጸ</sup>ጻማሁ<sup>ዓስወደ</sup>",
+       "am": "ስለ ድካሙ ዋጋ",
+       "en": "As the wage for his labour."
+      },
+      {
+       "lead": "፲፬",
+       "printed": "ቤዛ<sup>መንጸ</sup>ኣዳም<sup>ቤዛወደ</sup>ተሰቅለ<sup>ማእ</sup>ክርስቶስ<sup>ባቤ</sup>",
+       "am": "ክርስቶስ ስለ ኣዳም ተሰቀለ",
+       "en": "Christ was crucified as a ransom for Adam."
+      },
+      {
+       "lead": "፲፭ ዓይነ -",
+       "printed": "ዓይነ<sup>መንጸ</sup>ዐይን<sup>ዓይነወደ</sup>ይትመላሕ<sup>ማእ</sup>ዓይን<sup>ባቤ</sup>",
+       "am": "ስለ ዓይን ዓይን ይወለቃል",
+       "en": "An eye shall be plucked out for an eye."
+      },
+      {
+       "lead": "፲፮ ዕሤተ -",
+       "printed": "ተክለሃይማኖት<sup>ማእ</sup>ረከበ<sup>ማእ</sup>ዕረፍተ<sup>የረከተደ</sup>ዕሤተ<sup>መንጸ</sup>ጻማሁ<sup>ዕሤወደ</sup>",
+       "am": "ተክለሃይማኖት የድካሙ ዕሤት ዕረፍትን አገኘ",
+       "en": "Tekle Haymanot received rest as the reward of his labour.",
+       "question": "agebab-na-sile-3"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Two things are printed as they stand. In ፲፭ the governed word is spelt ዐይን (with ዐ) while the particle and the subject are ዓይነ, ዓይን (with ዓ). In ፲፮ both ተክለሃይማኖት and ረከበ carry ማእ; ረከበ is the verb that binds, and ተክለሃይማኖት is its subject, which elsewhere the book labels ባቤ.",
+     "ti": "ክልተ ነገራት ከምቲ ዝተሓትሙ ተሓዲጎም። ኣብ ፲፭ እቲ ዝተገዝአ ቃል ዐይን (ብዐ) ተጻሒፉ፣ እቲ ኣገባብን እቲ ባለቤትን ግን ዓይነ፣ ዓይን (ብዓ) እዮም። ኣብ ፲፮ ተክለሃይማኖትን ረከበን ክልቲኦም 'ማእ' ተባሂሎም፤ ዝኣስር ግሲ ረከበ እዩ፣ ተክለሃይማኖት ድማ ባለቤቱ እዩ፣ እቲ መጽሓፍ ኣብ ካልእ ቦታ 'ባቤ' ዝብሎ።",
+     "am": "ሁለት ነገሮች እንደታተሙ ተጠብቀዋል። በ፲፭ የተገዛው ቃል ዐይን (በዐ) ተጽፏል፤ አገባቡና ባለቤቱ ግን ዓይነ፣ ዓይን (በዓ) ናቸው። በ፲፮ ተክለሃይማኖትና ረከበ ሁለቱም 'ማእ' ተብለዋል፤ የሚያስረው ግስ ረከበ ነው፤ ተክለሃይማኖት ደግሞ ባለቤቱ ነው፤ መጽሐፉ በሌላ ቦታ 'ባቤ' የሚለው።"
+    }
+   ]
+  },
+  {
+   "id": "beinte-joy",
+   "title": "በእንተ ደስ እንዲለው",
+   "name": {
+    "en": "በእንተ: so that someone is pleased, or not",
+    "ti": "በእንተ፡ ሓደ ሰብ ምእንቲ ኽሕጎስ ወይ ከይሕጎስ",
+    "am": "በእንተ፡ ሰው ደስ እንዲለው ወይም እንዳይለው"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 16,
+     "text": "ገቢር ቀለምና ገቢርና ተገብሮ የሚከቱ ቀለማት፣ በእንተ - ደስ እንዳይለው ደስ እንዲለው ይሆናል፣"
+    },
+    {
+     "type": "text",
+     "en": "Last, በእንተ before a person, as a መንጸርያ, has a sense of its own: 'for X's sake', which the teacher gives as 'so that X is pleased' (ደስ እንዲለው) or, for an enemy, 'so that X is not pleased' (ደስ እንዳይለው). Which one is meant comes from the person: Mary in the first line, the enemy in the second. The heading puts በእንተ among the words that go with ገቢር and ተገብሮ verbs alike.",
+     "ti": "ኣብ መወዳእታ፣ በእንተ ቅድሚ ሰብ ከም መንጸርያ ክመጽእ ከሎ ፍሉይ ትርጉም ኣለዎ፤ 'ምእንቲ እቲ ሰብ'፣ መምህር ድማ 'እቲ ሰብ ምእንቲ ኽሕጎስ' (ደስ እንዲለው) ወይ ንጸላኢ 'ከይሕጎስ' (ደስ እንዳይለው) ኢሉ ይትርጉሞ። ኣየናይ ምዃኑ ካብቲ ሰብ ይፍለጥ፤ ኣብ ቀዳማይ ሓረግ ማርያም፣ ኣብ ካልኣይ ጸላኢ። እቲ ኣርእስቲ ንበእንተ ምስ ገቢርን ተገብሮን ግሲ ብማዕረ ዝኸዱ ቃላት ይቖጽሮ።",
+     "am": "በመጨረሻ፣ በእንተ ከሰው በፊት እንደ መንጸርያ ሲመጣ የራሱ ትርጉም አለው፤ 'ለዚያ ሰው ሲል'፤ መምህሩ 'ደስ እንዲለው' ወይም ለጠላት 'ደስ እንዳይለው' ብሎ ይተረጉመዋል። የቱ እንደሆነ ከሰውየው ይታወቃል፤ በመጀመሪያው ሐረግ ማርያም፣ በሁለተኛው ጠላት። ርእሱ በእንተን ከገቢርም ከተገብሮም ግስ ጋር ከሚሄዱ ቃላት ይቆጥረዋል።"
+    },
+    {
+     "type": "examples",
+     "page": 16,
+     "items": [
+      {
+       "printed": "በእንተ<sup>መንጸ</sup> ማርያም<sup>በእወደ</sup>መሐረነ<sup>ማእ</sup>ክርስቶስ<sup>ባቤ</sup>",
+       "am": "ክርስቶስ ሆይ ማርያም ደስ እንዲላት ማረን",
+       "en": "Christ, have mercy on us, for Mary's sake."
+      },
+      {
+       "printed": "በእንተ<sup>መንጸ</sup>ጸላኢ<sup>በእወደ</sup>ሀበኒ<sup>ማእ</sup>ወርቀ<sup>የሀበተደ</sup>ኦ<sup>አጓ</sup>እኁየ<sup>የሀበባቤ</sup>",
+       "am": "ወንድሜ ሆይ ጠላት ደስ እንዳይለው ወርቅ ስጠኝ",
+       "en": "Brother, give me gold, so that the enemy may not rejoice over me."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In both lines the Ge'ez verb has the shape of a past (መሐረነ 'he had mercy on us', ሀበኒ 'he gave me'), while the Amharic gives a request (ማረን, ስጠኝ). In ቅኔ a past form can stand for a plea; the book's Amharic is the guide. ኦ before እኁየ is labelled አጓ: the call 'O' adds to the sentence without being one of its parts.",
+     "ti": "ኣብ ክልቲኦም ሓረጋት እቲ ናይ ግእዝ ግሲ ቅርጺ ሓላፊ ኣለዎ (መሐረነ 'መሓረና'፣ ሀበኒ 'ሃበኒ')፣ እቲ ኣምሓርኛ ግን ልማኖ ይህብ (ማረን፣ ስጠኝ)። ኣብ ቅኔ ሓላፊ ቅርጺ ንልማኖ ክቖውም ይኽእል፤ መምርሒ ናይቲ መጽሓፍ ኣምሓርኛ እዩ። ቅድሚ እኁየ ዘሎ ኦ 'አጓ' ተባሂሉ፤ እቲ ጻውዒት 'ኦ' ካብ ቀንዲ ክፍልታት ሓረግ ከይኮነ ንሓረግ ይውስኽ።",
+     "am": "በሁለቱም ሐረጎች የግእዙ ግስ የኃላፊ መልክ አለው (መሐረነ 'ማረን'፣ ሀበኒ 'ሰጠኝ')፤ አማርኛው ግን ልመና ይሰጣል (ማረን፣ ስጠኝ)። በቅኔ የኃላፊ መልክ በልመና ፈንታ ሊቆም ይችላል፤ መመሪያው የመጽሐፉ አማርኛ ነው። ከእኁየ በፊት ያለው ኦ 'አጓ' ተብሏል፤ 'ኦ' የሚለው ጥሪ ከዋናዎቹ የሐረግ ክፍሎች ሳይሆን ዓረፍተ ነገሩን ይጨምራል።",
+     "question": "agebab-na-sile-4"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-na-sile-1",
+  "agebab-na-sile-2",
+  "agebab-na-sile-3",
+  "agebab-na-sile-4"
+ ]
+}

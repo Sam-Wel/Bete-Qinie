@@ -1,0 +1,216 @@
+{
+ "id": "sem-werq",
+ "title": "ሰምና ወርቅ",
+ "name": {
+  "en": "Wax and gold",
+  "ti": "ሰምን ወርቅን",
+  "am": "ሰምና ወርቅ"
+ },
+ "pages": [
+  13,
+  14
+ ],
+ "summary": {
+  "en": "A ቅኔ says two things at once: the ሰም 'wax', the plain surface sense, and the ወርቅ 'gold', the meaning hidden under it. In a line the wax comes first and the gold follows; the gold may come first only when the two are not read together as one phrase. The wax lends the gold six things (its binder, adjective, possessor, particle, verb and pronoun), and the book names the shapes a wax-and-gold pair can take: ውስጠ ወይራ, ፍላጣ and ዝምድ, single, double and double-double.",
+  "ti": "ቅኔ ሓደ ግዜ ክልተ ነገር ይብል፤ እቲ ሰም ኣብ ላዕሊ ዝረአ ቀሊል ትርጉም እዩ፣ እቲ ወርቅ ድማ ኣብ ትሕቲኡ ዝተሓብአ ትርጉም። ኣብ ሓረግ ሰም ይቕድም፣ ወርቅ ይስዕብ፤ ወርቅ ክቕድም ዝኽእል ክልቲኦም ከም ሓደ ሓረግ ተናቢቦም ምስ ዘይንበቡ ጥራይ እዩ። ሰም ንወርቅ ሽዱሽተ ነገራት የለቅሓሉ (ማእሰርያ፣ ቅጽል፣ ዘርፍ፣ ኣገባብ፣ ኣንቀጽ፣ ዝርዝር)፤ እቲ መጽሓፍ ድማ ናይ ሰምን ወርቅን ቅርጽታት ይዝርዝር፤ ውስጠ ወይራ፣ ፍላጣን ዝምድን፣ ነጠላ፣ ድርብን ድርብ ድርብን።",
+  "am": "ቅኔ በአንድ ጊዜ ሁለት ነገር ይናገራል፤ ሰሙ ከላይ የሚታየው ግልጽ ትርጉም ነው፣ ወርቁ ደግሞ ከሥሩ የተሰወረው ትርጉም ነው። በስንኝ ሰም ይቀድማል፣ ወርቅ ይከተላል፤ ወርቅ ሊቀድም የሚችለው ሁለቱ እንደ አንድ ሐረግ ካልተናበቡ ብቻ ነው። ሰም ለወርቅ ስድስት ነገሮችን ያተርፍለታል (ማእሰርያ፣ ቅጽል፣ ዘርፍ፣ አገባብ፣ አንቀጽ፣ ዝርዝር)፤ መጽሐፉም የሰምና ወርቅን መልኮች ይዘረዝራል፤ ውስጠ ወይራ፣ ፍላጣና ዝምድ፣ ነጠላ፣ ድርብና ድርብ ድርብ።"
+ },
+ "sections": [
+  {
+   "id": "order",
+   "title": "ሰም ና ወርቅ",
+   "name": {
+    "en": "Wax first, gold after",
+    "ti": "ሰም ቅድሚ፣ ወርቅ ድሕሪ",
+    "am": "ሰም ፊት፣ ወርቅ ኋላ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 13,
+     "text": "ሰም ና ወርቅ ሲመሰሉ ፊትና ኋላ ይነገራሉ፣ ሰም ይቀድማል ወርቅ ይከተላል፣ወርቅ ቀድሞ ሰም ቢከተል ካልተናበቡ ጽያፍ ኣይባልም፣ሲናበቡ ግን ጽያፍ ነው፣"
+    },
+    {
+     "type": "text",
+     "en": "The names come from the goldsmith's craft: a shape is made in wax, covered, and the gold poured in takes its place. In a ቅኔ the ሰም is the word you hear first, with its everyday sense; the ወርቅ is the word it stands for, the real meaning. In the labels they are written ሰም (or ሰሞች, plural) and ወርቅ or ወር.\n\nWhen the two stand side by side, the wax is said first and the gold follows. If the gold comes first it is not a fault (ጽያፍ, see the previous lesson) as long as the two are not read together (ተናበቡ), that is, joined as one construct phrase like ኅብስተ ሃይማኖት 'the bread of faith'. Joined that way, the order must be wax, then gold.",
+     "ti": "እዞም ስማት ካብ ስራሕ ወርቂ ዝመጹ እዮም፤ ቅርጺ ብሰም ይስራሕ፣ ይሽፈን፣ እቲ ዝፈሰሰ ወርቂ ድማ ቦታኡ ይወስድ። ኣብ ቅኔ ሰም እቲ ቀዲምካ ትሰምዖ ቃል እዩ፣ ብንቡር ትርጉሙ፤ ወርቅ ድማ እቲ ሰም ዝውክሎ ቃል፣ እቲ ሓቀኛ ትርጉም። ኣብ ምልክታት ሰም (ብዙሕ ሰሞች) ከምኡ'ውን ወርቅ ወይ ወር ተባሂሎም ይጽሓፉ።\n\nክልቲኦም ጎኒ ንጎኒ ክቖሙ ከለዉ ሰም ቀዲሙ ይንገር፣ ወርቅ ይስዕብ። ወርቅ እንተቐደመ፣ ክልቲኦም ተናቢቦም ክሳብ ዘይተነበቡ ጸያፍ ኣይበሃልን (ናይ ቅድሚኡ ትምህርቲ ርአ)፤ ተናቢቦም ማለት ከም ኅብስተ ሃይማኖት 'እንጀራ እምነት' ሓደ ሓረግ ኮይኖም ምትሕሓዝ እዩ። ከምኡ ምስ ተተሓሓዙ ግን ስርዓቱ ሰም ቀዲሙ ወርቅ ክስዕብ ኣለዎ።",
+     "am": "ስሞቹ ከወርቅ አንጥረኛ ሙያ የመጡ ናቸው፤ ቅርጹ በሰም ይሠራል፣ ይለበጣል፣ የሚፈሰው ወርቅም ቦታውን ይይዛል። በቅኔ ሰም መጀመሪያ የምትሰማው ቃል ነው፣ በተለመደው ትርጉሙ፤ ወርቅ ደግሞ ሰሙ የቆመለት ቃል፣ እውነተኛው ትርጉም ነው። በምልክቶቹ ሰም (ለብዙ ሰሞች) እና ወርቅ ወይም ወር ተብለው ይጻፋሉ።\n\nሁለቱ ጎን ለጎን ሲቆሙ ሰም ቀድሞ ይነገራል፣ ወርቅ ይከተላል። ወርቅ ቢቀድም ሁለቱ እስካልተናበቡ ድረስ ጽያፍ አይባልም (ያለፈውን ትምህርት ተመልከት)፤ መናበብ ማለት እንደ ኅብስተ ሃይማኖት 'የሃይማኖት እንጀራ' አንድ ሐረግ ሆነው መያያዝ ነው። እንዲህ ሲያያዙ ግን ሰም ቀድሞ ወርቅ መከተል አለበት።"
+    },
+    {
+     "type": "examples",
+     "page": 13,
+     "items": [
+      {
+       "lead": "ይህም፣",
+       "printed": "ርኁባን<sup>ሰሞች</sup>ኣሕዛብ<sup>ወርቅ</sup>በልዑ<sup>ማእ</sup>ኅብስተ<sup>ሰም</sup>ሃይማኖት<sup>ወርቅ</sup>",
+       "am": "የተራቡ ጥርጥሮች ሃይማኖት ኅብስትን በሉ",
+       "en": "The hungry ate the bread, that is, the nations ate the faith."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Two pairs here. ርኁባን 'the hungry' is the wax and ኣሕዛብ 'the nations' the gold; ኅብስተ 'bread' is the wax and ሃይማኖት 'faith' the gold. On the surface, hungry people ate bread; underneath, the nations received the faith. Each time the wax comes first. The book adds that one may also say ኅብስተ ሃይማኖተ or ሃይማኖተ ኅብስተ: with the gold first the two are no longer one construct phrase, so it is allowed.",
+     "ti": "ኣብዚ ክልተ ጽምዲ ኣሎ። ርኁባን 'ጥሙያት' ሰም፣ ኣሕዛብ 'ኣሕዛብ' ወርቅ እዮም፤ ኅብስተ 'እንጀራ' ሰም፣ ሃይማኖት 'እምነት' ወርቅ። ኣብ ላዕሊ ጥሙያት እንጀራ በሊዖም፤ ኣብ ውሽጢ ግን ኣሕዛብ እምነት ተቐቢሎም። ኣብ ክልቲኡ ሰም ይቕድም። እቲ መጽሓፍ ኅብስተ ሃይማኖተ ወይ ሃይማኖተ ኅብስተ'ውን ክበሃል ከም ዝኽእል ይውስኽ፤ ወርቅ ምስ ቀደመ ክልቲኦም ሓደ ሓረግ ስለ ዘይኮኑ ይፍቀድ።",
+     "am": "እዚህ ሁለት ጥንድ አለ። ርኁባን 'የተራቡ' ሰም፣ ኣሕዛብ 'አሕዛብ' ወርቅ ናቸው፤ ኅብስተ 'እንጀራ' ሰም፣ ሃይማኖት ወርቅ ነው። ከላይ የተራቡ ሰዎች እንጀራ በሉ፤ ከውስጥ ግን አሕዛብ ሃይማኖትን ተቀበሉ። በሁለቱም ሰም ይቀድማል። መጽሐፉ ኅብስተ ሃይማኖተ ወይም ሃይማኖተ ኅብስተ ማለትም እንደሚቻል ይጨምራል፤ ወርቅ ሲቀድም ሁለቱ አንድ ሐረግ ስለማይሆኑ ይፈቀዳል።"
+    },
+    {
+     "type": "note",
+     "en": "The book's Amharic writes ጥርጥሮች for ኣሕዛብ, as printed; elsewhere ኣሕዛብ is 'the nations, the gentiles'.",
+     "ti": "እቲ ናይ መጽሓፍ ኣምሓርኛ ንኣሕዛብ 'ጥርጥሮች' ኢሉ ይጽሕፎ፣ ከምቲ ዝተሓትመ ተቐዲሑ፤ ኣሕዛብ ብልሙድ 'ኣሕዛብ፣ ኣረማውያን' እዩ።",
+     "am": "የመጽሐፉ አማርኛ ኣሕዛብን 'ጥርጥሮች' ብሎ ይጽፈዋል፤ እንደ ታተመ ተቀድቷል። ኣሕዛብ በተለምዶ 'አሕዛብ፣ አረማውያን' ነው።",
+     "question": "agebab-sem-werq-1"
+    }
+   ]
+  },
+  {
+   "id": "six",
+   "title": "ሰም ለወርቅ ፮ ነገር ያተርፋታል",
+   "name": {
+    "en": "Six things the wax lends the gold",
+    "ti": "ሰም ንወርቅ ዘለቅሖ ሽዱሽተ ነገራት",
+    "am": "ሰም ለወርቅ የሚያተርፈው ስድስት ነገር"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 13,
+     "text": "ሰም ለወርቅ ፮ ነገር ያተርፋታል እርሳቸው፣ ማእሰርያ ፣ ቅጽል ፣ ዘርፍ ፣ አገባብ ፣ አንቀጽ ፣ ዝርዝር ናቸው።"
+    },
+    {
+     "type": "text",
+     "en": "The gold is usually one bare word; it borrows the rest of the sentence from the wax. Whatever the wax word governs (its binding verb, an adjective, a possessor, a particle phrase, a verb clause, a pronoun) also counts for the gold. One long line shows all six: the wax is ርኅራኄ 'mercy' of ቤተክርስትያን 'the Church', and its gold is ሥጋዌ ... ሐሊበ 'milk'.",
+     "ti": "ወርቅ መብዛሕትኡ ግዜ ሓደ ጥራይ ቃል እዩ፤ ዝተረፈ ሓረግ ካብ ሰም ይልቃሕ። እቲ ቃል ሰም ዝገዝኦ ዘበለ (ዝኣስሮ ግስ፣ ቅጽል፣ ዘርፍ፣ ሓረግ ኣገባብ፣ ኣንቀጽ፣ ዝርዝር) ንወርቅ'ውን ይኸውን። ሓደ ነዊሕ ሓረግ ንሽዱሽቲኦም የርኢ።",
+     "am": "ወርቅ ብዙውን ጊዜ አንድ ቃል ብቻ ነው፤ የቀረውን ዓረፍተ ነገር ከሰም ይዋሳል። የሰሙ ቃል የሚገዛው ሁሉ (የሚያስረው ግስ፣ ቅጽል፣ ዘርፍ፣ የአገባብ ሐረግ፣ አንቀጽ፣ ዝርዝር) ለወርቁም ይሆናል። አንድ ረጅም ስንኝ ስድስቱንም ያሳያል።"
+    },
+    {
+     "type": "examples",
+     "page": 13,
+     "items": [
+      {
+       "printed": "እመ<sup>ሰም</sup>ርኅራኄ<sup>ዘር</sup>ቤተክርስትያን<sup>ወርቅ</sup> ትወግእ<sup>ማእ</sup>ጥዑመ<sup>ቅጽ</sup>ሥጋዌ<sup>ሰም</sup>ሐሊበ<sup>ወርቅ</sup>እግዚእነ<sup>ዘርፍ</sup>ለ<sup>ዘር አያ</sup>ደቂቀምእመናን<sup>ወር ለወደቀ</sup>በይነ<sup>ስለ</sup>ዘ<sup>በርከፋ</sup>ኣእመረት<sup>ኣንቀ</sup>ከመ<sup>ኣስፊ</sup> ይከውኖሙ<sup>ኣንቀ</sup>ሕይወተ<sup>ተደራ</sup>ዘ<sup>ቅጽ</sup>ለዓለም<sup>ኣንቀ</sup>ኀይለ<sup>የቅባቤ</sup>",
+       "en": "The mother of the Church's mercy gives to drink the sweet milk of our Lord's incarnation to the children of the faithful, because she knew it would be life for them, the power of eternity.",
+       "unsure": true
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 13,
+     "text": "ትወግእ - ብሎ ማእሰርያ ማትረፍን፣ ጥዑም - ብሎ ቅጽል ማትረፍን ፣ ሐሊበ እግዚእነ - ብሎ ዘርፍ፣ ለደቂቀ ምእመናን - ብሎ አገባብ ዝርዝር፣ በይነ ዘአእመረት - ብሎ ኣንቀጽ ማትረፍን።"
+    },
+    {
+     "type": "text",
+     "en": "The book points to each borrowing: ትወግእ lends the binder, ጥዑም the adjective, ሐሊበ እግዚእነ the possessor, ለደቂቀ ምእመናን the particle (with its pronoun-list, ዝርዝር), and በይነ ዘአእመረት the verb clause. My English for the line is a rough reading, not the book's: the book gives no Amharic for it.",
+     "ti": "እቲ መጽሓፍ ነፍሲ ወከፍ ልቓሕ የመልክት፤ ትወግእ ማእሰርያ፣ ጥዑም ቅጽል፣ ሐሊበ እግዚእነ ዘርፍ፣ ለደቂቀ ምእመናን ኣገባብን ዝርዝርን፣ በይነ ዘአእመረት ድማ ኣንቀጽ የለቅሕ። እቲ ናይዚ ሓረግ እንግሊዝኛ ትርጉም ናተይ ግምት እዩ፤ እቲ መጽሓፍ ኣምሓርኛ ኣይሃቦን።",
+     "am": "መጽሐፉ እያንዳንዱን ትርፍ ይጠቁማል፤ ትወግእ ማእሰርያን፣ ጥዑም ቅጽልን፣ ሐሊበ እግዚእነ ዘርፍን፣ ለደቂቀ ምእመናን አገባብና ዝርዝርን፣ በይነ ዘአእመረት ደግሞ አንቀጽን ያተርፋል። የዚህ ስንኝ የእንግሊዝኛ ትርጉም የእኔ ግምት ነው፤ መጽሐፉ አማርኛ አልሰጠውም።"
+    },
+    {
+     "type": "note",
+     "en": "The list names six, but the pointers name five (አገባብ and ዝርዝር are given together). Which wax/gold words carry each pair in this line (ርኅራኄ/ቤተክርስትያን, ሥጋዌ/ሐሊበ) is my reading of the labels; the label ዘር on ርኅራኄ and ዘርፍ on እግዚእነ are as printed. The line prints ደቂቀምእመናን as one word; the pointer writes ለደቂቀ ምእመናን.",
+     "ti": "እቲ ዝርዝር ሽዱሽተ ይጠቅስ፣ እቲ መብርሂ ግን ሓሙሽተ ጥራይ (ኣገባብን ዝርዝርን ብሓንሳብ)። ኣብዚ ሓረግ ኣየኖት ቃላት ሰምን ወርቅን ምዃኖም (ርኅራኄ/ቤተክርስትያን፣ ሥጋዌ/ሐሊበ) ካብ ምልክታት ዝተረድኣኒ እዩ። ደቂቀምእመናን ብሓደ ቃል ተሓቲሙ፣ ኣብ መብርሂ ግን ለደቂቀ ምእመናን ተጻሒፉ።",
+     "am": "ዝርዝሩ ስድስት ይጠቅሳል፣ ማብራሪያው ግን አምስት ብቻ (አገባብና ዝርዝር በአንድነት)። በዚህ ስንኝ የትኞቹ ቃላት ሰምና ወርቅ እንደሆኑ (ርኅራኄ/ቤተክርስትያን፣ ሥጋዌ/ሐሊበ) ከምልክቶቹ የተረዳሁት ነው። ደቂቀምእመናን በአንድ ቃል ታትሟል፣ በማብራሪያው ግን ለደቂቀ ምእመናን ተጽፏል።",
+     "question": "agebab-sem-werq-2"
+    }
+   ]
+  },
+  {
+   "id": "shapes",
+   "title": "ውስጠ ወይራ፣ ፍላጣ፣ ዝምድ",
+   "name": {
+    "en": "The shapes of wax and gold",
+    "ti": "ቅርጽታት ሰምን ወርቅን",
+    "am": "የሰምና ወርቅ መልኮች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 13,
+     "text": "የሰም ባለቤት ከወርቅ ዘርፍ ተናብቦ የወርቅ ባለቤትን ባለበት ውስጥ ወይራ ይሰኛል፣"
+    },
+    {
+     "type": "text",
+     "en": "ውስጠ ወይራ, 'olive wood inside', is the case where the gold is hidden inside a phrase of the wax: a wax word read together (in construct) with a gold possessor. In the book's example ኅብስተ ጴጥሮስ 'Peter's bread' stands inside the wax sentence 'the poor ate the rich man's bread', and the gold sentence is 'the Romans ate the faith of Peter'.",
+     "ti": "ውስጠ ወይራ 'ኣብ ውሽጡ ዕንጨይቲ ወይራ' ማለት እዩ፤ ወርቅ ኣብ ውሽጢ ሓረግ ሰም ዝተሓብኣሉ እዩ፣ ቃል ሰም ምስ ዘርፍ ወርቅ ተናቢቡ። ኣብ ኣብነት መጽሓፍ ኅብስተ ጴጥሮስ 'እንጀራ ጴጥሮስ' ኣብ ውሽጢ ሓረግ ሰም ('ድኻታት እንጀራ ሃብታም በሊዖም') ኣሎ፣ ሓረግ ወርቅ ድማ 'ሮማውያን እምነት ጴጥሮስ ተቐቢሎም' እዩ።",
+     "am": "ውስጠ ወይራ 'ውስጡ ወይራ' ማለት ነው፤ ወርቅ በሰም ሐረግ ውስጥ የሚሰወርበት ነው፣ የሰም ቃል ከወርቅ ዘርፍ ጋር ተናብቦ። በመጽሐፉ ምሳሌ ኅብስተ ጴጥሮስ 'የጴጥሮስ እንጀራ' በሰሙ ዓረፍተ ነገር ('ድሆች የባለጠጋውን እንጀራ በሉ') ውስጥ አለ፣ የወርቁ ዓረፍተ ነገር ደግሞ 'ሮማውያን የጴጥሮስን ሃይማኖት በሉ' ነው።"
+    },
+    {
+     "type": "note",
+     "en": "I cannot read the rule sentence with certainty ('…የወርቅ ባለቤትን ባለበት ውስጥ…' reads as a slip), nor the label ሕብር on ኅብስተ in its example (ነዳያን ሮማውያን በልዑ ኅብስተ ጴጥሮስ ባዕል, 'the poor ate the rich man's bread / the Romans ate Peter's faith'), so that example is left out. The book also writes እንጌራ here and እንጀራ earlier, as printed.",
+     "ti": "እቲ ሕጊ ዝገልጽ ሓረግ ('…የወርቅ ባለቤትን ባለበት ውስጥ…') ብርግጽ ክንብቦ ኣይከኣልኩን፣ ጌጋ ጸሓፊ ይመስል፤ ኣብ ኣብነቱ (ነዳያን ሮማውያን በልዑ ኅብስተ ጴጥሮስ ባዕል) ኣብ ኅብስተ ዘሎ ምልክት ሕብር'ውን ኣይተረድኣንን፣ ስለዚ እቲ ኣብነት ኣይተኣተወን። እቲ መጽሓፍ ኣብዚ እንጌራ፣ ኣቐዲሙ ድማ እንጀራ ይጽሕፍ፣ ከምቲ ዝተሓትመ።",
+     "am": "ሕጉን የሚገልጸውን ሐረግ ('…የወርቅ ባለቤትን ባለበት ውስጥ…') በእርግጠኝነት ማንበብ አልቻልኩም፣ የጸሐፊ ስሕተት ይመስላል፤ በምሳሌው (ነዳያን ሮማውያን በልዑ ኅብስተ ጴጥሮስ ባዕል) በኅብስተ ላይ ያለውም ሕብር ምልክት አልገባኝም፣ ስለዚህ ምሳሌው አልገባም። መጽሐፉ እዚህ እንጌራ፣ ቀደም ብሎ ደግሞ እንጀራ ይጽፋል፣ እንደ ታተመ።",
+     "question": "agebab-sem-werq-3"
+    },
+    {
+     "type": "text",
+     "en": "Then come six patterns built on one small sentence, 'preaching is Peter's food'. In ፍላጣ ('split') the wax ሲሳየ 'food' comes first and the gold ስብከት 'preaching' last, with ጴጥሮስ between them. In ዝምድ ('linked') the gold ስብከት comes first. ነጠላ 'single' has one pair; ድርብ 'double' adds a second pair (ባዕል 'rich' over ጴጥሮስ); ድርብ ድርብ 'double double' adds a third (ደቂቅ 'children' over ስብሐታት 'praises', or ብዙኀን 'many').",
+     "ti": "ደሓር ኣብ ሓንቲ ንእሽቶ ሓረግ 'ምስባኽ ምግቢ ጴጥሮስ እዩ' ዝተሃንጹ ሽዱሽተ ቅርጽታት ይመጹ። ኣብ ፍላጣ ሰም ሲሳየ 'ምግቢ' ይቕድም፣ ወርቅ ስብከት 'ምስባኽ' ኣብ መወዳእታ፣ ጴጥሮስ ኣብ ማእከሎም። ኣብ ዝምድ ወርቅ ስብከት ይቕድም። ነጠላ ሓደ ጽምዲ ኣለዎ፤ ድርብ ካልኣይ ጽምዲ ይውስኽ (ባዕል 'ሃብታም' ኣብ ልዕሊ ጴጥሮስ)፤ ድርብ ድርብ ሳልሳይ ይውስኽ (ደቂቅ 'ቆልዑ' ኣብ ልዕሊ ስብሐታት 'ምስጋናታት'፣ ወይ ብዙኀን 'ብዙሓት')።",
+     "am": "ከዚያ በአንድ ትንሽ ዓረፍተ ነገር 'መስበክ የጴጥሮስ ምግብ ነው' ላይ የተገነቡ ስድስት መልኮች ይመጣሉ። በፍላጣ ሰሙ ሲሳየ 'ምግብ' ይቀድማል፣ ወርቁ ስብከት 'መስበክ' በመጨረሻ፣ ጴጥሮስ በመካከላቸው። በዝምድ ወርቁ ስብከት ይቀድማል። ነጠላ አንድ ጥንድ አለው፤ ድርብ ሁለተኛ ጥንድ ይጨምራል (ባዕል 'ባለጠጋ' በጴጥሮስ ላይ)፤ ድርብ ድርብ ሦስተኛ ይጨምራል (ደቂቅ 'ልጆች' በስብሐታት 'ምስጋናዎች' ላይ፣ ወይም ብዙኀን 'ብዙዎች')።"
+    },
+    {
+     "type": "examples",
+     "page": 13,
+     "items": [
+      {
+       "lead": "ነጠላ ፍላጣ -",
+       "printed": "ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>ወር ዘር</sup>ስብከት<sup>ወር ባቤ</sup>",
+       "am": "የጴጥሮስ ምግብ መስበክ",
+       "en": "Single split: Peter's food is preaching."
+      },
+      {
+       "lead": "ውስጠ ወይራ",
+       "printed": "ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>ወር ዘር</sup>",
+       "en": "Olive-wood inside: Peter's food (the gold left unsaid)."
+      },
+      {
+       "lead": "ድርብ ፍላጣ -",
+       "printed": "ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>ወር</sup>ባዕል<sup>ሰም</sup>ስብከት<sup>ወር</sup>",
+       "am": "የባለጠጋ ጴጥሮስ ምግብ መስበክ",
+       "en": "Double split: the food of rich Peter is preaching."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 14,
+     "items": [
+      {
+       "printed": "ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>ወር</sup>ባዕል<sup>ሰም</sup>ኣበ<sup>የጴቅ</sup>ስብሐታት<sup>ወር</sup>ደቂቅ<sup>ሰም</sup>ስብከት<sup>ወርባቤ</sup>",
+       "am": "የልጆች ምስጋናዎች ኣባት ባለጠጋ ጴጥሮስ ምግብ መስበክ",
+       "en": "Double double split: the food of rich Peter, father of the children's praises, is preaching."
+      },
+      {
+       "lead": "ነጠላ ዝምድ -",
+       "printed": "ስብከት<sup>ወር ባቤ</sup>ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>የሲሳዘር</sup>",
+       "am": "የጴጥሮስ ምግብ መስበክ",
+       "en": "Single linked: preaching is Peter's food."
+      },
+      {
+       "printed": "ስብከት<sup>ወር</sup>ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>ወር ዘር</sup>ባዕል<sup>ሰም</sup>",
+       "am": "የባለጠጋ ጴጥሮስ ምግብ መስበክ",
+       "en": "Double linked: preaching is the food of rich Peter."
+      },
+      {
+       "printed": "ስብከት<sup>ወር</sup>ሲሳየ<sup>ሰም</sup>ጴጥሮስ<sup>ወር ዘር</sup>ባዕል<sup>ሰም</sup>ኣበ<sup>ቅ</sup>ደቂቅ<sup>ዘር</sup>ብዙኀን<sup>የደቂ ቅ</sup>",
+       "am": "የብዙዎች ልጆች ኣባት ባለጠጋ ጴጥሮስ",
+       "en": "Double double linked: preaching is the food of rich Peter, father of the children of many."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Why ፍላጣ and ዝምድ are so named, and how ውስጠ ወይራ here (ሲሳየ ጴጥሮስ with no ስብከት) fits the rule above, I take from the examples only; the book does not explain. In the double-double split the labels put ሰም on ደቂቅ and ወር on ስብሐታት, so the wax follows the gold there.",
+     "ti": "ፍላጣን ዝምድን ስለምንታይ ከምኡ ከም ዝተሰምዩ፣ ውስጠ ወይራ ኣብዚ (ሲሳየ ጴጥሮስ ብዘይ ስብከት) ምስቲ ላዕሊ ዘሎ ሕጊ ከመይ ከም ዝሰማማዕ ካብ ኣብነታት ጥራይ እየ ወሲደዮ፤ እቲ መጽሓፍ ኣይገልጾን። ኣብ ድርብ ድርብ ፍላጣ ምልክታት ንደቂቅ ሰም፣ ንስብሐታት ወር ይብሉ፣ ስለዚ ኣብኡ ሰም ንወርቅ ይስዕብ።",
+     "am": "ፍላጣና ዝምድ ለምን እንዲህ እንደተባሉ፣ ውስጠ ወይራ እዚህ (ሲሳየ ጴጥሮስ ያለ ስብከት) ከላይ ካለው ሕግ ጋር እንዴት እንደሚስማማ ከምሳሌዎቹ ብቻ ነው የወሰድኩት፤ መጽሐፉ አያብራራም። በድርብ ድርብ ፍላጣ ምልክቶቹ ደቂቅን ሰም፣ ስብሐታትን ወር ይላሉ፣ ስለዚህ እዚያ ሰም ወርቅን ይከተላል።",
+     "question": "agebab-sem-werq-4"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-sem-werq-1",
+  "agebab-sem-werq-2",
+  "agebab-sem-werq-3",
+  "agebab-sem-werq-4"
+ ]
+}

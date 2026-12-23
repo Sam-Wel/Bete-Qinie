@@ -944,6 +944,390 @@
         14
       ],
       "en": "A noun with an added last letter (ተ, ነ, አ, መ): ተዐገሠ → ትዕግሥት, ቈረበ → ቍርባን (p14)."
+    },
+    {
+      "id": "amarigna-akatach",
+      "group": "term",
+      "name": "ኣማርኛ ኣካታች",
+      "labels": [
+        "አማርኛ አካታች",
+        "አማርኛአካታች",
+        "ኣማርኛ ኣካታች"
+      ],
+      "pages": [
+        20,
+        26
+      ],
+      "en": "A word read together with the next as one Amharic idiom: ገጸ በገጽ 'face to face' (ፊት ለፊት) (p26).",
+      "ti": "ምስ ዝቕጽሎ ቃል ከም ሓደ ኣምሓርኛ ኣበሃህላ ዝንበብ ቃል፤ ገጸ በገጽ 'ፊት ለፊት'።",
+      "am": "ከሚከተለው ቃል ጋራ እንደ አንድ የአማርኛ አነጋገር የሚነበብ ቃል፤ ገጸ በገጽ 'ፊት ለፊት'።",
+      "unsure": true
+    },
+    {
+      "id": "nius-agebab",
+      "group": "term",
+      "name": "ንኡስ አገባብ",
+      "labels": [
+        "ንኡስ አገባብ",
+        "ንኡ ኣገ",
+        "ተረ ንኡ ኣገ"
+      ],
+      "pages": [
+        22
+      ],
+      "en": "A small particle: a noun-like particle (ማእከለ, ድኅረ) that takes a personal ending, as ማእከሌነ 'among us', ድኅሬሁ 'behind it'.",
+      "ti": "ንኡስ ኣገባብ፤ ከም ስም መወዳእታ ዝቕበል ኣገባብ (ማእከሌነ፣ ድኅሬሁ)።",
+      "am": "ንኡስ አገባብ፤ እንደ ስም መድረሻ የሚቀበል አገባብ (ማእከሌነ፣ ድኅሬሁ)።",
+      "unsure": true
+    },
+    {
+      "id": "choice-number",
+      "group": "term",
+      "name": "፩ / ፪",
+      "labels": [
+        "፩",
+        "፪"
+      ],
+      "pages": [
+        22
+      ],
+      "en": "Numbers over two words given as alternatives (ዕንዚራ ፩ / መሰንቆ ፪): either word may stand there.",
+      "ti": "ኣብ ልዕሊ ክልተ ምርጫ ቃላት ዝጽሓፉ ቁጽርታት፤ ዝኾነ ካብኣቶም ክኣቱ ይኽእል።",
+      "am": "በሁለት አማራጭ ቃላት ላይ የሚጻፉ ቍጥሮች፤ ከሁለቱ ማንኛውም ሊገባ ይችላል።",
+      "unsure": true
+    },
+    {
+      "id": "bequm-qeri",
+      "group": "particle",
+      "name": "በቁም ቀሪ",
+      "labels": [
+        "በቁም ቀሪ",
+        "በቁምቀሪ"
+      ],
+      "pages": [
+        32
+      ],
+      "en": "'Left standing': እለ or ጊዜ standing alone as a noun, with no noun before it it belongs to: እለ ጳውሎስ 'Paul and his company', ጊዜ ቀትር 'at noon' (p32).",
+      "ti": "'ደው ኢሉ ዝተርፍ'፡ እለ ወይ ጊዜ ንበይኑ ከም ስም ደው ዝብል፡ እለ ጳውሎስ 'ጳውሎስን ብጾቱን'፣ ጊዜ ቀትር 'ኣብ ቀትሪ' (p32)።",
+      "am": "'ቆሞ ቀሪ'፡ እለ ወይም ጊዜ ብቻውን እንደ ስም የሚቆም፡ እለ ጳውሎስ 'እነ ጳውሎስ'፣ ጊዜ ቀትር 'በቀትር ጊዜ' (p32)።",
+      "unsure": true
+    },
+    {
+      "id": "ye-arazene-zer",
+      "group": "role",
+      "name": "የዓራ(ዘነ) ዘር",
+      "labels": [
+        "የዓራዘር"
+      ],
+      "pages": [
+        20
+      ],
+      "en": "The ዘር (possessor) of ኣራዘነ 'our clothing': ዓመት in ኣራዘነ ዘ ዓመት 'the clothing of the year' (p20). The label writes ዓ where the word has ኣ.",
+      "ti": "ዘር ናይ ኣራዘነ 'ክዳንና'፤ ኣብ ኣራዘነ ዘ ዓመት 'ክዳን ዓመት' ዘሎ ዓመት (ገጽ 20)። እቲ ምልክት ኣብ ክንዲ ኣ ዓ ይጽሕፍ።",
+      "am": "የኣራዘነ 'ልብሳችን' ዘር፤ በኣራዘነ ዘ ዓመት 'የዓመት ልብስ' ውስጥ ያለው ዓመት (ገጽ 20)። ምልክቱ በኣ ፋንታ ዓ ይጽፋል።",
+      "unsure": true,
+      "question": "Label printed only in lesson ke-iye; it looks like a typist's slip for a known label. Which label was meant?"
+    },
+    {
+      "id": "be-mene-mark",
+      "group": "role",
+      "name": "በ መነ",
+      "labels": [
+        "በ‘መነ"
+      ],
+      "pages": [
+        20
+      ],
+      "en": "Label on እም in ጻድቅ እም ዕፁብ ይድኅን 'the righteous is saved with difficulty' (p20): እም read as Amharic በ 'with, by'; the ‘ inside the label is a stray mark. Reading of መነ here not certain.",
+      "ti": "ኣብ ጻድቅ እም ዕፁብ ይድኅን 'ጻድቕ ብጸገም ይድኅን' ኣብ ዘሎ እም ዝተዋህበ ምልክት (ገጽ 20)፤ እም ብኣምሓርኛ በ ተባሂሉ ይንበብ፤ እቲ ኣብ ውሽጢ ምልክት ዘሎ ‘ ዝጠፍአ ምልክት እዩ። ትርጉም መነ ኣብዚ ርግጸኛ ኣይኮነን።",
+      "am": "በጻድቅ እም ዕፁብ ይድኅን 'ጻድቅ በጭንቅ ይድናል' ውስጥ ላለው እም የተሰጠ ምልክት (ገጽ 20)፤ እም በአማርኛ በ ተብሎ ይነበባል፤ በምልክቱ ውስጥ ያለው ‘ የተሳሳተ ምልክት ነው። የመነ ትርጉም እዚህ እርግጥ አይደለም።",
+      "unsure": true,
+      "question": "Label printed only in lesson ke-iye; it looks like a typist's slip for a known label. Which label was meant?"
+    },
+    {
+      "id": "ye-yibe-tesabi",
+      "group": "role",
+      "name": "የ(ወ)ይቤ(ሉ) ተሳ(ቢ)",
+      "labels": [
+        "የይቤ ተሳ",
+        "የይቤተሳ"
+      ],
+      "pages": [
+        20
+      ],
+      "en": "The ተሳቢ of ወይቤሉ 'they said', on ውስተ in ሳኦልኒ ውስተ ነቢያት (p20); the label drops the ወ of ወይቤሉ.",
+      "ti": "ተሳቢ ናይ ወይቤሉ 'በሉ'፤ ኣብ ሳኦልኒ ውስተ ነቢያት ኣብ ዘሎ ውስተ (ገጽ 20)፤ እቲ ምልክት ወ ናይ ወይቤሉ የውድቕ።",
+      "am": "የወይቤሉ 'አሉ' ተሳቢ፤ በሳኦልኒ ውስተ ነቢያት ውስጥ ባለው ውስተ ላይ (ገጽ 20)፤ ምልክቱ የወይቤሉን ወ ይጥላል።",
+      "unsure": true
+    },
+    {
+      "id": "ye-hallewe-babe",
+      "group": "role",
+      "name": "የሀለ(ወ) ባቤ",
+      "labels": [
+        "የሀለባቤ"
+      ],
+      "pages": [
+        20
+      ],
+      "en": "The ባቤ (subject) of ኀለወ 'he is (there)': እግዚኣብሔር (p20). The label writes ሀ where the word has ኀ.",
+      "ti": "ባቤ ናይ ኀለወ 'ኣሎ'፤ እግዚኣብሔር (ገጽ 20)። እቲ ምልክት ኣብ ክንዲ ኀ ሀ ይጽሕፍ።",
+      "am": "የኀለወ 'አለ' ባቤ፤ እግዚኣብሔር (ገጽ 20)። ምልክቱ በኀ ፋንታ ሀ ይጽፋል።",
+      "unsure": true,
+      "question": "Label printed only in lesson ke-iye; it looks like a typist's slip for a known label. Which label was meant?"
+    },
+    {
+      "id": "anqe-one",
+      "group": "role",
+      "name": "አንቀ(1)",
+      "labels": [
+        "አንቀ1"
+      ],
+      "pages": [
+        20
+      ],
+      "en": "አንቀ(ጽ) printed with a stray 1, on ትረሲ (p20; issues.md 32).",
+      "ti": "አንቀ(ጽ) ምስ ዝጠፍአ 1 ዝተሓትመ፣ ኣብ ትረሲ (ገጽ 20፤ issues.md 32)።",
+      "am": "አንቀ(ጽ) ከተሳሳተ 1 ጋር የታተመ፣ በትረሲ ላይ (ገጽ 20፤ issues.md 32)።",
+      "unsure": true,
+      "question": "Label printed only in lesson ke-iye; it looks like a typist's slip for a known label. Which label was meant?"
+    },
+    {
+      "id": "iye-as-short",
+      "group": "role",
+      "name": "እ(የ) አስ",
+      "labels": [
+        "እአስ"
+      ],
+      "pages": [
+        21
+      ],
+      "en": "Label on በበ in ይኀድር በበ ሀብቱ (p21), split over two lines as እ / አስ; most likely እየ አስ, like the other ‘እየ’ particles.",
+      "ti": "ኣብ ይኀድር በበ ሀብቱ ኣብ ዘሎ በበ ዝተዋህበ ምልክት (ገጽ 21)፣ ኣብ ክልተ መስመር እ / አስ ተመቒሉ፤ ከምቶም ካልኦት ናይ ‘እየ’ ኣገባባት እየ አስ ክኸውን ይኽእል።",
+      "am": "በይኀድር በበ ሀብቱ ውስጥ ባለው በበ ላይ የተሰጠ ምልክት (ገጽ 21)፣ በሁለት መስመር እ / አስ ተከፍሏል፤ እንደ ሌሎቹ የ‘እየ’ አገባቦች እየ አስ ሳይሆን አይቀርም።",
+      "unsure": true,
+      "question": "Label printed only in lesson ke-iye; it looks like a typist's slip for a known label. Which label was meant?"
+    },
+    {
+      "id": "aqeblo-shesh",
+      "group": "particle",
+      "name": "አቀብሎ ሸሽ",
+      "labels": [
+        "ኣቀብሎሸሽ",
+        "አቀብሎ ሸሽ"
+      ],
+      "pages": [
+        28,
+        29
+      ],
+      "en": "'Hand it on and run': ለ before a verb that is not read, passing straight to the verb (ለይኩን = ይኩን 'let it be') (p29).",
+      "ti": "'ኣቐቢሉ ሃድም'፡ ቅድሚ ግሲ ዘላ ዘይትንበብ ለ፣ ብቐጥታ ናብቲ ግሲ ተሕልፍ (ለይኩን = ይኩን)።",
+      "am": "'አቀብሎ ሽሽ'፡ ከግስ በፊት ያለች የማትነበብ ለ፣ በቀጥታ ወደ ግሱ ታሳልፋለች (ለይኩን = ይኩን)።",
+      "unsure": true
+    },
+    {
+      "id": "agebab-yawetal",
+      "group": "particle",
+      "name": "ኣገባብ ያወጣል",
+      "labels": [
+        "ኣገባብያወጣል",
+        "ኣገባብ ያወጣል"
+      ],
+      "pages": [
+        29
+      ],
+      "en": "Label on ፯ (ጊዜ) after ለለ: the number 'comes out of' the particle, i.e. the repeated ለለ yields 'seven times' (p29). My reading.",
+      "ti": "ኣብ ፯ (ጊዜ) ድሕሪ ለለ ዘሎ ምልክት፤ እቲ ቁጽሪ ካብቲ ኣገባብ ይወጽእ፣ ማለት ለለ 'ሸውዓተ ግዜ' የውጽእ። ናተይ ንባብ እዩ።",
+      "am": "ከለለ በኋላ በ፯ (ጊዜ) ላይ ያለ ምልክት፤ ቁጥሩ ከአገባቡ ይወጣል፣ ማለት ለለ 'ሰባት ጊዜ' ያስገኛል። የእኔ ንባብ ነው።",
+      "unsure": true
+    },
+    {
+      "id": "adera",
+      "group": "term",
+      "name": "አደራ",
+      "labels": [
+        "አደራ"
+      ],
+      "pages": [
+        15
+      ],
+      "en": "Label on the enclitic ሰ in ዝንቱ ሰ ይትርፍ 'let alone this' (p15), given as ዋዌ አደራ. Its exact sense is not explained in the book.",
+      "ti": "ኣብ ዝንቱ ሰ ይትርፍ ('እዚ'ሲ ይትረፍ') ዘሎ ሰ ዝተዋህበ ምልክት (ዋዌ አደራ፣ ገጽ 15)። ትርጉሙ ኣብቲ መጽሓፍ ኣይተገልጸን።",
+      "am": "በዝንቱ ሰ ይትርፍ ('ይህስ ይቅር') ውስጥ ላለው ሰ የተሰጠ ምልክት (ዋዌ አደራ፣ ገጽ 15)። ትርጉሙ በመጽሐፉ አልተገለጸም።",
+      "unsure": true
+    },
+    {
+      "id": "terefe-nius-agebab",
+      "group": "particle",
+      "name": "ተረፈ ንኡስ አገባብ",
+      "labels": [
+        "ተረፈንኡስአገባብ",
+        "ተረፈ ንኡስ አገባብ"
+      ],
+      "pages": [
+        15
+      ],
+      "en": "A particle carrying a pronoun ending: እምኔሃ 'from her' (እም + -ኔሃ), p15.",
+      "ti": "መወዳእታ ተውላጠ ስም ዝሓዘ ኣገባብ፤ እምኔሃ 'ካብኣ' (እም + -ኔሃ)፣ ገጽ 15።",
+      "am": "የተውላጠ ስም መድረሻ የያዘ አገባብ፤ እምኔሃ 'ከእርሷ' (እም + -ኔሃ)፣ ገጽ 15።",
+      "unsure": true
+    },
+    {
+      "id": "ye-ifer-tederagi",
+      "group": "role",
+      "name": "የኢፈ(ርሁ) ተደራጊ",
+      "labels": [
+        "የኢፈተደ"
+      ],
+      "pages": [
+        15
+      ],
+      "en": "The object of ኢ ይፈርሁ 'they do not fear': ሞተ ሥጋ (p15).",
+      "ti": "ተደራጊ ናይ ኢ ይፈርሁ 'ኣይፈርሁን'፤ ሞተ ሥጋ (ገጽ 15)።",
+      "am": "የኢ ይፈርሁ 'አይፈሩም' ተደራጊ፤ ሞተ ሥጋ (ገጽ 15)።",
+      "unsure": true
+    },
+    {
+      "id": "ye-ikewn-tederagi",
+      "group": "role",
+      "name": "የይከ(ውን) ተደራጊ",
+      "labels": [
+        "የይከተደ"
+      ],
+      "pages": [
+        16
+      ],
+      "en": "The complement of ከውን 'become', in the accusative: ሰማዕተ ንከውን 'we shall be witnesses' (p16).",
+      "ti": "መመላእታ ናይ ከውን 'ምዃን'፣ ብተደራጊ ቅርጺ፤ ሰማዕተ ንከውን 'ምስክራት ክንከውን ኢና' (ገጽ 16)።",
+      "am": "የከውን 'መሆን' ማሟያ፣ በተደራጊ መልክ፤ ሰማዕተ ንከውን 'ምስክሮች እንሆናለን' (ገጽ 16)።",
+      "unsure": true
+    },
+    {
+      "id": "tiqlil",
+      "group": "particle",
+      "name": "ጥቅልል",
+      "labels": [
+        "ጥቅልል"
+      ],
+      "pages": [
+        24
+      ],
+      "en": "ወ inside a compound number, read as one with it and not translated: ዓሰርቱ ወ<sup>ጥቅልል</sup> ክልኤቱ 'twelve' (p24).",
+      "ti": "ኣብ ውሁድ ቁጽሪ ዘሎ ወ፣ ምስኡ ሓደ ኮይኑ ዝንበብ፣ ዘይትርጎም፤ ዓሰርቱ ወክልኤቱ 'ዓሰርተ ክልተ'።",
+      "am": "በተጣመረ ቍጥር ውስጥ ያለ ወ፣ ከቍጥሩ ጋራ አንድ ሆኖ የሚነበብ፣ የማይተረጐም፤ ዓሰርቱ ወክልኤቱ 'ዐሥራ ሁለት'።",
+      "unsure": true
+    },
+    {
+      "id": "wutin-tirash",
+      "group": "particle",
+      "name": "ውጥን ጥራሽ",
+      "labels": [
+        "ውጥን ጥራሽ",
+        "ዉጥን ጥራሽ",
+        "ው.ጥራሽ"
+      ],
+      "pages": [
+        24
+      ],
+      "en": "ወ that carries the first clause's verb on to a new subject: … ቤተክርስቲያን ወ<sup>ው.ጥራሽ</sup> ማርቆስ 'and Mark (greets you too)' (p24).",
+      "ti": "ንግሲ ቀዳማይ ክፋል ናብ ሓድሽ ባለቤት ዘሰጋግር ወ።",
+      "am": "የመጀመሪያውን ክፍል ግስ ወደ አዲስ ባለቤት የሚያሻግር ወ።",
+      "unsure": true
+    },
+    {
+      "id": "zeteres",
+      "group": "particle",
+      "name": "ዘተረስዐ",
+      "labels": [
+        "ዘተረስዐ",
+        "ዘተረ"
+      ],
+      "pages": [
+        24
+      ],
+      "en": "ወ before a verb that happened first but is named last: ሞተ ወ<sup>ዘተረ</sup> ሐመ 'he died, having fallen ill' (p24).",
+      "ti": "ቅድሚ ቅድም ዝተፈጸመ ግን ደሓር ዝተጠቕሰ ግሲ ዝእቶ ወ።",
+      "am": "ቀድሞ የተፈጸመ ግን በኋላ ከተጠቀሰ ግስ በፊት የሚገባ ወ።",
+      "unsure": true
+    },
+    {
+      "id": "tilq",
+      "group": "particle",
+      "name": "ጥልቅ",
+      "labels": [
+        "ጥልቅ"
+      ],
+      "pages": [
+        24
+      ],
+      "en": "A filling ወ that adds nothing in Amharic: ወ<sup>ጥልቅ</sup> ውስተ ባሕር ቦአ 'he went into the sea' (p24).",
+      "ti": "ብኣምሓርኛ ዋላ ሓንቲ ዘይውስኽ መምልኢ ወ።",
+      "am": "በአማርኛ ምንም የማይጨምር ማሟያ ወ።",
+      "unsure": true
+    },
+    {
+      "id": "awraj",
+      "group": "particle",
+      "name": "ኣውራጅ",
+      "labels": [
+        "ኣውራጅ",
+        "አውራጅ"
+      ],
+      "pages": [
+        24
+      ],
+      "en": "ወ that carries the first clause's verb down to a second object: … ወ<sup>ኣውራጅ</sup> ኢሐራጊተ 'nor heifers' (p24).",
+      "ti": "ንግሲ ቀዳማይ ክፋል ናብ ካልኣይ ተደራጊ ዘውርድ ወ።",
+      "am": "የመጀመሪያውን ክፍል ግስ ወደ ሁለተኛ ተደራጊ የሚያወርድ ወ።",
+      "unsure": true
+    },
+    {
+      "id": "atalay",
+      "group": "particle",
+      "name": "ኣታላይ",
+      "labels": [
+        "ኣታላይ"
+      ],
+      "pages": [
+        29
+      ],
+      "en": "'The deceiver': ዘ placed after a word it does not belong to, so it seems to describe that word but describes a later one (ሥላሴ ዘፈጠሩ ጊዮርጊስ = George whom the Trinity made) (p29).",
+      "ti": "'ኣታላሊ'፡ ድሕሪ ዘይኮነ ቃል ዝተቐመጠ ዘ፤ ነቲ ቃል ዝገልጽ ይመስል፣ ግን ንድሒሩ ዘሎ ይገልጽ (p29)።",
+      "am": "'አታላይ'፡ ከማይመለከተው ቃል በኋላ የተቀመጠ ዘ፤ ያንን ቃል የሚገልጽ ይመስላል፣ ግን በኋላ ያለውን ይገልጻል (p29)።",
+      "unsure": true
+    },
+    {
+      "id": "sim-tewerash",
+      "group": "particle",
+      "name": "ስም ተወራሽ",
+      "labels": [
+        "ስም ተወራሽ",
+        "ስምተወ",
+        "ስ.ተ."
+      ],
+      "pages": [
+        29
+      ],
+      "en": "'Noun inheritor': ዘ with a noun makes a new noun, 'the one of': ዘፈረስ horseman, ዘእግር foot soldier, ዘከርሥ glutton (p29).",
+      "ti": "ዘ ምስ ስም ሓድሽ ስም ይገብር፡ ዘፈረስ ፈረሰኛ፣ ዘእግር እግረኛ፣ ዘከርሥ ሆዳም (p29)።",
+      "am": "ዘ ከስም ጋራ አዲስ ስም ያደርጋል፡ ዘፈረስ ፈረሰኛ፣ ዘእግር እግረኛ፣ ዘከርሥ ሆዳም (p29)።",
+      "unsure": true
+    },
+    {
+      "id": "wegen-qitsil",
+      "group": "particle",
+      "name": "ወገን ቅጽል",
+      "labels": [
+        "ወገን ቅጽል",
+        "ወገቅ"
+      ],
+      "pages": [
+        29
+      ],
+      "en": "'Kin adjective': ዘ + a name before another name, 'of X's kin' (ዘኣብርሃም ይሥሐቅ, Isaac of Abraham's line); the label የይሥወገቅ = the ወገን ቅጽል of ይሥሐቅ (p29).",
+      "ti": "ዘ ምስ ስም ቅድሚ ካልእ ስም፡ 'ካብ ወገን X' (ዘኣብርሃም ይሥሐቅ) (p29)።",
+      "am": "ዘ ከስም ጋራ ከሌላ ስም በፊት፡ 'የX ወገን' (ዘኣብርሃም ይሥሐቅ) (p29)።",
+      "unsure": true
     }
   ],
   "label_parts": {
@@ -995,7 +1379,28 @@
       "እንዘ",
       "እስመ",
       "ኢ",
-      "ወ"
+      "ወ",
+      "በእን",
+      "ላዕ",
+      "እስ",
+      "ጊዜ",
+      "ቅድ",
+      "እንበ",
+      "መኻከ",
+      "ተውላጠ",
+      "ተውላ",
+      "ዓስ",
+      "ቤዛ",
+      "ዓይነ",
+      "ዕሤ",
+      "በእ",
+      "አርኣ",
+      "ጽላ",
+      "ኣያተ",
+      "መዋ",
+      "ሰዓ",
+      "ፍና",
+      "አፈ"
     ],
     "meanings": [
       "ና",
@@ -1047,7 +1452,37 @@
       "ያሉ",
       "ሆኖ",
       "በ",
-      "ለ"
+      "ለ",
+      "ያለህ",
+      "ኣድሮ",
+      "ኣብሮ",
+      "ልክ",
+      "መኻከ",
+      "‘ኋላ’",
+      "ያኅል",
+      "እንደሆነ",
+      "ግን",
+      "ብቻ",
+      "ተለይቶ",
+      "ተመርጦ",
+      "ከፍሎ",
+      "ተረክበ",
+      "ተረክ",
+      "ሳይቀር",
+      "አለ",
+      "እንዴት",
+      "እረግ",
+      "ፈንታ",
+      "ገንዘብ",
+      "ውእ",
+      "ወገ",
+      "ኪ",
+      "ፈጽሞ",
+      "ወገን",
+      "ወዴት",
+      "እንጅ",
+      "ስንኳን",
+      "ውእቱ"
     ]
   }
 }

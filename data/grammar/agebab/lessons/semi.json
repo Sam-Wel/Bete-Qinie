@@ -1,0 +1,198 @@
+{
+  "id": "semi",
+  "title": "ሰሚዎች",
+  "name": {
+    "en": "The one addressed (the vocative)",
+    "ti": "እቲ ዝዝረቦ (ጸዋዒ)",
+    "am": "የሚነገረው (ጠሪ)"
+  },
+  "pages": [
+    14
+  ],
+  "summary": {
+    "en": "A ሰሚ, 'hearer', is the person a sentence speaks to: 'O Mary', 'Father Merkorewos'. The book says the true hearers are the four second persons (you, man; you, men; you, woman; you, women). It names six kinds of ሰሚ by the word that carries the 'you' ending: the verb, the subject, a particle, an adjective, a possessive and a ዝርዝር word. It adds a hearer with 'we', a note on an አስረጂ placed first, and the ትርጓሜ ሰሚ, a name that explains the word before it.",
+    "ti": "ሰሚ ማለት እቲ ሓረግ ዝዛረቦ ሰብ እዩ፤ 'ማርያም ሆይ'፣ 'ኣቦ መርቆሬዎስ' ከም ዝበሃል። እቲ መጽሓፍ ሓቀኛታት ሰምዕቲ እቶም ኣርባዕተ ካልኣይ መበቆላት (ንስኻ፣ ንስኹም፣ ንስኺ፣ ንስኽን) ምዃኖም ይነግር። ብመሰረት እቲ ናይ 'ንስኻ' መወዳእታ ዝሓዘ ቃል ሽዱሽተ ዓይነት ሰሚ ይዘርዝር፤ ግስ፣ ባለቤት፣ ኣገባብ፣ ቅጽል፣ ዘርፍን ዝርዝርን። ብድሕሪኡ 'ንሕና' ዘለዎ ሰሚ፣ ብዛዕባ ኣቐዲሙ ዝመጽእ ኣስረጂ፣ ከምኡ'ውን ትርጓሜ ሰሚ የምጽእ።",
+    "am": "ሰሚ ማለት ዓረፍተ ነገሩ የሚያናግረው ሰው ነው፤ 'ማርያም ሆይ'፣ 'አባ መርቆሬዎስ ሆይ' እንደሚባለው። መጽሐፉ እውነተኛ ሰሚዎች አራቱ ሁለተኛ መደቦች (አንተ፣ እናንተ፣ አንቺ፣ እናንተ ሴቶች) መሆናቸውን ይናገራል። 'አንተ' የሚለውን መድረሻ በያዘው ቃል መሠረት ስድስት ዓይነት ሰሚዎችን ይዘረዝራል፤ ግስ፣ ባለቤት፣ አገባብ፣ ቅጽል፣ ዘርፍና ዝርዝር። ከዚያም 'እኛ' ያለበትን ሰሚ፣ ቀድሞ ስለሚመጣ አስረጂ፣ እንዲሁም ትርጓሜ ሰሚን ያመጣል።"
+  },
+  "sections": [
+    {
+      "id": "four",
+      "title": "ሰሚዎች የሚባሉ ፬",
+      "name": {
+        "en": "Who can be addressed",
+        "ti": "መን ክዝረብ ይኽእል",
+        "am": "ማን ሊነገረው ይችላል"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ሰሚዎች የሚባሉ ፬ ናቸው፣ የቅርቡ ወንድ ፣ የቅርቡ ወንዶች ፣ የቅርቢቱ ሴት ፣ የቅርቡ ሴቶች ናቸው፣ ሌሎች ግን የኣንቀጽ ሰሚ ብቻ ይሆናሉ።"
+        },
+        {
+          "type": "text",
+          "en": "A ሰሚ ('hearer', from ሰምዐ 'to hear') is the one the speaker turns to and calls: 'Adam!', 'O Mary'. In Amharic it is translated with ሆይ. In the raised labels it is written ሰሚ, usually with the word that shows it is being addressed: የቅሰሚ is 'the hearer of the adjective (ቅጽል)'.\n\nThe book says there are 4 hearers, the four persons who are 'near', that is, spoken to: you (a man), you (men), you (a woman), you (women). These are the second persons, አንተ, አንትሙ, አንቲ, አንትን. Other persons, it adds, can only be the hearer of a verb (ኣንቀጽ ሰሚ); an example with 'we' follows below.\n\nHow to spot it: a ሰሚ is a noun standing alone at the head of the sentence, often after ኦ, and somewhere in the sentence a word carries a second-person ending (-ከ, -ኪ, -ክሙ, -ክን) that points back to it. The six kinds below are named after that word.",
+          "ti": "ሰሚ (ካብ 'ሰምዐ') እቲ ተዛራባይ ዝጽውዖን ዝዛረቦን እዩ፤ 'ኣዳም!'፣ 'ኦ ማርያም'። ብኣምሓርኛ ብ'ሆይ' ይትርጎም። ኣብቶም ልዕል ኢሎም ዝተጻሕፉ ምልክታት 'ሰሚ' ተባሂሉ ይጽሓፍ፤ መብዛሕትኡ ምስቲ ከም ዝዝረብ ዘርኢ ቃል፤ 'የቅሰሚ' ማለት 'ሰሚ ናይቲ ቅጽል' እዩ።\n\nእቲ መጽሓፍ ሰምዕቲ ኣርባዕተ ምዃኖም ይብል፤ እቶም 'ቀረባ' ማለት ዝዝረቦም፤ ንስኻ (ሓደ ተባዕታይ)፣ ንስኹም (ተባዕትዮ)፣ ንስኺ (ሓንቲ ኣንስተይቲ)፣ ንስኽን (ኣንስቲ)። እዚኣቶም ካልኣይ መደባት እዮም፤ አንተ፣ አንትሙ፣ አንቲ፣ አንትን። ካልኦት መደባት ግን ናይ ግስ ሰሚ (ኣንቀጽ ሰሚ) ጥራይ ክኾኑ ይኽእሉ ይብል፤ ናይ 'ንሕና' ኣብነት ኣብ ታሕቲ ኣሎ።\n\nብኸመይ ትፈልጦ፤ ሰሚ ኣብ ርእሲ ሓረግ በይኑ ዝቐውም ስም እዩ፣ መብዛሕትኡ ድሕሪ 'ኦ'፤ ኣብቲ ሓረግ ድማ ሓደ ቃል ናይ ካልኣይ መደብ መወዳእታ (-ከ፣ -ኪ፣ -ክሙ፣ -ክን) ሒዙ ናብኡ ይጠቁም። እቶም ኣብ ታሕቲ ዘለዉ ሽዱሽተ ዓይነታት ብስም እቲ ቃል እዮም ዝጽውዑ።",
+          "am": "ሰሚ (ከ'ሰምዐ') ተናጋሪው የሚጠራውና የሚያናግረው ነው፤ 'አዳም!'፣ 'ኦ ማርያም'። በአማርኛ በ'ሆይ' ይተረጎማል። ከፍ ብለው በተጻፉት ምልክቶች 'ሰሚ' ተብሎ ይጻፋል፤ ብዙውን ጊዜ መነገሩን ከሚያሳየው ቃል ጋር፤ 'የቅሰሚ' ማለት 'የቅጽሉ ሰሚ' ነው።\n\nመጽሐፉ ሰሚዎች አራት ናቸው ይላል፤ 'ቅርብ' የሆኑት፣ ማለትም የሚነገራቸው፤ አንተ (አንድ ወንድ)፣ እናንተ (ወንዶች)፣ አንቺ (አንዲት ሴት)፣ እናንተ (ሴቶች)። እነዚህ ሁለተኛ መደቦች ናቸው፤ አንተ፣ አንትሙ፣ አንቲ፣ አንትን። ሌሎች መደቦች ግን የአንቀጽ ሰሚ ብቻ ሊሆኑ ይችላሉ ይላል፤ የ'እኛ' ምሳሌ ከታች አለ።\n\nእንዴት ይለያል፤ ሰሚ በዓረፍተ ነገሩ ራስ ላይ ለብቻው የሚቆም ስም ነው፣ ብዙውን ጊዜ ከ'ኦ' በኋላ፤ በዓረፍተ ነገሩም ውስጥ አንድ ቃል የሁለተኛ መደብ መድረሻ (-ከ፣ -ኪ፣ -ክሙ፣ -ክን) ይዞ ወደ እርሱ ይጠቁማል። ከታች ያሉት ስድስቱ ዓይነቶች በዚያ ቃል ስም ይጠራሉ።"
+        }
+      ]
+    },
+    {
+      "id": "six",
+      "title": "ስድስቱ ሰሚዎች",
+      "name": {
+        "en": "Six kinds of hearer",
+        "ti": "ሽዱሽተ ዓይነት ሰሚ",
+        "am": "ስድስቱ የሰሚ ዓይነቶች"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "Each kind is named after the word that carries the 'you' ending and so ties the hearer into the sentence. Look for that ending in each line:\n- ኣንቀጽ ሰሚ: the verb itself, ይደልወከ 'is due to you'.\n- ባለቤት ሰሚ: the subject, ወልድ-ኪ 'your son'.\n- ኣገባብ ሰሚ: a particle, በእንቲኣ-ከ 'for your sake'.\n- ቅጽል ሰሚ: an adjective, ፍቁረ-ከ 'whom you love', describing ዮሐንስ.\n- ዘርፍ ሰሚ: the owner in a possessive, ከርሥ-ኪ 'your womb'.\n- ዝርዝር ሰሚ: the ዝርዝር word ዚኣ-ከ 'yours'.\nThe label says the same: የይደ ሰሚ is 'the hearer of ይደልወከ', የዘር ሰሚ 'the hearer of the ዘርፍ', and so on. ኦ before the name is labelled ቃለ ኣጋንኖ, the calling word 'O'.",
+          "ti": "ነፍሲ ወከፍ ዓይነት ብስም እቲ ናይ 'ንስኻ' መወዳእታ ሒዙ ንሰሚ ምስ ሓረግ ዘተኣሳስር ቃል ይጽዋዕ። ኣብ ነፍሲ ወከፍ መስመር ነቲ መወዳእታ ድለዮ፤\n- ኣንቀጽ ሰሚ፤ ግሱ ባዕሉ፣ ይደልወከ 'ይግብኣካ'።\n- ባለቤት ሰሚ፤ ባለቤቱ፣ ወልድ-ኪ 'ወድኺ'።\n- ኣገባብ ሰሚ፤ ኣገባብ፣ በእንቲኣ-ከ 'ምእንታኻ'።\n- ቅጽል ሰሚ፤ ቅጽል፣ ፍቁረ-ከ 'እቲ እተፍቅሮ'፣ ንዮሐንስ ዝገልጽ።\n- ዘርፍ ሰሚ፤ ኣብ ዘርፍ ዘሎ ወናኒ፣ ከርሥ-ኪ 'ከብድኺ'።\n- ዝርዝር ሰሚ፤ እቲ ዝርዝር ቃል ዚኣ-ከ 'ናትካ'።\nእቲ ምልክት'ውን ከምኡ ይብል፤ 'የይደ ሰሚ' ማለት 'ሰሚ ናይ ይደልወከ'፣ 'የዘር ሰሚ' 'ሰሚ ናይቲ ዘርፍ'። ቅድሚ ስም ዘሎ 'ኦ' ቃለ ኣጋንኖ ተባሂሉ ይምለኽ፤ ናይ ምጽዋዕ ቃል እዩ።",
+          "am": "እያንዳንዱ ዓይነት 'አንተ' የሚለውን መድረሻ ይዞ ሰሚውን ከዓረፍተ ነገሩ ጋር በሚያያይዘው ቃል ስም ይጠራል። በየመስመሩ ያንን መድረሻ ፈልጉ፤\n- አንቀጽ ሰሚ፤ ግሱ ራሱ፣ ይደልወከ 'ይገባሃል'።\n- ባለቤት ሰሚ፤ ባለቤቱ፣ ወልድ-ኪ 'ልጅሽ'።\n- አገባብ ሰሚ፤ አገባብ፣ በእንቲኣ-ከ 'ስላንተ'።\n- ቅጽል ሰሚ፤ ቅጽል፣ ፍቁረ-ከ 'የምትወደው'፣ ዮሐንስን የሚገልጽ።\n- ዘርፍ ሰሚ፤ በዘርፍ ያለው ባለቤት፣ ከርሥ-ኪ 'ሆድሽ'።\n- ዝርዝር ሰሚ፤ የዝርዝሩ ቃል ዚኣ-ከ 'ያንተ'።\nምልክቱም እንዲሁ ይላል፤ 'የይደ ሰሚ' ማለት 'የይደልወከ ሰሚ'፣ 'የዘር ሰሚ' 'የዘርፉ ሰሚ'። ከስሙ በፊት ያለው 'ኦ' ቃለ አጋንኖ ተብሎ ይመለከታል፤ የመጥሪያ ቃል ነው።"
+        },
+        {
+          "type": "examples",
+          "page": 14,
+          "items": [
+            {
+              "lead": "፩ የኣንቀጽ ሰሚ፣",
+              "printed": "መርቆሬዎስ<sup>የይደ ሰሚ ወር</sup>ኣብ<sup>ሰም</sup>ይደልወከ<sup>ማእ</sup>ፍሥሐ<sup>ባቤ</sup>",
+              "am": "ኣባት መርቆሬዎስ ሆይ ምስጋና ይገባሀል",
+              "en": "Father Merkorewos, joy is due to you."
+            },
+            {
+              "lead": "፪. የባለ ቤት ሰሚ፣",
+              "printed": "ቤርሳቤህ<sup>የነገሰሚ</sup>ወልድኪ<sup>ባቤ</sup>ነግሠ<sup>ማእ</sup>",
+              "am": "ቤርሳቤህ ሆይ ልጅሽ ነገሠ",
+              "en": "Bathsheba, your son has become king."
+            },
+            {
+              "lead": "፬. የቅጽል ሰሚ፣",
+              "printed": "ኦ<sup>ቃለኣ</sup>ክርስቶስ<sup>የቅሰሚ</sup>ፍቁርከ<sup>የዮሐቅ</sup>ዮሐንስ<sup>ባቤ</sup>ሰበከ<sup>ማእ</sup>ወንጌለ<sup>የሰበ ተደ</sup>",
+              "am": "ክርስቶስ ሆይ የምትወዶው ዮሐንስ ወንጌልን ኣስተማረ",
+              "en": "O Christ, John, whom you love, preached the Gospel."
+            },
+            {
+              "lead": "፭. የዘርፍ ሰሚ፣",
+              "printed": "ኦ<sup>ቃለኣ</sup>ማርያም<sup>የዘር ሰሚ</sup>ፍሬ<sup>የማርቅ</sup>ከርሥኪ<sup>ዘር</sup>ክርስቶስ<sup>ባቤ</sup>ተሰቅለ<sup>ማእ</sup>",
+              "am": "ማርያም ሆይ የሆድሽ ፍሬ ክርስቶስ ተሰቀለ",
+              "en": "O Mary, Christ, the fruit of your womb, was crucified."
+            },
+            {
+              "lead": "፮. የዝርዝር ሰሚ፣",
+              "printed": "ኦ<sup>ቃለኣ</sup>ዳዊት<sup>የዝርዝ ሰሚ</sup>ልብሰ<sup>ባቤ</sup>ዚኣከ<sup>ዝርዝር</sup>ሠነየ<sup>ማእ</sup>",
+              "am": "ዳዊት ሆይ የኣንተ ልብስ ኣማረ",
+              "en": "O David, your garment is beautiful."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Example ፫ (the ኣገባብ ሰሚ) is left out of the word-by-word list: its labels የኣጋ ሰሚ on ኣዳም and ተረፈ ንኡ ኣገባብ on በእንቲኣከ cannot yet be read. The line is ኦ ኣዳም በእንቲኣከ ተሰቅለ ክርስቶስ, 'O Adam, for your sake Christ was crucified'.",
+          "ti": "ኣብነት ፫ (ኣገባብ ሰሚ) ካብቲ ቃል ብቓል ዝርዝር ተገዲፉ፤ እቶም ምልክታት (የኣጋ ሰሚ ኣብ ኣዳም፣ ተረፈ ንኡ ኣገባብ ኣብ በእንቲኣከ) ገና ኣይተነበቡን። እቲ መስመር 'ኦ ኣዳም በእንቲኣከ ተሰቅለ ክርስቶስ' እዩ፣ 'ኣዳም ሆይ፣ ምእንታኻ ክርስቶስ ተሰቕለ'።",
+          "am": "ምሳሌ ፫ (አገባብ ሰሚ) ከቃል በቃል ዝርዝሩ ወጥቷል፤ ምልክቶቹ (የኣጋ ሰሚ በኣዳም ላይ፣ ተረፈ ንኡ ኣገባብ በበእንቲኣከ ላይ) ገና አልተነበቡም። መስመሩ 'ኦ ኣዳም በእንቲኣከ ተሰቅለ ክርስቶስ' ነው፣ 'አዳም ሆይ፣ ስላንተ ክርስቶስ ተሰቀለ'።"
+        }
+      ]
+    },
+    {
+      "id": "we",
+      "title": "’እኛ’ የሚል",
+      "name": {
+        "en": "A hearer with 'we'",
+        "ti": "'ንሕና' ዘለዎ ሰሚ",
+        "am": "'እኛ' ያለበት ሰሚ"
+      },
+      "blocks": [
+        {
+          "type": "examples",
+          "page": 14,
+          "items": [
+            {
+              "printed": "ኦ<sup>ቃለ አጋ</sup> ሰብአ<sup>የአጓ ሰሚ</sup>ንትፌሣሕ<sup>ማእ</sup>",
+              "am": "ሰዎች ሆይ ደስ እናሰኝ",
+              "en": "O people, let us rejoice."
+            }
+          ]
+        },
+        {
+          "type": "book",
+          "page": 14,
+          "text": "’እኛ’ የሚል ከ አንቀጽ ይወለዳል"
+        },
+        {
+          "type": "text",
+          "en": "When the speaker includes himself, 'let us rejoice', the hearer is tied in by the verb: ንትፌሣሕ has the 'we' form. So, as the book said above, a person other than 'you' can only be the hearer of a verb.",
+          "ti": "ተዛራባይ ንርእሱ ምስ ዝሓውስ፣ 'ንተሓጎስ'፣ ሰሚ ብግስ እዩ ዝተኣሳሰር፤ ንትፌሣሕ ናይ 'ንሕና' ቅርጺ ኣለዎ። ስለዚ ከምቲ እቲ መጽሓፍ ኣቐዲሙ ዝበሎ፣ ብዘይካ 'ንስኻ' ዝኾነ ካልእ መደብ ናይ ግስ ሰሚ ጥራይ ክኸውን ይኽእል።",
+          "am": "ተናጋሪው ራሱን ሲጨምር፣ 'ደስ ይበለን'፣ ሰሚው የሚያያዘው በግሱ ነው፤ ንትፌሣሕ የ'እኛ' መልክ አለው። ስለዚህ መጽሐፉ ቀደም ብሎ እንዳለው ከ'አንተ' ውጪ ያለ መደብ የአንቀጽ ሰሚ ብቻ ሊሆን ይችላል።"
+        }
+      ]
+    },
+    {
+      "id": "asreji-first",
+      "title": "ተቀድሞ አስረጂ",
+      "name": {
+        "en": "An አስረጂ placed first",
+        "ti": "ኣቐዲሙ ዝመጽእ ኣስረጂ",
+        "am": "ቀድሞ የሚመጣ አስረጂ"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ተቀድሞ አስረጂ(ተቀዳሚ አስረጂ) የአስረጂ አውራጅ ኣይቀበልም ዋዌ ወይም የማእሰርያ ኣዳጋሚ እንጂ፣"
+        },
+        {
+          "type": "examples",
+          "page": 14,
+          "items": [
+            {
+              "printed": "ኣምጣነ<sup>ና</sup> <sup>አስ</sup>ባዕል<sup>አንቀ</sup>እግዚኣብሔር<sup>ባቤ</sup>የአክል<sup>ማእ</sup>ለ<sup>ኣቀባ</sup>ኲሉ<sup>ለወደቀ ኣቀባ</sup>",
+              "am": "እግዚኣብሔር ባለጠጋ ነውና ለሁሉ ይበቃል",
+              "en": "Because God is rich, He suffices for all."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "An አስረጂ is a particle that opens a reason clause, here ኣምጣነ 'because' (Amharic -ና). When this clause comes first, the book says, it does not take the አስረጂ's own closing word (አውራጅ); the main sentence that follows is joined only by ዋዌ (ወ 'and') or by a repeated binder. In the example ኣምጣነ ባዕል እግዚኣብሔር 'because God is rich' stands first and the main sentence የአክል ለኲሉ 'He suffices for all' follows with no closing word. This short rule sits on the page among the ሰሚ lessons; it is kept here.",
+          "ti": "ኣስረጂ ንምኽንያት ዝኸፍት ኣገባብ እዩ፤ ኣብዚ ኣምጣነ 'ስለ'ዚ ... እዩ'ሞ' (ብኣምሓርኛ -ና)። እዚ ክፍሊ ኣቐዲሙ ምስ መጸ፣ ይብል እቲ መጽሓፍ፣ ናይ ኣስረጂ መዕጸዊ (አውራጅ) ኣይቅበልን፤ እቲ ዝስዕብ ቀንዲ ሓረግ ብዋዌ (ወ 'ን') ወይ ብዝድገም ማእሰርያ ጥራይ ይተኣሳሰር። ኣብቲ ኣብነት 'ኣምጣነ ባዕል እግዚኣብሔር' 'እግዚኣብሔር ሃብታም ስለ ዝኾነ' ቀዲሙ ይቐውም፣ 'የአክል ለኲሉ' 'ንኹሉ ይኣክል' ድማ ብዘይ መዕጸዊ ይስዕብ። እዛ ሕጊ ኣብ መንጎ ትምህርቲ ሰሚ ኣብዚ ገጽ ስለ ዘላ ኣብዚ ተቐሚጣ።",
+          "am": "አስረጂ ምክንያትን የሚከፍት አገባብ ነው፤ እዚህ ኣምጣነ (በአማርኛ -ና)። ይህ ክፍል ቀድሞ ሲመጣ፣ መጽሐፉ እንደሚለው፣ የአስረጂውን መዝጊያ (አውራጅ) አይቀበልም፤ የሚከተለው ዋና ዓረፍተ ነገር በዋዌ (ወ 'እና') ወይም በሚደገም ማእሰርያ ብቻ ይያያዛል። በምሳሌው 'ኣምጣነ ባዕል እግዚኣብሔር' 'እግዚአብሔር ባለጠጋ ነውና' ቀድሞ ይቆማል፤ 'የአክል ለኲሉ' 'ለሁሉ ይበቃል' ደግሞ ያለ መዝጊያ ይከተላል። ይህች ሕግ በዚህ ገጽ በሰሚ ትምህርት መካከል ስላለች እዚህ ተቀምጣለች።"
+        }
+      ]
+    },
+    {
+      "id": "targwame",
+      "title": "ትርጓሜ ሰሚ",
+      "name": {
+        "en": "The explaining name",
+        "ti": "ትርጓሜ ሰሚ",
+        "am": "ትርጓሜ ሰሚ"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ሐዋሬ ጴጥሮስ /ጴጥሮስ የሚባል ሀያጅ/ ነቢየ ሙሴ /ሙሴ የተባለ ነቢይ/ መምህረ ያሬድ /ያሬድ የሚባል መምህር/ ኣምላከ ኣማኑኤል /ኣማኑኤል የተባለ አምልላክ/ ብሎ ባለቤት ይሆናል።"
+        },
+        {
+          "type": "text",
+          "en": "Despite its name, the ትርጓሜ ሰሚ is not someone addressed. It is a title in the construct form (ending in -e, ሐዋሬ, ነቢየ, መምህረ, ኣምላከ) followed by a proper name that says who is meant: ነቢየ ሙሴ is not 'Moses' prophet' but 'the prophet called Moses'. Together the two words act as one subject (ባለቤት). Do not read it as a possessive (ዘርፍ): the book's Amharic gives 'X የተባለ/የሚባል' each time.",
+          "ti": "ብዘይካ ስሙ፣ ትርጓሜ ሰሚ ዝዝረቦ ሰብ ኣይኮነን። ብቅርጺ ዘርፍ ዝመጽእ ማዕርግ እዩ (ብ-ኤ ዝውዳእ፤ ሐዋሬ፣ ነቢየ፣ መምህረ፣ ኣምላከ)፣ ብድሕሪኡ ድማ መን ምዃኑ ዝነግር ስም ይስዕብ፤ 'ነቢየ ሙሴ' 'ነቢይ ሙሴ' ማለት ኣይኮነን፣ 'ሙሴ ዝበሃል ነቢይ' እዩ። ክልቲኦም ቃላት ብሓባር ከም ሓደ ባለቤት ይሰርሑ። ከም ዘርፍ ኣይተንብቦ፤ ኣምሓርኛ እቲ መጽሓፍ ኩሉ ግዜ 'X የተባለ/የሚባል' ይብል።",
+          "am": "ስሙ እንዲህ ቢሆንም ትርጓሜ ሰሚ የሚነገረው ሰው አይደለም። በዘርፍ መልክ የሚመጣ ማዕረግ ነው (በ-ኤ የሚጨርስ፤ ሐዋሬ፣ ነቢየ፣ መምህረ፣ ኣምላከ)፣ ከዚያም ማን እንደሆነ የሚናገር ስም ይከተላል፤ 'ነቢየ ሙሴ' 'የሙሴ ነቢይ' ማለት አይደለም፣ 'ሙሴ የተባለ ነቢይ' ነው። ሁለቱ ቃላት አብረው እንደ አንድ ባለቤት ይሠራሉ። እንደ ዘርፍ አታንብቡት፤ የመጽሐፉ አማርኛ ሁልጊዜ 'X የተባለ/የሚባል' ይላል።"
+        },
+        {
+          "type": "note",
+          "en": "The book prints አምልላክ in the last gloss; it is very likely a slip for አምላክ (issues.md, item 39). It is kept as printed.",
+          "ti": "ኣብቲ መወዳእታ ትርጉም 'አምልላክ' ተጻሒፉ ኣሎ፤ ብዙሕ ግዜ 'አምላክ' ክኸውን ዝነበሮ ናይ ጽሕፈት ጌጋ እዩ (issues.md)። ከም ዝተሓትመ ተሪፉ።",
+          "am": "በመጨረሻው ትርጉም 'አምልላክ' ተጽፏል፤ 'አምላክ' መሆን የነበረበት የጽሕፈት ስህተት ይመስላል (issues.md)። እንደ ታተመ ቀርቷል።"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "agebab-semi-1",
+    "agebab-semi-2"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "baed-zer",
+  "title": "ባዕድ ዘር፣ ሳቢ ዘር፣ ምዕላድ",
+  "name": {
+    "en": "Added letters: ባዕድ ዘር, ሳቢ ዘር, ምዕላድ",
+    "ti": "ዝውሰኹ ፊደላት፦ ባዕድ ዘር፣ ሳቢ ዘር፣ ምዕላድ",
+    "am": "የሚጨመሩ ፊደላት፦ ባዕድ ዘር፣ ሳቢ ዘር፣ ምዕላድ"
+  },
+  "pages": [
+    14,
+    15
+  ],
+  "summary": {
+    "en": "How Ge'ez builds new words from a root by adding letters: ባዕድ ዘር puts መ, አ or ተ in front; ሳቢ ዘር comes only from the ቀተለ and ጥሕረ families and ends in ት; ምዕላድ puts one of four letters at the end; and the አመል ቀለም ተ, አ, አስተ give a verb a new sense.",
+    "ti": "ግእዝ ካብ ሱር ቃል ፊደላት ብምውሳኽ ሓደስቲ ቃላት ከመይ ከም ዝሰርሕ፦ ባዕድ ዘር ኣብ መጀመርታ መ፣ አ ወይ ተ የእቱ፤ ሳቢ ዘር ካብ ስድራ ቀተለን ጥሕረን ጥራይ ይወጽእ፣ ብት ድማ ይውዳእ፤ ምዕላድ ኣብ መወዳእታ ሓደ ካብ ኣርባዕተ ፊደላት ይውስኽ፤ አመል ቀለም (ተ፣ አ፣ አስተ) ድማ ንግስ ሓድሽ ትርጉም ይህቦ።",
+    "am": "ግእዝ ከሥር ቃል ፊደላትን በመጨመር አዳዲስ ቃላትን እንዴት እንደሚሠራ፦ ባዕድ ዘር በመጀመሪያ መ፣ አ ወይም ተ ያስገባል፤ ሳቢ ዘር ከቀተለና ከጥሕረ ቤተሰብ ብቻ ይወጣል፣ በት ይጨርሳል፤ ምዕላድ በመጨረሻ ከአራት ፊደላት አንዱን ይጨምራል፤ አመል ቀለም (ተ፣ አ፣ አስተ) ደግሞ ለግሱ አዲስ ትርጉም ይሰጡታል።"
+  },
+  "sections": [
+    {
+      "id": "baed-zer",
+      "title": "ባዕድ ዘር",
+      "name": {
+        "en": "Letters added in front",
+        "ti": "ኣብ መጀመርታ ዝውሰኹ ፊደላት",
+        "am": "በመጀመሪያ የሚጨመሩ ፊደላት"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ባዕድ ዘር፣ ባዕድ ዘር የተባሉ ፫ ናቸው፣ መ ፣ አ ፣ ተ ናቸው፣"
+        },
+        {
+          "type": "text",
+          "en": "ባዕድ means 'foreign, added': a letter that is not part of the root. A ባዕድ ዘር is a noun made by putting one of three letters, መ, አ or ተ, in front of the root. The book says they come 'በመገኛ', at the beginning (the source) of the word, so to find the root, take the first letter off: መቅደስ 'sanctuary' is መ + ቅደስ, from the root of ቀደሰ 'sanctify'.\n\nThe added letter is not fixed in one vowel order. The book says none of the orders is left out, and gives words where the added letter is in ግዕዝ, ካዕብ, ራብዕ, ሳድስ and ሳብዕ.",
+          "ti": "ባዕድ ማለት 'ጓና፣ ዝተወሰኸ' ማለት እዩ፤ ካብ ሱር ዘይኮነ ፊደል። ባዕድ ዘር ማለት ሓደ ካብ ሰለስተ ፊደላት (መ፣ አ ወይ ተ) ኣብ ቅድሚ ሱር ብምእታው ዝተሰርሐ ስም እዩ። እቲ መጽሓፍ 'በመገኛ'፣ ማለት ኣብ መበገሲ ቃል፣ ይመጹ ይብል፤ ስለዚ ንሱር ክትረኽብ ነታ ቀዳመይቲ ፊደል ኣልግሳ። መቅደስ = መ + ቅደስ፣ ካብ ሱር ቀደሰ።\n\nእታ ዝውሰኽ ፊደል ኣብ ሓደ ቃና ጥራይ ኣይትጸንሕን። እቲ መጽሓፍ ሓደ'ኳ ዝተርፍ ቃና የለን ይብል፣ ብግዕዝ፣ ካዕብ፣ ራብዕ፣ ሳድስን ሳብዕን ዝመጸት ፊደል ዘለዎም ቃላት ድማ ይህብ።",
+          "am": "ባዕድ ማለት 'እንግዳ፣ የተጨመረ' ማለት ነው፤ ከሥሩ ያልሆነ ፊደል። ባዕድ ዘር ከሦስት ፊደላት (መ፣ አ ወይም ተ) አንዱን ከሥሩ ፊት በማስገባት የተሠራ ስም ነው። መጽሐፉ 'በመገኛ'፣ ማለትም በቃሉ መነሻ፣ ይመጣሉ ይላል፤ ስለዚህ ሥሩን ለማግኘት የመጀመሪያውን ፊደል አውጣ። መቅደስ = መ + ቅደስ፣ ከቀደሰ ሥር።\n\nየሚጨመረው ፊደል በአንድ ቀለም ብቻ አይቆምም። መጽሐፉ አንዱም የሚቀር ቀለም የለም ይላል፤ በግዕዝ፣ በካዕብ፣ በራብዕ፣ በሳድስና በሳብዕ የመጣ ፊደል ያላቸውን ቃላትም ይሰጣል።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Order of the added letter",
+              "ti": "ቃና ናይታ ዝተወሰኸት ፊደል",
+              "am": "የተጨመረው ፊደል ቀለም"
+            },
+            {
+              "en": "The book's words",
+              "ti": "ቃላት ናይቲ መጽሓፍ",
+              "am": "የመጽሐፉ ቃላት"
+            }
+          ],
+          "rows": [
+            [
+              "ግዕዝ",
+              "መቅደስ ፣ ተቅዋም ፣ አምሳል"
+            ],
+            [
+              "ካዕብ",
+              "ሙጻእ ፣ ሙፋር ፣ ሙኃዝ"
+            ],
+            [
+              "ራብዕ",
+              "ማኅደር ፣ ታቦር"
+            ],
+            [
+              "ሳድስ",
+              "ምዕራግ ፣ ትርኣስ"
+            ],
+            [
+              "ሳብዕ",
+              "ሞጸፍ"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "The book first names only ግዕዝ, ካዕብ, ራብዕ and ሳብዕ, then also gives ሳድስ words (ምዕራግ, ትርኣስ). So in practice the added letter can be read in any order; what matters is that it stands before the root.",
+          "ti": "እቲ መጽሓፍ ቅድም ግዕዝ፣ ካዕብ፣ ራብዕን ሳብዕን ጥራይ ይጠቅስ፣ ደሓር ግን ናይ ሳድስ ቃላት'ውን (ምዕራግ፣ ትርኣስ) ይህብ። ስለዚ እታ ዝተወሰኸት ፊደል ብዝኾነ ቃና ክትመጽእ ትኽእል፤ ቀንዲ ነገር ቅድሚ ሱር ምምጻኣ እዩ።",
+          "am": "መጽሐፉ መጀመሪያ ግዕዝ፣ ካዕብ፣ ራብዕና ሳብዕን ብቻ ይጠቅሳል፤ ከዚያ ግን የሳድስ ቃላትንም (ምዕራግ፣ ትርኣስ) ይሰጣል። ስለዚህ የተጨመረው ፊደል በማንኛውም ቀለም ሊመጣ ይችላል፤ ዋናው ነገር ከሥሩ ፊት መቆሙ ነው።"
+        }
+      ]
+    },
+    {
+      "id": "sabi-zer",
+      "title": "ሳቢ ዘር",
+      "name": {
+        "en": "Nouns ending in ት from ቀተለ and ጥሕረ",
+        "ti": "ካብ ቀተለን ጥሕረን ብት ዝውድኡ ኣስማት",
+        "am": "ከቀተለና ከጥሕረ በት የሚጨርሱ ስሞች"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ሳቢ ዘር፣ ሳቢ ዘር ከሁለት አርእስትና ሠራዊታቸው ብቻ ይወጣሉ እርሳቸውም፣ ቀተለ ፣ ጥህረ ናቸው።"
+        },
+        {
+          "type": "text",
+          "en": "A ሳቢ ዘር is a noun drawn from a verb, but only from two of the verb heads (አርእስት), ቀተለ and ጥሕረ, and the verbs that conjugate like them (their ሠራዊት, 'army'). Its last letter is always ት. The book adds that the follower at the end is ግዕዝ, and sends you to the ርባታ of ቀተለ and ጥሕረ to see the forms; it gives no words here.\n\nThe book spells the head ጥህረ here with ህ; elsewhere it is ጥሕረ (with ሕ). Both spellings are the book's.",
+          "ti": "ሳቢ ዘር ካብ ግስ ዝውሰድ ስም እዩ፣ ግን ካብ ክልተ ኣርእስት ጥራይ፦ ቀተለን ጥሕረን፣ ከምኡ'ውን ከማታቶም ዝርብሑ ግሳት (ሠራዊቶም)። መወዳእታ ፊደሉ ኩሉ ግዜ ት እያ። እቲ መጽሓፍ እቲ ኣብ መወዳእታ ዘሎ ተኸታሊ ግዕዝ እዩ ይብል፣ ነቶም ቅርጽታት ንምርኣይ ድማ ናብ ርባታ ቀተለን ጥሕረን ይሰደካ፤ ኣብዚ ቃል ኣይህብን።\n\nኣብዚ እቲ ርእሲ ብህ (ጥህረ) ተጻሒፉ፤ ኣብ ካልእ ቦታ ጥሕረ (ብሕ) እዩ። ክልቲኡ ናይቲ መጽሓፍ ኣጻሕፋ እዩ።",
+          "am": "ሳቢ ዘር ከግስ የሚወሰድ ስም ነው፤ ግን ከሁለት አርእስት ብቻ፦ ቀተለና ጥሕረ፣ እንዲሁም እንደ እነርሱ የሚረቡ ግሶች (ሠራዊታቸው)። የመጨረሻው ፊደሉ ሁልጊዜ ት ነው። መጽሐፉ በመጨረሻ ያለው ተከታይ ግዕዝ ነው ይላል፤ መልኮቹን ለማየትም ወደ ቀተለና ጥሕረ እርባታ ይልክሃል፤ እዚህ ቃል አይሰጥም።\n\nእዚህ አርእስቱ በህ (ጥህረ) ተጽፏል፤ በሌላ ቦታ ጥሕረ (በሕ) ነው። ሁለቱም የመጽሐፉ አጻጻፍ ናቸው።"
+        }
+      ]
+    },
+    {
+      "id": "meilad",
+      "title": "ምእላድ",
+      "name": {
+        "en": "Letters added at the end",
+        "ti": "ኣብ መወዳእታ ዝውሰኹ ፊደላት",
+        "am": "በመጨረሻ የሚጨመሩ ፊደላት"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ምእላድ፣ የሚሆኑ ፊደላት ፬ ናቸው እርሳቸውም፣ መ ፣ ተ ፣ ነ ፣ አ ሲሆኑ በቀለሙ መጨረሻ ብቻ ይሆናሉ"
+        },
+        {
+          "type": "text",
+          "en": "ምእላድ is the opposite of ባዕድ ዘር: the added letter comes only at the end of the word. Four letters do this: መ, ተ, ነ and አ. The book names each by its family (መ, ተ, ነ, አ); in the word itself it appears in whatever order the word needs.\n\nThe book's examples: from ተዐገሠ 'was patient' comes ትዕግሥት 'patience' (ት at the end); from ቈረበ 'drew near' comes ቍርባን 'offering' (ን at the end); and from ጸቀወ comes ጸቃውዕ, which the book gives for the letter አ. It gives no example for መ.\n\nThe book spells the term ምእላድ here (with እ); on p15 and in the lesson title it is ምዕላድ (with ዕ).",
+          "ti": "ምእላድ ናይ ባዕድ ዘር ተጻራሪ እዩ፦ እታ ዝውሰኽ ፊደል ኣብ መወዳእታ ቃል ጥራይ ትመጽእ። ከምዚ ዝገብራ ኣርባዕተ ፊደላት እየን፦ መ፣ ተ፣ ነን አን። እቲ መጽሓፍ ነፍሲ ወከፈን ብስድራኣ (መ፣ ተ፣ ነ፣ አ) ይጽውዓ፤ ኣብቲ ቃል ግን እቲ ቃል ብዝደልዮ ቃና ትመጽእ።\n\nኣብነታት ናይቲ መጽሓፍ፦ ካብ ተዐገሠ ትዕግሥት (ኣብ መወዳእታ ት)፤ ካብ ቈረበ ቍርባን (ኣብ መወዳእታ ን)፤ ካብ ጸቀወ ድማ ጸቃውዕ፣ ንፊደል አ ዝተዋህበ። ንመ ኣብነት ኣይህብን።\n\nኣብዚ እቲ መጽሓፍ ነቲ ስም ምእላድ (ብእ) ይጽሕፎ፤ ኣብ ገጽ ፲፭ን ኣብ ርእሲ ትምህርትን ግን ምዕላድ (ብዕ) እዩ።",
+          "am": "ምእላድ የባዕድ ዘር ተቃራኒ ነው፦ የሚጨመረው ፊደል በቃሉ መጨረሻ ብቻ ይመጣል። እንዲህ የሚያደርጉ አራት ፊደላት ናቸው፦ መ፣ ተ፣ ነና አ። መጽሐፉ እያንዳንዳቸውን በቤተሰባቸው (መ፣ ተ፣ ነ፣ አ) ይጠራቸዋል፤ በቃሉ ውስጥ ግን ቃሉ በሚፈልገው ቀለም ይመጣሉ።\n\nየመጽሐፉ ምሳሌዎች፦ ከተዐገሠ ትዕግሥት (በመጨረሻ ት)፤ ከቈረበ ቍርባን (በመጨረሻ ን)፤ ከጸቀወ ደግሞ ጸቃውዕ፣ ለአ ፊደል የተሰጠ። ለመ ምሳሌ አይሰጥም።\n\nእዚህ መጽሐፉ ስሙን ምእላድ (በእ) ይጽፈዋል፤ በገጽ ፲፭ና በትምህርቱ ርዕስ ግን ምዕላድ (በዕ) ነው።"
+        },
+        {
+          "type": "book",
+          "page": 14,
+          "text": "ይህም፣ ተ - ተዐገሠ ብሎ ትዕግሥት ነ - ቈረበ ብሎ ቍርባን አ - ጸቀወ ብሎ ጸቃውዕ ይላል።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Letter",
+              "ti": "ፊደል",
+              "am": "ፊደል"
+            },
+            {
+              "en": "Verb",
+              "ti": "ግስ",
+              "am": "ግስ"
+            },
+            {
+              "en": "Word made",
+              "ti": "ዝተሰርሐ ቃል",
+              "am": "የተሠራ ቃል"
+            }
+          ],
+          "rows": [
+            [
+              "ተ",
+              "ተዐገሠ",
+              "ትዕግሥት"
+            ],
+            [
+              "ነ",
+              "ቈረበ",
+              "ቍርባን"
+            ],
+            [
+              "አ",
+              "ጸቀወ",
+              "ጸቃውዕ"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "In ጸቃውዕ the last letter is ዕ (of the ዐ family), while the book lists it under አ. The church-school tradition may count አ and ዐ together here; this is not certain.",
+          "ti": "ኣብ ጸቃውዕ እታ መወዳእታ ፊደል ዕ (ካብ ስድራ ዐ) እያ፣ እቲ መጽሓፍ ግን ኣብ ትሕቲ አ የቐምጣ። ትምህርቲ ቤተ ክርስቲያን ኣብዚ አን ዐን ሓቢሩ ይቖጽሮም ይኸውን፤ ርግጸኛ ኣይኮነን።",
+          "am": "በጸቃውዕ የመጨረሻው ፊደል ዕ (ከዐ ቤተሰብ) ነው፤ መጽሐፉ ግን በአ ሥር ያስቀምጠዋል። የቤተ ክርስቲያን ትምህርት እዚህ አንና ዐን አንድ አድርጎ ይቆጥራቸው ይሆናል፤ እርግጠኛ አይደለም።"
+        }
+      ]
+    },
+    {
+      "id": "amel-qelem",
+      "title": "አመል ቀለም",
+      "name": {
+        "en": "Letters that change a verb's sense",
+        "ti": "ትርጉም ግስ ዝልውጣ ፊደላት",
+        "am": "የግስን ትርጉም የሚለውጡ ፊደላት"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 15,
+          "text": "አመል ቀለም፣ አመል ቀለም የሚሆኑ ፫ ናቸው፣ እርሳቸውም፣ ተ፣ አ፣ አስተ ሲሆኑ የመደረግን አመል አላቸው።"
+        },
+        {
+          "type": "text",
+          "en": "አመል means 'habit, character'. The አመል ቀለም are three prefixes put on a verb: ተ, አ and አስተ. Unlike the letters above, they do not make a noun; they give the verb a new character.\n\nThe book's words: with ተ, ተወክፈ 'received' and ተዘከረ 'remembered' are 'of doing', while ተበልዐ 'was eaten' and ተቀትለ are 'doing again' (or 'being done'). With አ, አይኅአ is 'by doing', and with አስተ, አስተርኣየ 'appeared' is also 'by doing'.\n\nThis paragraph is short and the book's wording (የመደረግ, የማድረግያ, ዳግም የማድረግ) is hard to pin down; read it as a first sketch of the verb stems, not a full rule.",
+          "ti": "አመል ማለት 'ልማድ፣ ባህሪ' ማለት እዩ። አመል ቀለም ኣብ ግስ ዝእትዋ ሰለስተ ቅድመ-ፊደላት እየን፦ ተ፣ አን አስተን። ከም'ተን ላዕሊ ዝተጠቕሳ ፊደላት ስም ኣይሰርሓን፤ ንግስ ሓድሽ ባህሪ ይህባኦ።\n\nቃላት ናይቲ መጽሓፍ፦ ብተ፣ ተወክፈን ተዘከረን 'ናይ ምግባር' እዮም፣ ተበልዐን ተቀትለን ድማ 'ዳግም ምግባር' (ወይ 'ምግባር ምዃን')። ብአ፣ አይኅአ 'ብምግባር' እዩ፤ ብአስተ ድማ አስተርኣየ 'ብምግባር' እዩ።\n\nእዚ ክፍሊ ሓጺር እዩ፣ ቃላት ናይቲ መጽሓፍ (የመደረግ፣ የማድረግያ፣ ዳግም የማድረግ) ድማ ብንጹር ንምርዳእ ዘጸግሙ እዮም፤ ከም ቀዳማይ ንድፊ ናይ ቅርጽታት ግስ ደኣ ኣንብቦ እምበር ከም ምሉእ ሕጊ ኣይኮነን።",
+          "am": "አመል ማለት 'ልማድ፣ ጠባይ' ማለት ነው። አመል ቀለም በግስ ላይ የሚገቡ ሦስት ቅድመ-ፊደላት ናቸው፦ ተ፣ አና አስተ። እንደ ላይኞቹ ፊደላት ስም አይሠሩም፤ ለግሱ አዲስ ጠባይ ይሰጡታል።\n\nየመጽሐፉ ቃላት፦ በተ፣ ተወክፈና ተዘከረ 'የማድረግ' ናቸው፤ ተበልዐና ተቀትለ ደግሞ 'ዳግም የማድረግ' (ወይም 'መደረግ')። በአ፣ አይኅአ 'በማድረግ' ነው፤ በአስተ ደግሞ አስተርኣየ 'በማድረግ' ነው።\n\nይህ ክፍል አጭር ነው፤ የመጽሐፉ ቃላትም (የመደረግ፣ የማድረግያ፣ ዳግም የማድረግ) በግልጽ ለመረዳት ያስቸግራሉ፤ እንደ ሙሉ ሕግ ሳይሆን እንደ መጀመሪያ ንድፍ አንብበው።"
+        },
+        {
+          "type": "book",
+          "page": 15,
+          "text": "ተ - ተወክፈ ፣ ተዘከረ የማድረግያ ሲሆኑ፣ ተበልዐ ፣ ተቀትለ ብሎ ዳግም የማድረግ ይሆናል።"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "agebab-baed-zer-1",
+    "agebab-baed-zer-2",
+    "agebab-baed-zer-3"
+  ]
+}

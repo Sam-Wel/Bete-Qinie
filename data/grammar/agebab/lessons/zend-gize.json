@@ -1,0 +1,331 @@
+{
+ "id": "zend-gize",
+ "title": "ዘንድ፣ ጊዜ",
+ "name": {
+  "en": "Particles read ‘ዘንድ’ and ‘ጊዜ’",
+  "ti": "ብ‘ዘንድ’ን ብ‘ጊዜ’ን ዝትርጎሙ ኣገባባት",
+  "am": "በ‘ዘንድ’ና በ‘ጊዜ’ የሚተረጎሙ አገባቦች"
+ },
+ "pages": [
+  17,
+  18
+ ],
+ "summary": {
+  "en": "Particles read ‘ዘንድ’ give a reason or purpose after a verb (ኀበ, መንገለ, ወዕደ + ዘ, ከመ or a bare imperfect verb) or mean 'among' after a noun (በ ኵሉ). Particles read ‘ጊዜ’ say when: some open a clause (አመ, ሶበ, ሶበሁ, በዓመተ, በዕለተ, ዕለተ, ጊዜ), others govern a time noun (በ, ሰዓተ, ሰዓ, ፍና, ወ, አፈ). The top of p18 adds ‘ሲ’ 'while': እንዘ and the doubled ኀበ ኀበ, ከመ ከመ.",
+  "ti": "ብ‘ዘንድ’ ዝትርጎሙ ኣገባባት ድሕሪ ግሲ ምኽንያት ወይ ዕላማ ይህቡ (ኀበ፣ መንገለ፣ ወዕደ + ዘ፣ ከመ ወይ ሣልሳይ ኣንቀጽ በይኑ)፣ ድሕሪ ስም ድማ 'ኣብ መንጎ' ማለት እዮም (በ ኵሉ)። ብ‘ጊዜ’ ዝትርጎሙ መዓስ ይነግሩ፤ ገሊኦም ንኡስ ሓረግ ይኸፍቱ (አመ፣ ሶበ፣ ሶበሁ፣ በዓመተ፣ በዕለተ፣ ዕለተ፣ ጊዜ)፣ ገሊኦም ድማ ናይ ግዜ ስም ይገዝኡ (በ፣ ሰዓተ፣ ሰዓ፣ ፍና፣ ወ፣ አፈ)። ላዕሊ ገጽ 18 ‘ሲ’ ('ክ…ከሎ') ይውስኽ፤ እንዘ፣ ኀበ ኀበ፣ ከመ ከመ።",
+  "am": "በ‘ዘንድ’ የሚተረጎሙ አገባቦች ከግስ በኋላ ምክንያት ወይም ዓላማ ይሰጣሉ (ኀበ፣ መንገለ፣ ወዕደ + ዘ፣ ከመ ወይም ሣልሳይ አንቀጽ ብቻውን)፤ ከስም በኋላ ደግሞ 'በ… መካከል' ማለት ናቸው (በ ኵሉ)። በ‘ጊዜ’ የሚተረጎሙት መቼ እንደሆነ ይናገራሉ፤ አንዳንዶቹ ንኡስ ሐረግ ይከፍታሉ (አመ፣ ሶበ፣ ሶበሁ፣ በዓመተ፣ በዕለተ፣ ዕለተ፣ ጊዜ)፣ ሌሎቹ የጊዜ ስም ይገዛሉ (በ፣ ሰዓተ፣ ሰዓ፣ ፍና፣ ወ፣ አፈ)። የገጽ 18 ላይኛው ክፍል ‘ሲ’ን ይጨምራል፤ እንዘ፣ ኀበ ኀበ፣ ከመ ከመ።"
+ },
+ "sections": [
+  {
+   "id": "zend",
+   "title": "፬ “ዘንድ” የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ዘንድ’",
+    "ti": "ብ‘ዘንድ’ ዝትርጎሙ ኣገባባት",
+    "am": "‘ዘንድ’ ተብለው የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 17,
+     "text": "፬ “ዘንድ” የሚሆኑ አገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "Next come the particles a teacher reads with Amharic ‘ዘንድ’. ‘ዘንድ’ does two jobs, and the book shows both. After a verb it gives a reason or a purpose: ከ ለበሰ ዘንድ 'since he had put on', ታውስብ ዘንድ 'that you should marry'. After a noun it means 'with, among, in the eyes of': በ ሁሉ ዘንድ 'among all'.\n\nኀበ, መንገለ and ወዕደ open a clause, so they are labelled ዘንድ አስ and the verb after them is አንቀ, while the main verb (ማእ) still closes the sentence. The book adds that ኀበ can be made stronger with እም or በ before it (እም ኀበ, በ ኀበ).",
+     "ti": "ቀጺሎም ዝመጹ፣ መምህር ብ‘ዘንድ’ ዝትርጉሞም ኣገባባት እዮም። ‘ዘንድ’ ክልተ ስራሕ ኣለዎ፣ እቲ መጽሓፍ ድማ ክልቲኡ የርኢ። ድሕሪ ግሲ ምኽንያት ወይ ዕላማ ይህብ፤ ከ ለበሰ ዘንድ 'ስለ ዝለበሰ'፣ ታውስብ ዘንድ 'ክትምርዖ'። ድሕሪ ስም ድማ 'ኣብ ቅድሚ፣ ኣብ መንጎ' ማለት እዩ፤ በ ሁሉ ዘንድ 'ኣብ ኩሉ'።\n\nኀበ፣ መንገለን ወዕደን ንኡስ ሓረግ ይኸፍቱ፣ ስለዚ 'ዘንድ አስ' ይበሃሉ፣ ድሕሪኦም ዘሎ ግሲ ድማ 'አንቀ' እዩ፤ ቀንዲ ግሲ (ማእ) ግን ሕጂ'ውን ንሓረግ ይዓጽዎ። ኀበ ብእም ወይ ብበ ክሓይል ከም ዝኽእል እቲ መጽሓፍ ይውስኽ (እም ኀበ፣ በ ኀበ)።",
+     "am": "ቀጥለው የሚመጡት መምህር በ‘ዘንድ’ የሚተረጉማቸው አገባቦች ናቸው። ‘ዘንድ’ ሁለት ሥራ አለው፤ መጽሐፉም ሁለቱንም ያሳያል። ከግስ በኋላ ምክንያት ወይም ዓላማ ይሰጣል፤ ከ ለበሰ ዘንድ፣ ታውስብ ዘንድ። ከስም በኋላ ደግሞ 'በ… ፊት፣ በ… መካከል' ማለት ነው፤ በ ሁሉ ዘንድ።\n\nኀበ፣ መንገለና ወዕደ ንኡስ ሐረግ ይከፍታሉ፤ ስለዚህ 'ዘንድ አስ' ይባላሉ፣ ከእነሱ በኋላ ያለው ግስም 'አንቀ' ነው፤ ዋናው ግስ (ማእ) ግን አሁንም ዓረፍተ ነገሩን ይዘጋል። ኀበ በእም ወይም በበ ሊደምቅ እንደሚችል መጽሐፉ ይጨምራል (እም ኀበ፣ በ ኀበ)።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "ኀበ (እም በ ያደምቀዋል) -",
+       "printed": "ኀበ<sup>ዘንድ አስ</sup>ለብሰ<sup>አንቀ</sup>ሥጋሃ<sup>የለብተደ</sup>ለ<sup>ዘርፍ</sup> <sup>አያዥ</sup>ማርያም<sup>የሥጋዘር</sup>ተሰቅለ<sup>ማእ</sup> አምላክ<sup>ባቤ</sup>",
+       "am": "አምላክ የማርያም ሥጋን ከ ለበሰ ዘንድ ተሰቀለ",
+       "en": "Since God had put on the flesh of Mary, he was crucified."
+      },
+      {
+       "lead": "መንገለ -",
+       "printed": "ፈለሰ<sup>ማእ</sup>ሄኖክ<sup>ባቤ</sup>መንገለ<sup>ዘንድ አስ</sup>አሥመሮ<sup>አንቀ</sup>ለ<sup>ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>",
+       "am": "ሄኖክ እግዚኣብሔርን ደስ ካሰኘ ዘንድ ተሸሽገ",
+       "en": "Since Enoch had pleased God, he was taken away (hidden)."
+      },
+      {
+       "lead": "ወዕደ፣",
+       "printed": "ወዕደ<sup>ዘንድ አስ</sup>ዘ<sup>በርከ</sup>ተናገረ<sup>አንቀ</sup>ገብርኤል<sup>የአስባቤ</sup>ኣውሥአት<sup>ማእ</sup>ቃለ<sup>የአው ተደ</sup>ማርያም<sup>ባቤ</sup>",
+       "am": "ገብርኤል ከተናገረ ዘንድ ማርያም መለሰች",
+       "en": "Once Gabriel had spoken, Mary answered."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 17,
+     "text": "(ወዕደ ”ዘ” በርከፋች አድርጎ ከአንቀጽ ላይ ወድቆ ብቻ ዘንድ ይሆናል)"
+    },
+    {
+     "type": "note",
+     "en": "ወዕደ does not go straight onto the verb: it takes ዘ as a door-opener (በርከፋች), and the clause ዘ ተናገረ ገብርኤል hangs on it. Only together do they give ‘ዘንድ’. In the clause, ገብርኤል is labelled የአስ(ረጂ) ባቤ, the subject of the clause, and ማርያም is the ባቤ of the main verb ኣውሥአት.",
+     "ti": "ወዕደ ብቐጥታ ናብ ግሲ ኣይኣቱን፤ ዘ ከም በር ከፋች ይወስድ፣ እቲ ንኡስ ሓረግ ዘ ተናገረ ገብርኤል ድማ ኣብኡ ይንጠልጠል። ክልቲኦም ብሓባር ጥራይ ‘ዘንድ’ ይህቡ። ኣብቲ ንኡስ ሓረግ ገብርኤል 'የአስ(ረጂ) ባቤ'፣ ማለት ባቤ ናይቲ ንኡስ ሓረግ፣ ማርያም ድማ ባቤ ናይቲ ቀንዲ ግሲ ኣውሥአት እያ።",
+     "am": "ወዕደ በቀጥታ ወደ ግሱ አይገባም፤ ዘን እንደ በር ከፋች ይወስዳል፣ ንኡስ ሐረጉ ዘ ተናገረ ገብርኤልም በእሱ ላይ ይንጠለጠላል። ሁለቱ በአንድነት ብቻ ‘ዘንድ’ ይሰጣሉ። በንኡስ ሐረጉ ውስጥ ገብርኤል 'የአስ(ረጂ) ባቤ'፣ ማለትም የንኡስ ሐረጉ ባቤ ነው፤ ማርያም ደግሞ የዋናው ግስ ኣውሥአት ባቤ ናት።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "ከመ -",
+       "printed": "ኢይከውነከ<sup>ማእ</sup>ታውስብ<sup>ዘን አንቀ</sup>ብእሲተ<sup>የታውተደ</sup>እሁከ<sup>የብእዘር</sup>",
+       "am": "የወንድምህ ሚስትን ታውስብ ዘንድ አይገባህም",
+       "en": "It is not right for you to marry your brother's wife."
+      },
+      {
+       "lead": "ከመ -",
+       "printed": "ኢይከውነከ<sup>ማእ</sup>ከመ<sup>አዳማ</sup>ታውስብ<sup>ዘንድ አን</sup>ብእሲተ<sup>የታውተደ</sup>እሁከ<sup>የብእዘር</sup>",
+       "am": "የወንድምህ ሚስትን ታገባ ዘንድ አይገባህም",
+       "en": "It is not right for you to marry your brother's wife."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 17,
+     "text": "ከ ሣልሳይ አንቀጽ ወድቆ ነው/፣"
+    },
+    {
+     "type": "note",
+     "en": "The same sentence is given twice. In the first, ከመ is not written at all: the ‘ዘንድ’ is carried by the verb ታውስብ itself, a ሣልሳይ (third-form, imperfect) verb, which is why the label sits on the verb (ዘን(ድ) አንቀ). In the second, ከመ is written before the verb and is labelled አዳማ(ጭ); the verb still carries ‘ዘንድ’. So ከመ + an imperfect verb, or the imperfect verb alone after a word like ኢይከውነከ 'it is not fitting for you', gives '… that you should …'. The line ‘ከ ሣልሳይ አንቀጽ ወድቆ ነው’ seems to explain this, but its start is cut off on the page.",
+     "ti": "እዚ ሓረግ ክልተ ግዜ ተዋሂቡ። ኣብቲ ቀዳማይ ከመ ፈጺሙ ኣይተጻሕፈን፤ ‘ዘንድ’ ባዕሉ እቲ ሣልሳይ ኣንቀጽ ዝኾነ ግሲ ታውስብ ይስከሞ፣ ስለዚ እቲ ምልክት ኣብ ግሲ ኣሎ (ዘን(ድ) አንቀ)። ኣብቲ ካልኣይ ከመ ቅድሚ ግሲ ተጻሒፉ 'አዳማ(ጭ)' ተባሂሉ፤ ‘ዘንድ’ ግን ሕጂ'ውን ኣብ ግሲ እዩ። ስለዚ ከመ ምስ ሣልሳይ ኣንቀጽ፣ ወይ ድማ እቲ ግሲ በይኑ ድሕሪ ከም ኢይከውነከ 'ኣይግብኣካን' ዝበለ ቃል፣ '… ክትገብር' ይህብ። እታ ‘ከ ሣልሳይ አንቀጽ ወድቆ ነው’ ትብል መስመር ነዚ እትገልጽ ትመስል፣ መጀመርታኣ ግን ኣብቲ ገጽ ተቖሪጹ ኣሎ።",
+     "am": "ይህ ዓረፍተ ነገር ሁለት ጊዜ ተሰጥቷል። በመጀመሪያው ከመ ፈጽሞ አልተጻፈም፤ ‘ዘንድ’ን ራሱ ሣልሳይ አንቀጽ የሆነው ግስ ታውስብ ይሸከማል፤ ስለዚህ ምልክቱ በግሱ ላይ ነው (ዘን(ድ) አንቀ)። በሁለተኛው ከመ ከግሱ በፊት ተጽፎ 'አዳማ(ጭ)' ተብሏል፤ ‘ዘንድ’ ግን አሁንም በግሱ ላይ ነው። ስለዚህ ከመ ከሣልሳይ አንቀጽ ጋር፣ ወይም ግሱ ብቻውን እንደ ኢይከውነከ 'አይገባህም' ካለ ቃል በኋላ፣ '… ዘንድ' ይሰጣል። ‘ከ ሣልሳይ አንቀጽ ወድቆ ነው’ የሚለው መስመር ይህን የሚያስረዳ ይመስላል፤ መጀመሪያው ግን በገጹ ላይ ተቆርጧል።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "በ",
+       "printed": "እግዚኣብሔር<sup>ባቤ</sup>ይሴባሕ<sup>ማእ</sup>በ<sup>ዘንድ ማድ</sup>ኵሉ<sup>በወደ</sup>",
+       "am": "እግዚኣብሔር በ ሁሉ ዘንድ ይመሰገን",
+       "en": "May God be praised by all."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Here ‘ዘንድ’ follows a noun, not a verb. በ governs ኵሉ 'all' (በወደ: በ falls on it) and is labelled ማድ(ረጃ), like any በ that brings a person or place to the verb; read with ‘ዘንድ’ it means 'among, by'.",
+     "ti": "ኣብዚ ‘ዘንድ’ ድሕሪ ስም እምበር ድሕሪ ግሲ ኣይመጸን። በ ንኵሉ 'ኩሉ' ይገዝእ (በወደ፤ በ ኣብኡ ይወድቕ)፣ ከምቲ ሰብ ወይ ቦታ ናብ ግሲ ዘምጽእ በ ድማ 'ማድ(ረጃ)' ይበሃል፤ ምስ ‘ዘንድ’ ክንበብ 'ኣብ መንጎ፣ ብ' ማለት እዩ።",
+     "am": "እዚህ ‘ዘንድ’ የመጣው ከስም በኋላ እንጂ ከግስ በኋላ አይደለም። በ ኵሉን 'ሁሉ' ይገዛል (በወደ፤ በ በእሱ ላይ ይወድቃል)፤ ሰውን ወይም ቦታን ወደ ግሱ እንደሚያመጣ ማንኛውም በ 'ማድ(ረጃ)' ይባላል፤ በ‘ዘንድ’ ሲነበብ 'በ… መካከል፣ በ…' ማለት ነው።"
+    }
+   ]
+  },
+  {
+   "id": "gize-clause",
+   "title": "ጊዜ የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ጊዜ’ that open a clause",
+    "ti": "ብ‘ጊዜ’ ዝትርጎሙ ንኡስ ሓረግ ዝኸፍቱ ኣገባባት",
+    "am": "በ‘ጊዜ’ የሚተረጎሙ ንኡስ ሐረግ የሚከፍቱ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 17,
+     "text": "ጊዜ የሚሆኑ አገባቦች፣ ¦ አንቀጽ የሚያስቀሩ(ማእሰርያን የሚያስቀሩ)"
+    },
+    {
+     "type": "text",
+     "en": "Particles read ‘ጊዜ’ say when something happens: 'when …, at the time …'. The book first gives those that ‘keep back’ a verb (አንቀጽ የሚያስቀሩ): they open a clause with its own verb, so the sentence's own binder (ማእሰርያ) is held back until the main verb comes. They are labelled ጊዜ አስ (or just ጊዜ), and their verb is አንቀ. Some are plain particles (አመ, ሶበ, ሶበሁ with a pronoun ending); others are time nouns used as particles: በዓመተ 'in the year that', በዕለተ and ዕለተ 'on the day that', and ጊዜ itself. The Amharic turns the clause verb into በ…ጊዜ or ሲ…: በሚፈጥር ጊዜ, ባየው ጊዜ, ሲሆን ጊዜ.",
+     "ti": "ብ‘ጊዜ’ ዝትርጎሙ ኣገባባት እቲ ነገር መዓስ ከም ዝኾነ ይነግሩ፤ 'ምስ …፣ ኣብ ግዜ …'። እቲ መጽሓፍ ቀዲሙ ነቶም ግሲ ዘትርፉ (አንቀጽ የሚያስቀሩ) ይህብ፤ ናይ ገዛእ ርእሶም ግሲ ዘለዎ ንኡስ ሓረግ ይኸፍቱ፣ ስለዚ ማእሰርያ ናይቲ ሓረግ ክሳብ እቲ ቀንዲ ግሲ ዝመጽእ ይጽበ። 'ጊዜ አስ' (ወይ 'ጊዜ' ጥራይ) ይበሃሉ፣ ግሶም ድማ 'አንቀ' እዩ። ገሊኦም ንጹህ ኣገባባት እዮም (አመ፣ ሶበ፣ ሶበሁ ምስ መወዳእታ ተውላጠ ስም)፤ ገሊኦም ድማ ከም ኣገባብ ዝሰርሑ ናይ ግዜ ስማት እዮም፤ በዓመተ 'ኣብታ … ዓመት'፣ በዕለተን ዕለተን 'ኣብታ … መዓልቲ'፣ ጊዜ ባዕሉ'ውን። እቲ ኣምሓርኛ ነቲ ግሲ ናብ በ…ጊዜ ወይ ሲ… ይቕይሮ፤ በሚፈጥር ጊዜ፣ ባየው ጊዜ፣ ሲሆን ጊዜ።",
+     "am": "በ‘ጊዜ’ የሚተረጎሙ አገባቦች ነገሩ መቼ እንደ ሆነ ይናገራሉ፤ 'በ… ጊዜ'። መጽሐፉ መጀመሪያ አንቀጽ የሚያስቀሩትን ይሰጣል፤ የራሳቸው ግስ ያለው ንኡስ ሐረግ ይከፍታሉ፤ ስለዚህ የዓረፍተ ነገሩ ማእሰርያ ዋናው ግስ እስኪመጣ ይቆያል። 'ጊዜ አስ' (ወይም 'ጊዜ' ብቻ) ይባላሉ፤ ግሳቸውም 'አንቀ' ነው። አንዳንዶቹ ንጹሕ አገባቦች ናቸው (አመ፣ ሶበ፣ ሶበሁ ከተውላጠ ስም መድረሻ ጋር)፤ ሌሎቹ ደግሞ እንደ አገባብ የሚሠሩ የጊዜ ስሞች ናቸው፤ በዓመተ 'በ… ዓመት'፣ በዕለተና ዕለተ 'በ… ቀን'፣ ጊዜ ራሱም። አማርኛው ግሱን ወደ በ…ጊዜ ወይም ሲ… ይለውጠዋል፤ በሚፈጥር ጊዜ፣ ባየው ጊዜ፣ ሲሆን ጊዜ።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "አመ -",
+       "printed": "አመ<sup>ጊዜአስ</sup>ይፈጥራ<sup>አንቀ</sup>እግዚብሔር<sup>ባቤ</sup>ለ<sup>ተጠ</sup>ምድር<sup>ለወደ</sup>",
+       "am": "እግዚብሔር ምድርን በሚፈጥር ጊዜ",
+       "en": "When God was creating the earth."
+      },
+      {
+       "lead": "ሶበ -",
+       "printed": "ሶበ<sup>ጊዜአስ</sup>ርእዮ<sup>አንቀ</sup>ዮሐንስ<sup>ባቤ</sup>ለ<sup>ተጠ</sup>ኢየሱስ<sup>የክርስቅ</sup>ክርስቶስ<sup>ለወደ</sup>ከልሐ<sup>ማእ</sup>",
+       "am": "ዮሐንስ ኢየሱስን ባየው ጊዜ ጮኸ",
+       "en": "When John saw Jesus Christ, he cried out."
+      },
+      {
+       "lead": "ሶበሁ -",
+       "printed": "ሶበሁ<sup>ጊዜ</sup>አንሣእነ<sup>አንቀ</sup>እደዊነ<sup>የአንሣተደ</sup>",
+       "am": "እጆቻችን ባነሣን ጊዜ",
+       "en": "When we raised our hands."
+      },
+      {
+       "lead": "በዓመተ -",
+       "printed": "በዓመተ<sup>ጊዜ</sup> <sup>አስ</sup>ሞተ<sup>አንቀ</sup>ዖዝያን<sup>የአስባቤ</sup>ርኢክዎ<sup>ማእ</sup>ለ<sup>ተጠ</sup>ልዑል<sup>ለወደ</sup>",
+       "am": "ዖዝያን በሞተ ጊዜ ለልዑል አየሁት",
+       "en": "In the year Uzziah died, I saw the Most High."
+      },
+      {
+       "lead": "በዕለተ -",
+       "printed": "በዕለተ<sup>ጊዜ</sup> <sup>አስ</sup>እጼውዐከ<sup>አንቀ</sup>ፍጡነ<sup>አጓ</sup>ስምዐኒ<sup>ማእ</sup>",
+       "am": "በምጠራህ ጊዜ ፈጥነህ ስማኝ",
+       "en": "On the day I call you, hear me quickly."
+      },
+      {
+       "lead": "አመዕለተ -",
+       "printed": "አመዕለተ<sup>ጊዜአስ</sup>እጼውዐከ<sup>አንቀ</sup>ፍጡነ<sup>አጓ</sup>ስምዐኒ<sup>ማእ</sup>",
+       "en": "On the day I call you, hear me quickly (the book's Amharic is ditto marks: the same as the line before)."
+      },
+      {
+       "lead": "ዕለተ -",
+       "printed": "ኣሓተ<sup>የሰዓቅ</sup>ሰዓተ<sup>ባቤ</sup>ዕለተ<sup>ጊዜአስ</sup>ዐደምከ<sup>አንቀ</sup>",
+       "am": "ባቃጠርህ ባንዲት ጊዜ",
+       "en": "At the one hour that you appointed."
+      },
+      {
+       "lead": "ጊዜ -",
+       "printed": "ጊዜ<sup>ጊዜ</sup>ኮነ<sup>አንቀ</sup>ጎሐ<sup>የኮነተደ</sup>ጽባሕ<sup>ዘር</sup>",
+       "am": "የነግ ብርሃን ሲሆን ጊዜ",
+       "en": "When the light of dawn came."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In ሶበ ርእዮ … ለ ኢየሱስ, the verb ርእዮ 'he saw him' already names its object with the ending -ዮ, so the ለ before ኢየሱስ is the ተጠ(ቃሽ). ሶበሁ is ሶበ with the ending -ሁ; the book labels it simply ጊዜ. In ኣሓተ ሰዓተ ዕለተ ዐደምከ the noun ሰዓተ 'hour' is labelled ባቤ and ኣሓተ 'one' is its ቅጽል; ዕለተ then opens the clause 'that you appointed'. For አመዕለተ the book writes only ditto marks in place of the Amharic: it is read like በዕለተ.",
+     "ti": "ኣብ ሶበ ርእዮ … ለ ኢየሱስ፣ እቲ ግሲ ርእዮ 'ረኣዮ' ብመወዳእታ -ዮ ነቲ ተደራጊ ኣቐዲሙ ይሰምዮ፣ ስለዚ እቲ ቅድሚ ኢየሱስ ዘሎ ለ 'ተጠ(ቃሽ)' እዩ። ሶበሁ ሶበ ምስ መወዳእታ -ሁ እዩ፤ እቲ መጽሓፍ 'ጊዜ' ጥራይ ይብሎ። ኣብ ኣሓተ ሰዓተ ዕለተ ዐደምከ፣ እቲ ስም ሰዓተ 'ሰዓት' 'ባቤ' ተባሂሉ፣ ኣሓተ 'ሓንቲ' ድማ ቅጽሉ እዩ፤ ዕለተ ድማ ነቲ 'ዝቖጸርካዮ' ዝብል ንኡስ ሓረግ ይኸፍት። ንኣመዕለተ እቲ መጽሓፍ ኣብ ክንዲ ኣምሓርኛ ምልክት ድግግም ጥራይ ይጽሕፍ፤ ከም በዕለተ ይንበብ።",
+     "am": "በሶበ ርእዮ … ለ ኢየሱስ፣ ግሱ ርእዮ 'አየው' በ-ዮ መድረሻ ተደራጊውን አስቀድሞ ይጠራዋል፤ ስለዚህ ከኢየሱስ በፊት ያለው ለ 'ተጠ(ቃሽ)' ነው። ሶበሁ ሶበ ከ-ሁ መድረሻ ጋር ነው፤ መጽሐፉ 'ጊዜ' ብቻ ይለዋል። በኣሓተ ሰዓተ ዕለተ ዐደምከ፣ ስሙ ሰዓተ 'ሰዓት' 'ባቤ' ተብሏል፤ ኣሓተ 'አንድ' ደግሞ ቅጽሉ ነው፤ ዕለተ ደግሞ 'ያቃጠርከውን' የሚለውን ንኡስ ሐረግ ይከፍታል። ለአመዕለተ መጽሐፉ በአማርኛው ቦታ የድግግሞሽ ምልክት ብቻ ይጽፋል፤ እንደ በዕለተ ይነበባል።"
+    }
+   ]
+  },
+  {
+   "id": "gize-noun",
+   "title": "ጊዜ (መንጸርያ፣ ማድረጃ)",
+   "name": {
+    "en": "‘ጊዜ’ particles that govern a noun",
+    "ti": "ንስም ዝገዝኡ ብ‘ጊዜ’ ዝትርጎሙ ኣገባባት",
+    "am": "ስምን የሚገዙ በ‘ጊዜ’ የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The rest of the ‘ጊዜ’ list do not open a clause: they govern a single noun or verbal noun that names a time, 'at …'. በ is labelled ጊዜ ማድ(ረጃ), as when it brings a time to the verb; ሰዓተ, ሰዓ, ፍና, ወ and አፈ are labelled ጊዜ መንጸ(ርያ), and the noun after them is labelled with the particle + ወደ (ሰዓወደ, ፍናወደ, አፈወደ: the particle falls on it). After ወ the word is a gerund (ቦዝ አንቀጽ), ጸቢሖ 'it having dawned'.",
+     "ti": "እቶም ዝተረፉ ብ‘ጊዜ’ ዝትርጎሙ ንኡስ ሓረግ ኣይኸፍቱን፤ ግዜ ዝሰምይ ሓደ ስም ወይ ናይ ግሲ ስም ይገዝኡ፤ 'ኣብ …'። በ 'ጊዜ ማድ(ረጃ)' ይበሃል፣ ከምቲ ግዜ ናብ ግሲ ዘምጽእ፤ ሰዓተ፣ ሰዓ፣ ፍና፣ ወን አፈን 'ጊዜ መንጸ(ርያ)' ይበሃሉ፣ እቲ ድሕሪኦም ዘሎ ስም ድማ ብኣገባብ + ወደ ይምለኸት (ሰዓወደ፣ ፍናወደ፣ አፈወደ፤ እቲ ኣገባብ ኣብኡ ይወድቕ)። ድሕሪ ወ ዘሎ ቃል ቦዝ ኣንቀጽ እዩ፤ ጸቢሖ 'ምስ ወግሐ'።",
+     "am": "የቀሩት በ‘ጊዜ’ የሚተረጎሙት ንኡስ ሐረግ አይከፍቱም፤ ጊዜን የሚጠራ አንድ ስም ወይም የግስ ስም ይገዛሉ፤ 'በ… ጊዜ'። በ 'ጊዜ ማድ(ረጃ)' ይባላል፣ ጊዜን ወደ ግሱ እንደሚያመጣ፤ ሰዓተ፣ ሰዓ፣ ፍና፣ ወና አፈ 'ጊዜ መንጸ(ርያ)' ይባላሉ፤ ከእነሱ በኋላ ያለው ስምም በአገባቡ + ወደ ይለያል (ሰዓወደ፣ ፍናወደ፣ አፈወደ፤ አገባቡ በእሱ ላይ ይወድቃል)። ከወ በኋላ ያለው ቃል ቦዝ አንቀጽ ነው፤ ጸቢሖ 'በነጋ ጊዜ'።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "በ -",
+       "printed": "በ<sup>ጊዜ ማድ</sup>ዕርገቱ<sup>በወደ</sup>ይትፌሥሑ<sup>ማእ</sup>መላእክት<sup>ባቤ</sup>",
+       "am": "በመውጣቱ ጊዜ መላእክቶች ደስ ይሰኛሉ",
+       "en": "At his ascension the angels rejoice."
+      },
+      {
+       "lead": "ሰዓተ -",
+       "printed": "ሰዓተ<sup>ጊዜ መንጸ</sup>ቀትር<sup>ሰዓወደ</sup>ተሰቅለ<sup>ማእ</sup>አምላክ<sup>ባቤ</sup>",
+       "am": "አምላክ በቀትር ጊዜ ተሰቀለ",
+       "en": "God was crucified at noon."
+      },
+      {
+       "lead": "ፍና -",
+       "printed": "ፍና<sup>ጊዜ</sup> <sup>መንጸ</sup>ሠርክ<sup>ፍናወደ</sup>የዐርብ<sup>ማእ</sup>ፀሐይ<sup>ባቤ</sup>",
+       "am": "ፀሐይ በሠርክ ጊዜ ያርባል",
+       "en": "The sun sets at evening."
+      },
+      {
+       "lead": "ሰዓ -",
+       "printed": "ሰዓ<sup>ጊዜ መንጸ</sup>ተኀልፎ<sup>ሰዓወደ</sup>",
+       "am": "በመተላለፍ ጊዜ",
+       "en": "At the time of passing over."
+      },
+      {
+       "printed": "ሰዓ<sup>ጊዜመንጸ</sup>ተጋብኦ<sup>ሰዓወደ</sup>",
+       "am": "በመሰብሰብ ጊዜ",
+       "en": "At the time of gathering."
+      },
+      {
+       "lead": "ወ -",
+       "printed": "ወ<sup>ጊዜ መንጸ</sup>ጸቢሖ<sup>ቦዝ አንቀ</sup>ተማከሩ<sup>ማእ</sup>ሊቃነ<sup>የተማባቤ</sup>ካህናት<sup>ዘር</sup>",
+       "am": "በነጋ ጊዜ የቀሳውስቶች ኣለቆች ተማከሩ",
+       "en": "When morning came, the chief priests took counsel."
+      },
+      {
+       "lead": "አፈ -",
+       "printed": "አፈ<sup>ጊዜ</sup>ጽባሕ<sup>አፈወደ</sup>ይሠርቅ<sup>ማእ</sup>ፀሐይ<sup>ባቤ</sup>",
+       "am": "ፀሐይ በነጋ ጊዜ ይወጣል",
+       "en": "The sun rises at daybreak."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 17,
+     "text": "ገቢር - ገቢርና ተገብሮ የሚከቱ ቀለሞች ጊዜ ይሆናሉ።"
+    },
+    {
+     "type": "text",
+     "en": "Last, the book says that the words that bring in a ገቢር and a ተገብሮ (see ገቢርና ተገብሮ) can also be read ‘ጊዜ’. It gives no example here.",
+     "ti": "ኣብ መወዳእታ፣ እቲ መጽሓፍ ነቶም ገቢርን ተገብሮን ዘእትዉ ቃላት (ርአ ገቢርና ተገብሮ) ብ‘ጊዜ’ ክንበቡ ከም ዝኽእሉ ይብል። ኣብዚ ኣብነት ኣይህብን።",
+     "am": "በመጨረሻ፣ መጽሐፉ ገቢርና ተገብሮ የሚከቱ ቀለሞች (ገቢርና ተገብሮን ይመልከቱ) በ‘ጊዜ’ ሊነበቡ እንደሚችሉ ይላል። እዚህ ምሳሌ አይሰጥም።"
+    }
+   ]
+  },
+  {
+   "id": "si",
+   "title": "“ሲ” የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles read as ‘ሲ’ (while)",
+    "ti": "ብ‘ሲ’ ዝትርጎሙ ኣገባባት",
+    "am": "በ‘ሲ’ የሚተረጎሙ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "Page 18 opens with three examples that are read with Amharic ‘ሲ…’ 'while, as': እንዘ, a doubled ኀበ ኀበ and a doubled ከመ ከመ. Their heading, ‘“ሲ” የሚሆኑ አገባቦች፣ እንዘ’, was typed on p12, far from them; they are taught here because they sit between ‘ጊዜ’ and ‘ሳ’ and are close in sense to ‘ጊዜ’. A doubled particle shows a process that goes on step by step: ሲጐድል ሲጐድል 'dwindling more and more'.",
+     "ti": "ገጽ 18 ብሰለስተ ብ‘ሲ…’ ('ክ…ከሎ') ዝትርጎሙ ኣብነታት ይጅምር፤ እንዘ፣ ዝተደገመ ኀበ ኀበን ዝተደገመ ከመ ከመን። ኣርእስቶም ‘“ሲ” የሚሆኑ አገባቦች፣ እንዘ’ ኣብ ገጽ 12 ርሒቑ ተጻሒፉ፤ ኣብ መንጎ ‘ጊዜ’ን ‘ሳ’ን ስለ ዘለዉን ትርጉሞም ናብ ‘ጊዜ’ ስለ ዝቐርብን ኣብዚ ይምሃሩ። ዝተደገመ ኣገባብ ብብቕሩብ ዝቕጽል ተግባር የርኢ፤ ሲጐድል ሲጐድል 'እናጎደለ እናጎደለ'።",
+     "am": "ገጽ 18 በ‘ሲ…’ በሚተረጎሙ ሦስት ምሳሌዎች ይጀምራል፤ እንዘ፣ የተደገመ ኀበ ኀበና የተደገመ ከመ ከመ። ርእሳቸው ‘“ሲ” የሚሆኑ አገባቦች፣ እንዘ’ ርቆ በገጽ 12 ላይ ተጽፏል፤ በ‘ጊዜ’ና በ‘ሳ’ መካከል ስለሚገኙና ትርጉማቸው ወደ ‘ጊዜ’ ስለሚቀርብ እዚህ ይማራሉ። የተደገመ አገባብ በጥቂት በጥቂት የሚቀጥል ድርጊትን ያሳያል፤ ሲጐድል ሲጐድል።"
+    },
+    {
+     "type": "examples",
+     "page": 18,
+     "items": [
+      {
+       "printed": "ኢፈርሐ<sup>ማእ</sup>ጊዮርጊስ<sup>ባቤ</sup>እንዘ<sup>ሲ አስ</sup>ይትጋደል<sup>አንቀ</sup>ምስለ<sup>ጋራ አስ</sup>፸<sup>የነገቅ</sup>ነገሥት",
+       "am": "ጊዮርጊስ ከሰባ ነገሥት ሲዋጋ አልፈራም",
+       "en": "George was not afraid while he fought with seventy kings."
+      },
+      {
+       "lead": "ኀበ ኀበ -",
+       "printed": "ቤተ<sup>ባቤ</sup>ሳኦል<sup>ዘር</sup>ኀበ ኀበ<sup>አስ</sup>ይሐጽጽ<sup>አንቀ</sup>ሖረ<sup>ማእ</sup>ወ<sup>ግን</sup>ቤተ<sup>ባቤ</sup>ዳዊት<sup>ዘር</sup>ኀበ ኀበ<sup>አስ</sup>ይጸንዕ<sup>አንቀ</sup>ሖረ<sup>ማእ</sup>",
+       "am": "የሳኦል ቤት ሲጐድል ሲጐድል ሄደ የዳዊት ቤት ግን ሲጠና ሲጠና ሄደ",
+       "en": "The house of Saul grew weaker and weaker, but the house of David grew stronger and stronger."
+      },
+      {
+       "lead": "ከመ ከመ -",
+       "printed": "ከመ ከመ<sup>አስ</sup>ይቀርብ<sup>አንቀ</sup>ዓመቲሁ<sup>የአስባቤ</sup>አአምረከ<sup>ማእ</sup>ወ<sup>አዳጋ</sup>ከመ ከመ<sup>አስ</sup>ይበጽሕ<sup>አንቀ</sup>ጊዜሁ<sup>ባቤ</sup>እሌብወከ<sup>ማእ</sup>",
+       "am": "ዓመቱ ሲቀርብ አውቀኻለሁ ጊዜው ሲደርስም ልብ አርጌኻለሁ",
+       "en": "As the years draw near I know you; as the time arrives I take heed of you."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the second example, ወ is labelled ግን 'but': here it joins two contrasting clauses, not 'and'. ምስለ in the first is labelled ጋራ 'with' and governs ፸ ነገሥት 'seventy kings'.",
+     "ti": "ኣብቲ ካልኣይ ኣብነት ወ 'ግን' ተባሂሉ፤ ኣብዚ 'ን' ዘይኮነስ ክልተ ዝጻረሩ ሓረጋት የራኽብ። ኣብቲ ቀዳማይ ምስለ 'ጋራ' ('ምስ') ተባሂሉ ን፸ ነገሥት 'ሰብዓ ነገሥታት' ይገዝእ።",
+     "am": "በሁለተኛው ምሳሌ ወ 'ግን' ተብሏል፤ እዚህ 'እና' ሳይሆን ሁለት ተቃራኒ ሐረጎችን ያገናኛል። በመጀመሪያው ምስለ 'ጋራ' ተብሎ ፸ ነገሥትን 'ሰባ ነገሥታትን' ይገዛል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-zend-gize-1",
+  "agebab-zend-gize-2",
+  "agebab-zend-gize-3"
+ ]
+}

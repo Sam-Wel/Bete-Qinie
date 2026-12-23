@@ -1,0 +1,368 @@
+{
+ "id": "ze-inte",
+ "title": "ዘ፣ እንተ",
+ "name": {
+  "en": "The relatives ዘ and እንተ",
+  "ti": "ኣገባብ ዘን እንተን",
+  "am": "አገባብ ዘና እንተ"
+ },
+ "pages": [
+  29,
+  30
+ ],
+ "summary": {
+  "en": "ዘ and እንተ are the relative words ('who, which, of'). The book names their uses by label: ቅጽል, ቦጭ, ዘርፍ ኣያጅ, ደፊ, ወጭ ወራጅ, ወገን ቅጽል (describing and owning); ኣታላይ, ጠምጃጅ, ኣተላላፊ (word order); እንደ, ማእሰርያ, በር ከፋች, በ, እየ, ኬሉታ, ን (read by an Amharic word); ስም ተወራሽ, ተወራሽ, ኣዳማጭ. Before ለ, በ, እም, ዘ is a ቅጽል. እንተ repeats most of these, and is also read as ለ and ወደ(በ).",
+  "ti": "ዘን እንተን ናይ ዝምድና ቃላት እዮም ('ዝ-፣ ናይ')። መጽሓፍ ኣጠቓቕማኦም ብምልክት ይሰምዮ፤ ቅጽል፣ ቦጭ፣ ዘርፍ ኣያጅ፣ ደፊ፣ ወጭ ወራጅ፣ ወገን ቅጽል (ምግላጽን ዋንነትን)፤ ኣታላይ፣ ጠምጃጅ፣ ኣተላላፊ (ስርዓተ ቃላት)፤ እንደ፣ ማእሰርያ፣ በር ከፋች፣ በ፣ እየ፣ ኬሉታ፣ ን (ብቓል ኣምሓርኛ ዝንበቡ)፤ ስም ተወራሽ፣ ተወራሽ፣ ኣዳማጭ። ቅድሚ ለ፣ በ፣ እም ዘ ቅጽል ይኸውን። እንተ ነዚኣቶም ይደግሞም፣ ከም ለን ወደ(በ)ን ድማ ይንበብ።",
+  "am": "ዘና እንተ የዝምድና ቃላት ናቸው ('የ-፣ የ...ው')። መጽሐፉ አገልግሎታቸውን በምልክት ይሰይማል፤ ቅጽል፣ ቦጭ፣ ዘርፍ ኣያጅ፣ ደፊ፣ ወጭ ወራጅ፣ ወገን ቅጽል (መግለጽና ባለቤትነት)፤ ኣታላይ፣ ጠምጃጅ፣ ኣተላላፊ (የቃላት ቅደም ተከተል)፤ እንደ፣ ማእሰርያ፣ በር ከፋች፣ በ፣ እየ፣ ኬሉታ፣ ን (በአማርኛ ቃል የሚነበቡ)፤ ስም ተወራሽ፣ ተወራሽ፣ ኣዳማጭ። ከለ፣ በ፣ እም በፊት ዘ ቅጽል ይሆናል። እንተ አብዛኞቹን ይደግማል፤ እንደ ለና ወደ(በ)ም ይነበባል።"
+ },
+ "sections": [
+  {
+   "id": "ze-qitsil",
+   "title": "ዘ ቅጽል",
+   "name": {
+    "en": "ዘ that describes or owns",
+    "ti": "ዘ ዝገልጽ ወይ ዋንነት ዘርኢ",
+    "am": "የሚገልጽ ወይም ባለቤትነት የሚያሳይ ዘ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 29,
+     "text": "ዘ ቅጽል -"
+    },
+    {
+     "type": "text",
+     "en": "ዘ is the Ge'ez relative word: 'who, which, the one of'. Written joined to the word after it, it ties a clause or a noun to another noun, the way Amharic የ- or የ...ው does. The book names each use by its raised label. The first group are the uses where ዘ describes or owns: ቅጽል (it makes the words after it an adjective of the noun before), ቦጭ (it describes a thing that is the object of the clause), ዘርፍ ኣያጅ and ደፊ (it ties an owner to what he owns), ወጭ ወራጅ ('as what': it repeats the verb for a second subject) and ወገን ቅጽል (of someone's kin). To spot them, find the noun ዘ leans on and ask what ዘ says about it.",
+     "ti": "ዘ ኣብ ግእዝ ዝምድና ዘርኢ ቃል እዩ፡ 'ዝ-፣ ናይ'። ምስ ዝቕጽሎ ቃል ተላጊቡ ይጽሓፍ፣ ሓረግ ወይ ስም ምስ ካልእ ስም የተሓሕዝ፣ ከምቲ ኣምሓርኛ የ- ወይ የ...ው ዝገብሮ። መጽሓፍ ነፍሲ ወከፍ ኣጠቓቕማ ብዝለዓለ ምልክቱ ይሰምዮ። እቲ ቀዳማይ ጉጅለ ዘ ዝገልጸሉ ወይ ዋንነት ዘርእየሉ እዩ፤ ቅጽል (ድሕሪኡ ዘሎ ንቕድሚኡ ዘሎ ስም ቅጽል ይገብሮ)፣ ቦጭ (ንተጠቃሲ ናይቲ ሓረግ ይገልጽ)፣ ዘርፍ ኣያጅን ደፊን (ዋና ምስ ንብረቱ የተሓሕዝ)፣ ወጭ ወራጅ ('ከምቲ'፡ ነቲ ግሲ ንኻልእ ዋና ይደግሞ)፣ ወገን ቅጽል (ካብ ዓሌት ሓደ ሰብ)። ንምፍላጡ፣ ዘ ዝተጸግዖ ስም ድለ፣ ዘ ብዛዕባኡ እንታይ ይብል ሕተት።",
+     "am": "ዘ በግእዝ የዝምድና ቃል ነው፡ 'የ-፣ የ...ው'። ከሚከተለው ቃል ጋራ ተጣብቆ ይጻፋል፤ አንድን ሐረግ ወይም ስም ከሌላ ስም ጋራ ያያይዛል፤ አማርኛው የ- ወይም የ...ው እንደሚያደርገው። መጽሐፉ እያንዳንዱን አገልግሎት በላዩ ባለው ምልክት ይሰይመዋል። የመጀመሪያው ወገን ዘ የሚገልጽበት ወይም ባለቤትነት የሚያሳይበት ነው፤ ቅጽል (ከኋላው ያለውን ከፊቱ ላለው ስም ቅጽል ያደርጋል)፣ ቦጭ (የሐረጉን ተጠቃሽ ይገልጻል)፣ ዘርፍ ኣያጅና ደፊ (ባለቤቱን ከንብረቱ ያያይዛል)፣ ወጭ ወራጅ ('እንደ'፡ ግሱን ለሌላ ባለቤት ይደግማል)፣ ወገን ቅጽል (የአንድ ሰው ወገን)። ለማወቅ ዘ የተጠጋውን ስም ፈልግ፤ ዘ ስለ እርሱ ምን እንደሚል ጠይቅ።"
+    },
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "ቦጭ-",
+       "printed": "ልበሲ<sup>ማእ</sup>ዘ<sup>ቦጭ</sup>ኮቤዝ<sup>የልበተደ የቦጭባቤ</sup>ኣነሞ<sup>ኣንቀ</sup>ብሕታዌ<sup>ወር ባቤ</sup>ሳይዳ<sup>ሰም</sup>",
+       "am": "ብቸኝነት ቆንጆ ሴት ሆይ ኮቤዝ የሰራውን ልበሲ",
+       "en": "Solitude, fair lady, put on the garment that Kobez wove."
+      },
+      {
+       "lead": "ዘርፍ ኣያጅ -",
+       "printed": "ወርቀ<sup>ሰም የበዝባቤ</sup>ብሕታዌ<sup>ወር</sup>ዘ<sup>ዘር ኣያ</sup>ታኦስ<sup>የብሕታዘር</sup>በዝሐ<sup>ማእ</sup>",
+       "am": "የታኦስ ብቸኝነት ወርቅ በዛ",
+       "en": "The gold of the Lord's solitude grew great."
+      },
+      {
+       "lead": "ደፊ -",
+       "printed": "ዘ<sup>ደፊ</sup>ታኦስ<sup>የመንዘር</sup>መንግሥት<sup>ባቤ</sup>",
+       "am": "የጌታ መንግሥት",
+       "en": "The Lord's kingdom."
+      },
+      {
+       "lead": "ወገን ቅጽል -",
+       "printed": "ዘ<sup>የይሥወገቅ</sup>ኣብርሃም<sup>የዘ ዘር</sup>ይሥሐቅ<sup>ባቤ</sup>",
+       "am": "የኣብርሃም ወገን ይሥሐቅ",
+       "en": "Isaac, of Abraham's kin."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 29,
+     "text": "ኮቤዝ<sup>ወር ባቤ</sup>ላእክ<sup>ሰም</sup>ዘ<sup>የኮ.ላ.ቅ</sup>ብሕታዌ<sup>የለብተደ ወር</sup>መልበስ<sup>ሰም</sup>ለብሰ<sup>ኣንቀ</sup>"
+    },
+    {
+     "type": "book",
+     "page": 29,
+     "text": "ተሴሰየ<sup>ማእ</sup>ቂርቆስ<sup>ባቤ</sup>ዘ<sup>ወጭወራጅ</sup>ሠለስቱ<sup>የደቂቅቅ</sup>ደቂቅ<sup>የወጭወባቤ</sup> /ቂርቆስ ሦስቱ ልጆች እንደተመገቡ ተመገበ/"
+    },
+    {
+     "type": "note",
+     "en": "Lines quoted whole (their labels abbreviate two words or a prefixed word, which the label reader cannot split): ዘ ቅጽል - Kobez the servant, who put on the garment of solitude. ወጭ ወራጅ - Qirqos was fed as the three children were fed.",
+     "ti": "ምሉእ ዝተጠቕሱ መስመራት (ምልክታቶም ክልተ ቃላት ወይ ቅድመ-ቅጥያ ዘለዎ ቃል ስለ ዘሕጽሩ ኣንባቢ ምልክት ክፈልዮም ኣይክእልን)፤ ትርጉሞም ኣብ ላዕሊ ኣብ መግለጺታት ተገሊጹ ኣሎ።",
+     "am": "በሙሉ የተጠቀሱ መስመሮች (ምልክቶቻቸው ሁለት ቃላትን ወይም ቅድመ ቅጥያ ያለው ቃልን ስለሚያሳጥሩ የምልክት አንባቢው ሊለያቸው አይችልም)፤ ትርጉማቸው ከላይ በማብራሪያዎቹ ተገልጿል።"
+    },
+    {
+     "type": "note",
+     "en": "ቅጽል: ዘብሕታዌ መልበስ ለብሰ 'who wore the garment of solitude' describes ኮቤዝ ላእክ; the label on ዘ says whose ቅጽል it is (የኮ.ላ.ቅ, 'adjective of ኮቤዝ ላእክ'). The line is a ሰምና ወርቅ: the ወር and ሰም labels mark the gold and the wax. The book gives no Amharic for it. ቦጭ: ዘ describes the object ልበሲ (the garment Kobez made); ኮቤዝ is the subject of that inner verb (የቦጭባቤ). ዘርፍ ኣያጅ: ዘ leads the owner ታኦስ to the thing owned (ብሕታዌ). ደፊ: the owner comes first, after ዘ, and the thing owned after it (ዘታኦስ መንግሥት), so ዘ 'pushes' the owner ahead. ወጭ ወራጅ: the verb ተሴሰየ goes out to Qirqos and comes down again to ሠለስቱ ደቂቅ, read 'as the three children ate'. ወገን ቅጽል: ዘኣብርሃም ይሥሐቅ, Isaac of Abraham's line.",
+     "ti": "ቅጽል፡ ዘብሕታዌ መልበስ ለብሰ 'ክዳን ብሕታዌ ዝለበሰ' ንኮቤዝ ላእክ ይገልጽ፤ ኣብ ዘ ዘሎ ምልክት ናይ መን ቅጽል ምዃኑ ይነግር (የኮ.ላ.ቅ)። እዚ መስመር ሰምና ወርቅ እዩ፤ ወርን ሰምን ዝብሉ ምልክታት ነቲ ወርቅን ሰምን የርእዩ። መጽሓፍ ኣምሓርኛ ኣይሃቦን። ቦጭ፡ ዘ ንተጠቃሲ ልበሲ ይገልጽ (ኮቤዝ ዝሰርሖ ክዳን)፤ ኮቤዝ ዋና ናይቲ ውሽጣዊ ግሲ እዩ (የቦጭባቤ)። ዘርፍ ኣያጅ፡ ዘ ንዋና ታኦስ ናብቲ ንብረት (ብሕታዌ) ይመርሖ። ደፊ፡ ዋና ቀዲሙ ድሕሪ ዘ ይመጽእ፣ ንብረቱ ድሒሩ (ዘታኦስ መንግሥት)። ወጭ ወራጅ፡ ግሲ ተሴሰየ ናብ ቂርቆስ ይወጽእ፣ ናብ ሠለስቱ ደቂቅ ድማ ይወርድ፤ 'ከምቲ ሰለስተ ቈልዑ ዝተመገቡ' ተባሂሉ ይንበብ። ወገን ቅጽል፡ ዘኣብርሃም ይሥሐቅ፣ ካብ ዓሌት ኣብርሃም ዝኾነ ይሥሐቅ።",
+     "am": "ቅጽል፡ ዘብሕታዌ መልበስ ለብሰ 'የብቸኝነትን ልብስ የለበሰ' ኮቤዝ ላእክን ይገልጻል፤ በዘ ላይ ያለው ምልክት የማን ቅጽል እንደ ሆነ ይነግራል (የኮ.ላ.ቅ)። ይህ መስመር ሰምና ወርቅ ነው፤ ወርና ሰም ምልክቶቹ ወርቁንና ሰሙን ያሳያሉ። መጽሐፉ አማርኛ አልሰጠውም። ቦጭ፡ ዘ ተጠቃሹን ልበሲ ይገልጻል (ኮቤዝ የሠራውን ልብስ)፤ ኮቤዝ የውስጠኛው ግስ ባለቤት ነው (የቦጭባቤ)። ዘርፍ ኣያጅ፡ ዘ ባለቤቱን ታኦስን ወደ ንብረቱ (ብሕታዌ) ይመራዋል። ደፊ፡ ባለቤቱ ቀድሞ ከዘ በኋላ ይመጣል፣ ንብረቱ ይከተላል (ዘታኦስ መንግሥት)። ወጭ ወራጅ፡ ግሱ ተሴሰየ ወደ ቂርቆስ ይወጣል፣ ወደ ሠለስቱ ደቂቅም ይወርዳል፤ 'ሦስቱ ልጆች እንደ ተመገቡ' ተብሎ ይነበባል። ወገን ቅጽል፡ ዘኣብርሃም ይሥሐቅ፣ ከአብርሃም ወገን የሆነ ይሥሐቅ።"
+    }
+   ]
+  },
+  {
+   "id": "ze-order",
+   "title": "ኣታላይ ፣ ጠምጃጅ ፣ ኣተላላፊ",
+   "name": {
+    "en": "ዘ out of its place",
+    "ti": "ካብ ቦትኡ ዝወጸ ዘ",
+    "am": "ከቦታው የወጣ ዘ"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "ኣታላይ",
+       "printed": "ተመትረ<sup>ማእ</sup>ሥላሴ<sup>የፈጠባቤ</sup>ዘ<sup>ኣታላይ</sup>ፈጠሩ<sup>ኣንቀ</sup>ጊዮርጊስ<sup>የተመባቤ</sup>",
+       "am": "ሥላሴ የፈጠሩ ጊዮርጊስ ተቆረጠ",
+       "en": "George, whom the Trinity created, was cut to pieces."
+      },
+      {
+       "lead": "ኣተላላፊ",
+       "printed": "ሠነየ<sup>ማእ</sup>ጴጥሮስ<sup>ባቤ</sup>ዘ<sup>የጴቅ</sup>ዘ<sup>ቦጭየተቀተደ</sup>ተቀጸሉ<sup>ኣንቀ</sup>ሰማዕት<sup>የተቀባቤ</sup>ተቀጸለ<sup>ኣንቀ</sup>",
+       "am": "ሰማዕት የተቀዳጁትን የተቀዳጀ ጴጥሮስ ኣማረ",
+       "en": "Peter, who was crowned with what the martyrs were crowned with, became beautiful."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 29,
+     "text": "ኅብስተ<sup>ሰም</sup>ዘ<sup>ጠምጃጅ</sup>ጴጥሮስ<sup>ወር/የዘ ዘር</sup>ኣብ<sup>ሰም</sup>ሃይማኖት<sup>ወር</sup>ተበልዐ<sup>ማእ</sup> /የኣባት ጴጥሮስ እንጌራ ሃይማኖት ተበላ/"
+    },
+    {
+     "type": "note",
+     "en": "Lines quoted whole (their labels abbreviate two words or a prefixed word, which the label reader cannot split): ጠምጃጅ - The bread of father Peter's faith was eaten.",
+     "ti": "ምሉእ ዝተጠቕሱ መስመራት (ምልክታቶም ክልተ ቃላት ወይ ቅድመ-ቅጥያ ዘለዎ ቃል ስለ ዘሕጽሩ ኣንባቢ ምልክት ክፈልዮም ኣይክእልን)፤ ትርጉሞም ኣብ ላዕሊ ኣብ መግለጺታት ተገሊጹ ኣሎ።",
+     "am": "በሙሉ የተጠቀሱ መስመሮች (ምልክቶቻቸው ሁለት ቃላትን ወይም ቅድመ ቅጥያ ያለው ቃልን ስለሚያሳጥሩ የምልክት አንባቢው ሊለያቸው አይችልም)፤ ትርጉማቸው ከላይ በማብራሪያዎቹ ተገልጿል።"
+    },
+    {
+     "type": "note",
+     "en": "These three are about word order. ኣታላይ ('the deceiver'): ዘ stands right after ሥላሴ, so it seems to describe ሥላሴ, but it belongs to ጊዮርጊስ: 'George whom the Trinity made'. The labels show it: ሥላሴ is the subject of ፈጠሩ, ጊዮርጊስ of ተመትረ. ጠምጃጅ ('the twister'): ዘ twists the words of a ሰምና ወርቅ; it is read as ኅብስተ ሃይማኖት ዘኣብ ጴጥሮስ, as the book says on p30 for እንተ (ጠምዛዥነቱ ኅብስተ ሃይማኖት ጴጥሮስ ኣብ የሚያሰኝ). ኣተላላፊ ('the one that passes on'): two ዘ stand together; the first is the ቅጽል of ጴጥሮስ, the second (ቦጭ) is the object of ተቀጸለ, 'what the martyrs were crowned with', so the first hands the reading on to the second. The Amharic ኣማረ (for አማረ) and እንጌራ (for እንጀራ) are as printed.",
+     "ti": "እዞም ሰለስተ ብዛዕባ ስርዓተ ቃላት እዮም። ኣታላይ፡ ዘ ድሕሪ ሥላሴ ስለ ዘሎ ንሥላሴ ዝገልጽ ይመስል፣ ግን ናይ ጊዮርጊስ እዩ፡ 'እቲ ሥላሴ ዝፈጠርዎ ጊዮርጊስ'። ምልክታት የርእዩ፤ ሥላሴ ዋና ፈጠሩ፣ ጊዮርጊስ ዋና ተመትረ። ጠምጃጅ፡ ዘ ንቃላት ሰምና ወርቅ ይጥምዝዞም፤ ኅብስተ ሃይማኖት ዘኣብ ጴጥሮስ ተባሂሉ ይንበብ፣ ከምቲ መጽሓፍ ኣብ ገጽ 30 ንእንተ ዝበሎ። ኣተላላፊ፡ ክልተ ዘ ተኸቲሎም ይመጹ፤ እቲ ቀዳማይ ቅጽል ጴጥሮስ እዩ፣ እቲ ካልኣይ (ቦጭ) ተጠቃሲ ተቀጸለ፡ 'እቲ ሰማዕታት ዝተቐዳጀዎ'፤ ቀዳማይ ንባብ ናብ ካልኣይ የሕልፎ። ኣምሓርኛ ኣማረን እንጌራን ከም ዝተጻሕፈ እዩ።",
+     "am": "እነዚህ ሦስቱ ስለ ቃላት ቅደም ተከተል ናቸው። ኣታላይ፡ ዘ ከሥላሴ በኋላ ስለ ቆመ ሥላሴን የሚገልጽ ይመስላል፤ ግን የጊዮርጊስ ነው፡ 'ሥላሴ የፈጠሩት ጊዮርጊስ'። ምልክቶቹ ያሳያሉ፤ ሥላሴ የፈጠሩ ባለቤት፣ ጊዮርጊስ የተመትረ ባለቤት ነው። ጠምጃጅ፡ ዘ የሰምና ወርቁን ቃላት ይጠመዝዛል፤ ኅብስተ ሃይማኖት ዘኣብ ጴጥሮስ ተብሎ ይነበባል፣ መጽሐፉ በገጽ 30 ለእንተ እንዳለው። ኣተላላፊ፡ ሁለት ዘ ተከታትለው ይቆማሉ፤ የመጀመሪያው የጴጥሮስ ቅጽል ነው፤ ሁለተኛው (ቦጭ) የተቀጸለ ተጠቃሽ ነው፡ 'ሰማዕታት የተቀዳጁትን'፤ የመጀመሪያው ንባቡን ለሁለተኛው ያሳልፋል። አማርኛው ኣማረና እንጌራ እንደ ታተመ ነው።"
+    }
+   ]
+  },
+  {
+   "id": "ze-reading",
+   "title": "እንደ ፣ ማእሰርያ ፣ በር ከፋች",
+   "name": {
+    "en": "ዘ read by an Amharic word",
+    "ti": "ብቓል ኣምሓርኛ ዝንበብ ዘ",
+    "am": "በአማርኛ ቃል የሚነበብ ዘ"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "እንደ -",
+       "printed": "ተዋረደ<sup>ማእ</sup>ፈርዖን<sup>ባቤ</sup>ዘ<sup>እንደ ኣስ</sup>ኣስተዋረዶሙ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>እስራኤል<sup>ለወደ</sup>",
+       "am": "ፈርዖን እስራኤልን እንደ ኣዋረዳቸው ተዋረደ",
+       "en": "Pharaoh was humbled as he had humbled Israel."
+      },
+      {
+       "lead": "ማእሰርያ -",
+       "printed": "ኣብርሃም<sup>ባቤ</sup>ዘ<sup>ማእ</sup>ብዕለ<sup>ኣንቀ</sup>",
+       "am": "ኣብርሃም የበለጠገ ነው",
+       "en": "Abraham is the one who grew rich."
+      },
+      {
+       "lead": "በር ከፋች -",
+       "printed": "እም<sup>ከ መነ</sup>ዘ<sup>በርከፋ</sup>ተንሥአ<sup>ኣንቀ</sup>",
+       "am": "ከተነሣ ወዲህ",
+       "en": "Since he rose."
+      },
+      {
+       "lead": "በ -",
+       "printed": "ንቡረ<sup>ማእ</sup>ዘ<sup>በ ማድ</sup>ኦሪት<sup>በወደ</sup>",
+       "en": "The book's Amharic is በአልጋ ተቀመጠ 'he sat on a bed'."
+      },
+      {
+       "lead": "እየ -",
+       "printed": "ዘዘ<sup>እየ</sup>ዚኣሁ<sup>ዝርዝር</sup>",
+       "am": "እየ ራሱ",
+       "en": "Each his own."
+      },
+      {
+       "lead": "ኬሉታ",
+       "printed": "ያዕቆብሀ<sup>የኣስተተደ</sup>ዘ<sup>ኬሉታ</sup>ኣስተባዝሐ<sup>ኣንቀ</sup>መልአ<sup>ማእ</sup>ምድረ<sup>የመልተደ</sup>እግዚኣብሔር<sup>ባቤ</sup>",
+       "am": "እግዚኣብሔር ያዕቆብን ኣበዛዝቶ ምድርን ሞላ",
+       "en": "God multiplied Jacob and filled the land."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 30,
+     "items": [
+      {
+       "lead": "ን",
+       "printed": "ሀቡ<sup>ማእ</sup>ዘ<sup>ን</sup>\n<sup>ተደ</sup>እግዚኣብሔር<sup>የዘዘር</sup>ለ<sup>ኣቀባ</sup>እግዚኣብሔር<sup>ለወደ</sup>ወ<sup>ኣዳጋ</sup>ዘ<sup>ን</sup>ቄሣር<sup>የዘዘር</sup>ለ<sup>ኣቀባ</sup>ቄሣር<sup>ለወደ</sup>",
+       "am": "የእግዚኣብሔርን ለእግዚኣብሔር የቄሣርን ለቄሣር ስጡ",
+       "en": "Give God what is God's, and Caesar what is Caesar's."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Here ዘ is read by an Amharic word. እንደ: ዘ before a verb compares, 'as he humbled them'. ማእሰርያ: ዘ binds the sentence like a copula, 'Abraham is the one who grew rich' (the Amharic የበለጠገ is printed for የበለጸገ). በር ከፋች ('door opener'): after እም, ዘ opens the way to the verb, እምዘ ተንሥአ 'since he rose'. በ: ዘ is read 'in, on'; the book's Amharic (on a bed) does not match the words ንቡረ ዘኦሪት (seated in the Law), see the question. እየ: doubled ዘዘ with ዚኣሁ 'each his own'. ኬሉታ: ዘ before a verb is read as a linking gerund, ኣበዛዝቶ 'having multiplied'. ን: ዘእግዚኣብሔር 'that which is God's', read with -ን as the object of ሀቡ. The ዘ in the ን line has its label split over two lines on the page (ን, then ተደ).",
+     "ti": "ኣብዚኣ ዘ ብቓል ኣምሓርኛ ይንበብ። እንደ፡ ቅድሚ ግሲ ዘሎ ዘ የመሳስል፡ 'ከምቲ ዘዋረዶም'። ማእሰርያ፡ ዘ ንሓረግ ከም 'እዩ' ይኣስሮ፡ 'ኣብርሃም እቲ ዝሃብተመ እዩ' (ኣምሓርኛ የበለጠገ ተባሂሉ ተጻሒፉ)። በር ከፋች፡ ድሕሪ እም፣ ዘ ናብቲ ግሲ መገዲ ይኸፍት፡ እምዘ ተንሥአ 'ካብ ዝተንሥአ ጀሚሩ'። በ፡ ዘ 'ብ፣ ኣብ' ተባሂሉ ይንበብ፤ ኣምሓርኛ መጽሓፍ (ኣብ ዓራት) ምስ ንቡረ ዘኦሪት ኣይሰማማዕን፣ ሕቶ ርአ። እየ፡ ዝተደገመ ዘዘ ምስ ዚኣሁ 'ነፍሲ ወከፍ ናቱ'። ኬሉታ፡ ቅድሚ ግሲ ዘሎ ዘ ከም ኣተኣሳሳሪ ይንበብ፡ ኣበዛዝቶ 'ኣብዚሑ'። ን፡ ዘእግዚኣብሔር 'ናይ እግዚኣብሔር'፣ ብ -ን ተጠቃሲ ሀቡ ኮይኑ ይንበብ። ኣብ መስመር ን፣ ምልክት ዘ ኣብ ክልተ መስመር ተኸፊሉ (ን፣ ድሕሪኡ ተደ)።",
+     "am": "እዚህ ዘ በአማርኛ ቃል ይነበባል። እንደ፡ ከግስ በፊት ያለ ዘ ያመሳስላል፡ 'እንዳዋረዳቸው'። ማእሰርያ፡ ዘ ዓረፍተ ነገሩን እንደ 'ነው' ያስረዋል፡ 'አብርሃም የበለጸገ ነው' (አማርኛው የበለጠገ ተብሎ ታትሟል)። በር ከፋች፡ ከእም በኋላ ዘ ወደ ግሱ በር ይከፍታል፡ እምዘ ተንሥአ 'ከተነሣ ወዲህ'። በ፡ ዘ 'በ' ተብሎ ይነበባል፤ የመጽሐፉ አማርኛ (በአልጋ) ከንቡረ ዘኦሪት ጋራ አይስማማም፤ ጥያቄውን ተመልከት። እየ፡ የተደገመ ዘዘ ከዚኣሁ ጋራ 'እያንዳንዱ የራሱን'። ኬሉታ፡ ከግስ በፊት ያለ ዘ እንደ አያያዥ ቦዝ ይነበባል፡ ኣበዛዝቶ። ን፡ ዘእግዚኣብሔር 'የእግዚአብሔርን'፣ በ -ን የሀቡ ተጠቃሽ ሆኖ ይነበባል። በን መስመር የዘ ምልክት በሁለት መስመር ተከፍሏል (ን፣ ከዚያ ተደ)።"
+    }
+   ]
+  },
+  {
+   "id": "ze-noun",
+   "title": "ስም ተወራሽ",
+   "name": {
+    "en": "ዘ that makes or inherits a noun",
+    "ti": "ስም ዝገብር ወይ ዝወርስ ዘ",
+    "am": "ስም የሚያደርግ ወይም የሚወርስ ዘ"
+   },
+   "blocks": [
+    {
+     "type": "examples",
+     "page": 29,
+     "items": [
+      {
+       "lead": "ስም ተወራሽ -",
+       "printed": "ዘ<sup>ስምተወ</sup>ፈረስ<sup>የዘዘር</sup>",
+       "am": "ፈረሰኛ",
+       "en": "A horseman."
+      },
+      {
+       "lead": "ስም ተወራሽ -",
+       "printed": "ዘ<sup>ስምተወ</sup>እግር<sup>የዘዘር</sup>",
+       "am": "እግረኛ",
+       "en": "A foot soldier."
+      },
+      {
+       "lead": "ስም ተወራሽ -",
+       "printed": "ዘ<sup>ስ.ተ.</sup>ከርሥ<sup>የዘዘ.</sup>",
+       "am": "ሆዳም",
+       "en": "A glutton."
+      },
+      {
+       "lead": "ተወራሽ",
+       "printed": "ኀደረ<sup>ኣንቀ</sup>ዘ<sup>የኣምቅ</sup>በ<sup>ማድ</sup>ማኅጸን<sup>በወደ</sup>ኣምላክ<sup>ባቤ</sup>ኣድኀነነ<sup>ማእ</sup>እም<sup>ከ</sup>ኀጢኣት<sup>እምወደ</sup>",
+       "am": "በማኅጸን ያደረ የተሰቀለ ኣምላክ ከኀጢኣት ኣዳነን",
+       "en": "God, who dwelt in the womb, saved us from sin."
+      },
+      {
+       "lead": "ኣዳማጭ",
+       "printed": "ዘ<sup>ኣዳ</sup>ከመ<sup>እንደመንጸ</sup>ጴጥሮስ<sup>ከመወደ</sup>ከብረ<sup>ማእ</sup>ማርቆስ<sup>ባቤ</sup>",
+       "am": "ማርቆስ እንደ ጴጥሮስ ከበረ",
+       "en": "Mark was honoured like Peter."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 30,
+     "text": "ዘ - ከለ፣በ፣እም ወድቆ ቅጽል ይሆናል።"
+    },
+    {
+     "type": "note",
+     "en": "ስም ተወራሽ ('it inherits a noun'): ዘ with a noun makes a new noun, 'the one of': ዘፈረስ 'the one of the horse', a horseman; ዘእግር a foot soldier; ዘከርሥ 'the one of the belly', a glutton. The third has shortened labels (ስ.ተ., የዘዘ.). ተወራሽ: the noun is not said again; ዘበማኅጸን 'he who in the womb' inherits ኣምላክ. The Amharic adds የተሰቀለ 'crucified' with no Ge'ez word for it (issue 41), and it is kept as printed. ኣዳማጭ ('listener'): ዘ before ከመ is not read, ከመ does the work; its Amharic runs onto p30. The closing rule: when ዘ falls before ለ, በ or እም, it becomes a ቅጽል, as in ዘበማኅጸን.",
+     "ti": "ስም ተወራሽ፡ ዘ ምስ ስም ሓድሽ ስም ይገብር፡ 'ናይ'፤ ዘፈረስ ፈረሰኛ፣ ዘእግር እግረኛ፣ ዘከርሥ ሆዳም። ኣብ ሳልሳይ ምልክታት ተሓጺሮም (ስ.ተ.፣ የዘዘ.)። ተወራሽ፡ እቲ ስም ኣይድገምን፤ ዘበማኅጸን 'ኣብ ማኅጸን ዝሓደረ' ንኣምላክ ይወርስ። ኣምሓርኛ የተሰቀለ ይውስኽ፣ ግን ግእዝ ቃል የብሉን (ጉዳይ 41)፣ ከም ዝተጻሕፈ ተሓዲጉ። ኣዳማጭ፡ ቅድሚ ከመ ዘሎ ዘ ኣይንበብን፣ ከመ እዩ ዝሰርሕ፤ ኣምሓርኛኡ ናብ ገጽ 30 ይቕጽል። እቲ ዝዛዘም ሕጊ፡ ዘ ቅድሚ ለ፣ በ ወይ እም ምስ ዝወድቕ ቅጽል ይኸውን፣ ከም ዘበማኅጸን።",
+     "am": "ስም ተወራሽ፡ ዘ ከስም ጋራ አዲስ ስም ያደርጋል፡ 'የ-'፤ ዘፈረስ ፈረሰኛ፣ ዘእግር እግረኛ፣ ዘከርሥ ሆዳም። በሦስተኛው ምልክቶቹ ተቆርጠዋል (ስ.ተ.፣ የዘዘ.)። ተወራሽ፡ ስሙ አይደገምም፤ ዘበማኅጸን 'በማኅጸን ያደረ' ኣምላክን ይወርሳል። አማርኛው የተሰቀለ ይጨምራል፤ ግን የግእዝ ቃል የለውም (ጉዳይ 41)፤ እንደ ታተመ ተቀምጧል። ኣዳማጭ፡ ከከመ በፊት ያለ ዘ አይነበብም፤ የሚሠራው ከመ ነው፤ አማርኛው ወደ ገጽ 30 ይዘልቃል። የመጨረሻው ሕግ፡ ዘ ከለ፣ በ ወይም እም በፊት ሲወድቅ ቅጽል ይሆናል፤ እንደ ዘበማኅጸን።"
+    }
+   ]
+  },
+  {
+   "id": "inte",
+   "title": "እንተ",
+   "name": {
+    "en": "እንተ",
+    "ti": "እንተ",
+    "am": "እንተ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 30,
+     "text": "እንተ ለ -"
+    },
+    {
+     "type": "text",
+     "en": "እንተ is the other relative word. In Ge'ez grammar it is the feminine of ዘ, but in the book's examples it stands where ዘ stands and takes the same names: ቅጽል, ደፊ, ቦጭ, ጠምዛዥ, ዘርፍ ኣያዥ, ወጭ ወራጅ, እየ, ማእሰርያ. Several lines repeat the ዘ lines of p29 with እንተ, so compare them side by side. Two uses are new: እንተ read as ለ ('by themselves') and as ወደ/በ ('through').",
+     "ti": "እንተ እቲ ካልእ ናይ ዝምድና ቃል እዩ። ኣብ ሰዋስው ግእዝ ኣንስታይ ዘ እዩ፣ ኣብ ኣብነታት መጽሓፍ ግን ኣብ ቦታ ዘ ደው ይብል፣ ተመሳሳሊ ስማት ድማ ይወስድ፤ ቅጽል፣ ደፊ፣ ቦጭ፣ ጠምዛዥ፣ ዘርፍ ኣያዥ፣ ወጭ ወራጅ፣ እየ፣ ማእሰርያ። ብዙሓት መስመራት ነቶም ናይ ገጽ 29 ናይ ዘ መስመራት ብእንተ ይደግምዎም፣ ስለዚ ጎኒ ንጎኒ ኣወዳድሮም። ክልተ ሓደስቲ ኣጠቓቕማ ኣለዉ፤ እንተ ከም ለ ('ንበይኖም') ከም ወደ/በ ('ብ-') ይንበብ።",
+     "am": "እንተ ሌላው የዝምድና ቃል ነው። በግእዝ ሰዋስው የዘ ሴቴ ነው፤ በመጽሐፉ ምሳሌዎች ግን በዘ ቦታ ይቆማል፤ ያንኑ ስሞች ይወስዳል፤ ቅጽል፣ ደፊ፣ ቦጭ፣ ጠምዛዥ፣ ዘርፍ ኣያዥ፣ ወጭ ወራጅ፣ እየ፣ ማእሰርያ። ብዙዎቹ መስመሮች የገጽ 29ን የዘ መስመሮች በእንተ ይደግማሉ፤ ስለዚህ ጎን ለጎን አወዳድራቸው። ሁለት አዳዲስ አገልግሎቶች አሉ፤ እንተ እንደ ለ ('ለብቻቸው') እና እንደ ወደ/በ ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 30,
+     "items": [
+      {
+       "lead": "ለ -",
+       "printed": "ወአዕረጎሙ<sup>ማእ</sup>ደብረ<sup>ኀበወጣ</sup>ነዋኀ<sup>የደብቅ</sup>እንተ<sup>ለ</sup>ባሕቲትቶሙ<sup>ለወደ</sup>",
+       "am": "ለብቻቸው ወደ ረጂም ተራራ ኣወጣቸው",
+       "en": "He led them up a high mountain by themselves."
+      },
+      {
+       "lead": "ቦጭ -",
+       "printed": "ልበሲ<sup>ማእ</sup>እንተ<sup>ቦጭየልበተደ</sup>አነሞ<sup>ኣንቀ</sup>ኮቤዝ<sup>የቦጭባቤ</sup>ብሕታዌ<sup>ወር</sup>ሳይዳ<sup>ሰም ባቤ</sup>",
+       "am": "ቆንጆ ሴት ብቸኝነት ሆይ ኮቤዝ የሠራውን ልበሺ",
+       "en": "Solitude, fair lady, put on the garment that Kobez wove."
+      },
+      {
+       "lead": "ጠምዛዥ -",
+       "printed": "ኅብስት<sup>ሰም ተደ</sup>እንተ<sup>ጠምዛ</sup>ጴጥሮስ<sup>ወር</sup>ኣብ<sup>ሰም የሃይ ዘር</sup>ሃይማኖት <sup>ወር ባቤ</sup>ተበልዐ<sup>ማእ</sup>",
+       "am": "የኣባት ጴጥሮስ እንጌራ ሃይማኖት ተበላ",
+       "en": "The bread of father Peter's faith was eaten."
+      },
+      {
+       "lead": "ዘርፍ ኣያዥ-",
+       "printed": "ወርቀ<sup>ሰም</sup>ተኣምኖ<sup>ወር ባቤ</sup>እንተ<sup>ዘር አያ</sup>ታኦስ<sup>የተኣም ዘር</sup>",
+       "am": "የታኦስ መታመን ወርቅ",
+       "en": "The gold of trust in the Lord."
+      },
+      {
+       "lead": "እየ -",
+       "printed": "ነፍስ<sup>ባቤ</sup>ርኅብት<sup>የነቅ</sup>እንተ<sup>እየ ኣስ</sup>ጸግበት<sup>ኣንቀ</sup>ተአኵተከ<sup>ማእ</sup>",
+       "am": "የተራበች ነፍስ እየጠገበች ታመሰግንሃለች",
+       "en": "The hungry soul, being filled, will praise you."
+      },
+      {
+       "lead": "ማእሰርያ -",
+       "printed": "እንተ<sup>ማእ</sup>እንተ<sup>ኣንቀ</sup>ተቀጸለ<sup>ኣንቀ</sup>",
+       "am": "የተቀዳጀ ነው",
+       "en": "He is the one who was crowned."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 30,
+     "text": "መጸብሕ<sup>ሰም</sup>ኮቤዝ<sup>ወር ባቤ</sup>እንተ<sup>የመጸኮቤቅ</sup>ከብረ<sup>ኣንቀ</sup>ብሕተ<sup>ማእ</sup> /የከበረ ገበሬ ኮቤዝ ብቸኛ ሆነ/"
+    },
+    {
+     "type": "book",
+     "page": 30,
+     "text": "እንተ<sup>ደፊ መን ታኦ</sup>ታኦስ<sup>የመንግ ዘር</sup>መንግሥት<sup>ባቤ</sup> /የጌታ መንግሥት/"
+    },
+    {
+     "type": "book",
+     "page": 30,
+     "text": "ተሴሰየ<sup>ማእ</sup>ቂርቆስ<sup>ባቤ</sup>እንተ<sup>ወጭወራ</sup>ሠለስቱ<sup>የደ ቅ</sup>ደቂቅ<sup>የወጭወባቤ</sup> /ቂርቆስ ሠለስቱ ደቂቅ የተመገቡትን ተመገበ/"
+    },
+    {
+     "type": "book",
+     "page": 30,
+     "text": "ወኣስተኀለፈ<sup>ማእ</sup>እዴሁ<sup>የኣስተ ተደ</sup>እንተ<sup>ወደ መንገ</sup>ስቍረተ<sup>እንተወደ</sup>መርፍእ<sup>የስቍዘር</sup> /እጁ ወደ(በ) መርፌ ቀዳዳ ኣሳለፈ/"
+    },
+    {
+     "type": "note",
+     "en": "Lines quoted whole (their labels abbreviate two words or a prefixed word, which the label reader cannot split): ቅጽል - Kobez the farmer, who was honoured, became solitary. ደፊ - The Lord's kingdom. ወጭ ወራጅ Qirqos ate what the three children ate. ወደ(በ) - He passed his hand through the eye of a needle.",
+     "ti": "ምሉእ ዝተጠቕሱ መስመራት (ምልክታቶም ክልተ ቃላት ወይ ቅድመ-ቅጥያ ዘለዎ ቃል ስለ ዘሕጽሩ ኣንባቢ ምልክት ክፈልዮም ኣይክእልን)፤ ትርጉሞም ኣብ ላዕሊ ኣብ መግለጺታት ተገሊጹ ኣሎ።",
+     "am": "በሙሉ የተጠቀሱ መስመሮች (ምልክቶቻቸው ሁለት ቃላትን ወይም ቅድመ ቅጥያ ያለው ቃልን ስለሚያሳጥሩ የምልክት አንባቢው ሊለያቸው አይችልም)፤ ትርጉማቸው ከላይ በማብራሪያዎቹ ተገልጿል።"
+    },
+    {
+     "type": "note",
+     "en": "ለ: እንተ ባሕቲቶሙ 'by themselves' (Mt 17:1); ባሕቲትቶሙ is printed with a doubled ት (issue 42). ቅጽል: እንተ ከብረ 'who was honoured' describes መጸብሕ ኮቤዝ. ደፊ, ቦጭ, ጠምዛዥ, ዘርፍ ኣያዥ and ወጭ ወራጅ match the ዘ lines on p29; here the book spells ጠምዛዥ and ኣያዥ (p29: ጠምጃጅ, ኣያጅ), and explains the twist: «ጠምዛዥነቱ ኅብስተ ሃይማኖት ጴጥሮስ ኣብ የሚያሰኝ», 'it twists so that it reads ኅብስተ ሃይማኖት ጴጥሮስ ኣብ'. Note the ወጭ ወራጅ Amharic differs from p29: here 'ate what they ate', there 'ate as they ate'. ወደ(በ): እንተ ስቍረተ መርፍእ 'through the needle's eye'; the noun is labelled እንተወደ, the one እንተ fell on. እየ: እንተ before a verb is read with እየ-, 'while being filled'. ማእሰርያ: the line prints እንተ twice; see the question. The ቦጭ Amharic ends ልበሺ here (ልበሲ on p29), as printed.",
+     "ti": "ለ፡ እንተ ባሕቲቶሙ 'ንበይኖም' (ማቴ 17:1)፤ ባሕቲትቶሙ ብድርብ ት ተጻሒፉ (ጉዳይ 42)። ቅጽል፡ እንተ ከብረ 'ዝኸበረ' ንመጸብሕ ኮቤዝ ይገልጽ። ደፊ፣ ቦጭ፣ ጠምዛዥ፣ ዘርፍ ኣያዥን ወጭ ወራጅን ምስ መስመራት ዘ ናይ ገጽ 29 ይሰማምዑ፤ ኣብዚ መጽሓፍ ጠምዛዥን ኣያዥን ይጽሕፍ (ኣብ ገጽ 29 ጠምጃጅ፣ ኣያጅ)፣ ነቲ ጥምዘዛ ድማ ይገልጾ፡ «ጠምዛዥነቱ ኅብስተ ሃይማኖት ጴጥሮስ ኣብ የሚያሰኝ»። ኣምሓርኛ ወጭ ወራጅ ካብ ገጽ 29 ይፈላለ፤ ኣብዚ 'ዝተመገብዎ ተመገበ'፣ ኣብኡ 'ከምቲ ዝተመገቡ'። ወደ(በ)፡ እንተ ስቍረተ መርፍእ 'ብዓይኒ መርፍእ'፤ እቲ ስም እንተወደ ይበሃል። እየ፡ ቅድሚ ግሲ ዘሎ እንተ ብእየ- ይንበብ፡ 'እናጸገበት'። ማእሰርያ፡ እቲ መስመር እንተ ክልተ ግዜ ሒዙ፤ ሕቶ ርአ። ኣምሓርኛ ቦጭ ኣብዚ ልበሺ ይብል (ኣብ ገጽ 29 ልበሲ)፣ ከም ዝተጻሕፈ።",
+     "am": "ለ፡ እንተ ባሕቲቶሙ 'ለብቻቸው' (ማቴ 17:1)፤ ባሕቲትቶሙ በድርብ ት ታትሟል (ጉዳይ 42)። ቅጽል፡ እንተ ከብረ 'የከበረ' መጸብሕ ኮቤዝን ይገልጻል። ደፊ፣ ቦጭ፣ ጠምዛዥ፣ ዘርፍ ኣያዥና ወጭ ወራጅ ከገጽ 29 የዘ መስመሮች ጋራ ይስማማሉ፤ እዚህ መጽሐፉ ጠምዛዥና ኣያዥ ይጽፋል (በገጽ 29 ጠምጃጅ፣ ኣያጅ)፤ ጥምዘዛውንም ያብራራል፡ «ጠምዛዥነቱ ኅብስተ ሃይማኖት ጴጥሮስ ኣብ የሚያሰኝ»። የወጭ ወራጁ አማርኛ ከገጽ 29 ይለያል፤ እዚህ 'የተመገቡትን ተመገበ'፣ እዚያ 'እንደ ተመገቡ'። ወደ(በ)፡ እንተ ስቍረተ መርፍእ 'በመርፌ ቀዳዳ'፤ ስሙ እንተወደ ይባላል። እየ፡ ከግስ በፊት ያለ እንተ በእየ- ይነበባል፡ 'እየጠገበች'። ማእሰርያ፡ መስመሩ እንተን ሁለት ጊዜ ይዟል፤ ጥያቄውን ተመልከት። የቦጭ አማርኛ እዚህ ልበሺ ይላል (በገጽ 29 ልበሲ)፣ እንደ ታተመ።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-ze-inte-1: በ line (p29) ንቡረ ዘኦሪት has the Amharic /በአልጋ ተቀመጠ/ 'sat on a bed'; the Ge'ez reads 'seated in the Law'. Is a word missing, or is ኦሪት a slip?",
+  "agebab-ze-inte-2: ማእሰርያ line (p30) prints እንተ<sup>ማእ</sup>እንተ<sup>ኣንቀ</sup>ተቀጸለ: is the second እንተ a slip (p29 has ኣብርሃም ዘ ብዕለ)?"
+ ]
+}

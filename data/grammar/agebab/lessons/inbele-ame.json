@@ -1,0 +1,393 @@
+{
+ "id": "inbele-ame",
+ "title": "እንበለ፣ ኢ፣ እፎ፣ ህየንተ፣ ኣመ፣ በዘ፣ እምዘ",
+ "name": {
+  "en": "እንበለ, ኢ, እፎ, ህየንተ, ኣመ, በዘ, እምዘ",
+  "ti": "እንበለ፣ ኢ፣ እፎ፣ ህየንተ፣ ኣመ፣ በዘ፣ እምዘ",
+  "am": "እንበለ፣ ኢ፣ እፎ፣ ህየንተ፣ ኣመ፣ በዘ፣ እምዘ"
+ },
+ "pages": [
+  30,
+  31
+ ],
+ "summary": {
+  "en": "Seven particles, each read several ways by its job: እንበለ 'even, except, without'; ኢ 'not, without, even'; እፎ 'how, how very, why, alas'; ህየንተ 'because, as, instead of, as much as'; ኣመ door-opener, 'when', 'on which'; በዘ 'because, as, by which'; እምዘ 'as, after'.",
+  "ti": "ሸውዓተ ኣገባባት፣ ነፍሲ ወከፎም ብስርሖም ብብዙሕ መንገዲ ዝንበቡ፤ እንበለ 'ከይተረፈ፣ ብጀካ፣ ብዘይ'፤ ኢ 'ኣይ፣ ከይ'፤ እፎ 'ከመይ፣ ክንደይ፣ ስለምንታይ'፤ ህየንተ 'ስለ፣ ከም፣ ኣብ ክንዲ'፤ ኣመ በርከፋች፣ 'ምስ'፤ በዘ 'ስለ፣ ከም'፤ እምዘ 'ከም፣ ድሕሪ'።",
+  "am": "ሰባት አገባቦች፣ እያንዳንዳቸው በሥራቸው በብዙ መንገድ የሚነበቡ፤ እንበለ 'ሳይቀር፣ በቀር፣ ያለ'፤ ኢ 'አይ፣ ሳ'፤ እፎ 'እንዴት፣ ምነኛ፣ ምነው'፤ ህየንተ 'ስለ፣ እንደ፣ ፈንታ፣ ያህል'፤ ኣመ በርከፋች፣ 'ጊዜ'፣ 'የ'፤ በዘ 'ስለ፣ እንደ፣ ገንዘብ'፤ እምዘ 'እንደ፣ በኋላ'።"
+ },
+ "sections": [
+  {
+   "id": "inbele",
+   "title": "እንበለ",
+   "name": {
+    "en": "እንበለ: 'without, except, even'",
+    "ti": "እንበለ፡ 'ብዘይ፣ ብጀካ'",
+    "am": "እንበለ፡ 'ያለ፣ በቀር'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "እንበለ marks what is left out or left aside. The teacher reads it five ways, by what fits the sentence: ‘ሳይቀር’ (even, not leaving out), ‘ኣለ’ and ‘እንጂ’ (except, but), ‘ሳ’ (without doing: it opens a clause, so it is labelled ሳ ኣስ and the verb after it is ኣንቀ) and ‘ያለ’ (without, governing a noun: ያለ መንጸ, the noun is እንበ(ለ) ወደ).\n\nWhen እንበለ governs a whole clause it takes ዘ as door-opener (በርከፋች): እንበለ ዘ በልዐ 'except one who ate'.",
+     "ti": "እንበለ ዝተገደፈ ወይ ዝተረፈ ነገር የመልክት። መምህር ከምቲ ሓረግ ዝደልዮ ብሓሙሽተ መንገዲ ይትርጉሞ፤ ‘ሳይቀር’ (ከይተረፈ)፣ ‘ኣለ’ን ‘እንጂ’ን (ብጀካ)፣ ‘ሳ’ (ከይገበረ፤ ንኡስ ሓረግ ስለ ዝኸፍት ‘ሳ ኣስ’ ይበሃል፣ ዝስዕቦ ግሲ ድማ ኣንቀ እዩ)፣ ‘ያለ’ ድማ (ብዘይ፤ ስም ይገዝእ፣ ‘ያለ መንጸ’ ይበሃል)።\n\nእንበለ ምሉእ ንኡስ ሓረግ ክገዝእ ከሎ ዘ ከም በርከፋች ይወስድ፤ እንበለ ዘ በልዐ 'ብጀካ እቲ ዝበልዐ'።",
+     "am": "እንበለ የቀረውን ወይም የተተወውን ነገር ያመለክታል። መምህሩ እንደ ዓረፍተ ነገሩ በአምስት መንገድ ይተረጉመዋል፤ ‘ሳይቀር’፣ ‘ኣለ’ና ‘እንጂ’ (በቀር)፣ ‘ሳ’ (ሳያደርግ፤ ንኡስ ሐረግ ስለሚከፍት ‘ሳ ኣስ’ ይባላል፣ የሚከተለውም ግስ ኣንቀ ነው) እና ‘ያለ’ (ስም ይገዛል፤ ‘ያለ መንጸ’ ይባላል)።\n\nእንበለ ሙሉ ንኡስ ሐረግ ሲገዛ ዘን በርከፋች አድርጎ ይወስዳል፤ እንበለ ዘ በልዐ 'ከበላ በቀር'።"
+    },
+    {
+     "type": "examples",
+     "page": 30,
+     "items": [
+      {
+       "lead": "ሳይቀር -",
+       "printed": "ፈጠሩ<sup>ማእ</sup>ሥላሴ<sup>ባቤ</sup>እንበለ<sup>ሳይቀር</sup>ትንንያ<sup>የፈጠ ተደ</sup>",
+       "am": "ትንኝ ሳይቀር ሥላሴ ፈጠሩት",
+       "en": "The Trinity created even the gnat."
+      },
+      {
+       "lead": "ኣለ -",
+       "printed": "ዓሣ<sup>ባቤ</sup>ይትበላዕ<sup>ማእ</sup>እንበለ<sup>ኣለ</sup>በ<sup>ማድ</sup>ዓቢይ<sup>ቅ</sup>ጾም<sup>በወደ</sup>",
+       "am": "ዐሣ ኣለ ዓቢይ ጾም(በዓቢይ ጾም በቀር)ይበላል",
+       "en": "Fish is eaten except in the Great Lent."
+      },
+      {
+       "lead": "",
+       "printed": "ኣልቦ<sup>ማእ</sup>ዘ<sup>ባቤ</sup>ተፈሥሐ<sup>ኣንቀ</sup>ዘ<sup>ኣዳማ</sup>እንበለ<sup>ኣለኣስ</sup>ዘ<sup>በርከ</sup>በልዐ<sup>ኣንቀ</sup>ወ<sup>ኣዳጋ</sup>ሰትየ<sup>ኣንቀ</sup>",
+       "am": "ከበላ ከጠጣ በቀር(ኣለ) ደስ የተሰኘ የለም",
+       "en": "No one rejoiced except the one who ate and drank."
+      },
+      {
+       "lead": "እንጂ -",
+       "printed": "ኣልቦ<sup>ማእ</sup>ዘ<sup>ባቤ</sup>ዐርገ<sup>ኣንቀ</sup>ውስተ<sup>ወደ</sup> <sup>መንገ</sup>ሰማያት<sup>ውስወደ</sup>ዘ<sup>ኣዳማ</sup>እንበለ<sup>እንጂኣስ</sup>ዘ<sup>ባቤ</sup>ወረደ<sup>ኣንቀ</sup>እም<sup>ከ መነ</sup>ሰማያት<sup>እምወደ</sup>",
+       "am": "ከሰማያት የወረደ እንጂ ወደ ሰማያት የወጣ የለም",
+       "en": "No one has gone up to heaven but he who came down from heaven."
+      },
+      {
+       "lead": "ያለ -",
+       "printed": "ተሰቅለ<sup>ማእ</sup>ኣምላክ<sup>ባቤ</sup>እንበለ<sup>ያለ መንጸ</sup>ኀጢኣት<sup>እንበወደ</sup>",
+       "am": "ኣምላክ ያለ ኀጢኣት ተሰቀለ",
+       "en": "God was crucified without sin."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "One more ‘ሳ’ example is left out of the list because its label is in brackets: ነበረት ማርያም በ ቤተ መቅደስ ፲፪ ዓመታት እንበለ ታእምር ረኀበ ወ ጽምአ, 'Mary lived twelve years in the Temple without knowing hunger or thirst' (ማርያም ራብና ጥም ሳታውቅ ፲፪ ዘመኖች በቤተ መቅደስ ነበረች). እንበለ is ‘ሳ ኣስ’ and opens the clause; ረኀበ has no label of its own, and the one label after ጽምአ, ‘( በወ ተጫ ተደ)’, covers the pair ረኀበ ወ ጽምአ, the object of ታእምር joined by ወ. After that, ‘ያለ’ governs a plain noun.",
+     "ti": "ሓደ ካልእ ናይ ‘ሳ’ ኣብነት ምልክቱ ኣብ ቅንፊ ስለ ዘሎ ካብቲ ዝርዝር ተገዲፉ፤ ነበረት ማርያም በ ቤተ መቅደስ ፲፪ ዓመታት እንበለ ታእምር ረኀበ ወ ጽምአ፣ 'ማርያም ጥሜትን ጽምእን ከይፈለጠት ፲፪ ዓመት ኣብ ቤተ መቅደስ ነበረት'። እንበለ ‘ሳ ኣስ’ ኮይኑ ንኡስ ሓረግ ይኸፍት፤ ረኀበ ናቱ ምልክት የብሉን፣ እቲ ድሕሪ ጽምአ ዘሎ ‘( በወ ተጫ ተደ)’ ንክልቲኦም ይሽፍን፣ ብወ ዝተጸምዱ ተደ ናይ ታእምር እዮም። ‘ያለ’ ድማ ንጹህ ስም ይገዝእ።",
+     "am": "አንድ ሌላ የ‘ሳ’ ምሳሌ ምልክቱ በቅንፍ ውስጥ ስለሆነ ከዝርዝሩ ወጥቷል፤ ነበረት ማርያም በ ቤተ መቅደስ ፲፪ ዓመታት እንበለ ታእምር ረኀበ ወ ጽምአ (ማርያም ራብና ጥም ሳታውቅ ፲፪ ዘመኖች በቤተ መቅደስ ነበረች)። እንበለ ‘ሳ ኣስ’ ሆኖ ንኡስ ሐረግ ይከፍታል፤ ረኀበ የራሱ ምልክት የለውም፣ ከጽምአ በኋላ ያለው ‘( በወ ተጫ ተደ)’ ሁለቱንም ይሸፍናል፤ በወ የተያያዙ የታእምር ተደ ናቸው። ‘ያለ’ ደግሞ ተራ ስም ይገዛል።"
+    }
+   ]
+  },
+  {
+   "id": "ii",
+   "title": "ኢ",
+   "name": {
+    "en": "ኢ: 'not, without'",
+    "ti": "ኢ፡ 'ኣይ፣ ከይ'",
+    "am": "ኢ፡ 'አይ፣ ሳ'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ኢ is the negative prefix, but the teacher reads it by its job. As ‘ሳ’ (ሳ መንጸ) it makes a negative clause 'without being…'. Standing for the main verb (ማእሰርያ) it is a whole 'is not': ኢ ኀጥእ 'is not a sinner', with the noun labelled የኢ ተለዋ(ዋጭ). As ‘ኬሉታ’ it means 'even, being', and as ‘አለ’ 'without'. On a verb it gives ላ, በ, ቢ, ባ, ሳ or እንደ, whatever the Amharic needs: ኢ ድኅከ is read ‘ባ…’.",
+     "ti": "ኢ ኣሉታዊ መእተዊ እዩ፣ መምህር ግን ብስርሑ ይትርጉሞ። ከም ‘ሳ’ (ሳ መንጸ) 'ከይ…' ዝብል ንኡስ ሓረግ ይገብር። ኣብ ክንዲ ቀንዲ ግሲ (ማእሰርያ) ደው ክብል ከሎ ምሉእ 'ኣይኮነን' እዩ፤ ኢ ኀጥእ 'ሓጥእ ኣይኮነን'፣ እቲ ስም ድማ 'የኢ ተለዋ' ይበሃል። ከም ‘ኬሉታ’ 'ኮይኑ' ማለት እዩ፣ ከም ‘አለ’ ድማ 'ብዘይ'። ኣብ ግሲ ከምቲ ኣምሓርኛ ዝደልዮ ላ፣ በ፣ ቢ፣ ባ፣ ሳ ወይ እንደ ይኸውን፤ ኢ ድኅከ ብ‘ባ…’ ይንበብ።",
+     "am": "ኢ አሉታዊ መነሻ ነው፤ መምህሩ ግን በሥራው ይተረጉመዋል። እንደ ‘ሳ’ (ሳ መንጸ) 'ሳይ…' የሚል ንኡስ ሐረግ ይሠራል። በዋና ግስ (ማእሰርያ) ቦታ ሲቆም ሙሉ 'አይደለም' ነው፤ ኢ ኀጥእ 'ኃጢኣተኛ አይደለም'፣ ስሙም 'የኢ ተለዋ' ይባላል። እንደ ‘ኬሉታ’ 'ሆኖ' ማለት ነው፤ እንደ ‘አለ’ ደግሞ 'ያለ'። በግስ ላይ አማርኛው እንደሚፈልገው ላ፣ በ፣ ቢ፣ ባ፣ ሳ ወይም እንደ ይሆናል፤ ኢ ድኅከ በ‘ባ…’ ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 30,
+     "items": [
+      {
+       "lead": "ሳ -",
+       "printed": "ኢ<sup>ሳ መንጸ</sup>ተፈሊጦ<sup>ቦዝኣንቀ</sup>እም<sup>ከ መነ</sup>ኣብ<sup>እምወደ</sup>ወ<sup>ኣጫ</sup>መንፈስቅዱስ ኀደረ<sup>ማእ</sup>ውስተ<sup>በ</sup>ማኅጸነ<sup>ውስወደ</sup>ድንግል<sup>የማኅዘር</sup>",
+       "am": "ከኣብና ከመንፈስቅዱስ ሳይለይ በድንግል ማኅጸን አደረ",
+       "en": "Without being parted from the Father and the Holy Spirit, he dwelt in the Virgin's womb."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 31,
+     "items": [
+      {
+       "lead": "ማእሰርያ -",
+       "printed": "ኢ<sup>ማእ</sup>ኀጥእ<sup>የኢተለዋ</sup>ኣብርሃም<sup>ባቤ</sup>",
+       "am": "ኣብርሃም ኀጥእ ኣይደለም",
+       "en": "Abraham is not a sinner."
+      },
+      {
+       "lead": "ኬሉታ -",
+       "printed": "ኢክህለ<sup>ማእ</sup>አድኅኖተነ<sup>የኢክተደ</sup>ኢ<sup>ኬሉታ</sup>መልኣክ<sup>ባቤ</sup>",
+       "am": "መልኣክ ሁኖ መዳናችን አልቻለም",
+       "en": "Not even an angel could save us."
+      },
+      {
+       "lead": "አለ -",
+       "printed": "ኢ<sup>አለ</sup> <sup>መንጸ</sup>ኀጢኣት<sup>የኢተለዋ</sup>ነበረ<sup>ማእ</sup>ኣምላክ<sup>ባቤ</sup>",
+       "am": "አምላክ ያለ ኀጢኣት ተቀምጦ አለ",
+       "en": "God lived without sin."
+      },
+      {
+       "lead": "ላ፣በ፣ቢ፣ባ፣ሳ፣እንደ",
+       "printed": "ቆመ<sup>ማእ</sup>ኤልያስ<sup>ባቤ</sup>ኢ<sup>ባ ኣስ</sup>ድኅከ<sup>ኣንቀ</sup>",
+       "am": "ኤልያስ ባይተንቧቸ",
+       "en": "Elijah stood, not having (…) — the sense of ድኅከ is unsure here."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The last line gives only one example for six readings, and its Amharic ‘ባይተንቧቸ’ is printed as it stands; the word looks clipped, so the English is left open (see questions).",
+     "ti": "እቲ ናይ መወዳእታ መስመር ንሹድሽተ ትርጉማት ሓደ ኣብነት ጥራይ ይህብ፣ እቲ ኣምሓርኛ ‘ባይተንቧቸ’ ድማ ከምቲ ዝተጽሓፈ ተቐሚጡ፤ ቃሉ ጎዲሉ ዝመስል ስለ ዝኾነ እንግሊዝኛኡ ኣይተወሰነን።",
+     "am": "የመጨረሻው መስመር ለስድስት ትርጉሞች አንድ ምሳሌ ብቻ ይሰጣል፤ አማርኛው ‘ባይተንቧቸ’ እንደታተመ ቀርቧል፤ ቃሉ የተቆረጠ ስለሚመስል እንግሊዝኛው አልተወሰነም።"
+    }
+   ]
+  },
+  {
+   "id": "ifo",
+   "title": "እፎ",
+   "name": {
+    "en": "እፎ: 'how, what, why'",
+    "ti": "እፎ፡ 'ከመይ፣ ክንደይ፣ ስለምንታይ'",
+    "am": "እፎ፡ 'እንዴት፣ ምነኛ፣ ምነው'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "እፎ asks or wonders. Read ‘እንዴት’ it asks how; read ‘ምን (ምነኛ)’ it exclaims 'how very…!'; read ‘ምነው (ለምን)’ it asks why, often as a reproach; read ‘እረግ’ it is a cry of alarm.",
+     "ti": "እፎ ይሓትት ወይ ይግረም። ብ‘እንዴት’ ክንበብ ከሎ ከመይ ይሓትት፤ ብ‘ምን (ምነኛ)’ 'ክንደይ…!' ዝብል ምግራም እዩ፤ ብ‘ምነው (ለምን)’ ስለምንታይ ይሓትት፣ ብዙሕ ግዜ ብወቐሳ፤ ብ‘እረግ’ ድማ ናይ ስንባደ ኣውያት እዩ።",
+     "am": "እፎ ይጠይቃል ወይም ይደነቃል። በ‘እንዴት’ ሲነበብ እንዴት እንደሆነ ይጠይቃል፤ በ‘ምን (ምነኛ)’ 'ምንኛ…!' የሚል አድናቆት ነው፤ በ‘ምነው (ለምን)’ ለምን ብሎ ይጠይቃል፣ ብዙ ጊዜ በወቀሳ፤ በ‘እረግ’ ደግሞ የድንጋጤ ጩኸት ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 31,
+     "items": [
+      {
+       "lead": "እንዴት -",
+       "printed": "እፎ<sup>እንዴት</sup>ተንሥኡ<sup>ማእ</sup>ኣይሁድ<sup>ባቤ</sup>ላዕለ<sup>ላይ መንጸ</sup>አምላክ<sup>ላዕወደ</sup>",
+       "am": "ኣይሁድ እንዴት በአምላክ ላይ ተነሡ?",
+       "en": "How did the Jews rise up against God?"
+      },
+      {
+       "lead": "ምን(ምነኛ) -",
+       "printed": "እፎ<sup>ምን</sup>ትጠብብ<sup>ማእ</sup>",
+       "am": "ምን ብልሐተኛ ናት",
+       "en": "How wise she is!"
+      },
+      {
+       "lead": "",
+       "printed": "እፎ<sup>ምን</sup>ትልኂ<sup>ማእ</sup>",
+       "am": "ምነኛ ታምራለች",
+       "en": "How beautiful she is!"
+      },
+      {
+       "lead": "እረግ -",
+       "printed": "እፎ<sup>እረግ</sup>መጽአኒ<sup>ማእ</sup>ፀርየ<sup>ባቤ</sup>",
+       "am": "እረግ ጠላትዬ መጣብኝ",
+       "en": "Alas, my enemy has come upon me!"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Left out of the list because its label has brackets: እፎ ትጸልእ ሊቀ ካህናቲሁ ለ እግዚኣብሔር, with እፎ labelled ‘ምነው(ለምን)’: 'Why do you revile the chief of God's priests?' (ምነው(ለምን) የእግዚኣብሔር ኣገልጋዮች ኣለቃን ትሰድባለህ). The book's lead ‘ምነው(ለምን)ም’ has a stray ም.",
+     "ti": "ምልክቱ ቅንፊ ስለ ዘለዎ ካብቲ ዝርዝር ተገዲፉ፤ እፎ ትጸልእ ሊቀ ካህናቲሁ ለ እግዚኣብሔር፣ እፎ ‘ምነው(ለምን)’ ተባሂሉ፤ 'ስለምንታይ ንሓለቓ ካህናት እግዚኣብሔር ትጸርፎ?'። እቲ ርእሲ ‘ምነው(ለምን)ም’ ተረፍ ም ኣለዎ።",
+     "am": "ምልክቱ ቅንፍ ስላለው ከዝርዝሩ ወጥቷል፤ እፎ ትጸልእ ሊቀ ካህናቲሁ ለ እግዚኣብሔር፣ እፎ ‘ምነው(ለምን)’ ተብሎ፤ (ምነው(ለምን) የእግዚኣብሔር ኣገልጋዮች ኣለቃን ትሰድባለህ)። መሪው ‘ምነው(ለምን)ም’ ትርፍ ም አለው።"
+    }
+   ]
+  },
+  {
+   "id": "heyente",
+   "title": "ህየንተ",
+   "name": {
+    "en": "ህየንተ: 'because, as, instead of, as much as'",
+    "ti": "ህየንተ፡ 'ስለ፣ ከም፣ ኣብ ክንዲ'",
+    "am": "ህየንተ፡ 'ስለ፣ እንደ፣ ፈንታ፣ ያህል'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ህየንተ is basically 'in place of, in return for'. With a clause (through ዘ በርከፋች) it reads ‘ስለ’ (because), ‘እንደ’ (just as) or ‘ያህል’ (as much as), and is labelled ኣስ. Before a noun it reads ‘ፈንታ’ (instead of, in return for).",
+     "ti": "ህየንተ መሰረቱ 'ኣብ ክንዲ፣ ኣብ ዓቐኒ' እዩ። ምስ ንኡስ ሓረግ (ብዘ በርከፋች) ‘ስለ’፣ ‘እንደ’ ወይ ‘ያህል’ ይንበብ፣ ‘ኣስ’ ድማ ይበሃል። ቅድሚ ስም ‘ፈንታ’ (ኣብ ክንዲ) ይንበብ።",
+     "am": "ህየንተ መሠረቱ 'በ… ፋንታ፣ በ… ምትክ' ነው። ከንኡስ ሐረግ ጋር (በዘ በርከፋች) ‘ስለ’፣ ‘እንደ’ ወይም ‘ያህል’ ይነበባል፤ ‘ኣስ’ም ይባላል። ከስም በፊት ‘ፈንታ’ ይነበባል።"
+    },
+    {
+     "type": "examples",
+     "page": 31,
+     "items": [
+      {
+       "lead": "ስለ -",
+       "printed": "ህየንተ<sup>ስለ ኣስ</sup>ዘ<sup>በርከ</sup>ርእየ<sup>ኣንቀ</sup>አንከረ<sup>ማእ</sup>",
+       "am": "ስለ አየ ተደነቀ",
+       "en": "Because he saw, he marvelled."
+      },
+      {
+       "lead": "እንደ -",
+       "printed": "ህየንተ<sup>እንደ</sup> <sup>ኣስ</sup>ዘ<sup>በርከ</sup>ከብረ<sup>ኣንቀ</sup>ዳዊት<sup>የኣስባቤ</sup>ከብረ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>",
+       "am": "ሰሎሞን ዳዊት እንደ ከበረ ከበረ",
+       "en": "Solomon was honoured as David was honoured."
+      },
+      {
+       "lead": "ፈንታ -",
+       "printed": "ፈደዩኒ<sup>ማእ</sup>እኪተ<sup>የፈደተደ</sup>ህየንተ<sup>ፈንታ</sup>ሠናይት<sup>ዘር</sup>",
+       "am": "ስለ መልካም ፈንታ ክፉን መለሱልኝ",
+       "en": "They repaid me evil for good."
+      },
+      {
+       "lead": "ያህል -",
+       "printed": "ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>ህየንተ<sup>ያህል ኣስ</sup>ዘ<sup>በርከ</sup>ነግሠ<sup>ኣንቀ</sup>ዳዊት<sup>የኣስባቤ</sup>",
+       "am": "ሰሎሞን ዳዊት የነገሠ ያህል ነገሠ",
+       "en": "Solomon reigned as long as David reigned."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ame",
+   "title": "ኣመ",
+   "name": {
+    "en": "ኣመ: door-opener, 'when', 'on which'",
+    "ti": "ኣመ፡ በርከፋች፣ 'ምስ'፣ 'ዝ…'",
+    "am": "ኣመ፡ በርከፋች፣ 'ጊዜ'፣ 'የ'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ኣመ (printed አመ in the examples) is a time particle. After እስከ it is only a door-opener (በርከፋች): እስከ አመ ይፈድዮ 'until he repays'. Doubled, the first አመ is a mere listener (ኣዳማጭ) and the second is ‘ኣስ ጊዜ’. Alone it reads ‘ጊዜ’ (when). After a time noun it is a relative ‘የ’: ዕለት አመ ተናገረ 'the day on which he spoke'.",
+     "ti": "ኣመ (ኣብቲ ኣብነታት አመ ተጻሒፉ) ናይ ግዜ ኣገባብ እዩ። ድሕሪ እስከ በርከፋች ጥራይ እዩ፤ እስከ አመ ይፈድዮ 'ክሳብ ዝኸፍሎ'። ክደጋገም ከሎ እቲ ቀዳማይ አመ ኣዳማጭ፣ እቲ ካልኣይ ድማ ‘ኣስ ጊዜ’ እዩ። በይኑ ‘ጊዜ’ (ምስ) ይንበብ። ድሕሪ ናይ ግዜ ስም ድማ ‘የ’ እዩ፤ ዕለት አመ ተናገረ 'እታ ዝተዛረበላ መዓልቲ'።",
+     "am": "ኣመ (በምሳሌዎቹ አመ ተጽፏል) የጊዜ አገባብ ነው። ከእስከ በኋላ በርከፋች ብቻ ነው፤ እስከ አመ ይፈድዮ 'እስኪከፍለው ድረስ'። ሲደገም የመጀመሪያው አመ ኣዳማጭ፣ ሁለተኛው ‘ኣስ ጊዜ’ ነው። ብቻውን ‘ጊዜ’ ይነበባል። ከጊዜ ስም በኋላ ደግሞ ‘የ’ ነው፤ ዕለት አመ ተናገረ 'የተናገረበት ቀን'።"
+    },
+    {
+     "type": "examples",
+     "page": 31,
+     "items": [
+      {
+       "lead": "በርከፋች -",
+       "printed": "እስከ<sup>ኣስ</sup>አመ<sup>በርከ</sup>ይፈድዮ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>ኵሉ<sup>ለወደ</sup>በ<sup>ኣዳማ</sup>ከመ<sup>መንጸ</sup>ምግባሩ<sup>ከመወደ</sup>",
+       "am": "ለሁሉ እንደ ሥራው እስኪከፍለው ድረስ",
+       "en": "until he repays each according to his deeds"
+      },
+      {
+       "lead": "ኣዳማጭ -",
+       "printed": "አመ<sup>ኣዳማ</sup>አመ<sup>ኣስጊዜ</sup>ቆመ<sup>ማእ</sup>",
+       "am": "በቆየ ጊዜ",
+       "en": "when he had stayed"
+      },
+      {
+       "lead": "ጊዜ -",
+       "printed": "አመ<sup>ጊዜ</sup> <sup>ኣስ</sup>ተሰቅለ<sup>ኣንቀ</sup>ክርስቶስ<sup>የተሰባቤ</sup>ፀሐይ<sup>ባቤ</sup>ጸልመ<sup>ማእ</sup>ወ<sup>ኣዳጋ</sup>ወርኅ<sup>ባቤ</sup>ደመ<sup>የኮተደ</sup>ኮነ<sup>ማእ</sup>",
+       "am": "ክርስቶስ በተሰቀለ ጊዜ ፀሐይ ጠቆረ ጨረቃም ደም ሆነ",
+       "en": "When Christ was crucified the sun grew dark and the moon became blood."
+      },
+      {
+       "lead": "የ -",
+       "printed": "ቅድስት<sup>መ.ማእ</sup>ዕለት<sup>ባቤ</sup>አመ<sup>የዕቅ</sup>ተናገረ<sup>ኣንቀ</sup>ባቲ<sup>ኣጓ</sup>እግዚእ<sup>የኢየቅ</sup>ኢየሱስ<sup>የቅባቤ</sup>",
+       "am": "ጌታችን ኢየሱስ ክርስቶስ የተናገረላት ቀን የተመሰገነች ናት",
+       "en": "Holy is the day on which the Lord Jesus spoke."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ‘የ’ example the main verb is not written: ቅድስት carries the label መ.ማእ, i.e. it stands as the predicate 'is holy'. The book's Amharic adds ክርስቶስ, which the Ge'ez line does not have.",
+     "ti": "ኣብቲ ‘የ’ ኣብነት ቀንዲ ግሲ ኣይተጻሕፈን፤ ቅድስት ‘መ.ማእ’ ይበሃል፣ ማለት ከም ማእሰርያ 'ቅድስቲ እያ' ኮይኑ ደው ይብል። ኣምሓርኛ ናይቲ መጽሓፍ ክርስቶስ ይውስኽ፣ ኣብቲ ግእዝ ግን የለን።",
+     "am": "በ‘የ’ ምሳሌው ዋና ግስ አልተጻፈም፤ ቅድስት ‘መ.ማእ’ ተብሎ እንደ ማእሰርያ 'የተቀደሰች ናት' ሆኖ ይቆማል። የመጽሐፉ አማርኛ ክርስቶስን ይጨምራል፤ በግእዙ ግን የለም።"
+    }
+   ]
+  },
+  {
+   "id": "beze",
+   "title": "በዘ",
+   "name": {
+    "en": "በዘ: 'because, as, by which'",
+    "ti": "በዘ፡ 'ስለ፣ ከም፣ ዝ…'",
+    "am": "በዘ፡ 'ስለ፣ እንደ፣ የ…በት'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "በዘ is በ plus the relative ዘ written as one word. Opening a clause it reads ‘ስለ’ (because) or ‘እንደ’ (just as), labelled ኣስ. After a noun it is read ‘ገንዘብ’: the clause becomes a possession or means of the noun, 'a pretext by which he humbles people'.",
+     "ti": "በዘ በ ምስ ዘ ብሓደ ዝተጻሕፈ እዩ። ንኡስ ሓረግ ክኸፍት ከሎ ‘ስለ’ ወይ ‘እንደ’ ይንበብ፣ ‘ኣስ’ ድማ ይበሃል። ድሕሪ ስም ‘ገንዘብ’ ይንበብ፤ እቲ ንኡስ ሓረግ ናይቲ ስም መሳርሒ ይኸውን፣ 'ብእኡ ሰብ ዘዋርድ ምኽንያት'።",
+     "am": "በዘ በና ዘ በአንድነት የተጻፉበት ነው። ንኡስ ሐረግ ሲከፍት ‘ስለ’ ወይም ‘እንደ’ ይነበባል፤ ‘ኣስ’ም ይባላል። ከስም በኋላ ‘ገንዘብ’ ይነበባል፤ ንኡስ ሐረጉ የስሙ መገልገያ ይሆናል፣ 'ሰውን የሚያዋርድበት ምክንያት'።"
+    },
+    {
+     "type": "examples",
+     "page": 31,
+     "items": [
+      {
+       "lead": "ስለ -",
+       "printed": "ኣዕረፈት<sup>ማእ</sup>ኢየሩሳሌም<sup>ባቤ</sup>በዘ<sup>ስለ ኣስ</sup>ነግሠ<sup>ኣንቀ</sup>ዳዊት<sup>የኣስባቤ</sup>",
+       "am": "ዳዊት ስለ ነገሠ ኢየሩሳሌም ኣሳረፈች",
+       "en": "Jerusalem had rest because David reigned."
+      },
+      {
+       "lead": "እንደ -",
+       "printed": "ተዋረደ<sup>ማእ</sup>ፈርዖን<sup>ባቤ</sup>በዘ<sup>እንደኣስ</sup>ኣስተዋረዶሙ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>ደቂቀ<sup>ለወደ</sup>እስራኤል<sup>የደቂዘር</sup>",
+       "am": "ፈርዖን ደቂቀ እስራኤል እንደ ኣዋረዳቸው ተዋረደ",
+       "en": "Pharaoh was humbled as he had humbled the children of Israel."
+      },
+      {
+       "lead": "ገንዘብ -",
+       "printed": "የኀሥሥ<sup>ማእ</sup>ብእሲ<sup>ባቤ</sup>እኩይ<sup>የብእቅ</sup>ምክንያተ<sup>የየኀተደ</sup>በዘ<sup>ገንዘብ</sup>ያስተዋርድ<sup>ኣንቀ</sup>ሰብእ<sup>የያስተደ</sup>",
+       "am": "ክፋተኛ ሰው ሰውን በሚያዋርድ ገንዘብ ምክንያትን ይሻል",
+       "en": "A wicked man seeks a pretext by which to humble people."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The book's Amharic ‘ኣሳረፈች’ (gave rest) reads ኣዕረፈት actively; ኣዕረፈት can mean either 'rested' or 'gave rest'. The Amharic is kept as printed.",
+     "ti": "ኣምሓርኛ ናይቲ መጽሓፍ ‘ኣሳረፈች’ ይብል፤ ኣዕረፈት 'ዓረፈት' ወይ 'ኣዕረፈት' ክኸውን ይኽእል። ከምቲ ዝተጻሕፈ ተቐሚጡ።",
+     "am": "የመጽሐፉ አማርኛ ‘ኣሳረፈች’ ይላል፤ ኣዕረፈት 'ዐረፈች' ወይም 'አሳረፈች' ሊሆን ይችላል። እንደታተመ ቀርቧል።"
+    }
+   ]
+  },
+  {
+   "id": "imze",
+   "title": "እምዘ",
+   "name": {
+    "en": "እምዘ: 'as, after'",
+    "ti": "እምዘ፡ 'ከም፣ ድሕሪ'",
+    "am": "እምዘ፡ 'እንደ፣ በኋላ'"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "እምዘ is እም plus ዘ. It opens a clause (ኣስ) and reads ‘እንደ’ (just as), the same sentence the book used for በዘ, or ‘በኋላ’ (after), from እም 'from'.",
+     "ti": "እምዘ እም ምስ ዘ እዩ። ንኡስ ሓረግ ይኸፍት (ኣስ)፣ ‘እንደ’ ይንበብ፣ እቲ ንበዘ ዝተጠቕመ ሓረግ ባዕሉ፣ ወይ ‘በኋላ’ (ድሕሪ)፣ ካብ እም 'ካብ'።",
+     "am": "እምዘ እምና ዘ ነው። ንኡስ ሐረግ ይከፍታል (ኣስ)፤ ‘እንደ’ ይነበባል፣ ለበዘ የተጠቀመው ዓረፍተ ነገር ራሱ፣ ወይም ‘በኋላ’፣ ከእም 'ከ'።"
+    },
+    {
+     "type": "examples",
+     "page": 31,
+     "items": [
+      {
+       "lead": "እንደ -",
+       "printed": "ተዋረደ<sup>ማእ</sup>ፈርዖን<sup>ባቤ</sup>እምዘ<sup>እንደ ኣስ</sup>ኣስተዋረዶሙ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>ደቂቀ<sup>ለወደ</sup>እስራኤል<sup>የደቂዘር</sup>",
+       "am": "ፈርዖን ደቂቀ እስራኤልን እንደ ኣዋረዳቸው ተዋረደ",
+       "en": "Pharaoh was humbled as he had humbled the children of Israel."
+      },
+      {
+       "lead": "በኋላ -",
+       "printed": "እምዘ<sup>በኋላ</sup> <sup>ኣስ</sup>ረወዩ<sup>ኣንቀ</sup>አግማሊሁ<sup>የኣስባቤ</sup>ሖረ<sup>ማእ</sup>ኢያውብር<sup>ባቤ</sup>ውስተ<sup>ወደ መንገ</sup>ቤተ<sup>ውስወደ</sup>ቤቱኤል<sup>የቤዘር</sup>",
+       "en": "After his camels had drunk, Iyawbir went to the house of Bethuel."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 32,
+     "text": "ከረኩ በኋላ ወደ ቤቱኤል ቤት ሄደ/"
+    },
+    {
+     "type": "note",
+     "en": "The Amharic of the last example runs over onto p32: ‘ኢያውብር ግመሎቹ ከረኩ በኋላ ወደ ቤቱኤል ቤት ሄደ’. Right after it p32 starts the next lesson (እለ).",
+     "ti": "ኣምሓርኛ ናይቲ ናይ መወዳእታ ኣብነት ናብ ገጽ 32 ይቕጽል፤ ‘ኢያውብር ግመሎቹ ከረኩ በኋላ ወደ ቤቱኤል ቤት ሄደ’። ብድሕሪኡ ገጽ 32 ነቲ ዝቕጽል ትምህርቲ (እለ) ይጅምር።",
+     "am": "የመጨረሻው ምሳሌ አማርኛ ወደ ገጽ 32 ይቀጥላል፤ ‘ኢያውብር ግመሎቹ ከረኩ በኋላ ወደ ቤቱኤል ቤት ሄደ’። ከዚያ በኋላ ገጽ 32 የሚቀጥለውን ትምህርት (እለ) ይጀምራል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-inbele-ame-1",
+  "agebab-inbele-ame-2"
+ ]
+}

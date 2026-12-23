@@ -1,0 +1,435 @@
+{
+ "id": "qitsil",
+ "title": "ቅጽል",
+ "pages": [
+  10,
+  11
+ ],
+ "name": {
+  "en": "Words that describe a noun",
+  "ti": "ንስም ዝገልጹ ቃላት",
+  "am": "ስምን የሚገልጹ ቃላት"
+ },
+ "summary": {
+  "en": "A ቅጽል is a word that describes a noun and is 'joined' to it (ተቀጸለ). The book counts 7 kinds: the relative words ዘ, እለ, እንተ; the ሣልስ and ሳድስ ውስጠዘ forms; ጥሬ ቅጽል (a verbal noun, which must take a ዘርፍ); ነባር ቅጽል (a plain noun such as ኣብ, which may stand alone only before a person); ወገን ቅጽል (ኢትዮጵያዊ, ግብጻዊ); numbers; and ጨበጣ or ደቂቅ ቅጽል (ኲሉ, መኑ, አይ, ዝንቱ). It ends with ኀበ for places and አመ for days.",
+  "ti": "ቅጽል ንስም ዝገልጽን ምስኡ ዝቕጸልን ቃል እዩ። እቲ መጽሓፍ ፯ ዓይነት ይቖጽር፤ ዘ፣ እለ፣ እንተ፤ ሣልስን ሳድስን ውስጠዘ፤ ጥሬ ቅጽል (ብዘይ ዘርፍ ዘይቅጸል)፤ ነባር ቅጽል (ከም ኣብ፣ ንሰብ ጥራይ ብዘይ ዘርፍ ዝቅጸል)፤ ወገን ቅጽል (ኢትዮጵያዊ፣ ግብጻዊ)፤ ኣኃዝ፤ ጨበጣ ወይ ደቂቅ ቅጽል (ኲሉ፣ መኑ፣ አይ፣ ዝንቱ)። ኣብ መወዳእታ ኀበ ንቦታ፣ አመ ንዕለት ከም ዝቅጸሉ ይነግር።",
+  "am": "ቅጽል ስምን የሚገልጽና ከእርሱ ጋር የሚቀጠል ቃል ነው። መጽሐፉ ፯ ዓይነት ይቆጥራል፤ ዘ፣ እለ፣ እንተ፤ ሣልስና ሳድስ ውስጠዘ፤ ጥሬ ቅጽል (ያለ ዘርፍ የማይቀጠል)፤ ነባር ቅጽል (እንደ ኣብ፣ ለሰው ብቻ ያለ ዘርፍ የሚቀጠል)፤ ወገን ቅጽል (ኢትዮጵያዊ፣ ግብጻዊ)፤ አኃዝ፤ ጨበጣ ወይም ደቂቅ ቅጽል (ኲሉ፣ መኑ፣ አይ፣ ዝንቱ)። በመጨረሻ ኀበ ለቦታ፣ አመ ለዕለት እንደሚቀጠሉ ይናገራል።"
+ },
+ "sections": [
+  {
+   "id": "ze",
+   "title": "ግልጸ ዘ ቅጽል",
+   "name": {
+    "en": "ዘ, እለ and እንተ: 'who, which'",
+    "ti": "ዘ፣ እለ፣ እንተ",
+    "am": "ዘ፣ እለ፣ እንተ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 10,
+     "text": "ቅጽል የሚሆኑ ፯ናቸው፣"
+    },
+    {
+     "type": "text",
+     "en": "A ቅጽል (from ቀጸለ 'to join, to add on') is a word that describes a noun and hangs on it, as 'good' hangs on 'man' in 'a good man'. In the labels it is written ቅ, usually with the first letters of the noun it describes: የማርቅ is 'the ቅጽል of ማርቆስ'. The book counts seven kinds, and the first is ግልጸ ዘ, the plain relative words.",
+     "ti": "ቅጽል (ካብ ቀጸለ 'ወሰኸ፣ ኣተሓሓዘ') ንስም ዝገልጽን ኣብኡ ዝተሓሓዝን ቃል እዩ፤ ከምቲ 'ሕያዋይ' ኣብ 'ሕያዋይ ሰብ' ዝገብሮ። ኣብቶም ምልክታት 'ቅ' ተባሂሉ ይጽሓፍ፣ መብዛሕትኡ ምስ ፊደላት ናይቲ ዝገልጾ ስም፤ 'የማርቅ' ማለት ናይ ማርቆስ ቅጽል ማለት እዩ። እቲ መጽሓፍ ሸውዓተ ዓይነት ይቖጽር፣ እቲ ቀዳማይ ግልጸ ዘ እዩ።",
+     "am": "ቅጽል (ከቀጸለ 'ጨመረ፣ አያያዘ') ስምን የሚገልጽና በእርሱ ላይ የሚያያዝ ቃል ነው፤ 'ደግ' በ'ደግ ሰው' ውስጥ እንደሚያደርገው። በምልክቶቹ 'ቅ' ተብሎ ይጻፋል፣ ብዙ ጊዜ ከሚገልጸው ስም ፊደላት ጋር፤ 'የማርቅ' ማለት የማርቆስ ቅጽል ማለት ነው። መጽሐፉ ሰባት ዓይነት ይቆጥራል፤ የመጀመሪያው ግልጸ ዘ ነው።"
+    },
+    {
+     "type": "book",
+     "page": 10,
+     "text": "1, ግልጸ ዘ ቅጽል፣ ዘ ፣ እለ ፣ እንተ ናቸው። ‘ዘ’ ለኣንድ ና ለብዙ ይቀጠላል፣ ‘እለ’ ለብዙ ብቻ ይቀጠላል፣ ‘እንተ’ ለአንድ ብቻ ይቀጠላል።"
+    },
+    {
+     "type": "table",
+     "page": 10,
+     "quote": [
+      0
+     ],
+     "columns": [
+      "",
+      {
+       "en": "Joined to",
+       "ti": "ዝቅጸሎ",
+       "am": "የሚቀጠልለት"
+      }
+     ],
+     "rows": [
+      [
+       "ዘ",
+       {
+        "en": "one or many",
+        "ti": "ንሓደን ንብዙሓትን",
+        "am": "ለአንድም ለብዙም"
+       }
+      ],
+      [
+       "እለ",
+       {
+        "en": "many only",
+        "ti": "ንብዙሓት ጥራይ",
+        "am": "ለብዙ ብቻ"
+       }
+      ],
+      [
+       "እንተ",
+       {
+        "en": "one only",
+        "ti": "ንሓደ ጥራይ",
+        "am": "ለአንድ ብቻ"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "book",
+     "page": 10,
+     "text": "ዘመጽኡ ሕዝብ ከብሩ፣ ኣብ ዘሖረ ገዳም ከብረ፣ እለ መጽኡ ሕዝብ ከብሩ ፣ ኣብ እንተ ሖረ ገዳም ከብረ።"
+    },
+    {
+     "type": "text",
+     "en": "The book gives these four sentences without labels. ዘመጽኡ ሕዝብ ከብሩ 'the people who came were honoured' and እለ መጽኡ ሕዝብ ከብሩ say the same thing: ሕዝብ is many, so both ዘ and እለ fit. In ኣብ ዘሖረ ገዳም ከብረ 'the father who went to the wilderness was honoured', ዘ stands for one. The last line puts እንተ beside the same one father; by the book's own rule that is also allowed. The relative word comes first and the verb after it makes the description: ዘ + ሖረ = 'who went'.",
+     "ti": "እቲ መጽሓፍ ነዘን ኣርባዕተ ሓረጋት ብዘይ ምልክት ይህበን። 'ዘመጽኡ ሕዝብ ከብሩ' (እቶም ዝመጹ ህዝቢ ከበሩ) ከምኡ'ውን 'እለ መጽኡ ሕዝብ ከብሩ' ሓደ እዩ ትርጉሞም፤ ሕዝብ ብዙሕ ስለዝኾነ ዘ'ውን እለ'ውን ይሰማምዕዎ። 'ኣብ ዘሖረ ገዳም ከብረ' (እቲ ናብ በረኻ ዝኸደ ኣቦ ከበረ) ኣብኡ ዘ ንሓደ ቆይሙ። እቲ ናይ መወዳእታ ሓረግ ንሓደ ኣቦ እንተ የቐምጠሉ፤ ብሕጊ እቲ መጽሓፍ እዚ'ውን ቅኑዕ እዩ። እቲ ኣገባብ ይቕድም፣ ድሕሪኡ ዘሎ ግስ ድማ መግለጺ ይኸውን፤ ዘ + ሖረ = 'ዝኸደ'።",
+     "am": "መጽሐፉ እነዚህን አራት ዓረፍተ ነገሮች ያለ ምልክት ይሰጣቸዋል። 'ዘመጽኡ ሕዝብ ከብሩ' (የመጡ ሕዝብ ከበሩ) እና 'እለ መጽኡ ሕዝብ ከብሩ' አንድ ትርጉም አላቸው፤ ሕዝብ ብዙ ስለሆነ ዘም እለም ይስማሙታል። 'ኣብ ዘሖረ ገዳም ከብረ' (ወደ ገዳም የሄደ አባት ከበረ) ላይ ዘ ለአንድ ቆሟል። የመጨረሻው ዓረፍተ ነገር ለዚያው አንድ አባት እንተን ያስቀምጣል፤ በመጽሐፉ ሕግ ይህም ትክክል ነው። አገባቡ ይቀድማል፣ ከኋላው ያለው ግስ ደግሞ መግለጫ ይሆናል፤ ዘ + ሖረ = 'የሄደ'።"
+    },
+    {
+     "type": "note",
+     "en": "In Ge'ez grammars እንተ usually goes with a feminine noun; ኣብ 'father' is masculine, so this last line is worth asking about. The book itself only says 'for one'.",
+     "ti": "ኣብ ካልኦት መጻሕፍቲ ሰዋስው ግእዝ እንተ ብዙሕ ግዜ ምስ ኣንስታይ ስም እዩ ዝኸይድ፤ ኣብ ተባዕታይ ስለዝኾነ እዚ ናይ መወዳእታ ሓረግ ሕቶ ይገብእ። እቲ መጽሓፍ ግን 'ንሓደ' ጥራይ ይብል።",
+     "am": "በሌሎች የግእዝ ሰዋስው መጻሕፍት እንተ ብዙ ጊዜ ከሴት ስም ጋር ነው የሚሄደው፤ ኣብ ወንድ ስለሆነ ይህ የመጨረሻ ዓረፍተ ነገር ጥያቄ ያስነሣል። መጽሐፉ ግን 'ለአንድ' ብቻ ይላል።"
+    }
+   ]
+  },
+  {
+   "id": "wusta-ze",
+   "title": "ሣልስ ውስጠዘ ና ሳድስ ውስጠዘ",
+   "name": {
+    "en": "Verb forms with ዘ inside",
+    "ti": "ዘ ኣብ ውሽጦም ዘለዎም ቅርጽታት",
+    "am": "ዘ በውስጣቸው ያለ መልኮች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 10,
+     "text": "ሣልስ ውስጠዘ ና ሳድስ ውስጠዘ ባንድ ይቆጠራሉ፣"
+    },
+    {
+     "type": "text",
+     "en": "The second kind is the ውስጠዘ forms: verb forms that carry the meaning of ዘ 'who' inside them, so no ዘ is written. The ሣልስ form (ቀዳሴ, its 2nd letter in the 3rd order) is active, 'one who praises'; the ሳድስ form (ቅዱስ, 2nd letter in the 6th order) is passive, 'one who is made holy'. The two count as one kind. Look at the labels: ቀዳሴ is የማርቅ, the ቅጽል of ማርቆስ, yet it still takes its own object መቅደስ (የቀዳተደ), just as a verb would.",
+     "ti": "እቲ ካልኣይ ዓይነት ውስጠዘ እዩ፤ ትርጉም ዘ ('ዝ…') ኣብ ውሽጦም ዝሓዙ ቅርጽታት ግስ፣ ስለዚ ዘ ኣይጽሓፍን። ሣልስ (ቀዳሴ፣ ካልኣይ ፊደሉ ሣልስ) ገባሪ እዩ፣ 'ዝውድስ'፤ ሳድስ (ቅዱስ፣ ካልኣይ ፊደሉ ሳድስ) ተገባሪ እዩ፣ 'ዝተቐደሰ'። ክልቲኦም ከም ሓደ ዓይነት ይቑጸሩ። ነቶም ምልክታት ተመልከት፤ ቀዳሴ 'የማርቅ' እዩ፣ ማለት ቅጽል ማርቆስ፣ ግን ከም ግስ ነናቱ ተደራጊ (መቅደስ፣ 'የቀዳተደ') ይወስድ።",
+     "am": "ሁለተኛው ዓይነት ውስጠዘ ነው፤ የዘን ትርጉም ('የሚ…') በውስጣቸው የያዙ የግስ መልኮች፣ ስለዚህ ዘ አይጻፍም። ሣልሱ (ቀዳሴ፣ ሁለተኛ ፊደሉ ሣልስ) አድራጊ ነው፣ 'የሚያመሰግን'፤ ሳድሱ (ቅዱስ፣ ሁለተኛ ፊደሉ ሳድስ) ተደራጊ ነው፣ 'የተመሰገነ፣ የተቀደሰ'። ሁለቱም እንደ አንድ ዓይነት ይቆጠራሉ። ምልክቶቹን ተመልከት፤ ቀዳሴ 'የማርቅ' ነው፣ ማለትም የማርቆስ ቅጽል፣ ግን እንደ ግስ የራሱን ተደራጊ (መቅደስ፣ 'የቀዳተደ') ይወስዳል።"
+    },
+    {
+     "type": "examples",
+     "page": 10,
+     "items": [
+      {
+       "lead": "ሣልስ ውስጠዘ ፣",
+       "printed": "ቀዳሴ<sup>የማርቅ</sup>መቅደስ<sup>የቀዳተደ</sup>ማርቆስ<sup>ባቤ</sup>ከብረ<sup>ምማእ</sup>",
+       "am": "መቅደስን የሚያመሰግን ማርቆስ ከበረ",
+       "en": "Mark, who praises the sanctuary, was honoured.",
+       "issue": "17"
+      },
+      {
+       "lead": "ሳድስ ውስጠዘ፣",
+       "printed": "ቀዳሴ<sup>የማርቅ</sup>ቅዱስ<sup>የመቅደ ቅ</sup>መቅደስ<sup>የቀዳተደ</sup>ማርቆስ<sup>የከብባቤ</sup>ከብረ<sup>ማእ</sup>",
+       "am": "የተመሰገነ መቅደስን የሚያመሰግን ማርቆስ ከበረ",
+       "en": "Mark, who praises the holy sanctuary, was honoured."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the second line both forms work at once: ቅዱስ (ሳድስ) describes መቅደስ (የመቅደ ቅ), and ቀዳሴ (ሣልስ) describes ማርቆስ. The label ምማእ on ከብረ in the first line is a slip for ማእ (issues.md 17).",
+     "ti": "ኣብቲ ካልኣይ ሓረግ ክልቲኦም ብሓደ ይሰርሑ፤ ቅዱስ (ሳድስ) ንመቅደስ ይገልጽ ('የመቅደ ቅ')፣ ቀዳሴ (ሣልስ) ድማ ንማርቆስ። ኣብቲ ቀዳማይ ሓረግ ኣብ ከብረ ዘሎ 'ምማእ' ናይ ጽሓፊ ጌጋ እዩ፣ 'ማእ' ክኸውን ነይርዎ (issues.md 17)።",
+     "am": "በሁለተኛው ዓረፍተ ነገር ሁለቱም በአንድነት ይሠራሉ፤ ቅዱስ (ሳድስ) መቅደስን ይገልጻል ('የመቅደ ቅ')፣ ቀዳሴ (ሣልስ) ደግሞ ማርቆስን። በመጀመሪያው ዓረፍተ ነገር በከብረ ላይ ያለው 'ምማእ' የጸሐፊ ስሕተት ነው፤ 'ማእ' መሆን ነበረበት (issues.md 17)።"
+    }
+   ]
+  },
+  {
+   "id": "tire",
+   "title": "ጥሬ ቅጽል",
+   "name": {
+    "en": "A verbal noun as a describer",
+    "ti": "ጥሬ ቅጽል",
+    "am": "ጥሬ ቅጽል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 10,
+     "text": "ጥሬ ቅጽል፣ ጥሬ ዘርፍ ሳይዝ ኣይቀጠልም፣"
+    },
+    {
+     "type": "text",
+     "en": "A ጥሬ (the bare verbal noun, like ክብር 'glory' or መብልዕ 'food') can describe a noun, but never on its own: it must hold a ዘርፍ, a noun in the 'of' relation behind it. So not just 'glory God' but 'God, the glory of the saints'. To spot it: the ጥሬ is in its construct form (ክብረ, መብልዐ, ending in ግዕዝ) and the very next word is labelled ዘር.",
+     "ti": "ጥሬ (ከም ክብር ወይ መብልዕ ዝኣመሰለ ጥሬ ስም ግስ) ንስም ክገልጽ ይኽእል፣ ግን በይኑ ኣይኮነን፤ ዘርፍ ክሕዝ ኣለዎ፣ ማለት ድሕሪኡ 'ናይ' ዝብል ስም። 'ክብሪ ኣምላኽ' ዘይኮነስ 'ኣምላኽ ክብሪ ቅዱሳን'። ብኸመይ ትፈልጦ፤ እቲ ጥሬ ብዝርፋዊ ቅርጹ እዩ (ክብረ፣ መብልዐ፣ ብግዕዝ ዝውዳእ)፣ እቲ ድሕሪኡ ዘሎ ቃል ድማ 'ዘር' ዝብል ምልክት ኣለዎ።",
+     "am": "ጥሬ (እንደ ክብር ወይም መብልዕ ያለ የግስ ጥሬ ስም) ስምን ሊገልጽ ይችላል፣ ግን ብቻውን አይደለም፤ ዘርፍ መያዝ አለበት፣ ማለትም ከኋላው 'የ…' የሚል ስም። 'የቅዱሳን ክብር አምላክ' ይባላል እንጂ ዘርፍ ሳይዝ አይቀጠልም። እንዴት ትለየዋለህ፤ ጥሬው በዘርፍ መልኩ ነው (ክብረ፣ መብልዐ፣ በግዕዝ የሚጨርስ)፣ ከኋላው ያለው ቃል ደግሞ 'ዘር' የሚል ምልክት አለው።"
+    },
+    {
+     "type": "examples",
+     "page": 10,
+     "items": [
+      {
+       "printed": "አምላክ<sup>ባቤ</sup>ክብረ<sup>የአምላቅ</sup>ቅዱሳን<sup>ዘር</sup>ከብረ<sup>ምማእ</sup>",
+       "am": "የቅዱሳን ክብር አምላክ ከበረ",
+       "en": "God, the glory of the saints, was glorified.",
+       "issue": "17"
+      },
+      {
+       "printed": "መብልዐ<sup>የሥጋቅ</sup>መኳንንት<sup>ዘር</sup>ሥጋ<sup>ባቤ</sup>ጥዕመ<sup>ማእ</sup>",
+       "am": "የሽማሙንቶች መብልዕ ሥጋ ጣፈጠ",
+       "en": "The meat, the food of nobles, tasted good.",
+       "issue": "18"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ቅጽል may stand before or after its noun: ክብረ follows አምላክ, while መብልዐ comes before ሥጋ. The label (የአምላቅ, የሥጋቅ) says which noun it belongs to. የሽማሙንቶች in the Amharic is printed as it is; it seems to mean የሹማምንቶች 'of the officials' (issues.md 18).",
+     "ti": "ቅጽል ቅድሚ ስሙ ወይ ድሕሪኡ ክመጽእ ይኽእል፤ ክብረ ድሕሪ አምላክ፣ መብልዐ ግን ቅድሚ ሥጋ እዩ። እቲ ምልክት (የአምላቅ፣ የሥጋቅ) ናይ ኣየናይ ስም ምዃኑ ይነግር። ኣብቲ ኣምሓርኛ 'የሽማሙንቶች' ከም ዝተሓትመ ተሪፉ፤ 'የሹማምንቶች' ማለት ይመስል (issues.md 18)።",
+     "am": "ቅጽል ከስሙ በፊት ወይም በኋላ ሊመጣ ይችላል፤ ክብረ ከአምላክ በኋላ፣ መብልዐ ግን ከሥጋ በፊት ነው። ምልክቱ (የአምላቅ፣ የሥጋቅ) የየትኛው ስም እንደሆነ ይናገራል። በአማርኛው 'የሽማሙንቶች' እንደ ታተመ ቀርቷል፤ 'የሹማምንቶች' ማለት ይመስላል (issues.md 18)።"
+    }
+   ]
+  },
+  {
+   "id": "nebar",
+   "title": "ነባር ቅጽል",
+   "name": {
+    "en": "A plain noun as a describer",
+    "ti": "ነባር ቅጽል",
+    "am": "ነባር ቅጽል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 10,
+     "text": "ነባር ቅጽል፡ዘርፍ ሳይዝ አይቀጠልም፣ ‘አካላዊ’ ከሆነ ግን ‘ኣካላዊ’ ማለት ግእዛን ያለው ሰውም ማለት ነው፣"
+    },
+    {
+     "type": "text",
+     "en": "A ነባር is a noun that is not made from a verb, like ኣብ 'father'. As a ቅጽል it too needs a ዘርፍ, with one exception: when the noun it describes is አካላዊ, a person, a being with ግእዛን (free will, reason). Then it may stand alone: ኣብርሃም ኣብ 'Father Abraham'. With a ዘርፍ it is always fine: ኣብርሃም ኣበ ኲሉ 'Abraham, father of all'.",
+     "ti": "ነባር ካብ ግስ ዘይተሰርሐ ስም እዩ፣ ከም ኣብ። ከም ቅጽል ንሱ'ውን ዘርፍ የድልዮ፤ ሓንቲ ፍልይ ዘላ ግን ኣላ፤ እቲ ዝገልጾ ስም 'አካላዊ' ምስ ዝኸውን፣ ማለት ግእዛን (ናጽነት ሓሳብን ኣእምሮን) ዘለዎ ሰብ። ሽዑ በይኑ ክቅጸል ይኽእል፤ 'ኣብርሃም ኣብ' (ኣቦ ኣብርሃም)። ምስ ዘርፍ ግን ኩሉ ግዜ ይከኣል፤ 'ኣብርሃም ኣበ ኲሉ' (ኣብርሃም ኣቦ ኩሉ)።",
+     "am": "ነባር ከግስ ያልተሠራ ስም ነው፣ እንደ ኣብ። እንደ ቅጽል እርሱም ዘርፍ ያስፈልገዋል፤ አንድ ልዩነት ግን አለ፤ የሚገልጸው ስም 'አካላዊ' ሲሆን፣ ማለትም ግእዛን (ነጻ ፈቃድና አእምሮ) ያለው ሰው። ያን ጊዜ ብቻውን ሊቀጠል ይችላል፤ 'ኣብርሃም ኣብ' (ኣባት ኣብርሃም)። ከዘርፍ ጋር ግን ሁልጊዜ ይቻላል፤ 'ኣብርሃም ኣበ ኲሉ' (ኣብርሃም የሁሉ ኣባት)።"
+    },
+    {
+     "type": "examples",
+     "page": 10,
+     "items": [
+      {
+       "printed": "ኣብርሃም<sup>ባቤ</sup>ኣብ<sup>የአብርቅ</sup>",
+       "am": "ኣባት ኣብርሃም",
+       "en": "Father Abraham"
+      },
+      {
+       "printed": "ኣብርሃም<sup>ባቤ</sup>ኣበ<sup>የአብርቅ</sup>ኲሉ<sup>ዘር</sup>",
+       "am": "ኣብርሃም የሁሉ ኣባት",
+       "en": "Abraham, father of all"
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 10,
+     "text": "ሰጲራ፣ ሐራ፣ ሳይዳ፣ ወለት፣እም፣ብእሲ እንደ ኣካላዊ ነባር ቅጽል ዘርፍ ሳይዝም ይቀጠላሉ። አድግ ፣ ላሕም ተኣምራት ተናግረዋል ብለን፣ ዕፀ ቄድሮስ ግእዛን ስለሌለው ኣይቀጸልም፣"
+    },
+    {
+     "type": "text",
+     "en": "Six more nouns behave the same way and may be joined with no ዘርፍ: ሰጲራ, ሐራ, ሳይዳ, ወለት 'daughter', እም 'mother' and ብእሲ 'man'. The donkey (አድግ) and the cow (ላሕም) may be treated so too, the book says, because they 'spoke wonders' (as Balaam's donkey spoke). But a tree has no ግእዛን, so ዕፀ 'tree' cannot be joined to ቄድሮስ 'cedar' alone: it needs a ዘርፍ, ዕፀ ገዳም ቄድሮስ 'the cedar, tree of the wilderness'.",
+     "ti": "ሽዱሽተ ካልኦት ስማት'ውን ከምኡ እዮም፣ ብዘይ ዘርፍ ይቅጸሉ፤ ሰጲራ፣ ሐራ፣ ሳይዳ፣ ወለት (ጓል)፣ እም (ኣደ)፣ ብእሲ (ሰብኣይ)። ኣድጊ (አድግ) ከምኡ'ውን ላሕሚ (ላሕም) ተኣምራት ስለዝተዛረቡ (ከምታ ኣድጊ በልዓም) ከምኡ ክቑጸሩ ይኽእሉ ይብል። ዕጽዊ ግን ግእዛን የብሉን፣ ስለዚ ዕፀ ምስ ቄድሮስ በይኑ ኣይቅጸልን፤ ዘርፍ የድልዮ፤ 'ዕፀ ገዳም ቄድሮስ' (ቄድሮስ ኦም በረኻ)።",
+     "am": "ሌሎች ስድስት ስሞችም እንዲሁ ናቸው፣ ያለ ዘርፍ ይቀጠላሉ፤ ሰጲራ፣ ሐራ፣ ሳይዳ፣ ወለት (ሴት ልጅ)፣ እም (እናት)፣ ብእሲ (ወንድ)። አህያ (አድግ) እና ላም (ላሕም) ተአምራት ስለተናገሩ (እንደ በለዓም አህያ) እንዲሁ ሊቆጠሩ ይችላሉ ይላል። ዛፍ ግን ግእዛን የለውም፣ ስለዚህ ዕፀ ከቄድሮስ ጋር ብቻውን አይቀጠልም፤ ዘርፍ ያስፈልገዋል፤ 'ዕፀ ገዳም ቄድሮስ' (የበረሀ እንጨት ቄድሮስ)።"
+    },
+    {
+     "type": "note",
+     "en": "The book's line for ዕፀ ገዳም ቄድሮስ (p11) is left out of the labelled examples: the label on ዕፀ is printed ይየቄድ ቅ, with a stray ይ, and the checker cannot read it. It is surely የቄድ ቅ, 'the ቅጽል of ቄድሮስ'. The meanings of ሰጲራ, ሐራ and ሳይዳ are not given in the book and are not glossed here.",
+     "ti": "እቲ ናይ 'ዕፀ ገዳም ቄድሮስ' መስመር (ገጽ ፲፩) ካብቶም ምልክት ዘለዎም ኣብነታት ተገዲፉ፤ ኣብ ዕፀ ዘሎ ምልክት 'ይየቄድ ቅ' ተባሂሉ ብትርፊ ይ ተሓቲሙ፣ እቲ መመርመሪ ከንብቦ ኣይክእልን። 'የቄድ ቅ' (ቅጽል ቄድሮስ) ክኸውን ኣለዎ። ትርጉም ሰጲራ፣ ሐራን ሳይዳን ኣብቲ መጽሓፍ ስለዘይተዋህበ ኣብዚ ኣይተተርጎመን።",
+     "am": "የ'ዕፀ ገዳም ቄድሮስ' መስመር (ገጽ ፲፩) ምልክት ካላቸው ምሳሌዎች ቀርቷል፤ በዕፀ ላይ ያለው ምልክት 'ይየቄድ ቅ' ተብሎ በትርፍ ይ ታትሟል፣ መመርመሪያው ሊያነበው አይችልም። 'የቄድ ቅ' (የቄድሮስ ቅጽል) መሆን አለበት። የሰጲራ፣ የሐራና የሳይዳ ትርጉም በመጽሐፉ ስላልተሰጠ እዚህ አልተተረጎመም።"
+    }
+   ]
+  },
+  {
+   "id": "wegen",
+   "title": "ወገን ቅጽል",
+   "name": {
+    "en": "Words of origin and people",
+    "ti": "ወገን ቅጽል",
+    "am": "ወገን ቅጽል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 11,
+     "text": "እንዲሁ ግብጻዊ ፣ ሮማዊ ፣ ግብጻይ ፣ ሮማይ ፣ ባዕላይ እያልህ ይቀጠላል። ዘግብጽ ፣ ዘሮሜ ፣ ዘኢትዮጵያ ፣ ዘኤርትራ"
+    },
+    {
+     "type": "text",
+     "en": "A ወገን ቅጽል tells which people or land someone belongs to. It is made with ‑ዊ or ‑ይ on the name of the land: ኢትዮጵያዊ 'Ethiopian', ግብጻዊ or ግብጻይ 'Egyptian', ሮማዊ or ሮማይ 'Roman', ባዕላይ 'rich'. The same thing can be said with ዘ before the land: ዘግብጽ 'of Egypt', ዘሮሜ, ዘኢትዮጵያ, ዘኤርትራ.",
+     "ti": "ወገን ቅጽል ሓደ ሰብ ካበየናይ ህዝቢ ወይ ሃገር ምዃኑ ይነግር። ኣብ ስም ሃገር ‑ዊ ወይ ‑ይ ብምውሳኽ ይስራሕ፤ ኢትዮጵያዊ፣ ግብጻዊ ወይ ግብጻይ፣ ሮማዊ ወይ ሮማይ፣ ባዕላይ (ሃብታም)። ሓደ ትርጉም ብዘ ቅድሚ ስም ሃገር'ውን ይበሃል፤ ዘግብጽ (ናይ ግብጺ)፣ ዘሮሜ፣ ዘኢትዮጵያ፣ ዘኤርትራ።",
+     "am": "ወገን ቅጽል አንድ ሰው ከየትኛው ሕዝብ ወይም አገር እንደሆነ ይናገራል። በአገሩ ስም ላይ ‑ዊ ወይም ‑ይ በመጨመር ይሠራል፤ ኢትዮጵያዊ፣ ግብጻዊ ወይም ግብጻይ፣ ሮማዊ ወይም ሮማይ፣ ባዕላይ (ባለጸጋ)። ያው ትርጉም ከአገሩ ስም በፊት ዘ በማስገባትም ይባላል፤ ዘግብጽ (የግብጽ)፣ ዘሮሜ፣ ዘኢትዮጵያ፣ ዘኤርትራ።"
+    },
+    {
+     "type": "examples",
+     "page": 11,
+     "items": [
+      {
+       "lead": "ወገን ቅጽል,፣",
+       "printed": "ተክለሃይማኖት<sup>ባቤ</sup>ኢትዮጵያዊ<sup>የተክቅ</sup>ከብረ<sup>ማእ</sup>",
+       "am": "ኢትዮጵያዊ ተክለሃይማኖት ከበረ",
+       "en": "Tekle Haymanot the Ethiopian was honoured."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ባዕላይ 'rich' (from ብዕል 'wealth') is not a people or land; the book lists it only for its ‑ይ ending. The heading ወገን ቅጽል,፣ has a stray comma, kept as printed.",
+     "ti": "ባዕላይ (ሃብታም፣ ካብ ብዕል) ህዝቢ ወይ ሃገር ኣይኮነን፤ እቲ መጽሓፍ ብሰንኪ ‑ይ መወዳእታኡ ጥራይ እዩ ዝጠቕሶ። ኣብቲ ኣርእስቲ 'ወገን ቅጽል,፣' ትርፊ ነጥቢ ኣሎ፣ ከም ዝተሓትመ ተሪፉ።",
+     "am": "ባዕላይ (ባለጸጋ፣ ከብዕል) ሕዝብ ወይም አገር አይደለም፤ መጽሐፉ በ‑ይ መጨረሻው ምክንያት ብቻ ይጠቅሰዋል። በርእሱ 'ወገን ቅጽል,፣' ትርፍ ነጥብ አለ፣ እንደ ታተመ ቀርቷል።"
+    }
+   ]
+  },
+  {
+   "id": "ahaz",
+   "title": "አኀዝ ቅጽል",
+   "name": {
+    "en": "Numbers",
+    "ti": "ኣኃዝ",
+    "am": "ቁጥሮች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 11,
+     "text": "አኀዝ ቅጽል፣ አሐዱ /፩/ ፣ሠለስቱ/፫/ እያልህ ይቀጠላል፣"
+    },
+    {
+     "type": "text",
+     "en": "Numbers describe a noun too: አሐዱ 'one', ክልኤቱ 'two', ሠለስቱ 'three' and so on. The number usually comes first and is labelled as the ቅጽል of the noun after it.",
+     "ti": "ኣኃዝ'ውን ንስም ይገልጽ፤ አሐዱ (ሓደ)፣ ክልኤቱ (ክልተ)፣ ሠለስቱ (ሰለስተ) ወዘተ። እቲ ቁጽሪ መብዛሕትኡ ይቕድም፣ ከም ቅጽል ናይቲ ድሕሪኡ ዘሎ ስም ድማ ምልክት ይወሃቦ።",
+     "am": "ቁጥሮችም ስምን ይገልጻሉ፤ አሐዱ (አንድ)፣ ክልኤቱ (ሁለት)፣ ሠለስቱ (ሦስት) እያለ ይቀጥላል። ቁጥሩ ብዙ ጊዜ ይቀድማል፣ ከኋላው ያለው ስም ቅጽል ተብሎ ምልክት ይሰጠዋል።"
+    },
+    {
+     "type": "examples",
+     "page": 11,
+     "items": [
+      {
+       "printed": "አሐዱ<sup>የብእቅ</sup>ብእሲ<sup>ባቤ</sup>መጽአ<sup>ማእ</sup>",
+       "am": "አንድ ሰው መጣ",
+       "en": "One man came."
+      },
+      {
+       "printed": "ክልኤቱ<sup>የአክቅ</sup>ኣክናፍ<sup>የአጥረባቤ</sup> ኣጥረየ<sup>ማእ</sup>",
+       "am": "ሁለት ክንፎች ገዛ",
+       "en": "He acquired two wings.",
+       "question": "agebab-qitsil-2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chebeta",
+   "title": "ጨበጣ ወይም ደቂቅ ቅጽል",
+   "name": {
+    "en": "Small pointing words",
+    "ti": "ጨበጣ ወይ ደቂቅ ቅጽል",
+    "am": "ጨበጣ ወይም ደቂቅ ቅጽል"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The last kind is called ጨበጣ or ደቂቅ ('small') ቅጽል: short words that point at or ask about a noun, 'all', 'which', 'this'. They stand before the noun, and the label is often just ቅ.",
+     "ti": "እቲ ናይ መወዳእታ ዓይነት ጨበጣ ወይ ደቂቅ ('ንእሽቶ') ቅጽል ይበሃል፤ ንስም ዘመልክቱ ወይ ብዛዕባኡ ዝሓቱ ሓጸርቲ ቃላት፣ 'ኩሉ'፣ 'መን'፣ 'እዚ'። ቅድሚ እቲ ስም ይመጹ፣ ምልክቶም ብዙሕ ግዜ 'ቅ' ጥራይ እዩ።",
+     "am": "የመጨረሻው ዓይነት ጨበጣ ወይም ደቂቅ ('ትንሽ') ቅጽል ይባላል፤ ስምን የሚጠቁሙ ወይም ስለ እርሱ የሚጠይቁ አጫጭር ቃላት፣ 'ሁሉ'፣ 'ማን'፣ 'ይህ'። ከስሙ በፊት ይመጣሉ፣ ምልክታቸው ብዙ ጊዜ 'ቅ' ብቻ ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 11,
+     "items": [
+      {
+       "printed": "ኲሉ<sup>የፍጥቅ</sup>ፍጥረት<sup>ባቤ</sup>",
+       "am": "ሁሉ ፍጥረት",
+       "en": "all creation"
+      },
+      {
+       "printed": "መኑ<sup>ቅ</sup>ብእሲ<sup>ባቤ</sup>",
+       "am": "ማን ሰው",
+       "en": "which man?"
+      },
+      {
+       "printed": "አይ<sup>ቅ</sup>ሀገር<sup>ባቤ</sup>",
+       "am": "የት አገር",
+       "en": "which country?"
+      },
+      {
+       "printed": "ዝንቱ<sup>ቅ</sup>ጴጥሮስ<sup>ባቤ</sup>",
+       "am": "ይህ ጴጥሮስ",
+       "en": "this Peter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hebe-ame",
+   "title": "ኀበ ና አመ",
+   "name": {
+    "en": "ኀበ for places, አመ for days",
+    "ti": "ኀበ ንቦታ፣ አመ ንዕለት",
+    "am": "ኀበ ለቦታ፣ አመ ለዕለት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 11,
+     "text": "ኀበ ወደ ቦታ ይቀጠላል፣"
+    },
+    {
+     "type": "text",
+     "en": "Two particles also act as a ቅጽል when they open a clause that describes a noun: ኀበ 'where' is joined to a place, አመ 'when, on which' to a day. The whole clause after the particle describes the noun, and the particle carries the ቅ label of that noun: ኀበ is የኢየሩቅ, the ቅጽል of ኢየሩሳሌም; ኣመ is የዕለ ቅ, the ቅጽል of ዕለት.",
+     "ti": "ክልተ ኣገባባት'ውን ንስም ዝገልጽ ሓረግ ክኸፍቱ ከለዉ ከም ቅጽል ይሰርሑ፤ ኀበ ('ኣብ ዝ…') ንቦታ፣ አመ ('ኣብ ዝ… ዕለት') ንዕለት ይቅጸሉ። ድሕሪ እቲ ኣገባብ ዘሎ ሓረግ ብምሉኡ ነቲ ስም ይገልጽ፣ እቲ ኣገባብ ድማ ምልክት ቅጽል ናይቲ ስም ይሕዝ፤ ኀበ 'የኢየሩቅ' (ቅጽል ኢየሩሳሌም)፣ ኣመ 'የዕለ ቅ' (ቅጽል ዕለት)።",
+     "am": "ሁለት አገባቦችም ስምን የሚገልጽ ሐረግ ሲከፍቱ እንደ ቅጽል ይሠራሉ፤ ኀበ ('…በት') ለቦታ፣ አመ ('…በት ቀን') ለዕለት ይቀጠላሉ። ከአገባቡ በኋላ ያለው ሐረግ በሙሉ ስሙን ይገልጻል፣ አገባቡ ደግሞ የዚያን ስም የቅጽል ምልክት ይይዛል፤ ኀበ 'የኢየሩቅ' (የኢየሩሳሌም ቅጽል)፣ ኣመ 'የዕለ ቅ' (የዕለት ቅጽል)።"
+    },
+    {
+     "type": "book",
+     "page": 11,
+     "text": "አመ ወደ ዕለት ይቀጠላል፣"
+    },
+    {
+     "type": "examples",
+     "page": 11,
+     "items": [
+      {
+       "printed": "ቅድስት<sup>ማእ</sup>ዕለት<sup>ባቤ</sup>ኣመ<sup>የዕለ ቅ</sup>ተናገረ<sup>አንቀ</sup>ባቲ<sup>አጓ</sup>እግዚእ<sup>የኢየ ቅ</sup>ኢየሱስ<sup>የቅባቤ</sup>",
+       "am": "ጌታችን ኢየሱስ የተናገረላት ቀን የተመሰገነች ናት",
+       "en": "Holy is the day on which our Lord Jesus spoke."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ኀበ example (ኀበ ቦአ እግዚእ ኢየሱስ ኢየሩሳሌም ቅድስት ይእቲ, 'Jerusalem, where the Lord Jesus entered, is holy') is not shown with its labels: the label on ቅድስት is printed ይይእተለዋ, with a stray ይ, and the checker cannot read it; it is surely የይእ ተለዋ, 'the ተለዋጭ of ይእቲ'. Its Amharic is also printed የገባባትኢ የሩሳሌም, with the space one letter late (issues.md 19). Note the label የቅባቤ on ኢየሱስ: he is the subject inside the ቅጽል clause, not of the whole sentence.",
+     "ti": "ናይ ኀበ ኣብነት ('ኀበ ቦአ እግዚእ ኢየሱስ ኢየሩሳሌም ቅድስት ይእቲ'፣ እታ ጐይታ ኢየሱስ ዝኣተዋ ኢየሩሳሌም ቅድስቲ እያ) ምስ ምልክታቱ ኣይቀረበን፤ ኣብ ቅድስት ዘሎ ምልክት 'ይይእተለዋ' ብትርፊ ይ ተሓቲሙ፣ እቲ መመርመሪ ከንብቦ ኣይክእልን፤ 'የይእ ተለዋ' (ተለዋጭ ይእቲ) ክኸውን ኣለዎ። ኣምሓርኛኡ'ውን 'የገባባትኢ የሩሳሌም' ተባሂሉ ብሓደ ፊደል ዝደንጎየ ክፍተት ተሓቲሙ (issues.md 19)። ኣብ ኢየሱስ ዘሎ 'የቅባቤ' ተመልከት፤ ባለቤት ናይቲ ቅጽል ሓረግ እዩ እምበር ናይቲ ምሉእ ሓረግ ኣይኮነን።",
+     "am": "የኀበ ምሳሌ ('ኀበ ቦአ እግዚእ ኢየሱስ ኢየሩሳሌም ቅድስት ይእቲ'፣ ጌታ ኢየሱስ የገባባት ኢየሩሳሌም የተቀደሰች ናት) ከምልክቶቹ ጋር አልቀረበም፤ በቅድስት ላይ ያለው ምልክት 'ይይእተለዋ' በትርፍ ይ ታትሟል፣ መመርመሪያው ሊያነበው አይችልም፤ 'የይእ ተለዋ' (የይእቲ ተለዋጭ) መሆን አለበት። አማርኛውም 'የገባባትኢ የሩሳሌም' ተብሎ ክፍተቱ በአንድ ፊደል ዘግይቶ ታትሟል (issues.md 19)። በኢየሱስ ላይ ያለውን 'የቅባቤ' ተመልከት፤ የቅጽሉ ሐረግ ባለቤት ነው እንጂ የሙሉው ዓረፍተ ነገር አይደለም።"
+    },
+    {
+     "type": "book",
+     "page": 11,
+     "text": "እንዲሁም ባዕድ መስምና ኣካላዊ ውስጠዘ እንደ ውስጠዘ ዘርፍ ይዞ ዘርፍ ሳይዝ ይቀጠላል ። ባዕድ ዘርፍ፣ሳቢ ዘር፣ንኡስ አንቀጽ፣እንደ ጥሬና ግእዛን የሌለው ነባር ዘርፍ ይዞ ወደ ሚመስለው ይቀጠላል።"
+    },
+    {
+     "type": "text",
+     "en": "The book closes with two rules that sort the remaining forms by the kinds above. ባዕድ መስም and the አካላዊ ውስጠዘ behave like the ውስጠዘ: they can be joined with a ዘርፍ or without one. ባዕድ ዘርፍ, ሳቢ ዘር and ንኡስ አንቀጽ behave like the ጥሬ and like a ነባር without ግእዛን: they are joined only holding a ዘርፍ.",
+     "ti": "እቲ መጽሓፍ ብክልተ ሕግታት ይዛዝም፣ ነቶም ዝተረፉ ቅርጽታት ምስቶም ላዕሊ ዝተጠቕሱ ዓይነታት የመሳስሎም። ባዕድ መስምን አካላዊ ውስጠዘን ከም ውስጠዘ እዮም፤ ምስ ዘርፍ'ውን ብዘይ ዘርፍ'ውን ይቅጸሉ። ባዕድ ዘርፍ፣ ሳቢ ዘርን ንኡስ አንቀጽን ከም ጥሬን ግእዛን ከም ዘይብሉ ነባርን እዮም፤ ዘርፍ ሒዞም ጥራይ ይቅጸሉ።",
+     "am": "መጽሐፉ በሁለት ሕጎች ይጨርሳል፣ የቀሩትን መልኮች ከላይ ከተጠቀሱት ዓይነቶች ጋር ያመሳስላቸዋል። ባዕድ መስምና አካላዊ ውስጠዘ እንደ ውስጠዘ ናቸው፤ ከዘርፍም ያለ ዘርፍም ይቀጠላሉ። ባዕድ ዘርፍ፣ ሳቢ ዘርና ንኡስ አንቀጽ እንደ ጥሬና ግእዛን እንደሌለው ነባር ናቸው፤ ዘርፍ ይዘው ብቻ ይቀጠላሉ።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-qitsil-1",
+  "agebab-qitsil-2",
+  "agebab-qitsil-3"
+ ]
+}

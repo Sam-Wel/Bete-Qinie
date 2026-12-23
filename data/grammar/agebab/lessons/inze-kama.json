@@ -1,0 +1,379 @@
+{
+ "id": "inze-kama",
+ "title": "እንዘ፣ እስመ፣ ኣምጣነ፣ መጠነ፣ ከመ",
+ "name": {
+  "en": "እንዘ, እስመ, ኣምጣነ, መጠነ and ከመ",
+  "ti": "እንዘ፣ እስመ፣ ኣምጣነ፣ መጠነን ከመን",
+  "am": "እንዘ፣ እስመ፣ ኣምጣነ፣ መጠነና ከመ"
+ },
+ "pages": [
+  27,
+  28
+ ],
+ "summary": {
+  "en": "Five words that open clauses. እንዘ 'while' ties a verb to the main one. እስመ gives the reason, 'for, because'. ኣምጣነ and መጠነ run from cause to measure: 'because, as, as much as'. ከመ is 'as, like', doubled 'as it comes, when', and after 'it is fitting' 'to'.",
+  "ti": "ንኡሳን ሓረጋት ዝኸፍቱ ሓሙሽተ ቃላት። እንዘ 'እናገበረ' ንሓደ ግሲ ምስቲ ቀንዲ የተኣሳስሮ። እስመ ምኽንያት ይህብ፣ 'ስለ'። ኣምጣነን መጠነን ካብ ምኽንያት ክሳብ መጠን ይኸዱ፤ 'ስለ፣ ከም፣ ክንደ'። ከመ 'ከም' እዩ፣ ተደጊሙ 'እናበጽሐ፣ ምስ'፣ ድሕሪ 'ይግባእ' ድማ 'ምእንቲ ክ…'።",
+  "am": "ንኡስ ሐረግ የሚከፍቱ አምስት ቃላት። እንዘ 'ሲ፣ እየ' ግስን ከዋናው ያያይዛል። እስመ ምክንያት ይሰጣል፣ 'ና፣ ስለ'። ኣምጣነና መጠነ ከምክንያት እስከ መጠን ይሄዳሉ፤ 'ስለ፣ እንደ፣ ያህል'። ከመ 'እንደ' ነው፣ ተደግሞ 'እየ፣ ሲ'፣ ከ'ይገባል' በኋላ ደግሞ 'ዘንድ'።"
+ },
+ "sections": [
+  {
+   "id": "inze",
+   "title": "እንዘ",
+   "name": {
+    "en": "እንዘ: while, as",
+    "ti": "እንዘ፤ ክሳብ፣ እናኸደ",
+    "am": "እንዘ፤ ሲ፣ ሳለ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 27,
+     "text": "እንዘ ፡ ኬሉታ -"
+    },
+    {
+     "type": "text",
+     "en": "እንዘ stands before a verb in the imperfect and ties it to the main verb as something going on at the same time: 'while …, as …'. Its first reading is ‘ኬሉታ’, the manner in which the main action happened: our Lord went up 'doing' signs. The verb after it is the clause verb (ኣንቀ), and the main verb of the line is ማእሰርያ (ማእ).",
+     "ti": "እንዘ ቅድሚ ግሲ ኮይኑ ነቲ ግሲ ምስ ቀንዲ ግሲ ብሓደ ግዜ ዝኸውን ይገብሮ፤ 'እናገበረ'፣ 'ክሳብ ሎሚ …' ዘይኮነ 'ኣብ ከምዚ እንከሎ' ማለት እዩ። ቀዳማይ ንባቡ ‘ኬሉታ’ እዩ፣ ማለት እቲ ቀንዲ ተግባር ብኸመይ ኩነታት ከም ዝተገብረ፤ ጐይታና ተኣምራት 'እናገበረ' ዓረገ። ድሕሪኡ ዘሎ ግሲ ኣንቀ፣ ቀንዲ ግሲ ናይቲ መስመር ድማ ማእሰርያ (ማእ) እዩ።",
+     "am": "እንዘ ከግስ በፊት ቆሞ ግሱን ከዋናው ግስ ጋር በአንድ ጊዜ የሚሆን ያደርገዋል፤ 'እያደረገ'፣ 'ሲያደርግ' ማለት ነው። የመጀመሪያው ፍቺው ‘ኬሉታ’ ነው፤ ዋናው ድርጊት በምን ሁኔታ እንደ ተፈጸመ ያሳያል፤ ጌታችን ተኣምራትን 'አድርጎ' ዐረገ። ከእሱ በኋላ ያለው ግስ ኣንቀ፣ የመስመሩ ዋና ግስ ደግሞ ማእሰርያ (ማእ) ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "ዐርገ<sup>ማእ</sup>እግዚእነ<sup>ባቤ</sup>ሰማየ<sup>ወደወጣ</sup>እንዘ<sup>ኬሉታ</sup>ይገብር<sup>ኣንቀ</sup>",
+       "am": "ጌታችን ተኣምርና መንክራቶችን አድርጎ ወደ ሰማይ ወጣ",
+       "en": "Our Lord ascended to heaven, working signs and wonders."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The words ተኣምረ ወ መንክረ that follow are underlined in the book and carry one label in brackets, (በወ ተጫ የይገብ ተደ): the two nouns are joined by ወ, and together they are the object (ተደ) of ይገብር.",
+     "ti": "ቀጺሎም ዘለዉ ተኣምረ ወ መንክረ ኣብቲ መጽሓፍ ተሰሪሮም ሓደ ምልክት ኣብ ቅንፊ ኣለዎም፣ (በወ ተጫ የይገብ ተደ)፤ ክልቲኦም ስማት ብወ ተኣሳሲሮም፣ ሓቢሮም ድማ ተደራጊ (ተደ) ናይ ይገብር እዮም።",
+     "am": "የሚከተሉት ተኣምረ ወ መንክረ በመጽሐፉ ተሰምረውበት አንድ ምልክት በቅንፍ አላቸው፣ (በወ ተጫ የይገብ ተደ)፤ ሁለቱ ስሞች በወ ተያይዘው በአንድ ላይ የይገብር ተደራጊ (ተደ) ናቸው።"
+    },
+    {
+     "type": "book",
+     "page": 27,
+     "text": "ሲ -"
+    },
+    {
+     "type": "text",
+     "en": "The everyday reading is ‘ሲ’ 'when, while' (Amharic ሲጋደል 'while fighting'), and with ‘being’ it is ‘ሳሉ’ 'while they are'. In both lines the label of እንዘ adds ኣስ: it is the door-opener (ኣስገኝ) that makes the verb after it a clause.",
+     "ti": "ልሙድ ንባቡ ‘ሲ’ 'ክ… ከሎ' እዩ (ብኣምሓርኛ ሲጋደል 'ክዋጋእ ከሎ')፣ ምስ ናይ ምህላው ግሲ ድማ ‘ሳሉ’ 'ክህልዉ ከለዉ'። ኣብ ክልቲኦም መስመራት ምልክት እንዘ ‘ኣስ’ ይውስኽ፤ ነቲ ዝስዕቦ ግሲ ንኡስ ሓረግ ዝገብር ኣስገኚ እዩ።",
+     "am": "የተለመደው ፍቺው ‘ሲ’ ነው (ሲጋደል)፣ ከመኖር ግስ ጋር ደግሞ ‘ሳሉ’። በሁለቱም መስመሮች የእንዘ ምልክት ‘ኣስ’ ይጨምራል፤ የሚከተለውን ግስ ንኡስ ሐረግ የሚያደርግ ኣስገኝ ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "ኢፈርኀ<sup>ማእ</sup>ጊዮርጊስ<sup>ባቤ</sup>እንዘ<sup>ሲ ኣስ</sup>ይትቃተል<sup>ኣንቀ</sup>ምስለ <sup>ጋራ</sup>፸<sup>የነገ ቅ</sup>ነገሥት<sup>ምስወደ</sup>",
+       "am": "ጊዮርጊስ ከሰባ ነገሥታቶች ጋራ ሲጋደል አልፈራም",
+       "en": "George did not fear while he fought against seventy kings."
+      },
+      {
+       "printed": "እንዘ<sup>ሳሉ ኣስ</sup>ኣሐዱ<sup>ኣንቀ</sup>ሠለስቱ<sup>መ.ማእ</sup>",
+       "am": "አንድ ሳሉ ሦስት ናቸው",
+       "en": "Being one, they are three."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isme",
+   "title": "እስመ",
+   "name": {
+    "en": "እስመ: for, because",
+    "ti": "እስመ፤ ስለ፣ ምኽንያቱ",
+    "am": "እስመ፤ ና፣ ስለ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 27,
+     "text": "እስመ፣ ¦ ና(ስለ) -"
+    },
+    {
+     "type": "text",
+     "en": "እስመ gives the reason. Placed after the main sentence it is read with ‘ና’ added to the verb, which is how Amharic says 'for': አታውቁምና 'for you do not know'. Placed before, it is ‘ስለ’ 'because'. The verb it opens is ኣንቀ, and እስመ itself carries ኣስ.",
+     "ti": "እስመ ምኽንያት ይህብ። ድሕሪ ቀንዲ ሓረግ ክመጽእ ከሎ ኣብ ግሲ ‘ና’ ተወሲኹ ይፍታሕ፣ ከምቲ ኣምሓርኛ 'ኣታውቁምና' ዝብሎ፣ ብትግርኛ 'ስለ ዘይትፈልጡ'። ቅድሚኡ ክመጽእ ከሎ ድማ ‘ስለ’ እዩ። ዝኸፍቶ ግሲ ኣንቀ፣ ንሱ ባዕሉ ድማ ኣስ ይስከም።",
+     "am": "እስመ ምክንያት ይሰጣል። ከዋናው ዓረፍተ ነገር በኋላ ሲመጣ በግሱ ላይ ‘ና’ ተጨምሮ ይፈታል፤ 'አታውቁምና'። በፊት ሲመጣ ደግሞ ‘ስለ’ ነው። የሚከፍተው ግስ ኣንቀ፣ ራሱ ደግሞ ኣስ ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "ድልዋኒክሙ<sup>ቦዝ ኣ</sup>ንበሩ<sup>ማእ</sup>እስመ<sup>ና ኣስ</sup>ኢተኣምሩ<sup>ኣንቀ</sup>ጊዜ<sup>ጊዜ</sup> ይመጽእ<sup>ኣንቀ</sup>ሐዳስ<sup>የባቤ</sup> <sup>ቅ</sup>በዓለ<sup>የኣስ ባቤ</sup>ቤት<sup>ዘር</sup>",
+       "am": "ያዲስ ቤት ዋና የሚመጣ ጊዜ አታውቁምና የተዘጋጁ ሁናችሁ ንበሩ",
+       "en": "Stay ready, for you do not know the hour when the master of the new house comes."
+      },
+      {
+       "printed": "ሞቱ<sup>የውእ ባቤ</sup>ለ<sup>ዘር ኣያ</sup>እግዚእነ<sup>የሞዘር</sup>እስመ <sup>ስለ ኣስ</sup>ሞተ<sup>ኣንቀ</sup>ኣዳም<sup>የኣስባቤ</sup>ስብሐት<sup>ባቤ</sup>ሎቱ<sup>ማእ</sup>",
+       "am": "የጌታችን ሞት ኣዳም ስለሞተ ነውና ለርሱ ምስጋና ይገባል",
+       "en": "Our Lord died because Adam died; praise be to him."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "It is also read ‘እንደ’ 'as' when it brings in a saying ('as he said'), and ‘እየ’ 'being' when it gives a standing reason: Caleb inherited 'being' of Joshua's side.",
+     "ti": "ሓደ ዘረባ ከእቱ ከሎ ‘እንደ’ 'ከምቲ … ዝበሎ' ተባሂሉ ይፍታሕ፤ ቀዋሚ ምኽንያት ክህብ ከሎ ድማ ‘እየ’ 'ኮይኑ'፤ ካሌብ ናይ ኢያሱ ወገን 'ኮይኑ' ወረሰ።",
+     "am": "አንድ ቃል ሲያስገባ ‘እንደ’ 'እንዲል' ተብሎ ይፈታል፤ ቋሚ ምክንያት ሲሰጥ ደግሞ ‘እየ’ 'እየሆነ'፤ ካሌብ የኢያሱ ወገን እየሆነ ወረሰ።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "እስመ <sup>እንደ</sup>ይቤ<sup>ኣንቀ</sup>ፍጡነ<sup>ኣጓ</sup>ይከውኖ<sup>ማእ</sup>",
+       "am": "ፈጥኖ ይሆነዋል እንዲል",
+       "en": "As he said, it will come to him quickly."
+      },
+      {
+       "printed": "እስመ<sup>እየኣስ</sup>ዘ<sup>ወገቅ</sup>ኢያሱ<sup>የዘ ዘር</sup>ካሌብ<sup>ባቤ</sup>ወረሰ<sup>ማእ</sup>ገባዖን<sup>የወረተደ</sup>",
+       "am": "ካሌብ የኢያሱ ወገን እየሆነ ገባዖን ወረሰ",
+       "en": "Caleb, being of Joshua's side, inherited Gibeon."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 27,
+     "text": "ማእሰርያ - ከኣንቀጽ ጠብቆ ብቻ ይሆናል።"
+    },
+    {
+     "type": "text",
+     "en": "Last, እስመ can close the sentence itself (ማእሰርያ), but the book says only when it is doubled with a verb, read 'indeed': Amharic adds ’ኮ, 'he did learn'.",
+     "ti": "ኣብ መወዳእታ፣ እስመ ባዕሉ ነቲ ሓረግ ዝዓጹ (ማእሰርያ) ክኸውን ይኽእል፣ እቲ መጽሓፍ ግን ምስ ግሲ ተደሪቡ ጥራይ ይብል፤ 'ብሓቂ' ማለት እዩ፣ ኣምሓርኛ ’ኮ ይውስኽ፣ 'ተማሂሩ እኮ'።",
+     "am": "በመጨረሻ እስመ ራሱ ዓረፍተ ነገሩን የሚዘጋ (ማእሰርያ) ሊሆን ይችላል፣ መጽሐፉ ግን ከግስ ጋር ተደርቦ ብቻ ይላል፤ ’ኮ ይጨመራል፣ 'ተማረ’ኮ'።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "እስመ<sup>ማእ</sup>እስመ<sup>ኣንቀ</sup>ተምህረ<sup>ኣንቀ</sup>ጴጥሮስ<sup>ወር</sup>ረድእ<sup>ሰም</sup>ቃለ<sup>የተምህተደ</sup>ኣብ",
+       "am": "ተማሪ ጴጥሮስ የኣብ ቃልን ተማረ’ኮ",
+       "en": "Peter the disciple did learn the Father's word."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Two headings are left empty: ‘ሰ ና -’ on p27 has no example. The ውስተ list that follows it (በ, ላይ, ከ, ን) is taught in the previous lesson (በ፣ ኦ፣ ውስተ፣ መንገለ).",
+     "ti": "ክልተ ኣርእስቲ ባዶ ተሪፎም፤ ‘ሰ ና -’ ኣብ ገጽ 27 ኣብነት የብሉን። ድሕሪኡ ዘሎ ዝርዝር ውስተ (በ፣ ላይ፣ ከ፣ ን) ኣብቲ ዝሓለፈ ትምህርቲ (በ፣ ኦ፣ ውስተ፣ መንገለ) ተገሊጹ ኣሎ።",
+     "am": "‘ሰ ና -’ በገጽ 27 ምሳሌ የለውም። ከሱ በኋላ ያለው የውስተ ዝርዝር (በ፣ ላይ፣ ከ፣ ን) ባለፈው ትምህርት (በ፣ ኦ፣ ውስተ፣ መንገለ) ተብራርቷል።"
+    }
+   ]
+  },
+  {
+   "id": "amtane",
+   "title": "ኣምጣነ",
+   "name": {
+    "en": "ኣምጣነ: because, while, as, as much as",
+    "ti": "ኣምጣነ፤ ስለ፣ ክሳብ፣ ከም",
+    "am": "ኣምጣነ፤ ስለ፣ ሳ፣ እንደ፣ ያህል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 27,
+     "text": "ኣምጣነ ስለ -"
+    },
+    {
+     "type": "text",
+     "en": "ኣምጣነ, like እስመ, opens a clause (ኣስ) and gives its verb the label ኣንቀ. Its readings run from cause to measure: ‘ስለ’ 'because', ‘ና’ 'for', ‘ሳ’ 'while', ‘እየ’ 'even as', ‘እንደ’ 'as' and ‘ያህል’ 'as much as'.",
+     "ti": "ኣምጣነ ከም እስመ ንኡስ ሓረግ ይኸፍት (ኣስ)፣ ንግሱ ድማ ኣንቀ ይገብሮ። ንባባቱ ካብ ምኽንያት ክሳብ መጠን እዮም፤ ‘ስለ’ 'ስለ'፣ ‘ና’ 'ምኽንያቱ'፣ ‘ሳ’ 'እናሃለወ'፣ ‘እየ’ 'እናሃበ'፣ ‘እንደ’ 'ከም' ን ‘ያህል’ 'ክንደ'።",
+     "am": "ኣምጣነ እንደ እስመ ንኡስ ሐረግ ይከፍታል (ኣስ)፣ ግሱንም ኣንቀ ያደርገዋል። ፍቺዎቹ ከምክንያት እስከ መጠን ናቸው፤ ‘ስለ’፣ ‘ና’፣ ‘ሳ’ 'ሳለ'፣ ‘እየ’፣ ‘እንደ’ና ‘ያህል’።"
+    },
+    {
+     "type": "examples",
+     "page": 27,
+     "items": [
+      {
+       "printed": "ኣምጣነ<sup>ስለኣስ</sup>ነግሠ<sup>ኣንቀ</sup>ዳዊት<sup>የኣስባቤ</sup>ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>",
+       "am": "ዳዊት ስለ ነገሠ ሰሎሞን ነገሠ",
+       "en": "Because David reigned, Solomon reigned."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The ‘ና’ line is left out of the examples: ሞተ is labelled የኢይፈ ተደ 'object of ኢይፈ…', but the verb is printed ኢፈርኁ, so the label does not match its word. It reads: ሰማዕት‹ባቤ› ኢፈርኁ‹ማእ›ሞተ‹የኢይፈተደ›ሥጋ‹ዘር›ኣምጣነ ‹ና› ‹ኣስ›ይሬእይዋ‹ኣንቀ›ለ‹ተጠ›መንግሥተ‹ለወደ›ሰማያት‹ዘር› 'The martyrs did not fear the death of the body, for they would see the kingdom of heaven.' Its Amharic also breaks off at the foot of p27 (ምስክሮች የሥጋ ሞትን -), and p28 begins straight with the next line, ‘ሳ’ 'while', whose heading is not printed.",
+     "ti": "መስመር ‘ና’ ካብ ኣብነታት ወጺኡ፤ ሞተ ‘የኢይፈ ተደ’ ተባሂሉ፣ እቲ ግሲ ግን ኢፈርኁ ተሓቲሙ ስለ ዘሎ፣ ምልክቱ ምስ ቃሉ ኣይሰማማዕን። ትርጉሙ 'ሰማዕታት መንግሥተ ሰማያት ክርእዩ ስለ ዝኾኑ ሞት ሥጋ ኣይፈርሁን'። ኣምሓርኛኡ ኣብ ታሕቲ ገጽ 27 ይቋረጽ (ምስክሮች የሥጋ ሞትን -)፣ ገጽ 28 ድማ ብቐጥታ ብመስመር ‘ሳ’ ይጅምር፣ ኣርእስቱ ግን ኣይተሓትመን።",
+     "am": "የ‘ና’ መስመር ከምሳሌዎቹ ወጥቷል፤ ሞተ ‘የኢይፈ ተደ’ ተብሏል፣ ግሱ ግን ኢፈርኁ ተብሎ ስለ ታተመ ምልክቱ ከቃሉ አይገጥምም። ትርጉሙ 'ሰማዕታት መንግሥተ ሰማያትን ስለሚያዩ የሥጋ ሞትን አልፈሩም'። አማርኛው በገጽ 27 ግርጌ ይቋረጣል (ምስክሮች የሥጋ ሞትን -)፤ ገጽ 28 በቀጥታ በ‘ሳ’ መስመር ይጀምራል፣ ርእሱ ግን አልታተመም።"
+    },
+    {
+     "type": "examples",
+     "page": 28,
+     "items": [
+      {
+       "printed": "ኢይትናገሩ<sup>ማእ</sup>ደቂቅ<sup>ባቤ</sup>ኣምጣነ<sup>ሳኣስ</sup>ሀሎ<sup>ኣንቀ</sup>ሊቅ<sup>የኣስባቤ</sup>",
+       "am": "ሊቅ ሳለ ልጆች ኣይትናገሩ",
+       "en": "While the master is present, the children do not speak."
+      },
+      {
+       "printed": "ይሐምዮ<sup>ማእ</sup>ሰብእ<sup>ባቤ</sup>ለ<sup>ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>ኣምጣነ<sup>እየ ኣስ</sup>ይሁቦ<sup>ኣንቀ</sup>ሲሳዮ<sup>የይሁተደ</sup>",
+       "am": "ሰው ምግቡን እየሰጠው እግዚኣብሔርን ያማል",
+       "en": "Man speaks ill of God even as God gives him his food."
+      },
+      {
+       "printed": "ንሴብሖ<sup>ማእ</sup>ለ<sup>ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>ኣምጣነ<sup>እንደኣስ</sup>ይሴብሕዏ<sup>አንቀ</sup>መላእክት<sup>የኣስባቤ</sup>",
+       "am": "መላእክት እንደሚያመሰግኑት እግዚኣብሔርን እናመሰግናለን",
+       "en": "We praise God as the angels praise him."
+      },
+      {
+       "printed": "ኣምጣነ<sup>ያህል</sup> <sup>ኣስ</sup>ዘ<sup>በርከ</sup>ይትቀነይ<sup>ኣንቀ</sup>ይቀኒ<sup>ማእ</sup>ኵሉ<sup>የገብቅ</sup> ገብር<sup>ባቤ</sup>ኄር<sup>የገብቅ</sup>",
+       "am": "ሁሉ ቸረኛ ባርያ የሚገዛ ያህል ይገዛል",
+       "en": "Every good servant serves as fully as one who is bound to serve."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the ‘ያህል’ line a ዘ (በርከ) stands between ኣምጣነ and the verb, as it does after መጠነ below. ይሴብሕዏ is printed with the rare letter ዏ; it is left as printed.",
+     "ti": "ኣብ መስመር ‘ያህል’ ኣብ መንጎ ኣምጣነን ግስን ዘ (በርከ) ኣሎ፣ ከምቲ ኣብ ታሕቲ ድሕሪ መጠነ ዘሎ። ይሴብሕዏ ብዘይልሙድ ፊደል ዏ ተሓቲሙ፤ ከምቲ ዝተሓትመ ተሪፉ።",
+     "am": "በ‘ያህል’ መስመር በኣምጣነና በግሱ መካከል ዘ (በርከ) አለ፣ ከታች ከመጠነ በኋላ እንዳለው። ይሴብሕዏ ባልተለመደው ፊደል ዏ ታትሟል፤ እንደ ታተመ ቀርቷል።"
+    }
+   ]
+  },
+  {
+   "id": "metsene",
+   "title": "መጠነ",
+   "name": {
+    "en": "መጠነ: because, like, as much as",
+    "ti": "መጠነ፤ ስለ፣ ከም፣ ክንደ",
+    "am": "መጠነ፤ ስለ፣ እንደ፣ ያህል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 28,
+     "text": "መጠነ ስለ -"
+    },
+    {
+     "type": "text",
+     "en": "መጠነ means 'measure' and works like ኣምጣነ: ‘ስለ’ 'because', ‘እንደ’ 'like' and ‘ያህል’ 'as much as'. Before a verb it is ኣስ; before a bare noun, as in 'like a wild beast', it opens a phrase and the noun is labelled መጠነ ወደ.",
+     "ti": "መጠነ 'መጠን' ማለት እዩ፣ ከም ኣምጣነ ድማ ይሰርሕ፤ ‘ስለ’፣ ‘እንደ’ 'ከም' ን ‘ያህል’ 'ክንደ'። ቅድሚ ግሲ ኣስ እዩ፤ ቅድሚ ስም ግን፣ ከምቲ 'ከም ኣርዌ' ዝብል፣ ሓረግ ይኸፍት፣ እቲ ስም ድማ ‘መጠነ ወደ’ ይበሃል።",
+     "am": "መጠነ 'መጠን' ማለት ነው፣ እንደ ኣምጣነም ይሠራል፤ ‘ስለ’፣ ‘እንደ’ና ‘ያህል’። ከግስ በፊት ኣስ ነው፤ ከስም በፊት ግን፣ 'እንደ ኣርዌ' እንደሚለው፣ ሐረግ ይከፍታል፣ ስሙም ‘መጠነ ወደ’ ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 28,
+     "items": [
+      {
+       "printed": "ኣዕረፈት<sup>ማእ</sup>ኢየሩሳሌም<sup>ባቤ</sup>መጠነ<sup>ስለ ኣስ</sup>ነግሠ<sup>ኣንቀ</sup>ዳዊት<sup>የኣስባቤ</sup>",
+       "am": "ዳዊት ስለ ነገሠ ኢየሩሳሌም ኣሳረፈች",
+       "en": "Because David reigned, Jerusalem had rest."
+      },
+      {
+       "printed": "ኣፍቀረ<sup>ማእ</sup>ተክለሃይማኖት<sup>ባቤ</sup>ነቢረ<sup>የኣፍተደ</sup>ገዳም<sup>ዘር</sup>መጠነ<sup>እንደ ኣስ</sup>ኣርዌ<sup>መጠነ ወደ</sup>",
+       "am": "ተክለሃይማኖት እንደ ኣርዌ በረሀ መኖርን ወደደ",
+       "en": "Tekle Haymanot loved to live in the wilderness like a wild beast."
+      },
+      {
+       "printed": "ነግሠ<sup>ማእ</sup>ሰሎሞን<sup>ባቤ</sup>መጠነ<sup>ያህል</sup> <sup>ኣስ</sup>ዘ<sup>በርከ</sup>ነግሠ<sup>ኣንቀ</sup>ዳዊት<sup>የኣስባቤ</sup>",
+       "am": "ሰሎሞን ዳዊት የነገሠ ያህል ነገሠ",
+       "en": "Solomon reigned as long as David reigned."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The one line at the top of p27, መጠነ<sup>ልክ ኣስ</sup>ወሀበከ<sup>አንቀ</sup>ሀብ<sup>ማእ</sup> 'give as much as he gave you', reads መጠነ as ‘ልክ’ 'measure'; it closes the previous lesson's list. After the ‘ያህል’ line two headings, ‘ግን’ 'but' and ‘ሰ’, are followed only by rows of commas: no examples were typed.",
+     "ti": "እቲ ኣብ ላዕሊ ገጽ 27 ዘሎ መስመር፣ መጠነ<sup>ልክ ኣስ</sup>ወሀበከ<sup>አንቀ</sup>ሀብ<sup>ማእ</sup> 'ክንደቲ ዝሃበካ ሃብ'፣ መጠነ ‘ልክ’ ኢሉ ይፈትሖ፤ ናይቲ ዝሓለፈ ትምህርቲ ዝርዝር ይዓጹ። ድሕሪ መስመር ‘ያህል’ ክልተ ኣርእስቲ፣ ‘ግን’ን ‘ሰ’ን፣ ብመስመር ነጥብታት ጥራይ ይስዓቡ፤ ኣብነት ኣይተጻሕፈን።",
+     "am": "በገጽ 27 ላይ ያለው መስመር፣ መጠነ<sup>ልክ ኣስ</sup>ወሀበከ<sup>አንቀ</sup>ሀብ<sup>ማእ</sup> 'የሰጠህ ያህል ስጥ'፣ መጠነን ‘ልክ’ ብሎ ይፈታል፤ ያለፈውን ትምህርት ዝርዝር ይዘጋል። ከ‘ያህል’ መስመር በኋላ ሁለት ርእሶች፣ ‘ግን’ና ‘ሰ’፣ በነጠላ ሰረዞች መስመር ብቻ ይከተላሉ፤ ምሳሌ አልተጻፈም።"
+    }
+   ]
+  },
+  {
+   "id": "kama",
+   "title": "ከመ",
+   "name": {
+    "en": "ከመ: as, like, that, when",
+    "ti": "ከመ፤ ከም፣ ምእንቲ፣ ምስ",
+    "am": "ከመ፤ እንደ፣ ዘንድ፣ ሲ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 28,
+     "text": "ከመ፣ ኣዳማጭ(እየ) -"
+    },
+    {
+     "type": "text",
+     "en": "ከመ is the busiest of these words. Doubled before a verb, the first ከመ is ኣዳማጭ (it only repeats) and the pair is read ‘እየ’ 'as it comes', or ‘ሲ’ 'when'. Single, it is ‘እንደ’ 'as' and, after words like 'it is fitting', ‘ዘንድ’ 'to, that'.",
+     "ti": "ከመ ካብዞም ቃላት እቲ ብዙሕ ዝሰርሕ እዩ። ቅድሚ ግሲ ተደጊሙ ክመጽእ ከሎ እቲ ቀዳማይ ከመ ኣዳማጭ እዩ (ዝደግም ጥራይ)፣ ክልቲኦም ድማ ‘እየ’ 'እናበጽሐ' ወይ ‘ሲ’ 'ምስ' ተባሂሎም ይፍትሑ። በይኑ ክመጽእ ከሎ ‘እንደ’ 'ከም' እዩ፣ ድሕሪ ከም 'ይግባእ' ዝበሉ ቃላት ድማ ‘ዘንድ’ 'ምእንቲ ክ…'።",
+     "am": "ከመ ከእነዚህ ቃላት ብዙ ሥራ ያለው ነው። ከግስ በፊት ተደግሞ ሲመጣ የመጀመሪያው ከመ ኣዳማጭ ነው (መድገም ብቻ)፣ ሁለቱም ‘እየ’ ወይም ‘ሲ’ ተብለው ይፈታሉ። ብቻውን ሲመጣ ‘እንደ’ ነው፣ እንደ 'ይገባል' ካሉ ቃላት በኋላ ደግሞ ‘ዘንድ’።"
+    },
+    {
+     "type": "examples",
+     "page": 28,
+     "items": [
+      {
+       "printed": "ከመ<sup>ኣዳማ</sup>ከመ<sup>እየ</sup>ይበጽሕ<sup>ኣንቀ</sup>እሌብወከ<sup>ማእ</sup>",
+       "am": "እየደረሰ እሌብሃለሁ(ልብ አርገኻለሁ)",
+       "en": "As it comes, I will make you mindful of it."
+      },
+      {
+       "printed": "ተሰቅለ<sup>ማእ</sup>ጴጥሮስ<sup>ባቤ</sup>ከመ<sup>እንደ ኣስ</sup>ተሰቅለ<sup>ኣንቀ</sup>ክርስቶስ<sup>የኣስባቤ</sup>",
+       "am": "ጴጥሮስ ክርስቶስ እንደ ተሰቀለ ተሰቀለ",
+       "en": "Peter was crucified as Christ was crucified."
+      },
+      {
+       "printed": "ኢይደልወከ<sup>ማእ</sup>ከመ<sup>ኣዳማ</sup>ትኑም<sup>ዘንኣንቀ</sup>",
+       "am": "ትተኛ ዘንድ ኣይገባህም",
+       "en": "It is not fitting for you to sleep."
+      },
+      {
+       "printed": "ከመ<sup>ኣዳማ</sup>ከመ<sup>ሲ</sup>ይቀርብ<sup>ኣንቀ</sup>ዓመቲሁ<sup>የኣስባቤ</sup>አአምረከ<sup>ማእ</sup>ወ<sup>ኣዳጋ</sup>ከመ <sup>ኣዳማ</sup>ከመ<sup>ሲ</sup>ይበጽሕ<sup>ኣንቀ</sup>ጊዜሁ<sup>የኣስባቤ</sup>እሌብወከ<sup>ማእ</sup>",
+       "am": "ዓመቱ ሲቀርብ ኣውቅሃለሁ ጊዜው ሲደርስም ልብ ኣርጌኻለሁ",
+       "en": "When its year draws near I will know you, and when its time comes I will heed you."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 28,
+     "text": "መከታ(ውጥን) -"
+    },
+    {
+     "type": "text",
+     "en": "Before a noun ከመ is ‘መከታ’ (also called ውጥን, 'the opener'): it starts a phrase of likeness (label እንደ መንጸ), and the noun is ከመ ወደ. It also makes 'who is like …' after ዘ (‘መሰለ’, read ይመስል), and it can stand for a whole verb left unsaid, ‘ወጭ ወራጅ’: 'as the three youths (came out)'.",
+     "ti": "ቅድሚ ስም ከመ ‘መከታ’ እዩ (ውጥን እውን ይበሃል)፤ ናይ ምምሳል ሓረግ ይኸፍት (ምልክት እንደ መንጸ)፣ እቲ ስም ድማ ከመ ወደ እዩ። ድሕሪ ዘ ድማ 'ዝመስል' ይገብር (‘መሰለ’፣ ይመስል ተባሂሉ ይንበብ)፤ ንዘይተባህለ ምሉእ ግሲ እውን ክትክእ ይኽእል፣ ‘ወጭ ወራጅ’፤ 'ከምቶም ሰለስተ ቈልዑ (ዝወጹ)'።",
+     "am": "ከስም በፊት ከመ ‘መከታ’ ነው (ውጥንም ይባላል)፤ የመመሳሰል ሐረግ ይከፍታል (ምልክቱ እንደ መንጸ)፣ ስሙም ከመ ወደ ነው። ከዘ በኋላ 'የሚመስል' ያሰኛል (‘መሰለ’፣ ይመስል ተብሎ ይነበባል)፤ ያልተነገረን ሙሉ ግስ ሊተካም ይችላል፣ ‘ወጭ ወራጅ’፤ 'ሦስቱ ልጆች እንደ ወጡ'።"
+    },
+    {
+     "type": "examples",
+     "page": 28,
+     "items": [
+      {
+       "printed": "ዐገቱኒ<sup>ማእ</sup>ከመ<sup>እንደመንጸ</sup>ንህብ<sup>ከመወደ</sup> መዐረ<sup>የዐገተደ</sup>",
+       "am": "ንብ ማርን እንዲከብብ ከበቡኝ",
+       "en": "They surrounded me as bees surround honey."
+      },
+      {
+       "printed": "ዘ<sup>የዮሐቅ</sup>ከመ<sup>ኣንቀ</sup>እግዚእ<sup>የኢየሱቅ</sup>ኢየሱስ<sup>ከመወደ</sup>ዮሐንስ<sup>ባቤ</sup>",
+       "am": "እንደ ጌታ ኢየሱስ የሚመስል ዮሐንስ",
+       "en": "John, who is like the Lord Jesus."
+      },
+      {
+       "printed": "ወጽአ<sup>ማእ</sup>ቂርቆስ<sup>ባቤ</sup>እም<sup>ከመነ</sup>እሳት<sup>እምወደ</sup>ከመ<sup>ወጭወራጅ</sup>፫ቱ<sup>ቅ</sup>ደቂቅ<sup>ከመወደ</sup>",
+       "am": "ሦስት ልጆች ከእሳት እንደ ወጡ ቂርቆስ ከእሳት ወጣ",
+       "en": "Cyricus came out of the fire as the three youths came out of it."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-inze-kama-1",
+  "agebab-inze-kama-2",
+  "agebab-inze-kama-3"
+ ]
+}

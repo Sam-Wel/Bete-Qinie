@@ -1,0 +1,387 @@
+{
+ "id": "wede-inde",
+ "title": "ወደ፣ እንደ",
+ "name": {
+  "en": "Particles meaning 'to' and 'like'",
+  "ti": "ናብን ከምን ዝብሉ መስተዋድዳት",
+  "am": "'ወደ'ና 'እንደ' የሚሆኑ አገባቦች"
+ },
+ "pages": [
+  16,
+  17
+ ],
+ "summary": {
+  "en": "The particles that mean ወደ 'to' (ኀበ, መንገለ, ዘ, እንተ, ውስተ, እም, በ, ለ, ዲበ), then those that mean እንደ 'as, like' in three groups: followed by a verb, followed by ዘ and a verb, and followed by a noun; and how a verbal noun can mean 'like'.",
+  "ti": "'ናብ' (ወደ) ዝብሉ መስተዋድዳት (ኀበ፣ መንገለ፣ ዘ፣ እንተ፣ ውስተ፣ እም፣ በ፣ ለ፣ ዲበ)፣ ደሓር 'ከም' (እንደ) ዝብሉ ኣብ ሰለስተ ጉጅለ፦ ግሲ ዝስዕቦም፣ ዘ ምስ ግሲ ዝስዕቦም፣ ስም ዝስዕቦም፤ ከምኡ'ውን ግሳዊ ስም ብኸመይ 'ከም' ከም ዝህብ።",
+  "am": "'ወደ' የሚሆኑ አገባቦች (ኀበ፣ መንገለ፣ ዘ፣ እንተ፣ ውስተ፣ እም፣ በ፣ ለ፣ ዲበ)፣ ቀጥሎ 'እንደ' የሚሆኑት በሦስት ክፍል፦ ግስ የሚከተላቸው፣ ዘና ግስ የሚከተላቸው፣ ስም የሚከተላቸው፤ እንዲሁም የግስ ስም እንዴት 'እንደ' እንደሚሆን።"
+ },
+ "sections": [
+  {
+   "id": "wede",
+   "title": "‘ወደ’ የሚሆኑ አገባቦች",
+   "name": {
+    "en": "Particles that mean 'to'",
+    "ti": "'ናብ' ዝብሉ መስተዋድዳት",
+    "am": "'ወደ' የሚሆኑ አገባቦች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 16,
+     "text": "‘ወደ’ የሚሆኑ አገባቦች፣"
+    },
+    {
+     "type": "text",
+     "en": "These particles mean 'to, toward' (Amharic ወደ). The particle itself carries the label ወደ መንጸ: its meaning, ወደ, and its job, መንጸርያ, the word that points at the noun after it. That noun is labelled with the particle and ወደ (ኀበወደ, መንገወደ, ውስወደ …): it is the ወደቀበት, the word the particle falls on.\n\nNo verb follows these particles, only a noun, so the sentence keeps its own ማእሰርያ. To spot them: a particle before a place or a person, a verb of going, sending or calling, and ወደ in the Amharic.",
+     "ti": "እዞም መስተዋድዳት 'ናብ' (ብኣምሓርኛ ወደ) ማለት እዮም። እቲ መስተዋድድ ባዕሉ 'ወደ መንጸ' ዝብል ምልክት ይወሃቦ፤ ትርጉሙ ወደ፣ ስርሑ ድማ መንጸርያ፣ ማለት ናብቲ ድሕሪኡ ዘሎ ስም ዘመልክት ቃል። እቲ ስም ድማ ብስም እቲ መስተዋድድን ወደን ይምለኸት (ኀበወደ፣ መንገወደ፣ ውስወደ …)፤ ወደቀበት እዩ፣ እቲ መስተዋድድ ዝወደቐሉ ቃል።\n\nድሕሪ እዞም መስተዋድዳት ግሲ ኣይመጽእን፣ ስም ጥራይ እዩ ዝመጽእ፤ ስለዚ እቲ ሓረግ ማእሰርያኡ ከይተተንከፈ ይጸንሕ። ከመይ ጌርካ ትፈልጦም፦ ቅድሚ ቦታ ወይ ሰብ ዝመጽእ መስተዋድድ፣ ናይ ምኻድ፣ ምልኣኽ ወይ ምጽዋዕ ግሲ፣ ኣብቲ ኣምሓርኛ ድማ 'ወደ'።",
+     "am": "እነዚህ አገባቦች 'ወደ' ማለት ናቸው። አገባቡ ራሱ 'ወደ መንጸ' የሚል ምልክት ይወስዳል፤ ትርጉሙ ወደ፣ ሥራው ደግሞ መንጸርያ ማለትም ከኋላው ያለውን ስም የሚጠቁም ቃል ነው። ያ ስም ደግሞ በአገባቡ ስምና በወደ ይመለከታል (ኀበወደ፣ መንገወደ፣ ውስወደ …)፤ ወደቀበት ነው፣ አገባቡ የወደቀበት ቃል።\n\nከእነዚህ አገባቦች በኋላ ግስ አይመጣም፣ ስም ብቻ ነው፤ ስለዚህ ዓረፍተ ነገሩ ማእሰርያውን እንደ ያዘ ይቀራል። እንዴት እንደሚለዩ፦ ከቦታ ወይም ከሰው በፊት የሚገባ አገባብ፣ የመሄድ፣ የመላክ ወይም የመጥራት ግስ፣ በአማርኛው ደግሞ 'ወደ'።"
+    },
+    {
+     "type": "examples",
+     "page": 16,
+     "items": [
+      {
+       "lead": "ኀበ -",
+       "printed": "ተፈነወ<sup>ማእ</sup>ሙሴ<sup>ባቤ</sup>ኀበ<sup>ወደ መንጸ</sup>ፈርዖን<sup>ኀበወደ</sup>",
+       "am": "ሙሴ ወደ ፈርዖን ተላከ",
+       "en": "Moses was sent to Pharaoh."
+      },
+      {
+       "lead": "መንገለ",
+       "printed": "መጽአ<sup>ማእ</sup>ገብረ መንፈስ ቅዱስ<sup>ባቤ</sup>መንገለ<sup>ወደመንጸ</sup>ኢትዮጵያ<sup>መንገወደ</sup>",
+       "am": "ገብረ መንፈስ ቅዱስ ወደ ኢትዮጵያ መጣ",
+       "en": "Gebre Menfes Qidus came to Ethiopia."
+      },
+      {
+       "printed": "ዐርገ<sup>ማእ</sup>ዘ<sup>ወደ መንጸ</sup>ሰማይ<sup>ዘ ወደ</sup> ወረደ<sup>ማእ</sup>ዘ<sup>ወደ</sup>ምድር<sup>ዘወደ</sup>",
+       "am": "ወደ ሰማይ ወጣ ወደ ምድር ወረደ",
+       "en": "He went up to heaven, he came down to earth."
+      },
+      {
+       "lead": "እንተ -",
+       "printed": "ሐለፈ<sup>ማእ</sup>እንተ<sup>ወደ መንጸ</sup>ቀራንዮ<sup>እንተወደ</sup>",
+       "am": "ወደ ቀራንዮ ሄደ",
+       "en": "He went to Calvary."
+      },
+      {
+       "lead": "ውስተ -",
+       "printed": "ጸውዑ<sup>ማእ</sup>ሓዋርያት<sup>ባቤ</sup>አሕዛበ<sup>የጸውተደ</sup>ውስተ<sup>ወደ</sup> <sup>መንጸ</sup>ንሥሐ<sup>ውስወደ</sup>",
+       "am": "ሐዋርያት ጥርጥሮችን ወደ ንሥሐ ጠሩ",
+       "en": "The apostles called the nations to repentance.",
+       "question": "agebab-wede-inde-1"
+      },
+      {
+       "lead": "እም -",
+       "printed": "ቦ<sup>ማእ</sup>ዘ<sup>ቦጭ</sup>ይነቅዕ<sup>አንቀ</sup>እም<sup>መንጸ</sup>ምሥራቅ<sup>እምወደ</sup>ወ<sup>አዳጋሚ</sup>የሐውር<sup>አንቀ</sup>እም<sup>ወደ</sup>ምዕራብ<sup>ወደወደቀ</sup>",
+       "am": "ከምሥራቅ የሚመነጭ ወደ ምዕራብ የሚሄድ አለ",
+       "en": "There is one that springs from the east and goes to the west."
+      },
+      {
+       "printed": "መኑ<sup>ባቤ</sup>ይመርሐኒ<sup>ማእ</sup>በ<sup>ወደመን</sup>ምድረ<sup>ወደወደቀ</sup>ግብጽ<sup>ዘር</sup>",
+       "am": "ወደ ግብጽ ምድር ማን ይምራኝ",
+       "en": "Who will lead me to the land of Egypt?"
+      },
+      {
+       "printed": "ወኮነ<sup>ማእ</sup>ዐጽመ<sup>ባቤ</sup>ያዕቆብ<sup>ዘር</sup>እም<sup>መነ</sup>ግብጽ<sup>እምወደ</sup>ለ<sup>ወደመንጸ</sup> ከነኣን<sup>ወደወደቀ</sup>",
+       "am": "የያዕቆብ ዓጥንት ከግብጽ ወደ ከነኣን ተመለሰ",
+       "en": "Jacob's bones went back from Egypt to Canaan."
+      },
+      {
+       "lead": "ዲበ -",
+       "printed": "ወደየ<sup>ማእ</sup>ስብሐተ<sup>ተደ</sup>ዲበ<sup>ወደመን</sup>ኣፉየ<sup>ወደወደ</sup>",
+       "am": "ወደ ኣፉየ ምስጋናን ጨመረ",
+       "en": "He put praise into my mouth."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Look at እም. In the same sentence it is labelled first only መንጸ, with ከምሥራቅ 'from the east' in the Amharic, then ወደ, with ወደ ምዕራብ 'to the west'. The particle alone does not decide: the verb and the Amharic do. In the Jacob example እም is labelled መነ (መነሻ, the starting point, 'from') and ለ carries the ወደ. So one particle can belong to several lessons; read the label.\n\nAfter በ, ለ and እም the noun is labelled ወደወደቀ (short for ወደቀበት) rather than with the particle's name, and after ዲበ it is ወደወደ. These are the same ወደቀበት, only written differently.",
+     "ti": "ንእም ተመልከት። ኣብ ሓደ ሓረግ መጀመርታ 'መንጸ' ጥራይ ይምለኸት፣ ኣብቲ ኣምሓርኛ ድማ 'ከምሥራቅ' (ካብ ምብራቕ) ይብል፤ ደሓር 'ወደ' ይምለኸት፣ 'ወደ ምዕራብ' (ናብ ምዕራብ)። ነቲ ትርጉም እቲ መስተዋድድ በይኑ ኣይውስኖን፣ እቲ ግስን እቲ ኣምሓርኛን እዮም ዝውስንዎ። ኣብቲ ናይ ያዕቆብ ኣብነት እም 'መነ' (መነሻ፣ 'ካብ') ይምለኸት፣ ወደ ዝብል ትርጉም ድማ ለ ይወስዶ። ስለዚ ሓደ መስተዋድድ ኣብ ብዙሕ ትምህርትታት ክርከብ ይኽእል፤ ነቲ ምልክት ኣንብቦ።\n\nድሕሪ በ፣ ለን እምን እቲ ስም ብስም እቲ መስተዋድድ ዘይኮነስ 'ወደወደቀ' (ሓጺር ናይ ወደቀበት) ይምለኸት፣ ድሕሪ ዲበ ድማ 'ወደወደ'። ኩሎም ሓደ ወደቀበት እዮም፣ ኣጸሓሕፋኦም ጥራይ እዩ ዝፈላለ።",
+     "am": "እምን ተመልከት። በአንድ ዓረፍተ ነገር መጀመሪያ 'መንጸ' ብቻ ይመለከታል፣ አማርኛውም 'ከምሥራቅ' ይላል፤ ቀጥሎ 'ወደ' ይመለከታል፣ 'ወደ ምዕራብ'። ትርጉሙን አገባቡ ብቻውን አይወስነውም፣ ግሱና አማርኛው ናቸው የሚወስኑት። በያዕቆብ ምሳሌ እም 'መነ' (መነሻ፣ 'ከ') ይመለከታል፣ የወደን ትርጉም ደግሞ ለ ይወስደዋል። ስለዚህ አንድ አገባብ በብዙ ትምህርቶች ሊገኝ ይችላል፤ ምልክቱን አንብብ።\n\nከበ፣ ከለና ከእም በኋላ ስሙ በአገባቡ ስም ሳይሆን 'ወደወደቀ' (የወደቀበት አጭር) ይመለከታል፣ ከዲበ በኋላ ደግሞ 'ወደወደ'። ሁሉም አንድ ወደቀበት ናቸው፤ የሚለያየው አጻጻፋቸው ብቻ ነው።"
+    },
+    {
+     "type": "book",
+     "page": 16,
+     "text": "ገቢር፣ ገቢና ተገብሮ የሚከቱ ቀለሞች ሁሉ ወደ ይከታሉ።"
+    },
+    {
+     "type": "text",
+     "en": "The section closes with a rule: every ገቢር letter, and every letter that serves both ገቢር and ተገብሮ, can carry ወደ. In other words a noun ending in ገቢር (like ምድረ, ሰማየ) or in a letter that is the same in both (see the lesson ገቢርና ተገብሮ) may stand in the 'to' sense even without a particle. The book gives no example for this, so take it as a pointer rather than a worked rule.",
+     "ti": "እዚ ክፍሊ ብሓደ ሕጊ ይዛዘም፦ ኩሉ ናይ ገቢር ፊደል፣ ከምኡ'ውን ንገቢርን ተገብሮን ዘገልግል ፊደል፣ 'ወደ' ክሕዝ ይኽእል። ማለት ብገቢር ዝውዳእ ስም (ከም ምድረ፣ ሰማየ) ወይ ኣብ ክልቲኦም ሓደ ብዝኾነ ፊደል ዝውዳእ ስም (ትምህርቲ ገቢርን ተገብሮን ርአ) ብዘይ መስተዋድድ'ውን 'ናብ' ዝብል ትርጉም ክህብ ይኽእል። እቲ መጽሓፍ ኣብነት ስለ ዘይሃበ፣ ከም መምርሒ ደኣ እምበር ከም ምሉእ ሕጊ ኣይትውሰዶ።",
+     "am": "ክፍሉ በአንድ ሕግ ይዘጋል፦ የገቢር ፊደል ሁሉ፣ ለገቢርና ለተገብሮ የሚያገለግል ፊደልም፣ 'ወደ' ሊይዝ ይችላል። ማለትም በገቢር የሚጨርስ ስም (እንደ ምድረ፣ ሰማየ) ወይም በሁለቱም አንድ በሆነ ፊደል የሚጨርስ ስም (የገቢርና ተገብሮን ትምህርት ተመልከት) ያለ አገባብም 'ወደ' የሚል ትርጉም ሊሰጥ ይችላል። መጽሐፉ ምሳሌ ስላልሰጠ እንደ ጠቋሚ እንጂ እንደ ሙሉ ሕግ አትውሰደው።"
+    },
+    {
+     "type": "note",
+     "en": "The book prints ገቢና ተገብሮ here; ገቢርና ተገብሮ is meant (issue 28). It is kept as printed. Its reading of this rule is asked in agebab-wede-inde-2.",
+     "ti": "እቲ መጽሓፍ ኣብዚ 'ገቢና ተገብሮ' ይጽሕፍ፤ 'ገቢርና ተገብሮ' ማለቱ እዩ (ጉዳይ 28)። ከምቲ ዝተጻሕፈ ተሓዲጉ። ኣንባቢ እዚ ሕጊ ኣብ agebab-wede-inde-2 ተሓቲቱ ኣሎ።",
+     "am": "መጽሐፉ እዚህ 'ገቢና ተገብሮ' ይጽፋል፤ 'ገቢርና ተገብሮ' ማለቱ ነው (ጉዳይ 28)። እንደ ታተመ ተትቷል። የዚህ ሕግ አነባበብ በagebab-wede-inde-2 ተጠይቋል።"
+    }
+   ]
+  },
+  {
+   "id": "inde-verb",
+   "title": "ኣንቀጽ የሚያስቀሩ(ማእሰርያ የሚያወድቁ)",
+   "name": {
+    "en": "'Like' before a verb",
+    "ti": "ቅድሚ ግሲ ዝመጽእ 'ከም'",
+    "am": "ከግስ በፊት የሚገባ 'እንደ'"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 16,
+     "text": "፩ ‘እንደ’ የሚሆኑ ኣገባቦች፣"
+    },
+    {
+     "type": "book",
+     "page": 16,
+     "text": "፩ ኣንቀጽ የሚያስቀሩ(ማእሰርያ የሚያወድቁ)፣"
+    },
+    {
+     "type": "text",
+     "en": "These particles mean 'as, like, that' (Amharic እንደ), and the book sorts them in three groups as it did for ስለ.\n\nThe first group is followed by a verb. That verb becomes a dependent አንቀጽ (labelled አንቀ or ኣን), and the particle is its አስረጂ, labelled እንደ ኣስ or ኣስፊ. The verb's own subject is the የአስ ባለቤት (የኣስባቤ). Because the verb after the particle is no longer the main verb, the book says these particles 'make the ማእሰርያ fall': the main ማእሰርያ is elsewhere in the sentence (ተሰቅለ, ንሴብሖ, ተዋረደ …).\n\nTo spot them: particle, then a verb, then its subject; and in the Amharic እንደ + verb.",
+     "ti": "እዞም መስተዋድዳት 'ከም' (ብኣምሓርኛ እንደ) ማለት እዮም፣ እቲ መጽሓፍ ድማ ከምቲ ኣብ ስለ ዝገበሮ ኣብ ሰለስተ ጉጅለ ይመቕሎም።\n\nእቲ ቀዳማይ ጉጅለ ግሲ ይስዕቦ። እቲ ግሲ ተኣሳሪ ኣንቀጽ ይኸውን (አንቀ ወይ ኣን ተባሂሉ ይምለኸት)፣ እቲ መስተዋድድ ድማ ኣስረጂኡ እዩ፣ 'እንደ ኣስ' ወይ 'ኣስፊ' ተባሂሉ ይምለኸት። ናይቲ ግሲ ባዕሉ ባለቤት 'የኣስባቤ' ይበሃል። እቲ ድሕሪ መስተዋድድ ዘሎ ግሲ ቀንዲ ግሲ ስለ ዘይኮነ፣ እቲ መጽሓፍ 'ማእሰርያ የውድቁ' ይብሎም፤ ቀንዲ ማእሰርያ ኣብ ካልእ ቦታ ናይቲ ሓረግ እዩ (ተሰቅለ፣ ንሴብሖ፣ ተዋረደ …)።\n\nከመይ ጌርካ ትፈልጦም፦ መስተዋድድ፣ ቀጺሉ ግሲ፣ ቀጺሉ ባለቤቱ፤ ኣብቲ ኣምሓርኛ ድማ 'እንደ' ምስ ግሲ።",
+     "am": "እነዚህ አገባቦች 'እንደ' ማለት ናቸው፤ መጽሐፉም በስለ እንዳደረገው በሦስት ክፍል ይመድባቸዋል።\n\nየመጀመሪያው ክፍል ግስ ይከተለዋል። ያ ግስ ጥገኛ አንቀጽ ይሆናል (አንቀ ወይም ኣን ተብሎ ይመለከታል)፣ አገባቡ ደግሞ አስረጂው ነው፣ 'እንደ ኣስ' ወይም 'ኣስፊ' ተብሎ ይመለከታል። የግሱ የራሱ ባለቤት 'የኣስባቤ' ይባላል። ከአገባቡ በኋላ ያለው ግስ ዋና ግስ ስላልሆነ መጽሐፉ 'ማእሰርያ የሚያወድቁ' ይላቸዋል፤ ዋናው ማእሰርያ በሌላ የዓረፍተ ነገሩ ቦታ ነው (ተሰቅለ፣ ንሴብሖ፣ ተዋረደ …)።\n\nእንዴት እንደሚለዩ፦ አገባብ፣ ቀጥሎ ግስ፣ ቀጥሎ ባለቤቱ፤ በአማርኛው ደግሞ 'እንደ' ከግስ ጋር።"
+    },
+    {
+     "type": "examples",
+     "page": 16,
+     "items": [
+      {
+       "lead": "ከመ -",
+       "printed": "ተሰቅለ<sup>ማእ</sup> ጴጥሮስ<sup>ባቤ</sup> ከመ <sup>ኣስፊ</sup> ተሰቅለ<sup>ኣን</sup> ክርስቶስ<sup>የኣስባቤ</sup>",
+       "en": "Peter was crucified as Christ was crucified.",
+       "question": "agebab-wede-inde-3"
+      },
+      {
+       "lead": "ኣምጣነ -",
+       "printed": "ንሕነ<sup>ባቤ</sup>ንሴብሖ<sup>ማእ</sup>ለ<sup>ተጠ</sup>እግዚኣብሔር<sup>ለወደ</sup>አምጣነ<sup>እንደ</sup>ይሴብሕዎ<sup>አንቀ</sup>መላእክት<sup>የኣስባቤ</sup>",
+       "am": "መላእክት እንደሚያመሰግኑት እግዚኣብሔርን ናመሰግናለን",
+       "en": "We praise God as the angels praise him."
+      },
+      {
+       "lead": "በዘ",
+       "printed": "ተዋረደ<sup>ማእ</sup>ፈርዖን<sup>ባቤ</sup>በዘ<sup>እንደኣስ</sup>ኣስተዋረዶሙ<sup>ኣንቀ</sup>ለ<sup>ተጠ</sup>ደቂቀ<sup>ለወደ</sup>እስራኤል<sup>ዘር</sup>",
+       "am": "ፈርዖን ለእስራኤል ልጆች እንደ ኣዋረዳቸው ተዋረደ",
+       "en": "Pharaoh was humbled as he had humbled the children of Israel."
+      },
+      {
+       "lead": "እምዘ -",
+       "printed": "ተዋረደ<sup>ማእ</sup>ፈርዖን<sup>ባቤ</sup>እምዘ<sup>እንደአስ</sup>ኣስተዋረዶሙ<sup>አንቀ</sup>ለ<sup>ተጠ</sup>ደቂቀ<sup>ለወደ</sup> እስራኤል<sup>የደቂዘር</sup>",
+       "am": "ፈርዖን የእስራኤል ልጆችን እንደ ኣዋረዳቸው ተዋረደ",
+       "en": "The same: Pharaoh was humbled as he had humbled the children of Israel."
+      },
+      {
+       "printed": "ዘ<sup>እንደ</sup>ኣስተዋረዶሙ",
+       "en": "The same sentence again with ዘ alone: '… as he had humbled them'. The book writes ditto marks for the rest."
+      },
+      {
+       "lead": "ሶበ",
+       "printed": "ሶበ<sup>እንደአስ</sup>ተናገርኩ<sup>ኣንቀ</sup>ጽድቀ<sup>ኣጓ</sup>ሰማዕትየ<sup>ውእቱ መ ማእ</sup>እግዚኣብሔር<sup>ባቤ</sup>",
+       "am": "ኡነት ኣንደ ተናገርኩ እግዚኣብሔር ምስክርየ ነው",
+       "en": "God is my witness that I have spoken the truth."
+      },
+      {
+       "lead": "ወ -",
+       "printed": "ኣእምሩ<sup>ማእ</sup>ድኩማን<sup>ባቤ</sup>ወ<sup>እንደ ኣስ</sup>ተመውዑ<sup>አንቀ</sup>ኀያላን<sup>የኣስ ባቤ</sup>",
+       "am": "ደካሞች ሆይ ብርታተኞች እንደ ተሸነፉ እወቁ",
+       "en": "You who are weak, know that the mighty have been overcome."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Notes on the printing. ከመ has no Amharic after it (the slash stands empty), so the English is ours. ኣምጣነ appeared on this page already, meaning ስለ; here it means እንደ, so again the label decides. In the ሶበ example the Amharic has two typing slips, ኡነት for እውነት and ኣንደ for እንደ, and ሰማዕትየ is labelled 'ውእቱ መ ማእ': with ውእቱ understood it is the መመርመሪያ ማእሰርያ, 'is my witness'. In the ወ example the ባለቤት ድኩማን is called with ሆይ: 'you weak ones'.",
+     "ti": "ብዛዕባ ኣጸሓሕፋ። ድሕሪ ከመ ኣምሓርኛ የለን (እቲ ሕንጻጽ ባዶ እዩ)፣ ስለዚ እቲ እንግሊዝኛ ናትና እዩ። ኣምጣነ ኣብዚ ገጽ ቅድም 'ስለ' ኢሉ ተራእዩ ነይሩ፤ ኣብዚ ግን 'እንደ' እዩ፣ ስለዚ ደጊምና እቲ ምልክት እዩ ዝውስን። ኣብቲ ናይ ሶበ ኣብነት ኣምሓርኛ ክልተ ናይ ምጽሓፍ ጌጋ ኣለዎ፦ 'ኡነት' ንእውነት፣ 'ኣንደ' ንእንደ፤ ሰማዕትየ ድማ 'ውእቱ መ ማእ' ተባሂሉ ተምሊኹ፦ ምስ ውእቱ ዝተሓሰበ መመርመሪያ ማእሰርያ እዩ፣ 'ምስክረይ እዩ'። ኣብቲ ናይ ወ ኣብነት እቲ ባለቤት ድኩማን ብ'ሆይ' ይጽዋዕ፦ 'ኣቱም ድኹማት'።",
+     "am": "ስለ አጻጻፉ። ከከመ በኋላ አማርኛ የለም (ሕዝባሩ ባዶ ነው)፤ ስለዚህ እንግሊዝኛው የእኛ ነው። ኣምጣነ በዚሁ ገጽ ቀደም ብሎ 'ስለ' ሆኖ ታይቷል፤ እዚህ ግን 'እንደ' ነው፣ ስለዚህ አሁንም የሚወስነው ምልክቱ ነው። በሶበ ምሳሌ አማርኛው ሁለት የትየባ ስሕተት አለው፦ 'ኡነት' ለእውነት፣ 'ኣንደ' ለእንደ፤ ሰማዕትየ ደግሞ 'ውእቱ መ ማእ' ተብሎ ተመልክቷል፦ ውእቱ ተገምቶ መመርመሪያ ማእሰርያ ነው፣ 'ምስክሬ ነው'። በወ ምሳሌ ባለቤቱ ድኩማን በ'ሆይ' ይጠራል፦ 'እናንተ ደካሞች'።"
+    }
+   ]
+  },
+  {
+   "id": "inde-ze",
+   "title": "በር ከፋች ‘ዘ’ የሚያደርጉ",
+   "name": {
+    "en": "'Like' with ዘ before the verb",
+    "ti": "ምስ ዘ ዝመጽእ 'ከም'",
+    "am": "ከዘ ጋር የሚገባ 'እንደ'"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 16,
+     "text": "፪ በር ከፋች ‘ዘ’ የሚያደርጉ፣"
+    },
+    {
+     "type": "text",
+     "en": "The second group is also followed by a verb, but between the particle and the verb stands ዘ, labelled በርከ (በር ከፋች, 'door-opener'). The particle is still the አስረጂ (እንደ ኣስፊ, እንደ አስ), the verb is the አንቀጽ, and ዘ opens the door from one to the other. So: particle + ዘ + verb.",
+     "ti": "እቲ ካልኣይ ጉጅለ'ውን ግሲ ይስዕቦ፣ ኣብ መንጎ እቲ መስተዋድድን እቲ ግስን ግን 'ዘ' ይኣቱ፣ 'በርከ' (በር ከፋች፣ 'ማዕጾ ከፋቲ') ተባሂሉ ይምለኸት። እቲ መስተዋድድ ሕጂ'ውን ኣስረጂ እዩ (እንደ ኣስፊ፣ እንደ አስ)፣ እቲ ግሲ ኣንቀጽ እዩ፣ ዘ ድማ ካብ ሓደ ናብቲ ካልእ ማዕጾ ይኸፍት። ስለዚ፦ መስተዋድድ + ዘ + ግሲ።",
+     "am": "ሁለተኛው ክፍልም ግስ ይከተለዋል፤ በአገባቡና በግሱ መካከል ግን 'ዘ' ይገባል፣ 'በርከ' (በር ከፋች) ተብሎ ይመለከታል። አገባቡ አሁንም አስረጂ ነው (እንደ ኣስፊ፣ እንደ አስ)፣ ግሱ አንቀጽ ነው፣ ዘ ደግሞ ከአንዱ ወደ ሌላው በሩን ይከፍታል። ስለዚህ፦ አገባብ + ዘ + ግስ።"
+    },
+    {
+     "type": "examples",
+     "page": 16,
+     "items": [
+      {
+       "lead": "መጠነ -",
+       "printed": "መጠነ<sup>እንደ ኣስፊ</sup>ዘ<sup>በርከ</sup>ገብረ<sup>ኣንቀ</sup>ላቲ<sup>ኣቀባ</sup>ለ<sup>ኣቀራራቢ</sup>ነፍስየ<sup>ለወደ</sup>",
+       "am": "ለሰውነትየ እንደ ኣደረገላት",
+       "en": "as he has done for my soul"
+      },
+      {
+       "lead": "ሕገ -",
+       "printed": "ሕገ<sup>እንደ አስ</sup>ዘ<sup>በርከ</sup>ሐገጉ<sup>ኣንቀ</sup>ነቢያት<sup>የኣስባቤ</sup>ሐገጉ<sup>ማእ</sup>ሐዋርያት<sup>ባቤ</sup>",
+       "am": "ሐዋርያት ነቢያት ሕግን ሠሩ ሕግ ሠሩ",
+       "en": "As the prophets made laws, the apostles made laws.",
+       "question": "agebab-wede-inde-4"
+      },
+      {
+       "lead": "ህየንተ",
+       "printed": "ህየንተ<sup>አስ</sup> ዘ ከብረ ዳዊት ከብረ ሰሎሞን",
+       "am": "ዳዊት እንደ ከበረ ሰሎሞን ከበረ",
+       "en": "As David was honoured, Solomon was honoured."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the መጠነ example ላቲ ('for her') is the ኣቀባይ and ለ is its ኣቀራራቢ: ነፍስ is feminine, so 'did for her, for my soul'. The ሕገ Amharic is printed in a broken order; the Ge'ez reads 'as the prophets made laws, the apostles made laws'. In the ህየንተ example only the particle is labelled.",
+     "ti": "ኣብቲ ናይ መጠነ ኣብነት ላቲ ('ንኣ') ኣቀባይ እዩ፣ ለ ድማ ኣቀራራቢኡ እዩ፦ ነፍስ ኣንስታይ ስለ ዝኾነት 'ንኣ፣ ንነፍሰይ ገበረላ'። ናይ ሕገ ኣምሓርኛ ብዝተዘበለ ስርዓት እዩ ተጻሒፉ፤ እቲ ግእዝ 'ከምቲ ነብያት ሕጊ ዝሓገጉ ሃዋርያት ሕጊ ሓገጉ' ይብል። ኣብቲ ናይ ህየንተ ኣብነት እቲ መስተዋድድ ጥራይ እዩ ተምሊኹ።",
+     "am": "በመጠነ ምሳሌ ላቲ ('ለእሷ') ኣቀባይ ነው፣ ለ ደግሞ ኣቀራራቢው ነው፦ ነፍስ ሴት ስለ ሆነች 'ለእሷ፣ ለነፍሴ አደረገላት'። የሕገ አማርኛ በተዘበራረቀ ቅደም ተከተል ታትሟል፤ ግእዙ 'ነቢያት ሕግን እንደ ሠሩ ሐዋርያት ሕግን ሠሩ' ይላል። በህየንተ ምሳሌ የተመለከተው አገባቡ ብቻ ነው።"
+    }
+   ]
+  },
+  {
+   "id": "inde-noun",
+   "title": "አንቀጽ የሚያስቀሩ (ማእሰርያ የማያወድቁ)",
+   "name": {
+    "en": "'Like' before a noun",
+    "ti": "ቅድሚ ስም ዝመጽእ 'ከም'",
+    "am": "ከስም በፊት የሚገባ 'እንደ'"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 17,
+     "text": "፫ አንቀጽ የሚያስቀሩ (ማእሰርያ የማያወድቁ)፣"
+    },
+    {
+     "type": "text",
+     "en": "The third group is followed by a noun, not a verb, so no ማእሰርያ falls: the sentence's main verb stays its ማእሰርያ. As with ወደ, the particle is labelled እንደ መንጸ (መንጸርያ, pointing at the noun) and the noun after it carries the particle's name and ወደ (ምስወደ, ጽላወደ, ኣያተወደ …), the ወደቀበት.\n\nMost of these particles are nouns in the construct form: አርአያ 'the likeness of', አምሳለ 'the image of', ጽላሎተ 'the shadow of', መዋዕለ 'the days of'. That is why they come to mean 'like'.",
+     "ti": "እቲ ሳልሳይ ጉጅለ ስም እምበር ግሲ ኣይስዕቦን፣ ስለዚ ማእሰርያ ኣይወድቕን፦ ቀንዲ ግሲ ናይቲ ሓረግ ማእሰርያ ኮይኑ ይጸንሕ። ከምቲ ኣብ ወደ፣ እቲ መስተዋድድ 'እንደ መንጸ' (መንጸርያ፣ ናብቲ ስም ዘመልክት) ይምለኸት፣ ድሕሪኡ ዘሎ ስም ድማ ስም እቲ መስተዋድድን ወደን ይሕዝ (ምስወደ፣ ጽላወደ፣ ኣያተወደ …)፤ ወደቀበት እዩ።\n\nመብዛሕትኦም እዞም መስተዋድዳት ኣብ ዝተሓላለኸ ቅርጺ ዘለዉ ስማት እዮም፦ አርአያ 'ኣርኣያ ናይ'፣ አምሳለ 'ምስሊ ናይ'፣ ጽላሎተ 'ጽላሎት ናይ'፣ መዋዕለ 'መዓልታት ናይ'። ስለዚ እዮም 'ከም' ዝብል ትርጉም ዝህቡ።",
+     "am": "ሦስተኛው ክፍል ስም እንጂ ግስ አይከተለውም፤ ስለዚህ ማእሰርያ አይወድቅም፦ የዓረፍተ ነገሩ ዋና ግስ ማእሰርያ ሆኖ ይቀራል። እንደ ወደ፣ አገባቡ 'እንደ መንጸ' (መንጸርያ፣ ስሙን የሚጠቁም) ይመለከታል፤ ከኋላው ያለው ስም ደግሞ የአገባቡን ስምና ወደን ይይዛል (ምስወደ፣ ጽላወደ፣ ኣያተወደ …)፤ ወደቀበት ነው።\n\nአብዛኞቹ እነዚህ አገባቦች በዘርፍ መልክ ያሉ ስሞች ናቸው፦ አርአያ 'የ… አርአያ'፣ አምሳለ 'የ… አምሳል'፣ ጽላሎተ 'የ… ጥላ'፣ መዋዕለ 'የ… ዘመን'። ለዚህ ነው 'እንደ' የሚል ትርጉም የሚሰጡት።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "አርአያ -",
+       "printed": "አርአያ<sup>እንደ መንጸ</sup>ኤርምያስ<sup>አርኣ</sup> <sup>ወደ</sup>ተወግረ<sup>ማእ</sup>እስጢፋኖስ<sup>ባቤ</sup>",
+       "am": "እስጢፋኖስ እንደ ኤርምያስ ተመታ",
+       "en": "Stephen was stoned like Jeremiah."
+      },
+      {
+       "lead": "አምሳለ -",
+       "printed": "ገሠጸ<sup>ማእ</sup>ባሕረ<sup>ተደ</sup>ኤዎስጣቴዎስ<sup>ባቤ</sup>አምሳለ<sup>እንደ መንጸ</sup> ሙሴ",
+       "am": "ኤዎጣቴዎስ እንደ ሙሴ ባሕርን ቀጣ",
+       "en": "Ewostatewos rebuked the sea like Moses.",
+       "issue": "34"
+      },
+      {
+       "lead": "ጽላሎተ -",
+       "printed": "መሀረ<sup>ማእ</sup>ጳውሎስ<sup>ባቤ</sup>ጽላሎተ<sup>እንደመንጸ</sup>ጴጥሮስ<sup>ጽላወደ</sup>",
+       "am": "ጳውሎስ እንደ ጴጥሮስ አስተማረ",
+       "en": "Paul taught like Peter."
+      },
+      {
+       "lead": "ኣያተ -",
+       "printed": "ኣያተ<sup>እንደመንጸ</sup>አዕናቍ<sup>ኣያተወደ</sup>እለ<sup>የኣዕ ቅ</sup>ተስክዓ<sup>አንቀ</sup>",
+       "am": "እንደ ተደረደሩ ዕንቆች",
+       "en": "like jewels set in a row"
+      },
+      {
+       "printed": "ጽድቅ<sup>ባቤ</sup>በ<sup>እንደ መንጸ</sup>ታ<sup>በወደ</sup>የዓውደከ<sup>ማእ</sup>",
+       "am": "ጽድቅ እንደ ወልታ ይከባሃል",
+       "en": "Righteousness will surround you like a shield.",
+       "issue": "29"
+      },
+      {
+       "lead": "መዋዕለ -",
+       "printed": "መዋዕለ<sup>መንጸ</sup>ጊዜሁ<sup>መዋወደ</sup>",
+       "am": "እንደ ግዜው",
+       "en": "according to its time"
+      },
+      {
+       "lead": "ለ -",
+       "printed": "ጽድቅ<sup>ባቤ</sup>ትኵነኒ<sup>ማእ</sup>ለ<sup>መንጸ</sup>ጸሪቀ<sup>አንቀ</sup>ትክቶ<sup>ዘር</sup>",
+       "am": "እውነት እንደ ደመ መርገም ትሁነኝ",
+       "en": "Let my righteousness be to me like a soiled rag.",
+       "question": "agebab-wede-inde-6"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the በ example the noun is printed ታ alone; p26 has the same sentence with ወልታ 'shield', which the Amharic also gives (issue 29). The book's ምስለ example (ወንፌኑ ለኪ ፍሥሐ ምስለ ገብርኤል መልኣክ, 'like the angel Gabriel we send you joy') is not shown word by word here: one of its labels, የንፌተደ, abbreviates ወንፌኑ without its ወ and cannot be read by the page; its particle label is also printed እንድደ መንጸ, a slip for እንደ መንጸ, and its Amharic 'we praise you' does not follow the Ge'ez. The Amharic of the አምሳለ example writes ኤዎጣቴዎስ for ኤዎስጣቴዎስ (issue 34). All are kept as printed.",
+     "ti": "ኣብቲ ናይ በ ኣብነት እቲ ስም 'ታ' በይኑ እዩ ተጻሒፉ፤ ኣብ ገጽ 26 ሓደ ዓይነት ሓረግ ምስ 'ወልታ' (ዋልታ) ኣሎ፣ እቲ ኣምሓርኛ'ውን ወልታ ይብል (ጉዳይ 29)። እቲ ናይ ምስለ ኣብነት (ወንፌኑ ለኪ ፍሥሐ ምስለ ገብርኤል መልኣክ፣ 'ከም ገብርኤል መልኣኽ ሓጎስ ንሰደልኪ') ኣብዚ ቃል ብቓል ኣይቀረበን፦ ሓደ ካብ ምልክታቱ 'የንፌተደ' ንወንፌኑ ብዘይ ወ የሕጽሮ፣ እዚ ገጽ ድማ ከንብቦ ኣይክእልን። ምልክት እቲ መስተዋድድ'ውን 'እንድደ መንጸ' ተጻሒፉ፣ ጌጋ ናይ 'እንደ መንጸ' እዩ፤ እቲ ኣምሓርኛ 'ነመስግነኪ' ድማ ምስቲ ግእዝ ኣይሰማማዕን። ናይ አምሳለ ኣምሓርኛ ንኤዎስጣቴዎስ 'ኤዎጣቴዎስ' ይጽሕፍ (ጉዳይ 34)። ኩሎም ከምቲ ዝተጻሕፉ ተሓዲጎም።",
+     "am": "በበ ምሳሌ ስሙ 'ታ' ብቻ ሆኖ ታትሟል፤ በገጽ 26 ያው ዓረፍተ ነገር ከ'ወልታ' ጋር አለ፣ አማርኛውም ወልታ ይላል (ጉዳይ 29)። የምስለ ምሳሌ (ወንፌኑ ለኪ ፍሥሐ ምስለ ገብርኤል መልኣክ፣ 'እንደ ገብርኤል መልአክ ደስታን እንልክልሻለን') እዚህ ቃል በቃል አልቀረበም፦ ከምልክቶቹ አንዱ 'የንፌተደ' ወንፌኑን ያለ ወ ያሳጥረዋል፣ ገጹም ሊያነበው አይችልም። የአገባቡ ምልክትም 'እንድደ መንጸ' ተብሎ ታትሟል፣ የ'እንደ መንጸ' ስሕተት ነው፤ አማርኛው 'እናመሰግንሻለን' ደግሞ ከግእዙ ጋር አይስማማም። የአምሳለ ምሳሌ አማርኛ ኤዎስጣቴዎስን 'ኤዎጣቴዎስ' ብሎ ይጽፋል (ጉዳይ 34)። ሁሉም እንደ ታተሙ ተትተዋል።"
+    }
+   ]
+  },
+  {
+   "id": "inde-verbal-noun",
+   "title": "ሳቢዘር፣ አርእስት ንኡስ አንቀጽ",
+   "name": {
+    "en": "'Like' from a verbal noun",
+    "ti": "'ከም' ካብ ግሳዊ ስም",
+    "am": "'እንደ' ከግስ ስም"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The book ends the list with two kinds of verbal noun. A ሳቢ ዘር (like ምትረተ, 'the cutting of') or an አርእስት / ንኡስ አንቀጽ (ተመትሮ, ተመትሮተ) placed before a noun, with the main verb from the same root, gives 'in the way that X was …'. Here the verbal noun itself is the መንጸርያ, and the noun after it is its ተደራጅ.",
+     "ti": "እቲ መጽሓፍ ነቲ ዝርዝር ብክልተ ዓይነት ግሳዊ ስም ይዛዝሞ። ሳቢ ዘር (ከም ምትረተ፣ 'ምቑራጽ ናይ') ወይ አርእስት / ንኡስ አንቀጽ (ተመትሮ፣ ተመትሮተ) ቅድሚ ስም ምስ ዝኣቱ፣ ቀንዲ ግሲ ድማ ካብቲ ሓደ ሱር ምስ ዝኸውን፣ 'ከምቲ እቲ … ዝተ… ' ዝብል ትርጉም ይህብ። ኣብዚ እቲ ግሳዊ ስም ባዕሉ መንጸርያ እዩ፣ እቲ ድሕሪኡ ዘሎ ስም ድማ ተደራጊኡ እዩ።",
+     "am": "መጽሐፉ ዝርዝሩን በሁለት ዓይነት የግስ ስም ይዘጋል። ሳቢ ዘር (እንደ ምትረተ፣ 'የ… አቈራረጥ') ወይም አርእስት / ንኡስ አንቀጽ (ተመትሮ፣ ተመትሮተ) ከስም በፊት ሲገባ፣ ዋናው ግስም ከዚያው ሥር ሲሆን 'X እንደ ተ… ' የሚል ትርጉም ይሰጣል። እዚህ የግስ ስሙ ራሱ መንጸርያ ነው፤ ከኋላው ያለው ስም ደግሞ ተደራጊው ነው።"
+    },
+    {
+     "type": "examples",
+     "page": 17,
+     "items": [
+      {
+       "lead": "ሳቢዘር -",
+       "printed": "ተመትረ<sup>ማእ</sup>ጊዮርጊስ<sup>ባቤ</sup>ምትረተ<sup>መንጸ</sup>ጳውሎስ<sup>ተደ</sup>",
+       "am": "ጊዮርጊስ እንደ ጳውሎስ ኣቈራረጥ ተቈረጠ",
+       "en": "George was beheaded the way Paul was beheaded."
+      },
+      {
+       "lead": "አርእስት ንኡስ አንቀጽ",
+       "printed": "ተመትረ<sup>ማእ</sup>ጊዮርጊስ<sup>ባቤ</sup>ተመትሮ(ተመትሮተ)<sup>እንደ መንጸ</sup>ጳውሎስ<sup>ተደ</sup>",
+       "am": "ጊዮርጊስ እንደ ጳውሎስ መቈረጥ ተቈረጠ",
+       "en": "George was beheaded as Paul was beheaded."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 17,
+     "text": "ገቢርና ተገብሮ የሚከቱ አንቅጾች በምሉ እንደ ይሆናሉ፣ ሰብኡ ፣ መጌዱ ፣ ከበሮ ፣ ፈላሲ ፣ መሰንቆ በምሉ “እንደ” ያወጣሉ ።"
+    },
+    {
+     "type": "text",
+     "en": "As with ወደ, the lesson closes with a rule about words that take both ገቢር and ተገብሮ: all of them can give እንደ. The book names ሰብኡ, መጌዱ, ከበሮ, ፈላሲ and መሰንቆ. It gives no sentence to show how, so how these words carry 'like' is asked in agebab-wede-inde-2.",
+     "ti": "ከምቲ ኣብ ወደ፣ እዚ ትምህርቲ ብዛዕባ ንገቢርን ተገብሮን ዝሕዙ ቃላት ብዝገልጽ ሕጊ ይዛዘም፦ ኩሎም 'እንደ' ክህቡ ይኽእሉ። እቲ መጽሓፍ ሰብኡ፣ መጌዱ፣ ከበሮ፣ ፈላሲን መሰንቆን ይጠቅስ። ኣብነታዊ ሓረግ ስለ ዘይሃበ፣ እዞም ቃላት ብኸመይ 'ከም' ከም ዝህቡ ኣብ agebab-wede-inde-2 ተሓቲቱ ኣሎ።",
+     "am": "እንደ ወደ ሁሉ፣ ትምህርቱ ገቢርንና ተገብሮን ስለሚይዙ ቃላት በሚናገር ሕግ ይዘጋል፦ ሁሉም 'እንደ' ሊሰጡ ይችላሉ። መጽሐፉ ሰብኡ፣ መጌዱ፣ ከበሮ፣ ፈላሲና መሰንቆን ይጠቅሳል። ምሳሌ ዓረፍተ ነገር ስላልሰጠ፣ እነዚህ ቃላት 'እንደ'ን እንዴት እንደሚሰጡ በagebab-wede-inde-2 ተጠይቋል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "agebab-wede-inde-1",
+  "agebab-wede-inde-2",
+  "agebab-wede-inde-3",
+  "agebab-wede-inde-4",
+  "agebab-wede-inde-5",
+  "agebab-wede-inde-6"
+ ]
+}
