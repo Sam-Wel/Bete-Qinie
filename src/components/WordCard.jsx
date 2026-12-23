@@ -4,7 +4,7 @@ import { useWindowDimensions } from "../hooks/useWindowDimensions";
 import { router } from "expo-router";
 import { useAuth } from "../context/AuthContext";
 import { useWordProgress } from "../context/WordProgressContext";
-import { LexiconHeads, LexiconSection } from "./LexiconSection";
+import { LexiconHeads, LexiconSection, WordKind } from "./LexiconSection";
 import { Meanings } from "./Meanings";
 import { useLexicon, useLexiconWord } from "../hooks/useLexicon";
 import { dayVerse, headMarks, headTableWord, meaningItems, withHeadTable } from "../lib/lexicon";
@@ -113,6 +113,8 @@ export function WordCard({ word, tag = "ግዕዝ", geezId, meanings, examples =
       {lex.words.length ? (
         <LexiconHeads entries={lex.words} selected={entry} onSelect={setEntry} />
       ) : null}
+
+      {tag === "ግዕዝ" ? <WordKind word={shownWord} /> : null}
 
       <Meanings key={`${word}-${shownWord?.id ?? ""}-${openAt}`} items={items} open={openAt} />
 

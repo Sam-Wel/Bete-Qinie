@@ -24,6 +24,8 @@ import {
   linkToBank,
   pickBalanced,
   isDailyLimit,
+  wordKind,
+  isDraft,
 } from "../src/lib/lexicon.js";
 
 // A slice of the real data-v0.3.0 release (all 8 heads, words the verbs fixture
@@ -244,4 +246,33 @@ test("meaningItems: the book's senses, then the app's meanings no sense gives", 
     { n: 1, gloss: { ti: "ለበጠ፣ ሸለመ", am: "", en: "cover" }, examples: [], app: false },
   ]);
   assert.deepEqual(meaningItems([], {}), []);
+});
+
+test("wordKind: pos, roots and draft for a non-verb; null for a verb", () => {
+  const noun = {
+    heads: [],
+    senses: [
+      {
+        n: 1,
+        gloss: { am: [{ text: "ቂል", draft: true }], ti: [], en: [] },
+        pos: "adjective",
+        root: [{ id: "abda", headword: "አብደ" }],
+        draft: true,
+      },
+    ],
+  };
+  assert.deepEqual(wordKind(noun), { pos: "adjective", roots: [{ id: "abda", headword: "አብደ" }], draft: true });
+  assert.equal(wordKind({ heads: [{ class: "ቀተለ" }], senses: noun.senses }), null);
+  assert.equal(wordKind({ heads: [], senses: [{ n: 1, gloss: {} }] }), null);
+  assert.deepEqual(wordKind({ heads: [], senses: [{ pos: "noun", gloss: {} }] }), { pos: "noun", roots: [], draft: false });
+});
+
+test("meaningItems marks draft meanings, leaves verbs unchanged", () => {
+  const [a, b] = meaningItems([
+    { n: 1, gloss: { am: [{ text: "ቂል", draft: true }] } },
+    { n: 2, gloss: { am: [{ text: "ሰው" }] } },
+  ]);
+  assert.equal(a.draft, true);
+  assert.ok(!("draft" in b));
+  assert.equal(isDraft({ gloss: { en: [{ text: "x", draft: true }] } }), true);
 });

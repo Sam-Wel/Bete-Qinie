@@ -97,6 +97,26 @@ const meaningKey = (text) =>
     .replace(/[\s()[\]፣፤,;:.!?\-–—]/g, "");
 const glossText = (list, lang) =>
   [...new Set((list || []).map((g) => clean(typeof g === "string" ? g : g?.text)).filter(Boolean))].join(lang === "en" ? ", " : "፣ ");
+// A sense is a draft (Claude's meaning, not yet checked) when it or any of its glosses says so.
+export const isDraft = (sense) =>
+  Boolean(sense?.draft) || MEANING_LANGS.some((l) => (sense?.gloss?.[l] || []).some((g) => g && typeof g === "object" && g.draft));
+
+// The parts of speech the non-verb words carry (i18n keys pos.<name>).
+export const POS_LIST = ["noun", "adjective", "adverb", "phrase", "numeral", "pronoun", "preposition", "particle", "conjunction"];
+
+// A non-verb word (no heads, senses with a part of speech): { pos, roots: [{ id, headword }],
+// draft }. null for verbs and anything else, so verbs display as before.
+export function wordKind(word) {
+  if (!word || (word.heads || []).length) return null;
+  const senses = word.senses || [];
+  const pos = senses.map((s) => s?.pos).find((p) => POS_LIST.includes(p));
+  if (!pos) return null;
+  const roots = [];
+  for (const s of senses)
+    for (const r of s?.root || []) if (r?.headword && !roots.some((x) => x.headword === r.headword)) roots.push({ id: r.id ?? null, headword: r.headword });
+  return { pos, roots, draft: senses.some(isDraft) };
+}
+
 export function meaningItems(senses = [], app = {}) {
   const items = (senses || [])
     .map((s, i) => ({
@@ -104,6 +124,7 @@ export function meaningItems(senses = [], app = {}) {
       gloss: Object.fromEntries(MEANING_LANGS.map((l) => [l, glossText(s.gloss?.[l], l)])),
       examples: s.examples || [],
       app: false,
+      ...(isDraft(s) ? { draft: true } : {}),
     }))
     .filter((it) => MEANING_LANGS.some((l) => it.gloss[l]) || it.examples.length);
   const known = new Set();

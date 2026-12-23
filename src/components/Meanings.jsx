@@ -110,6 +110,7 @@ export function Meanings({ items, open: firstOpen = 0 }) {
                 {it.app ? <Text style={styles.appTag}>{`${t("lex.fromApp")}  `}</Text> : null}
                 <LangTag lang={g.lang} chosen={lang} />
                 {g.text}
+                {it.draft ? <Text style={styles.draftTag}>{`  ${t("lex.draft")}`}</Text> : null}
               </Text>
               {opens ? (
                 <View style={styles.count}>
@@ -162,6 +163,7 @@ const styles = StyleSheet.create({
   gloss: { flex: 1, fontFamily: fontFamily.ethiopicRegular, fontSize: 18, lineHeight: 27, color: colors.textPrimary },
   glossLatin: { fontFamily: fontFamily.latinRegular, fontSize: 17 },
   appTag: { fontFamily: fontFamily.ethiopicBold, fontSize: 11, color: colors.success },
+  draftTag: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, color: colors.textMuted },
   langTag: { fontFamily: fontFamily.ethiopicBold, fontSize: 11, color: colors.accentDark },
   count: { flexDirection: "row", alignItems: "center", gap: 2 },
   countText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, color: colors.primaryDark },

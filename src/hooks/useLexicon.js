@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { supabase } from "../lib/supabaseClient";
-import { buildLexicon, isDailyLimit, wordFromRow } from "../lib/lexicon";
+import { buildLexicon, isDailyLimit, wordFromRow, wordKind } from "../lib/lexicon";
 import { useAuth } from "../context/AuthContext";
 import { HOUR, onResume } from "../lib/appResume";
 
@@ -202,7 +202,8 @@ export function useLexiconWordOfDay() {
     supabase.rpc("lexicon_word_of_day", { p_day: day }).then(({ data, error }) => {
       // Kept after success, and after the errors that last (no such function yet, the day's
       // cap): not asked again this session. Others, a refusal too, are asked again next time.
-      const found = error ? [] : (data || []).map(wordFromRow);
+      // Verbs only: the word of the day is a verb with its head (the book's nouns have none).
+      const found = error ? [] : (data || []).map(wordFromRow).filter((w) => !wordKind(w));
       if (!error || error.code === "PGRST202" || isDailyLimit(error)) dayMemory.set(day, found);
       if (found.length) wordMemory.set(found[0].headword, found);
       if (!cancelled) setWords(found);

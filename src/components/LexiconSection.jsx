@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useRouter } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useLexiconWord } from "../hooks/useLexicon";
-import { formParts, headMarks, meaningItems } from "../lib/lexicon";
+import { formParts, headMarks, meaningItems, wordKind } from "../lib/lexicon";
 import { useGameLanguage } from "../hooks/useGameLanguage";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
@@ -90,6 +90,18 @@ function FormsPanel({ word }) {
   );
 }
 
+// A non-verb word's part of speech and its root verb(s) ("ስም · ሱሩ፡ አብደ"). Nothing for verbs.
+export function WordKind({ word }) {
+  const t = useT();
+  const kind = wordKind(word);
+  if (!kind) return null;
+  const pos = t(`pos.${kind.pos}`);
+  const line = kind.roots.length
+    ? t("lex.rootLine", { pos, root: kind.roots.map((r) => r.headword).join("፣ ") })
+    : pos;
+  return <Text style={styles.kind}>{line}</Text>;
+}
+
 // The first forms of a word's ርባታ, for the closed button (ይቄድስ · ይቀድስ · ቀዲሶ).
 function preview(word) {
   const seen = new Set([word.headword]);
@@ -109,6 +121,8 @@ function LexiconWord({ word, look, formsOpen = false }) {
   const t = useT();
   const [open, setOpen] = useState(formsOpen);
   const hint = preview(word);
+  // Nouns, adjectives and the rest have no ርባታ: no button, no empty panel.
+  if (wordKind(word) && !(word.forms || []).length && !word.bookForms?.length) return null;
   return (
     <View style={styles.word}>
       {word.openQuestions.length ? <Text style={styles.note}>{t("lex.checking")}</Text> : null}
@@ -171,6 +185,7 @@ export function LexiconSection({ word, look, formsOpen, lex, selected }) {
     <View style={styles.section}>
       <OrnamentDivider />
       {lex ? null : <LexiconHeads entries={matches} selected={index} onSelect={setPick} single />}
+      {lex ? null : <WordKind word={entry} />}
       {lex ? null : <Meanings key={`m-${entry.id}`} items={meaningItems(entry.senses)} />}
       <LexiconWord key={entry.id} word={entry} look={look} formsOpen={formsOpen} />
     </View>
@@ -180,6 +195,7 @@ export function LexiconSection({ word, look, formsOpen, lex, selected }) {
 const styles = StyleSheet.create({
   section: { gap: spacing.sm },
   word: { gap: spacing.md },
+  kind: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, color: colors.textSecondary },
   heads: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: 6, marginTop: -spacing.xs },
   chip: {
     flexDirection: "row",
