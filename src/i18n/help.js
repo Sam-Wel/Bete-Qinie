@@ -15,6 +15,23 @@ const guide = (route, title, points, withFocus = false) => ({
 });
 
 export const HELP_TEXT = {
+  ...guide("dictionary", { en: "Dictionary", ti: "መዝገበ ቃላት", am: "መዝገበ ቃላት" }, {
+    en: [
+      "Type a word in ግዕዝ, ትግርኛ, አማርኛ or English to find the ግዕዝ word and its meanings.",
+      "For a verb, the card shows its head (ርእስ) and a ርባታ button that opens its forms.",
+      "Save to ቀጸላ puts a word into your reviews.",
+    ],
+    ti: [
+      "ናይ ግዕዝ ቃልን ትርጉማቱን ንምርካብ፡ ቃል ብግዕዝ፡ ብትግርኛ፡ ብኣምሓርኛ ወይ ብእንግሊዝኛ ጽሓፉ።",
+      "ግሲ እንተኾይኑ፡ እታ ካርድ ርእሱን ኣገባብ ርባታኡ ዝኸፍት መጠወቒ «ርባታ»ን ተርኢ።",
+      "«ኣብ ቀጸላ ኣቐምጡ» ነቲ ቃል ናብ ምድጋምኩም የእትዎ።",
+    ],
+    am: [
+      "የግዕዝ ቃሉንና ትርጉሞቹን ለማግኘት ቃሉን በግዕዝ፣ በትግርኛ፣ በአማርኛ ወይም በእንግሊዝኛ ይጻፉ።",
+      "ግስ ከሆነ ካርዱ ርእሱን እና ርባታውን የሚከፍት «ርባታ» ቁልፍ ያሳያል።",
+      "«በቀጸላ ያስቀምጡ» ቃሉን ወደ መከለሻዎ ያስገባል።",
+    ],
+  }),
   ...guide("verb-roots", { en: "ግሲ · Verbs", ti: "ግሲ · ግሲታት", am: "ግሲ · ግሶች" }, {
     en: ["Every verb, grouped by its last letter. Pick a letter, then a verb, to open its card.", "Use the filter to find a verb fast."],
     ti: ["ኩሎም ግሲታት ብናይ መወዳእታ ፊደሎም ተጠርኒፎም ኣለዉ። ካርዱ ንምኽፋት ፊደል፡ ድሕሪኡ ግሲ ምረጹ።", "ግሲ ቀልጢፍኩም ንምርካብ እቲ መጻረዪ ተጠቐሙ።"],
