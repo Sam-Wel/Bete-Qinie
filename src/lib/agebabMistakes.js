@@ -44,3 +44,23 @@ export function makeStore(storage, userId) {
     save: (progress) => storage.setItem(key, JSON.stringify(progress)).catch(() => {}),
   };
 }
+
+// two copies of one learner's progress (this device, the account) into one: the union of the mistakes
+// (a record seen twice keeps the later missedAt, or at equal times the higher streak) and, per lesson,
+// the better best score
+export function mergeProgress(a, b) {
+  const mistakes = new Map();
+  for (const m of [...(a?.mistakes || []), ...(b?.mistakes || [])]) {
+    const old = mistakes.get(m.id);
+    if (!old || (m.missedAt || 0) > (old.missedAt || 0) || ((m.missedAt || 0) === (old.missedAt || 0) && (m.streak || 0) > (old.streak || 0))) mistakes.set(m.id, m);
+  }
+  const best = { ...(a?.best || {}) };
+  for (const [lesson, r] of Object.entries(b?.best || {})) {
+    const old = best[lesson];
+    if (!old || r.score / r.total > old.score / old.total || (r.score / r.total === old.score / old.total && (r.at || 0) > (old.at || 0))) best[lesson] = r;
+  }
+  return { mistakes: [...mistakes.values()], best };
+}
+
+const canon = (p) => JSON.stringify({ m: [...(p?.mistakes || [])].sort((x, y) => (x.id < y.id ? -1 : 1)), b: Object.entries(p?.best || {}).sort(([x], [y]) => (x < y ? -1 : 1)) }, (k, v) => (v && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1))) : v));
+export const sameProgress = (a, b) => canon(a) === canon(b);

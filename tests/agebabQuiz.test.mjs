@@ -1,14 +1,23 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import test from "node:test";
 import assert from "node:assert/strict";
-import { allQuestions, buildQuiz, buildReview } from "../src/lib/agebabQuiz.js";
-import { applyAnswer, applyScore, emptyProgress, makeStore, storageKey } from "../src/lib/agebabMistakes.js";
+import { allQuestions, buildQuiz, buildReview, shortMeaning, MIN_QUESTIONS } from "../src/lib/agebabQuiz.js";
+import { applyAnswer, applyScore, emptyProgress, makeStore, mergeProgress, sameProgress, storageKey } from "../src/lib/agebabMistakes.js";
 
 const root = new URL("..", import.meta.url);
 const json = (p) => JSON.parse(readFileSync(new URL(p, root), "utf8"));
 const lesson = json("public/agebab/maesarya.json");
 const glossary = json("src/data/agebab.json");
 const seeded = (seed) => () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+
+const shownIn = (v, l) => (typeof v === "string" ? v : v?.[l] || v?.en || "");
+function assertDistinctShown(q) {
+  for (const l of ["en", "ti", "am"]) {
+    const shown = q.choices.map((c) => shownIn(q.display[c], l));
+    assert.equal(new Set(shown).size, 4, `${q.id} (${l}): ${shown.join(" | ")}`);
+  }
+}
+const lessonIds = readdirSync(new URL("public/agebab/", root)).filter((f) => f.endsWith(".json")).map((f) => f.replace(".json", ""));
 
 test("a quiz has 10 questions, about half of them labels", () => {
   const qs = buildQuiz(lesson, glossary, { n: 10, rng: seeded(1) });
@@ -23,9 +32,7 @@ test("every question has 4 distinct choices and its answer is one of them", () =
       assert.equal(q.choices.length, 4, q.id);
       assert.equal(new Set(q.choices).size, 4, q.id);
       assert.ok(q.choices.includes(q.answer), q.id);
-      // distinct as shown, too: no two choices read the same
-      const shown = q.choices.map((c) => JSON.stringify(q.kind === "term" ? q.display[c].en : q.display[c]));
-      assert.equal(new Set(shown.map((s) => (q.kind === "table" ? JSON.parse(s)?.en ?? s : s))).size, 4, q.id);
+      assertDistinctShown(q);
     }
   }
 });
@@ -96,4 +103,103 @@ test("the store keeps progress under a key per user, and 'anon' without one", as
   await a.save(applyScore(emptyProgress(), "maesarya", 7, 10));
   assert.equal((await a.load()).best.maesarya.score, 7);
   assert.deepEqual(await makeStore(storage, undefined).load(), emptyProgress());
+});
+
+test("short meanings stop at the first clause, within about 70 characters", () => {
+  assert.equal(shortMeaning("The binder: the word that ties the sentence together."), "The binder");
+  assert.equal(shortMeaning("a verb in the past; also a command"), "a verb in the past");
+  assert.equal(shortMeaning("One thing. Another thing."), "One thing");
+  assert.equal(shortMeaning("The sign (see p9) that marks it"), "The sign");
+  const long = shortMeaning("word ".repeat(30));
+  assert.ok(long.length <= 70 && !long.endsWith(" ") && long.split(" ").every((w) => w === "word"));
+  assert.equal(shortMeaning("ማእሰርያ ነቲ ሓረግ ዝኣስር ቃል እዩ፤ ብዛዕባ ባለቤት"), "ማእሰርያ ነቲ ሓረግ ዝኣስር ቃል እዩ");
+});
+
+test("term choices show the short meaning, keep the full one, and come from the same group first", () => {
+  const byId = Object.fromEntries(glossary.terms.map((t) => [t.id, t]));
+  for (let seed = 1; seed <= 10; seed++) {
+    for (const q of allQuestions(lesson, glossary, seeded(seed)).term) {
+      assert.ok(q.display[q.answer].en.length <= 70, q.id);
+      assert.equal(q.detail[q.answer].en, byId[q.answer].en);
+      const group = byId[q.answer].group;
+      const groupMates = glossary.terms.filter((t) => t.group === group && !q.choices.includes(t.id)).length + q.choices.filter((c) => byId[c].group === group).length;
+      // when the group has at least 4 terms, all choices are from it
+      if (groupMates >= 4 && glossary.terms.filter((t) => t.group === group).length >= 8) {
+        assert.ok(q.choices.filter((c) => byId[c].group === group).length >= 3, q.id);
+      }
+    }
+  }
+});
+
+test("table choices come from the same table and column", () => {
+  const qs = allQuestions(lesson, glossary, seeded(2)).table;
+  assert.ok(qs.length > 0);
+  for (const q of qs) {
+    const [, si, bi] = q.id.match(/:tb(\d+)\.(\d+)\.\d+:table$/);
+    for (const c of q.choices) assert.ok(c.startsWith("r") && lesson.sections[si].blocks[bi].rows[Number(c.slice(1))], q.id);
+  }
+});
+
+test("meaning choices use the book's Tigrinya or Amharic where there is one, else English", () => {
+  const item = (en, extra) => ({ en, page: 1, words: [{ w: "a" }, { w: "b" }], ...extra });
+  const l = { id: "m", sections: [{ blocks: [{ type: "examples", items: [item("one", { ti_book: "ሓደ", am: "አንድ" }), item("two", { am: "ሁለት" }), item("three"), item("four", { ti_book: "ኣርባዕተ" })] }] }] };
+  const q = allQuestions(l, glossary, seeded(1)).meaning.find((x) => x.answer === "one");
+  assert.deepEqual(q.display.one, { en: "one", ti: "ሓደ", am: "አንድ" });
+  assert.deepEqual(q.display.two, { en: "two", ti: "two", am: "ሁለት" });
+  assert.deepEqual(q.display.three, { en: "three", ti: "three", am: "three" });
+});
+
+test("label choices prefer labels of the same kind", () => {
+  const w = (label, t) => ({ w: "x", label, parts: [{ t }] });
+  const ex = (...words) => ({ en: "e", page: 1, words });
+  const l = { id: "k", sections: [{ blocks: [{ type: "examples", items: [
+    ex(w("ማእ", "maesarya"), w("ባቤ", "balebet"), w("ሰምዕ", "sem")),
+    ex(w("ሰምዕ", "sem"), w("ወርቅ", "werq"), w("ማእ", "maesarya")),
+    ex(w("ለ", "le"), w("በ", "be"), w("ቦ", "bo"), w("ማእ", "maesarya")),
+  ] }] }] };
+  const g = { terms: [{ id: "maesarya", group: "role" }, { id: "balebet", group: "role" }, { id: "sem", group: "role" }, { id: "werq", group: "role" }, { id: "le", group: "particle" }, { id: "be", group: "particle" }, { id: "bo", group: "particle" }] };
+  for (let seed = 1; seed <= 10; seed++) {
+    const q = allQuestions(l, g, seeded(seed)).label.find((x) => x.answer === "ባቤ");
+    assert.deepEqual([...q.choices].sort(), ["ማእ", "ባቤ", "ሰምዕ", "ወርቅ"].sort());
+  }
+});
+
+test("every lesson builds a valid quiz or is skipped cleanly", () => {
+  const withQuiz = [];
+  for (const id of lessonIds) {
+    const les = json(`public/agebab/${id}.json`);
+    let total = 0;
+    for (let seed = 1; seed <= 8; seed++) {
+      const all = Object.values(allQuestions(les, glossary, seeded(seed))).flat();
+      total = all.length;
+      for (const q of all) {
+        assert.equal(new Set(q.choices).size, 4, q.id);
+        assert.ok(q.choices.includes(q.answer), q.id);
+        assertDistinctShown(q);
+      }
+      const quiz = buildQuiz(les, glossary, { n: 10, rng: seeded(seed) });
+      assert.equal(quiz.length, Math.min(10, all.length), id);
+      assert.equal(new Set(quiz.map((q) => q.id)).size, quiz.length, id);
+    }
+    if (total >= MIN_QUESTIONS) withQuiz.push(`${id}:${Math.min(10, total)}/${total}`);
+  }
+  assert.equal(lessonIds.length, 34);
+  console.log(`# ${withQuiz.length} of ${lessonIds.length} lessons get a quiz (quiz size/available): ${withQuiz.join(" ")}`);
+  assert.ok(withQuiz.length > 0);
+});
+
+test("merging progress: union of mistakes, newer record wins, best scores are the max", () => {
+  const m = (id, missedAt, streak) => ({ id, lesson: "l", kind: "label", answer: "a", wrongChoice: "b", missedAt, streak });
+  const a = { mistakes: [m("1", 5, 0), m("2", 9, 0), m("4", 3, 1)], best: { l: { score: 5, total: 10, at: 1 }, k: { score: 9, total: 10, at: 1 } } };
+  const b = { mistakes: [m("1", 7, 0), m("2", 9, 1), m("3", 1, 0)], best: { l: { score: 8, total: 10, at: 2 } } };
+  const r = mergeProgress(a, b);
+  const get = (id) => r.mistakes.find((x) => x.id === id);
+  assert.equal(r.mistakes.length, 4);
+  assert.equal(get("1").missedAt, 7);
+  assert.equal(get("2").streak, 1);
+  assert.equal(r.best.l.score, 8);
+  assert.equal(r.best.k.score, 9);
+  assert.ok(sameProgress(mergeProgress(a, b), mergeProgress(b, a)));
+  assert.ok(!sameProgress(r, a));
+  assert.deepEqual(mergeProgress(emptyProgress(), emptyProgress()), emptyProgress());
 });

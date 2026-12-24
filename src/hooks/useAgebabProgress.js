@@ -1,11 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useAuth } from "../context/AuthContext";
-import { applyAnswer, applyScore, emptyProgress, makeStore } from "../lib/agebabMistakes";
+import { supabase } from "../lib/supabaseClient";
+import { applyAnswer, applyScore, emptyProgress, makeStore, mergeProgress, sameProgress } from "../lib/agebabMistakes";
+
+const TABLE = "agebab_progress";
+const SAVE_DELAY = 1500;
 
 // { mistakes, best, loaded, answer(q, choice, {review}), finish(lesson, score, total) }
-// Today it lives on this device, under the signed-in user's id (or "anon"); to sync to an account,
-// swap makeStore for one that talks to the server: this interface stays the same.
+// Always kept on this device, under the signed-in user's id (or "anon"). Signed in, it is also saved to
+// Supabase (agebab_progress, one row per user) and merged on load. If that table is missing (supabase/agebab_progress.sql
+// not run yet) or the network fails, it stays on the device only, without a word.
 export function useAgebabProgress() {
   const { user } = useAuth();
   const userId = user?.id;
@@ -13,26 +18,66 @@ export function useAgebabProgress() {
   const [progress, setProgress] = useState(emptyProgress());
   const [loaded, setLoaded] = useState(false);
   const ref = useRef(progress);
+  const remote = useRef(false); // the account table answered, so saves go to it
+  const timer = useRef(null);
+
+  const push = useCallback(async () => {
+    timer.current = null;
+    if (!remote.current || !userId) return;
+    try {
+      const { error } = await supabase.from(TABLE).upsert({ user_id: userId, data: ref.current, updated_at: new Date().toISOString() }, { onConflict: "user_id" });
+      if (error) remote.current = false;
+    } catch {
+      remote.current = false;
+    }
+  }, [userId]);
 
   useEffect(() => {
     let live = true;
     setLoaded(false);
-    store.load().then((p) => {
+    remote.current = false;
+    (async () => {
+      let p = await store.load();
+      let changed = false;
+      if (userId) {
+        try {
+          const { data, error } = await supabase.from(TABLE).select("data").eq("user_id", userId).maybeSingle();
+          if (!error) {
+            remote.current = true;
+            const theirs = data?.data ? { ...emptyProgress(), ...data.data } : null;
+            const merged = theirs ? mergeProgress(p, theirs) : p;
+            changed = !theirs || !sameProgress(merged, theirs);
+            if (!sameProgress(merged, p)) store.save(merged);
+            p = merged;
+          }
+        } catch {
+          remote.current = false;
+        }
+      }
       if (!live) return;
       ref.current = p;
       setProgress(p);
       setLoaded(true);
-    });
+      if (changed && (p.mistakes.length || Object.keys(p.best).length)) push();
+    })();
     return () => {
       live = false;
+      if (timer.current) {
+        clearTimeout(timer.current);
+        push();
+      }
     };
-  }, [store]);
+  }, [store, userId, push]);
 
   const commit = useCallback((next) => {
     ref.current = next;
     setProgress(next);
     store.save(next);
-  }, [store]);
+    if (remote.current) {
+      if (timer.current) clearTimeout(timer.current);
+      timer.current = setTimeout(push, SAVE_DELAY);
+    }
+  }, [store, push]);
   const answer = useCallback((q, choice, opts) => commit(applyAnswer(ref.current, q, choice, opts)), [commit]);
   const finish = useCallback((lesson, score, total) => commit(applyScore(ref.current, lesson, score, total)), [commit]);
   return { ...progress, loaded, answer, finish };

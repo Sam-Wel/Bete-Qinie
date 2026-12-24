@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Button, Card, Icon } from "../ui";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
@@ -55,8 +55,7 @@ function Choice({ q, c, picked, onPick }) {
 }
 
 // the quiz: one question at a time, the answer at once, then the score.
-// `dev` ({pick, done}) is only for screenshots: answers the first choice(s) without a tap.
-export function Quiz({ questions, review, renderExample, progress, lessonId, onBack, onLesson, onReview, dev }) {
+export function Quiz({ questions, review, renderExample, progress, lessonId, onBack, onLesson, onReview }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const [i, setI] = useState(0);
@@ -79,25 +78,6 @@ export function Quiz({ questions, review, renderExample, progress, lessonId, onB
       setFinished(true);
     }
   };
-
-  // screenshots only: ?quiz=1&pick=0 answers the first question; ?quiz=done runs the whole quiz
-  useEffect(() => {
-    if (!dev || !progress.loaded) return;
-    if (dev.done) {
-      let s = 0;
-      questions.forEach((x, k) => {
-        const c = x.choices[k % 2 ? 0 : x.choices.indexOf(x.answer)];
-        if (c === x.answer) s++;
-        progress.answer(x, c, { review });
-      });
-      setScore(s);
-      if (!review && lessonId) progress.finish(lessonId, s, questions.length);
-      setFinished(true);
-    } else if (dev.pick != null && q) {
-      choose(q.choices[dev.pick]);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [progress.loaded]);
 
   if (!questions.length) {
     return (
@@ -137,10 +117,10 @@ export function Quiz({ questions, review, renderExample, progress, lessonId, onB
       {picked != null ? (
         <View style={[styles.verdict, ok ? styles.verdictRight : styles.verdictWrong]}>
           <Text style={[styles.verdictText, { color: ok ? colors.success : colors.dangerDark }]}>{ok ? t("agebab.quiz.right") : t("agebab.quiz.wrong")}</Text>
-          {!ok ? (
+          {!ok || q.detail ? (
             <>
               <Text style={styles.kicker}>{t("agebab.quiz.rightAnswer")}</Text>
-              <Text style={styles.choiceText}>{choiceText(q, q.answer, lang)}</Text>
+              <Text style={styles.choiceText}>{q.detail ? pick(q.detail[q.answer], lang) : choiceText(q, q.answer, lang)}</Text>
             </>
           ) : null}
           {q.kind === "label" || q.kind === "meaning" ? (

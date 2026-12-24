@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { Button, Card, Icon, ScreenContainer, Tabs } from "../../components/ui";
@@ -8,7 +8,7 @@ import { Sheet } from "../../components/ui/Sheet";
 import { BoneCard } from "../../components/ui/Skeleton";
 import AGEBAB from "../../data/agebab.json";
 import { useAgebabProgress } from "../../hooks/useAgebabProgress";
-import { buildQuiz, buildReview } from "../../lib/agebabQuiz";
+import { allQuestions, buildQuiz, buildReview, MIN_QUESTIONS } from "../../lib/agebabQuiz";
 import { toGeez } from "../../lib/geezNumerals";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { useLab } from "../../hooks/useLab";
@@ -41,9 +41,6 @@ const spanLabel = ([a, b], lang) => (a === b ? num(a, lang) : `${num(a, lang)}â€
 // the web reads a lesson from its own site, the app from the website
 const SITE = Platform.OS === "web" ? "" : process.env.EXPO_PUBLIC_SITE_URL || "https://bete-qinie.vercel.app";
 const lessonFiles = new Map(); // id -> the lesson, once loaded
-
-// the lessons that have a quiz so far
-const QUIZ_LESSONS = new Set(["maesarya"]);
 
 // a lesson file, from the cache or the site
 function loadLesson(meta) {
@@ -360,7 +357,7 @@ function Printed({ pages }) {
   );
 }
 
-function LessonView({ meta, onOpen, onBack, progress, dev }) {
+function LessonView({ meta, onOpen, onBack, progress }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const lesson = useLesson(meta);
@@ -368,16 +365,13 @@ function LessonView({ meta, onOpen, onBack, progress, dev }) {
   const [word, setWord] = useState(null);
   const [open, setOpen] = useState(false);
   const [quiz, setQuiz] = useState(null); // { questions, review } while the quiz is open
+  // a lesson gets a quiz when it can make at least 4 questions
+  const canQuiz = useMemo(() => (lesson.data ? Object.values(allQuestions(lesson.data, AGEBAB)).flat().length >= MIN_QUESTIONS : false), [lesson.data]);
   const startQuiz = () => setQuiz({ questions: buildQuiz(lesson.data, AGEBAB, { n: 10 }), review: false });
   const startReview = () => {
     const mine = progress.mistakes.filter((m) => m.lesson === meta.id);
     setQuiz({ questions: buildReview(mine, { [meta.id]: lesson.data }, AGEBAB), review: true });
   };
-  // screenshots only: ?quiz=1 opens the quiz, &pick=0 answers its first question, ?quiz=done runs it through
-  useEffect(() => {
-    if (dev.quiz && lesson.data && !quiz) startQuiz();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lesson.data]);
   const at = READY.findIndex((l) => l.id === meta.id);
   const prev = READY[at - 1];
   const next = READY[at + 1];
@@ -398,7 +392,7 @@ function LessonView({ meta, onOpen, onBack, progress, dev }) {
       </View>
       {quiz ? (
         <Quiz key={quiz.review ? "review" : "quiz"} questions={quiz.questions} review={quiz.review} renderExample={quizExample} progress={progress}
-          lessonId={meta.id} dev={dev.quiz ? dev : null} onBack={() => setQuiz(null)} onLesson={() => setQuiz(null)} onReview={startReview} />
+          lessonId={meta.id} onBack={() => setQuiz(null)} onLesson={() => setQuiz(null)} onReview={startReview} />
       ) : null}
       {quiz ? null : lesson.loading ? <BoneCard lines={6} /> : null}
       {!quiz && lesson.error ? (
@@ -434,7 +428,7 @@ function LessonView({ meta, onOpen, onBack, progress, dev }) {
             </Card>
           ))}
           <Printed pages={lesson.data.printed} />
-          {QUIZ_LESSONS.has(meta.id) ? (
+          {canQuiz ? (
             <Card style={[styles.card, styles.quizCta]}>
               <Text style={styles.sectionName}>{t("agebab.quiz.startHint")}</Text>
               <Button onPress={startQuiz}>{t("agebab.quiz.start")}</Button>
@@ -470,12 +464,11 @@ function LessonView({ meta, onOpen, onBack, progress, dev }) {
 export default function Agebab() {
   const t = useT();
   const lab = useLab();
-  const { l: lessonParam, tab: tabParam, quiz: quizParam, pick: pickParam } = useLocalSearchParams();
-  const [tab, setTab] = useState(["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
+  const { l: lessonParam, tab: tabParam } = useLocalSearchParams();
+  const [tab, setTab] = useState(__DEV__ && ["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
   const progress = useAgebabProgress();
   const [review, setReview] = useState(null); // questions of a review run from the Mistakes tab
   const [rebuilt, setRebuilt] = useState({ loading: true, items: [] }); // the missed questions, as they were asked
-  const dev = { quiz: quizParam, done: quizParam === "done", pick: pickParam == null ? null : Number(pickParam) };
   const meta = READY.find((l) => l.id === lessonParam);
   const open = (id) => router.setParams({ l: id });
   const back = () => router.setParams({ l: undefined });
@@ -508,7 +501,7 @@ export default function Agebab() {
   return (
     <ScreenContainer key={meta?.id || "list"} scroll contentContainerStyle={styles.page}>
       {meta ? (
-        <LessonView meta={meta} onOpen={open} onBack={back} progress={progress} dev={dev} />
+        <LessonView meta={meta} onOpen={open} onBack={back} progress={progress} />
       ) : review ? (
         <Quiz review questions={review} renderExample={quizExample} progress={progress} onBack={() => setReview(null)} onReview={() => setReview(buildReview(progress.mistakes, Object.fromEntries(READY.filter((l) => lessonFiles.has(l.id)).map((l) => [l.id, lessonFiles.get(l.id)])), AGEBAB))} />
       ) : (

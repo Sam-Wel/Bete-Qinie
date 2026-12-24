@@ -6,6 +6,7 @@
 
 const KINDS = ["label", "meaning", "term", "table"];
 const CHOICES = 4;
+export const MIN_QUESTIONS = 4; // a lesson with fewer buildable questions gets no quiz
 
 const termsOf = (glossary) => (Array.isArray(glossary) ? glossary : glossary?.terms || []);
 const text = (v) => (typeof v === "string" ? v : v?.en || "");
@@ -19,15 +20,42 @@ export function shuffle(list, rng = Math.random) {
   return a;
 }
 
-// answer + 3 distractors from `pool` (keys), none equal to the answer or to each other; null if short
-function pickChoices(answer, pool, rng, same = (a, b) => a === b) {
-  const out = [];
-  for (const c of shuffle(pool, rng)) {
-    if (same(c, answer) || out.some((o) => same(o, c))) continue;
-    out.push(c);
-    if (out.length === CHOICES - 1) break;
+// a meaning cut to its first clause: at ';', ':', '. ' or ' (' (and the Ge'ez ፤ ።), at most ~70 characters, on a word boundary
+export function shortMeaning(str, max = 70) {
+  let s = String(str || "").trim();
+  const cut = s.search(/[;:፤።]|\.\s| \(/);
+  if (cut > 0) s = s.slice(0, cut);
+  s = s.trim();
+  if (s.length > max) {
+    const at = s.lastIndexOf(" ", max);
+    s = s.slice(0, at > max / 2 ? at : max).trim();
   }
-  return out.length === CHOICES - 1 ? shuffle([answer, ...out], rng) : null;
+  return s.replace(/[,،፣\s]+$/, "");
+}
+
+const LANGS = ["en", "ti", "am"];
+// what a choice reads in each language (a string is the same in all of them); a missing language reads as English
+const shownIn = (v) => {
+  const o = typeof v === "string" ? { en: v } : v || {};
+  return Object.fromEntries(LANGS.map((l) => [l, o[l] || o.en || ""]));
+};
+const sameShown = (a, b) => {
+  const x = shownIn(a), y = shownIn(b);
+  return LANGS.some((l) => x[l] && x[l] === y[l]);
+};
+
+// answer + 3 distractors, none equal to the answer or to each other (`same`, on keys). `tiers` are lists of keys,
+// nearest kind first: a later tier is used only when the earlier ones run short. null if there are not enough.
+function pickChoices(answer, tiers, rng, same = (a, b) => a === b) {
+  const out = [];
+  for (const tier of tiers) {
+    for (const c of shuffle(tier, rng)) {
+      if (same(c, answer) || out.some((o) => same(o, c))) continue;
+      out.push(c);
+      if (out.length === CHOICES - 1) return shuffle([answer, ...out], rng);
+    }
+  }
+  return null;
 }
 
 function examplesOf(lesson) {
@@ -44,13 +72,30 @@ const exampleData = (item) => ({ lead: item.lead, am: item.am, en: item.en, page
 
 function labelQuestions(lesson, glossary, rng) {
   const exs = examplesOf(lesson);
+  const terms = termsOf(glossary);
+  const groupOf = Object.fromEntries(terms.map((t) => [t.id, t.group]));
+  // what kind of label it is: the glossary group of its parts (a role, a particle...) and how many parts it has
+  const kind = {};
+  for (const e of exs) for (const w of e.item.words) {
+    if (w.label && !kind[w.label]) kind[w.label] = { group: (w.parts || []).map((p) => groupOf[p.t] || "").join("+"), n: (w.parts || []).length };
+  }
+  for (const t of terms) for (const l of [t.name, ...(t.labels || [])]) if (l && !kind[l]) kind[l] = { group: t.group || "", n: 1 };
   const lessonLabels = [...new Set(exs.flatMap((e) => e.item.words.map((w) => w.label).filter(Boolean)))];
-  const glossaryLabels = [...new Set(termsOf(glossary).flatMap((t) => [t.name, ...(t.labels || [])]).filter(Boolean))];
+  const glossaryLabels = [...new Set(terms.flatMap((t) => [t.name, ...(t.labels || [])]).filter(Boolean))];
   const out = [];
   for (const { ref, item } of exs) {
     item.words.forEach((w, k) => {
       if (!w.label) return;
-      const choices = pickChoices(w.label, lessonLabels, rng) || pickChoices(w.label, [...lessonLabels, ...glossaryLabels], rng);
+      const me = kind[w.label];
+      const sameKind = (l) => kind[l].group === me.group;
+      const tiers = [
+        lessonLabels.filter((l) => sameKind(l) && kind[l].n === me.n),
+        lessonLabels.filter(sameKind),
+        lessonLabels,
+        glossaryLabels.filter(sameKind),
+        glossaryLabels,
+      ];
+      const choices = pickChoices(w.label, tiers, rng);
       if (!choices) return;
       out.push({
         id: `${lesson.id}:${ref}:w${k}:label`, lesson: lesson.id, kind: "label",
@@ -61,14 +106,17 @@ function labelQuestions(lesson, glossary, rng) {
   return out;
 }
 
+// an example's translation in each language: the book's own Tigrinya / Amharic where it has one, else English
+const meaningOf = (item) => ({ en: item.en, ti: item.ti_book || item.en, am: item.am || item.en });
+
 function meaningQuestions(lesson, rng) {
   const exs = examplesOf(lesson).filter((e) => e.item.en && e.item.words.length > 1);
-  const shown = (e) => ({ en: e.item.en, am: e.item.am });
+  const byEn = Object.fromEntries(exs.map((x) => [x.item.en, meaningOf(x.item)]));
+  const same = (a, b) => sameShown(byEn[a], byEn[b]);
   const out = [];
   for (const e of exs) {
-    const choices = pickChoices(e.item.en, exs.map((x) => x.item.en), rng);
+    const choices = pickChoices(e.item.en, [exs.map((x) => x.item.en)], rng, same);
     if (!choices) continue;
-    const byEn = Object.fromEntries(exs.map((x) => [x.item.en, shown(x)]));
     out.push({
       id: `${lesson.id}:${e.ref}:meaning`, lesson: lesson.id, kind: "meaning",
       example: exampleData(e.item), choices, display: Object.fromEntries(choices.map((c) => [c, byEn[c]])), answer: e.item.en,
@@ -80,16 +128,28 @@ function meaningQuestions(lesson, rng) {
 function termQuestions(lesson, glossary, rng) {
   const terms = termsOf(glossary).filter((t) => t.en);
   const byId = Object.fromEntries(terms.map((t) => [t.id, t]));
+  const full = (t) => shownIn({ en: t.en, ti: t.ti, am: t.am });
+  const short = (t) => Object.fromEntries(Object.entries(full(t)).map(([l, v]) => [l, shortMeaning(v)]));
+  const shortOf = Object.fromEntries(terms.map((t) => [t.id, short(t)]));
   const used = new Set();
   for (const e of examplesOf(lesson)) for (const w of e.item.words) for (const p of w.parts || []) if (byId[p.t]) used.add(p.t);
-  const sameMeaning = (a, b) => byId[a].en === byId[b].en;
+  const same = (a, b) => sameShown(shortOf[a], shortOf[b]);
   const out = [];
   for (const id of used) {
-    const choices = pickChoices(id, [...used], rng, sameMeaning) || pickChoices(id, terms.map((t) => t.id), rng, sameMeaning);
+    const g = byId[id].group;
+    const ids = terms.map((t) => t.id);
+    const tiers = [
+      ids.filter((i) => byId[i].group === g && used.has(i)),
+      ids.filter((i) => byId[i].group === g),
+      ids.filter((i) => used.has(i)),
+      ids,
+    ];
+    const choices = pickChoices(id, tiers, rng, same);
     if (!choices) continue;
     out.push({
       id: `${lesson.id}:tm.${id}:term`, lesson: lesson.id, kind: "term",
-      termId: id, name: byId[id].name, choices, display: Object.fromEntries(choices.map((c) => [c, byId[c]])), answer: id,
+      termId: id, name: byId[id].name, choices, display: Object.fromEntries(choices.map((c) => [c, shortOf[c]])),
+      detail: Object.fromEntries(choices.map((c) => [c, full(byId[c])])), answer: id,
     });
   }
   return out;
@@ -100,16 +160,22 @@ function tableQuestions(lesson, rng) {
   (lesson.sections || []).forEach((s, si) =>
     s.blocks.forEach((b, bi) => {
       if (b.type !== "table") return;
+      // a row: its Ge'ez cell, and the meaning (the last cell that is {en, ti, am}); wrong choices come from the same column only
       const rows = b.rows
-        .map((row, ri) => ({ key: `r${ri}`, ri, geez: row.find((c, i) => typeof c === "string" && text(b.columns[i]) !== ""), meaning: [...row].reverse().find((c) => c && typeof c === "object") }))
+        .map((row, ri) => {
+          let col = -1;
+          row.forEach((c, i) => { if (c && typeof c === "object") col = i; });
+          return { key: `r${ri}`, ri, col, geez: row.find((c, i) => typeof c === "string" && text(b.columns[i]) !== ""), meaning: col >= 0 ? row[col] : null };
+        })
         .filter((r) => r.geez && r.meaning);
-      const same = (a, b2) => text(rows.find((r) => r.key === a).meaning) === text(rows.find((r) => r.key === b2).meaning);
+      const of = Object.fromEntries(rows.map((r) => [r.key, r]));
+      const same = (a, b2) => sameShown(of[a].meaning, of[b2].meaning);
       for (const r of rows) {
-        const choices = pickChoices(r.key, rows.map((x) => x.key), rng, same);
+        const choices = pickChoices(r.key, [rows.filter((x) => x.col === r.col).map((x) => x.key)], rng, same);
         if (!choices) continue;
         out.push({
           id: `${lesson.id}:tb${si}.${bi}.${r.ri}:table`, lesson: lesson.id, kind: "table",
-          cell: r.geez, choices, display: Object.fromEntries(choices.map((c) => [c, rows.find((x) => x.key === c).meaning])), answer: r.key,
+          cell: r.geez, choices, display: Object.fromEntries(choices.map((c) => [c, of[c].meaning])), answer: r.key,
         });
       }
     }),
