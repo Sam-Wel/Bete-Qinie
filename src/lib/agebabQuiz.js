@@ -107,7 +107,9 @@ function labelQuestions(lesson, glossary, rng) {
 }
 
 // an example's translation in each language: the book's own Tigrinya / Amharic where it has one, else English
-const meaningOf = (item) => ({ en: item.en, ti: item.ti_book || item.en, am: item.am || item.en });
+// some translations start with the example's grammar tag ("ካዕብ, ተገብሮ: …"): drop it, or the tag gives the answer away
+const untag = (t) => (typeof t === "string" ? t.replace(/^[\u1200-\u137F][^:]{0,30}:\s*/, "") : t);
+const meaningOf = (item) => ({ en: untag(item.en), ti: untag(item.ti_book || item.en), am: untag(item.am || item.en) });
 
 function meaningQuestions(lesson, rng) {
   const exs = examplesOf(lesson).filter((e) => e.item.en && e.item.words.length > 1);
