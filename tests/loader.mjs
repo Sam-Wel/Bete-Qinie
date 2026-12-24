@@ -19,5 +19,9 @@ export async function load(url, context, next) {
   if (url.includes("/src/") && url.endsWith(".js")) {
     return { format: "module", source: await readFile(fileURLToPath(url), "utf8"), shortCircuit: true };
   }
+  // the app's data files (import X from "../data/x.json" works in Metro without an attribute)
+  if (url.includes("/src/") && url.endsWith(".json")) {
+    return { format: "module", source: `export default ${await readFile(fileURLToPath(url), "utf8")};`, shortCircuit: true };
+  }
   return next(url, context);
 }
