@@ -1,4 +1,4 @@
-import { toGeez } from "./geezNumerals";
+import { toGeez } from "./geezNumerals.js";
 
 // The Ethiopian calendar: 12 months of 30 days and ጳጉሜን of 5 (6 in the year before a
 // Gregorian leap year), counted by day number (Julian Day Number) from its epoch.

@@ -1,5 +1,5 @@
-import { ETH_MONTHS, ethDayNumber } from "./ethiopianDate";
-import { toGeez } from "./geezNumerals";
+import { ETH_MONTHS, ethDayNumber } from "./ethiopianDate.js";
+import { toGeez } from "./geezNumerals.js";
 
 // The church's year, reckoned by ባሕረ ሐሳብ: the feasts of the Lord, the seven fasts (አጽዋማተ
 // አዋጅ) and the weeks of ዐቢይ ጾም. Days are counted through the Ethiopian year,
