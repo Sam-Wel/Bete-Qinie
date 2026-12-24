@@ -1,0 +1,76 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { buildNote, dueRows, isDue, localParts, wordOfRow, fatherOf, LATE_MINUTES } from "../src/lib/dayNote.js";
+import { zikirFor } from "../src/lib/zikirCore.js";
+import { zikirToday } from "../src/lib/zikirToday.js";
+import CALENDAR from "../src/data/calendar.json";
+
+const row = (o = {}) => ({ endpoint: "e1", send_at: "07:00:00", tz: "Africa/Addis_Ababa", last_sent_on: null, ...o });
+// 2026-12-24 04:30 UTC = 07:30 in Addis (UTC+3)
+const NOW = new Date(Date.UTC(2026, 11, 24, 4, 30));
+
+test("local parts follow the time zone", () => {
+  assert.deepEqual(localParts(NOW, "Africa/Addis_Ababa"), { day: "2026-12-24", minutes: 450 });
+  assert.deepEqual(localParts(NOW, "America/Los_Angeles"), { day: "2026-12-23", minutes: 20 * 60 + 30 });
+  assert.equal(localParts(NOW, "Not/AZone").day, "2026-12-24"); // bad tz falls back to UTC
+});
+
+test("due once the local time has passed, not before", () => {
+  assert.equal(isDue(row(), NOW), true);
+  assert.equal(isDue(row({ send_at: "08:00" }), NOW), false);
+  assert.equal(isDue(row({ tz: "America/Los_Angeles" }), NOW), false); // 20:30 the evening before
+  assert.equal(isDue(row({ tz: "America/Los_Angeles", send_at: "20:00" }), NOW), true);
+});
+
+test("never two a day: last_sent_on today blocks, yesterday does not", () => {
+  assert.equal(isDue(row({ last_sent_on: "2026-12-24" }), NOW), false);
+  assert.equal(isDue(row({ last_sent_on: "2026-12-23" }), NOW), true);
+  const later = new Date(NOW.getTime() + 15 * 60000);
+  assert.equal(isDue(row({ last_sent_on: localParts(NOW, "Africa/Addis_Ababa").day }), later), false);
+});
+
+test("too late: a note is skipped, not sent hours after its time", () => {
+  const evening = new Date(Date.UTC(2026, 11, 24, 4, 0) + (LATE_MINUTES + 60) * 60000);
+  assert.equal(isDue(row({ send_at: "07:00" }), evening), false);
+});
+
+test("dueRows drops not-due rows and repeated endpoints", () => {
+  const rows = [row(), row(), row({ endpoint: "e2", send_at: "09:00" }), row({ endpoint: "e3", last_sent_on: "2026-12-24" }), row({ endpoint: "e4", send_at: "bad" })];
+  assert.deepEqual(dueRows(rows, NOW).map((r) => r.endpoint), ["e1"]);
+});
+
+const lexRow = {
+  headword: "ተሐገዘ",
+  senses: [{ gloss: { ti: [{ text: "ተሓጋገዘ" }], am: [{ text: "ተረዳዳ" }], en: [{ text: "to help each other" }] }, examples: [{ reference: "Acts 27:17", bible: { match: "full", am: { text: "x" } } }] }],
+};
+const saints = { commemorated: ["ቂርቆስ", "ኢየሉጣ", "ሚናስ", "አራተኛ"], feasts: ["በዓል"] };
+
+test("note text in each language, meaning in the user's language", () => {
+  const w = (lang) => wordOfRow(lexRow, lang);
+  assert.equal(w("en").meaning, "to help each other");
+  assert.equal(w("am").meaning, "ተረዳዳ");
+  const en = buildNote({ lang: "en", word: w("en"), saints, show: { word: true, saints: true } });
+  assert.equal(en.title, "ተሐገዘ · to help each other");
+  assert.equal(en.body, "Word of the day, from Acts 27:17. Today the Church remembers ቂርቆስ, ኢየሉጣ and ሚናስ: something to write your ቅኔ about.");
+  const ti = buildNote({ lang: "ti", word: w("ti"), saints, show: { word: true, saints: true } });
+  assert.match(ti.title, /ተሐገዘ · ተሓጋገዘ/);
+  assert.match(ti.body, /ካብ Acts 27:17/);
+  const am = buildNote({ lang: "am", word: w("am"), saints, show: { word: true, saints: true } });
+  assert.match(am.body, /ዛሬ ቤተ ክርስቲያን/);
+});
+
+test("toggles decide what is in the note; nothing to say means no note", () => {
+  const word = wordOfRow(lexRow, "en");
+  assert.equal(buildNote({ word, saints, show: { word: false, saints: true } }).title, "ቤተ ቅኔ");
+  assert.doesNotMatch(buildNote({ word, saints, show: { word: true, saints: false } }).body, /Church/);
+  assert.equal(buildNote({ word, saints, show: {} }), null);
+  assert.equal(buildNote({ word: null, saints: { commemorated: [], feasts: [] }, show: { word: true, saints: true } }), null);
+  const father = fatherOf({ title: "T", content: "<p>አንዱ።</p><p>ሁለት።</p><p>ሦስት።</p>" });
+  assert.deepEqual(father.lines, ["አንዱ።", "ሁለት።"]);
+  assert.match(buildNote({ father, show: { fathers: true } }).body, /^From the fathers, T: አንዱ። ሁለት።$/);
+});
+
+test("the server's saints (zikirFor with the data passed in) are the app's", () => {
+  const d = new Date(2026, 11, 24, 12);
+  assert.deepEqual(zikirFor(CALENDAR, d, 2), zikirToday(d, 2));
+});
