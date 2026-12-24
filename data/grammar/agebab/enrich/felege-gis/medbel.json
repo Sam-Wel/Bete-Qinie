@@ -1,0 +1,48 @@
+{
+ "lesson": "medbel",
+ "sections": [
+  {
+   "id": "fg-medbel-why",
+   "after": "medbel",
+   "title": "መድበል እምንኡስ አንቀጽ",
+   "name": {
+    "en": "Why a መድበል serves both genders",
+    "ti": "መድበል ስለምንታይ ንክልቲኡ ጾታ ይኸውን",
+    "am": "መድበል ለምን ለሁለቱም ጾታ ይሆናል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 33,
+     "text": "ከጠበ ጠቢብ ጠቢቦት ይወጣል ። ጠቢቦት ሲበዛ ጠበብት ይላል ። ይህም መድበል ይባላል ።"
+    },
+    {
+     "type": "book",
+     "page": 33,
+     "text": "ለሴቶችም ለወንዶችም መቀጸሉ ንዑስ አንቀጽ ለሴት ለወንድ አይልምና ስለዚህ ነው"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ gives the reason behind the rule. From ጠበ 'be wise' come the verbal nouns ጠቢብ and ጠቢቦት; made plural, they give ጠበብት 'the wise, scholars', and that plural is a መድበል. It can be said of women and men alike because it grows out of the ንኡስ አንቀጽ (the verbal noun), and the ንኡስ አንቀጽ itself has no gender: it never says 'for a man' or 'for a woman'. So a plural like ጠበብት (or the lesson's ቀደምት, ዓበይት) carries that genderless nature with it.",
+     "ti": "ፈለገ ግስ ምኽንያት እቲ ሕጊ ይህብ። ካብ ጠበ 'ለበመ' ጠቢብን ጠቢቦትን ዝበሃሉ ንኡስ ኣንቀጽ ይወጹ፤ ክበዝሑ ድማ ጠበብት 'ለባማት፣ ምሁራት' ይኾኑ፣ እዚ ብዙሕ ድማ መድበል ይበሃል። ንደቂ ኣንስትዮን ንደቂ ተባዕትዮን ብሓደ ዝበሃል፣ ካብ ንኡስ ኣንቀጽ ስለ ዝወጸ እዩ፤ ንኡስ ኣንቀጽ ባዕሉ ጾታ የብሉን፣ 'ንሰብኣይ' ወይ 'ንሰበይቲ' ኣይብልን። ስለዚ ከም ጠበብት (ወይ ናይቲ ትምህርቲ ቀደምት፣ ዓበይት) ዝበለ ብዙሕ ነቲ ጾታ ዘይብሉ ባህሪ ሒዙ ይኸይድ።",
+     "am": "ፈለገ ግስ የሕጉን ምክንያት ይሰጣል። ከጠበ 'ተራቀቀ' ጠቢብና ጠቢቦት የሚባሉ ንኡስ አንቀጾች ይወጣሉ፤ ሲበዙ ደግሞ ጠበብት 'ጥበበኞች፣ ሊቃውንት' ይሆናሉ፣ ይህ ብዙም መድበል ይባላል። ለሴቶችም ለወንዶችም በአንድ የሚነገረው ከንኡስ አንቀጽ ስለወጣ ነው፤ ንኡስ አንቀጽ ራሱ ጾታ የለውም፣ 'ለወንድ' ወይም 'ለሴት' አይልም። ስለዚህ እንደ ጠበብት (ወይም የትምህርቱ ቀደምት፣ ዓበይት) ያለ ብዙ ያንን ጾታ የሌለውን ባሕርይ ይዞ ይሄዳል።"
+    },
+    {
+     "type": "book",
+     "page": 660,
+     "text": "ዕጐላት በብ ለሰው አይሆንም ዕጓል ልጅ ዕጓላት በብ ለሁሉ ይሆናል"
+    },
+    {
+     "type": "note",
+     "en": "ፈለገ ግስ's word list (p660) shows the same idea in single words: ዕጓል 'young one, child', plural ዕጓላት, 'is for all', while ዕጕል/ዕጐላት (the calf) 'is not used for people'. Many nouns on that page do change for a woman (ጸባኢ, ጸባኢት 'warrior'; በዐለ ቤት, በዐልተ ቤት); ዕጓል is one that does not need to.",
+     "ti": "ዝርዝር ቃላት ናይ ፈለገ ግስ (ገጽ 660) ነዚ ሓሳብ ብነጠላ ቃላት የርኢ፤ ዕጓል 'ውሉድ፣ ቆልዓ'፣ ብዙሑ ዕጓላት፣ 'ንኹሉ ይኸውን'፤ ዕጕል/ዕጐላት (ምራኽ) ግን 'ንሰብ ኣይኸውንን'። ኣብቲ ገጽ ብዙሓት ስማት ንሰበይቲ ይቕየሩ (ጸባኢ፣ ጸባኢት 'ተዋጋኢ'፤ በዐለ ቤት፣ በዐልተ ቤት)፤ ዕጓል ግን ክቕየር ዘየድልዮ እዩ።",
+     "am": "የፈለገ ግስ የቃላት ዝርዝር (ገጽ 660) ይህንኑ ሐሳብ በነጠላ ቃላት ያሳያል፤ ዕጓል 'ልጅ'፣ ብዙው ዕጓላት፣ 'ለሁሉ ይሆናል'፤ ዕጕል/ዕጐላት (ጥጃ) ግን 'ለሰው አይሆንም'። በዚያ ገጽ ብዙ ስሞች ለሴት ይለወጣሉ (ጸባኢ፣ ጸባኢት 'አርበኛ'፤ በዐለ ቤት፣ በዐልተ ቤት)፤ ዕጓል ግን መለወጥ የማያስፈልገው ነው።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-medbel-1: p660 'ዕጓል ... ለሁሉ ይሆናል': does ለሁሉ mean both sexes (a መድበል) or people and animals alike? Is p660 grammar for this lesson or only dictionary material?"
+ ],
+ "glossary": []
+}

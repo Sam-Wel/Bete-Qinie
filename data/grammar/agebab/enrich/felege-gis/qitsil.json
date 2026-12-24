@@ -1,0 +1,146 @@
+{
+ "lesson": "qitsil",
+ "sections": [
+  {
+   "id": "fg-qitsil-stative",
+   "after": "tire",
+   "title": "ቅጽል ዘግሳተ ባሕርይ",
+   "name": {
+    "en": "Describing words made from verbs of quality",
+    "ti": "ካብ ግሳት ባህሪ ዝወጹ ቅጽላት",
+    "am": "ከባሕርይ ግሶች የሚወጡ ቅጽሎች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 32,
+     "text": "የሚሆኑ ግሶች አሉ እሊህም ርኅበ ጸበ ቀለ መረ መጸ ኖኅ ናቸው ።"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ adds a whole family of ቅጽል that the lesson does not list: those made from verbs of quality, such as ርኅበ 'be wide', ጸበ 'be narrow', ቀለ 'be light', መረ 'be bitter', ኖኅ 'be long', and a second set, ጸልመ 'be dark', ረስአ 'grow old', ጠበ 'be wise'. Each verb gives its verbal nouns (ርኂብ, ርኂቦት), and the first of them, the -ī- form, is used straight away as the ቅጽል: ርኂብ 'wide'. It then has four shapes: masculine, masculine plural (+ ān), feminine (vowel changes to -ā-) and feminine plural (+ āt).\n\nHow to spot it: a word of the shape C1 e C2 ī C3 (ርኂብ, ቀሊል, ጸሊም) beside a noun is a masculine ቅጽል; the shape C1 e C2 ā C3 (ረኀብ, ቀላል, ጸላም) is its feminine.",
+     "ti": "ፈለገ ግስ እቲ ትምህርቲ ዘይዘርዘሮ ሓደ ስድራ ቅጽላት ይውስኽ፤ ካብ ግሳት ባህሪ ዝወጹ፣ ከም ርኅበ 'ሰፍሐ'፣ ጸበ 'ጸበበ'፣ ቀለ 'ቀለለ'፣ መረ 'መረረ'፣ ኖኅ 'ነውሐ'፣ ከምኡ'ውን ጸልመ 'ጸልመተ'፣ ረስአ 'ኣረገ'፣ ጠበ 'ለበመ'። ነፍሲ ወከፍ ግስ ንኡስ ኣንቀጹ የውጽእ (ርኂብ፣ ርኂቦት)፣ እቲ ቀዳማይ (ርኂብ) ድማ ብቐጥታ ቅጽል ኮይኑ ይቅጸል፤ 'ሰፊሕ'። ኣርባዕተ ቅርጽታት ኣለዎ፤ ተባዕታይ፣ ብዙሕ ተባዕታይ (+ ኣን)፣ ኣንስተይቲ (ድምጺ ናብ 'ኣ' ይቕየር) ን ብዙሕ ኣንስተይቲ (+ ኣት)።\n\nብኸመይ ትፈልጦ፤ ከም ርኂብ፣ ቀሊል፣ ጸሊም ዝበለ ቅርጺ ኣብ ጥቓ ስም ተባዕታይ ቅጽል እዩ፤ ከም ረኀብ፣ ቀላል፣ ጸላም ዝበለ ድማ ናቱ ኣንስተይቲ።",
+     "am": "ፈለገ ግስ ትምህርቱ ያልዘረዘረውን አንድ የቅጽል ቤተሰብ ይጨምራል፤ ከባሕርይ ግሶች የሚወጡትን፣ እንደ ርኅበ 'ሰፋ'፣ ጸበ 'ጠበበ'፣ ቀለ 'ቀለለ'፣ መረ 'መረረ'፣ ኖኅ 'ረዘመ'፣ እንዲሁም ጸልመ 'ጨለመ'፣ ረስአ 'አረጀ'፣ ጠበ 'ተራቀቀ'። እያንዳንዱ ግስ ንኡስ አንቀጹን ያወጣል (ርኂብ፣ ርኂቦት)፣ የመጀመሪያው (ርኂብ) ደግሞ በቀጥታ ቅጽል ሆኖ ይቀጸላል፤ 'ሰፊ'። አራት መልክ አለው፤ ወንድ፣ ብዙ ወንድ (+ ኣን)፣ ሴት (ድምጹ ወደ 'ኣ' ይለወጣል) እና ብዙ ሴት (+ ኣት)።\n\nእንዴት ይለያል፤ እንደ ርኂብ፣ ቀሊል፣ ጸሊም ያለ መልክ ከስም አጠገብ የወንድ ቅጽል ነው፤ እንደ ረኀብ፣ ቀላል፣ ጸላም ያለው ደግሞ የሴቱ ነው።"
+    },
+    {
+     "type": "table",
+     "page": 32,
+     "quote": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "columns": [
+      {
+       "en": "Verb",
+       "ti": "ግስ",
+       "am": "ግስ"
+      },
+      {
+       "en": "ቅጽል (man)",
+       "ti": "ቅጽል (ተባዕታይ)",
+       "am": "ቅጽል (ወንድ)"
+      },
+      {
+       "en": "Plural",
+       "ti": "ብዙሕ",
+       "am": "ብዙ"
+      },
+      {
+       "en": "Woman",
+       "ti": "ኣንስተይቲ",
+       "am": "ሴት"
+      },
+      {
+       "en": "Women",
+       "ti": "ብዙሕ ኣንስተይቲ",
+       "am": "ብዙ ሴት"
+      }
+     ],
+     "rows": [
+      [
+       "ርኅበ",
+       "ርኂብ",
+       "ርኂባን",
+       "ረኀብ",
+       "ረኀባት"
+      ],
+      [
+       "ቀለ",
+       "ቀሊል",
+       "ቀሊላን",
+       "ቀላል",
+       "ቀላላት"
+      ],
+      [
+       "ጸበ",
+       "ጸቢብ",
+       "ጸቢባን",
+       "ጸባብ",
+       "ጸባባት"
+      ],
+      [
+       "ኖኅ",
+       "ነዊኅ",
+       "ነዊኃን",
+       "ነዋኀ",
+       "ነዋኃት"
+      ],
+      [
+       "መጸ",
+       "መጺጽ",
+       "መጺጻን",
+       "መጻጽ",
+       "መጻጻት"
+      ],
+      [
+       "ጸልመ",
+       "ጸሊም",
+       "ጸሊማን",
+       "ጸላም",
+       "ጸላማት"
+      ],
+      [
+       "ረስአ",
+       "ረሲእ",
+       "ረሲኦን",
+       "ረሳእ",
+       "ረሳእት"
+      ]
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 32,
+     "items": [
+      {
+       "printed": "ዛቲ ባሕር ዐባይ ወረኀብ",
+       "page": 32,
+       "en": "This sea is great and wide (Ps 104:25). ረኀብ is the feminine of ርኂብ, because ባሕር is treated as feminine here (ዛቲ)."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The table keeps the forms exactly as printed. መረ (መሪር) and ጠበ (ጠቢብ) are left out of it: for መረ the page prints the feminine as መሪር, the same as the masculine (one expects a -ā- form), and for ጠበ it gives ጠባብ but no feminine plural. ረሲኦን has -ōn where the others have -ān. The book ends: do the same with all verbs like these.",
+     "ti": "እቲ ሰንጠረዥ ቅርጽታት ከምቲ ዝተሓትመ ይሕዝ። መረ (መሪር) ን ጠበ (ጠቢብ) ን ኣይኣተዉን፤ ናይ መረ ኣንስተይቲ ከም ተባዕታይ 'መሪር' ተሓቲሙ (ብ'ኣ' ዝኸውን ቅርጺ ይጽበ ነይሩ)፣ ናይ ጠበ ድማ ጠባብ ይህብ እምበር ብዙሕ ኣንስተይቲ ኣይህብን። ረሲኦን ኣብ ክንዲ -ኣን -ኦን ሒዙ። እቲ መጽሓፍ 'ንኹሎም ከምዚኦም ዝኾኑ ከምዚ ግበር' ብምባል ይዛዝም።",
+     "am": "ሰንጠረዡ መልኮቹን እንደታተሙ ይይዛል። መረ (መሪር) እና ጠበ (ጠቢብ) አልገቡም፤ የመረ የሴት መልክ እንደ ወንዱ 'መሪር' ተብሎ ታትሟል ('ኣ' ያለው መልክ ይጠበቅ ነበር)፣ የጠበ ደግሞ ጠባብ ይሰጣል እንጂ የብዙ ሴት አይሰጥም። ረሲኦን በ-ኣን ፋንታ -ኦን ይዟል። መጽሐፉ 'የሚመስሉትን ሁሉ እንዲህ እያደረግህ አስተውል' ብሎ ይጨርሳል።"
+    },
+    {
+     "type": "note",
+     "en": "Side by side: the lesson's ጥሬ ቅጽል (ክብረ, መብልዐ) must hold a ዘርፍ; ፈለገ ግስ's ርኂብ, ቀሊል stand beside a noun with no ዘርፍ. They seem to be different things (a quality word against a bare verbal noun), but both books call them ቅጽል; see the question.",
+     "ti": "ጎኒ ንጎኒ፤ ናይቲ ትምህርቲ ጥሬ ቅጽል (ክብረ፣ መብልዐ) ዘርፍ ክሕዝ ኣለዎ፤ ናይ ፈለገ ግስ ርኂብ፣ ቀሊል ግን ብዘይ ዘርፍ ምስ ስም ይቅጸሉ። ዝተፈላለዩ ይመስሉ (ቃል ባህሪ ኣንጻር ጥሬ)፣ ክልቲኦም መጻሕፍቲ ግን ቅጽል ይብልዎም፤ ነቲ ሕቶ ርአ።",
+     "am": "ጎን ለጎን፤ የትምህርቱ ጥሬ ቅጽል (ክብረ፣ መብልዐ) ዘርፍ መያዝ አለበት፤ የፈለገ ግስ ርኂብ፣ ቀሊል ግን ያለ ዘርፍ ከስም ጋር ይቀጸላሉ። የተለያዩ ይመስላሉ (የባሕርይ ቃል ከጥሬ ጋር)፣ ሁለቱም መጻሕፍት ግን ቅጽል ይሏቸዋል፤ ጥያቄውን ተመልከት።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-qitsil-1: p32 heading reads ንኣሰ አንቀጽ; likely ንኡስ አንቀጽ (OCR?).",
+  "fg-qitsil-2: p32 gives the feminine of መሪር as 'መሪር' (expected መራር?) and no feminine plural for ጠቢብ/ጠባብ; misprint or OCR?",
+  "fg-qitsil-3: Should ርኂብ-type quality words (no ዘርፍ needed) be taught as their own kind of ቅጽል, beside the lesson's ጥሬ ቅጽል? Also p660 says እለ takes only plurals (እለ ጴጥሮስ ሐዋርያት, not ሐዋርያ): add it to the ze section?"
+ ],
+ "glossary": []
+}

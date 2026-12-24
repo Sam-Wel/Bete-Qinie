@@ -62,6 +62,11 @@ export const ABOUT = {
   "colophon.data": { en: "Dictionary data", ti: "ሓበሬታ መዝገበ ቃላት", am: "የመዝገበ ቃላት መረጃ" },
   "colophon.released": { en: "{v} · released {date}", ti: "{v} · ዝወጸሉ {date}", am: "{v} · የወጣበት {date}" },
   "colophon.books": { en: "Reference books", ti: "መወከሲ መጻሕፍቲ", am: "የማጣቀሻ መጻሕፍት" },
+  "colophon.use.words": { en: "dictionary", ti: "መዝገበ ቃላት", am: "መዝገበ ቃላት" },
+  "colophon.use.wordsGrammar": { en: "dictionary and grammar", ti: "መዝገበ ቃላትን ሰዋስውን", am: "መዝገበ ቃላትና ሰዋስው" },
+  "colophon.use.grammar": { en: "grammar (አገባብ)", ti: "ሰዋስው (አገባብ)", am: "ሰዋስው (አገባብ)" },
+  "colophon.use.calendar": { en: "ዝክረ ዕለት", ti: "ዝክረ ዕለት", am: "ዝክረ ዕለት" },
+  "colophon.use.readings": { en: "the day's readings", ti: "ንባባት ናይታ መዓልቲ", am: "የዕለቱ ንባባት" },
   "colophon.bible": {
     en: "Bible passages beside the examples: the Amharic 2000 (ሰማንያ አሐዱ) and Tigrinya ትመ15 Bibles, © Bible Society of Ethiopia.",
     ti: "ኣብ ጎኒ ኣብነታት ዘለዉ ጥቕስታት መጽሓፍ ቅዱስ፦ ካብ ናይ ኣምሓርኛ 2000 (ሰማንያ አሐዱ) ከምኡውን ናይ ትግርኛ ትመ15 መጽሓፍ ቅዱስ፡ © ማሕበር መጽሓፍ ቅዱስ ኢትዮጵያ።",

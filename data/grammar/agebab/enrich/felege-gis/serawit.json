@@ -1,0 +1,127 @@
+{
+ "lesson": "serawit",
+ "sections": [
+  {
+   "id": "fg-serawit-compare",
+   "after": "intro",
+   "title": "ሠራዊት በሁለቱ መጻሕፍት",
+   "name": {
+    "en": "The troops in both books, head by head",
+    "ti": "ሠራዊት ኣብ ክልቲኦም መጻሕፍቲ፣ ርእሲ ብርእሲ",
+    "am": "ሠራዊት በሁለቱ መጻሕፍት፣ በየርእሱ"
+   },
+   "blocks": [
+    {
+     "type": "table",
+     "page": 18,
+     "quote": [
+      2
+     ],
+     "columns": [
+      {
+       "en": "Head",
+       "ti": "ርእሲ",
+       "am": "ርእስ"
+      },
+      {
+       "en": "Our book (p. 1)",
+       "ti": "መጽሓፍና (ገጽ ፩)",
+       "am": "የእኛ መጽሐፍ (ገጽ ፩)"
+      },
+      {
+       "en": "ፈለገ ግስ (p. 18)",
+       "ti": "ፈለገ ግስ (ገጽ 18)",
+       "am": "ፈለገ ግስ (ገጽ 18)"
+      },
+      {
+       "en": "In both",
+       "ti": "ኣብ ክልቲኡ",
+       "am": "በሁለቱም"
+      }
+     ],
+     "rows": [
+      [
+       "ቀተለ",
+       "ሴመ፣ ቆመ፣ አእመረ፣ ገብረ፣ ጠበ፣ ሐተተ",
+       "ኀቤተ ተኬሰ ሰኮተ",
+       {
+        "en": "none",
+        "ti": "የለን",
+        "am": "የለም"
+       }
+      ],
+      [
+       "ቀደሰ",
+       "ሰብሐ፣ አንገለገ",
+       "አንገለገ",
+       "አንገለገ"
+      ],
+      [
+       "ተንበለ",
+       "ሐንበለ፣ አንቀልቀለ",
+       "ቀበያውበጠ ቀንጦሰጠ ዘርዜቀ",
+       {
+        "en": "none",
+        "ti": "የለን",
+        "am": "የለም"
+       }
+      ],
+      [
+       "ባረከ",
+       "ሣረረ፣ ተሣሀለ፣ ተጻብአ፣ አስተዳለወ",
+       "",
+       {
+        "en": "none",
+        "ti": "የለን",
+        "am": "የለም"
+       }
+      ],
+      [
+       "ማኅረከ",
+       "ሰካዕለወ፣ አንቃዕደወ፣ ጻዕደወ",
+       "አንቃዕደወ ሰካዕለወ አናሕሰየ",
+       "ሰካዕለወ፣ አንቃዕደወ"
+      ],
+      [
+       "ሴሰየ",
+       "ሌለየ፣ አሌለየ",
+       "አሌለየ አቅዜዘየ አንጌገየ",
+       "አሌለየ"
+      ],
+      [
+       "ክህለ",
+       {
+        "en": "(our book names ጥሕረ here: ተትሕተ)",
+        "ti": "(መጽሓፍና ኣብዚ ጥሕረ ይሰምዮ፡ ተትሕተ)",
+        "am": "(የእኛ መጽሐፍ እዚህ ጥሕረ ይለዋል፡ ተትሕተ)"
+       },
+       "",
+       {
+        "en": "none",
+        "ti": "የለን",
+        "am": "የለም"
+       }
+      ],
+      [
+       "ጦመረ",
+       "ኖለወ፣ አልኆሰሰ",
+       "አልኆሰሰ አክሞሰሰ ሶርየመ ጎርየመ",
+       "አልኆሰሰ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Our book counts 22 troops, ፈለገ ግስ 17, and only five verbs are in both. So the lists are not rival answers but two sets of practice verbs: a troop from either list goes through the rows exactly as its head does. For practice, take a ፈለገ ግስ troop such as ተኬሰ or አክሞሰሰ and run it through the head's table in this lesson. Note too that where our book has a head ጥሕረ (troop ተትሕተ), ፈለገ ግስ has ክህለ, which it says has no troop of its own. An empty cell means ፈለገ ግስ gives that head no troop of its own (ባረከ, ክህለ).",
+     "ti": "መጽሓፍና 22 ሠራዊት ይቖጽር፣ ፈለገ ግስ ድማ 17፤ ኣብ ክልቲኡ ዝርከቡ ሓሙሽተ ግሳት ጥራይ እዮም። ስለዚ እዞም ዝርዝራት ዝቃወሙ መልስታት ዘይኮኑ፣ ክልተ ጉጅለ ናይ ልምምድ ግሳት እዮም፤ ካብ ዝኾነ ዝርዝር ዝተወስደ ሠራዊት ከምቲ ርእሱ ኣብ ኩሉ መስመር ይኸይድ። ንልምምድ፣ ከም ተኬሰ ወይ አክሞሰሰ ዝኣመሰለ ሠራዊት ፈለገ ግስ ወሲድካ ብሰሌዳ ርእሱ ኣብዚ ትምህርቲ ኣርብሖ። ከምኡ'ውን መጽሓፍና ጥሕረ ዝብሎ ርእሲ (ሠራዊቱ ተትሕተ) ኣብ ዘለዎ፣ ፈለገ ግስ ክህለ ኢሉ ይሰርዖ፣ ናይ ገዛእ ርእሱ ሠራዊት የብሉን ድማ ይብል። ባዶ ክፍሊ ማለት ፈለገ ግስ ነቲ ርእሲ ናይ ገዛእ ርእሱ ሠራዊት ኣይሃቦን ማለት እዩ (ባረከ፣ ክህለ)።",
+     "am": "የእኛ መጽሐፍ 22 ሠራዊት ይቆጥራል፣ ፈለገ ግስ ደግሞ 17፤ በሁለቱም የሚገኙት አምስት ግሶች ብቻ ናቸው። ስለዚህ ዝርዝሮቹ እርስ በርስ የሚጋጩ መልሶች ሳይሆኑ ሁለት የልምምድ ግሶች ስብስቦች ናቸው፤ ከየትኛውም ዝርዝር የተወሰደ ሠራዊት እንደ ርእሱ በየረድፉ ይሄዳል። ለልምምድ እንደ ተኬሰ ወይም አክሞሰሰ ያለውን የፈለገ ግስ ሠራዊት ወስደህ በዚህ ትምህርት ባለው የርእሱ ሰንጠረዥ አርባው። እንዲሁም የእኛ መጽሐፍ ጥሕረ የሚለውን ርእስ (ሠራዊቱ ተትሕተ) ፈለገ ግስ ክህለ ብሎ ያስቀምጠዋል፤ የራሱ ሠራዊት የለውም ይላል። ባዶ ክፍል ማለት ፈለገ ግስ ለዚያ ርእስ የራሱን ሠራዊት አልሰጠውም ማለት ነው (ባረከ፣ ክህለ)።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-serawit-1: Our book's eighth head is ጥሕረ (troop ተትሕተ), ፈለገ ግስ's is ክህለ (no troop). Are these two names for the same head, or did the books choose different heads?",
+  "fg-serawit-2: ፈለገ ግስ p18 'ቀበያውበጠ' reads as one word; is it one verb, or two run together by OCR (e.g. ቀበየ + ውበጠ)?"
+ ],
+ "glossary": []
+}

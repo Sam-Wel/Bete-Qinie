@@ -1,0 +1,31 @@
+{"lesson":"maesarya",
+"sections":[
+{"id":"fg-teradagn-bo","after":"nebar","title":"ቦ ወአልቦ","name":{"en":"ቦ and አልቦ with the person endings","ti":"ቦን አልቦን ምስ መወዳእታ ሰብ","am":"ቦ እና አልቦ ከመደብ መድረሻዎች ጋር"},
+"blocks":[
+{"type":"text","en":"Above, ቦ and አልቦ bind a sentence on their own: 'there is', 'there is not'. ፈለገ ግስ shows how far that small word reaches. With a pronoun after it, ቦ covers 'is, lived, was, will be, let him be' for every person, and it never changes its own shape.","ti":"ኣብ ላዕሊ ቦን አልቦን ባዕሎም ንሓረግ ከም ዝኣስሩ ርኢና፤ 'ኣሎ'፣ 'የለን'። ፈለገ ግስ እዛ ንእሽቶ ቃል ክሳብ ክንደይ ከም እትበጽሕ የርኢ። ተውላጠ ስም ምስ ዝስዕባ፣ ቦ ንኹሉ ሰብ 'ኣሎ፣ ነበረ፣ ይነብር፣ ይሃሉ' ትሽፍን፣ ንሳ ግን ቅርጻ ኣይትቕይርን።","am":"ከላይ ቦ እና አልቦ ራሳቸው ዓረፍተ ነገርን እንደሚያስሩ አይተናል፤ 'አለ'፣ 'የለም'። ፈለገ ግስ ይህች ትንሽ ቃል ምን ያህል እንደምትደርስ ያሳያል። ተውላጠ ስም ሲከተላት ቦ ለሁሉም መደብ 'አለ፣ ኖረ፣ ነበረ፣ ይኖራል፣ ይኑር' ትሆናለች፤ ራሷ ግን መልኳን አትለውጥም።"},
+{"type":"book","page":660,"text":"ቦ ለሊሁ እርሱ አለ ኖረ ነበረ ይኖራል ይኑር ቦ አንተ አለህ ኖርህ ነበርህ ትኖራለህ ኑር ቦ ውእቶሙ እነሱ አሉ ኖሩ ነበሩ ይኖራሉ ይኑሩ ቦ አንትሙ እናንተ አላችሁ ኖራችሁ ነበራችሁ ትኖራላችሁ ኑሩ"},
+{"type":"text","en":"To say someone HAS something, the ending goes on ቦ itself: ቦቱ 'there is to him'. One Ge'ez form then answers to a whole run of Amharic: he has, he had, it is up to him, he will have, let him have.","ti":"ሰብ ገለ ኣለዎ ንምባል፣ እቲ መወዳእታ ኣብ ቦ ባዕሉ ይኣቱ፤ ቦቱ 'ኣለዎ'። ሓደ ናይ ግእዝ ቅርጺ ድማ ንብዙሕ ኣምሓርኛ ይምልስ፤ ኣለዎ፣ ነበሮ፣ ግድን ኣለዎ፣ ክህልዎ እዩ፣ ይሃልዎ።","am":"አንድ ሰው አንድ ነገር አለው ለማለት መድረሻው በቦ ላይ ራሱ ይገባል፤ ቦቱ 'አለው'። አንድ የግእዝ መልክ ደግሞ ለብዙ አማርኛ ይመልሳል፤ አለው፣ ነበረው፣ አለበት፣ ይኖረዋል፣ ይኑረው።"},
+{"type":"examples","page":660,"items":[
+{"printed":"ቦቱ ለብእሲ እኍ","am":"ለሰው ወንድም አለው","en":"The man has a brother."},
+{"printed":"ቦ ንሕነ","am":"አለን ኖርን ነበርን እንኖራለን እንኑር","en":"We are, we lived, we were, we will be, let us be."}]},
+{"type":"book","page":661,"text":"ኖረለት ነበረለት አለበት ኖረበት ነበረበት ይኖረዋል ይኖርለታል ይኖርበታል ይኑረው ይኑርለት ይኑርበት"},
+{"type":"table","page":661,"quote":[0,2],"columns":[{"en":"Form","ti":"ቅርጺ","am":"መልክ"},{"en":"Whose","ti":"ናይ መን","am":"የማን"},{"en":"The book's Amharic","ti":"ኣምሓርኛ መጽሓፍ","am":"የመጽሐፉ አማርኛ"}],
+"rows":[
+["ቦሙ ቦቶሙ",{"en":"they (m.) have","ti":"ንሳቶም ኣለዎም","am":"እነሱ አላቸው"},"ለእደው እኍ"],
+["ባቲ",{"en":"she has","ti":"ንሳ ኣለዋ","am":"እሷ አላት"},"ለብእሲት እኍ"],
+["ቦን ቦቶን",{"en":"they (f.) have","ti":"ንሳተን ኣለወን","am":"እነሱ (ሴቶች) አላቸው"},"ለአንስት እኍ"],
+["ብከ",{"en":"you (m.) have","ti":"ንስኻ ኣለካ","am":"አንተ አለህ"},"እኍ"],
+["ብኪ",{"en":"you (f.) have","ti":"ንስኺ ኣለኪ","am":"አንቺ አለሽ"},"ለኪ እኍ"],
+["ብክን",{"en":"you (f. pl.) have","ti":"ንስኻተን ኣለኩን","am":"እናንተ (ሴቶች) አላችሁ"},"ለክን እኍ አላችሁ"],
+["ብየ",{"en":"I have","ti":"ኣነ ኣለኒ","am":"እኔ አለኝ"},"ሊተ ለብእሲ እኍ አለኝ"],
+["ብነ",{"en":"we have","ti":"ንሕና ኣለና","am":"እኛ አለን"},"ለነ እኍ ለእኛ አለን ነበረን"]]},
+{"type":"note","en":"Notice the shape: ቦ takes the endings of በ (ብየ, ብከ, ብኪ, ብነ, ብክን), and for 'he, she, they' it has its own ቦቱ, ባቲ, ቦሙ, ቦን. Beside each the book sets ለ with the same ending (ሊተ, ለኪ, ለነ, ለክን): 'to me, to you, to us' is how Ge'ez says 'I have'.","ti":"ነቲ ስርዓት ኣስተውዕሉ፤ ቦ ናይ በ መወዳእታታት ትወስድ (ብየ፣ ብከ፣ ብኪ፣ ብነ፣ ብክን)፣ ን'ንሱ፣ ንሳ፣ ንሳቶም' ድማ ናታ ቦቱ፣ ባቲ፣ ቦሙ፣ ቦን ኣለዋ። እቲ መጽሓፍ ኣብ ጐድኒ ነፍሲ ወከፍ ለ ምስ ተመሳሳሊ መወዳእታ የቐምጥ (ሊተ፣ ለኪ፣ ለነ፣ ለክን)፤ ግእዝ 'ኣለኒ' ዝብሎ 'ንዓይ ኣሎ' ብምባል እዩ።","am":"ስርዓቱን አስተውሉ፤ ቦ የበን መድረሻዎች ትወስዳለች (ብየ፣ ብከ፣ ብኪ፣ ብነ፣ ብክን)፤ ለ'እሱ፣ እሷ፣ እነሱ' ደግሞ የራሷ ቦቱ፣ ባቲ፣ ቦሙ፣ ቦን አሏት። መጽሐፉ ከእያንዳንዱ ጎን ለን በተመሳሳይ መድረሻ ያስቀምጣል (ሊተ፣ ለኪ፣ ለነ፣ ለክን)፤ ግእዝ 'አለኝ' የሚለው 'ለእኔ አለ' በማለት ነው።"},
+{"type":"text","en":"አልቦ is the same word turned negative, and it runs through all ten persons the same way: አልቦ 'there is not', አልቦቱ 'he has not'.","ti":"አልቦ እታ ቃል ብኣሉታ እያ፣ ብተመሳሳሊ መገዲ ድማ ኣብ ዓሰርተ ሰባት ትረብሕ፤ አልቦ 'የለን'፣ አልቦቱ 'የብሉን'።","am":"አልቦ ያችው ቃል በአሉታ ናት፤ በተመሳሳይ መንገድም በአሥሩ መደቦች ትረባለች፤ አልቦ 'የለም'፣ አልቦቱ 'የለውም'።"},
+{"type":"book","page":661,"text":"አልቦ የለም አልኖረም አልነበረም አይኖርም አይኑር አልቦ አንተ የለህም አልኖርህም አልነበርህም አትኖርም አትኑር"},
+{"type":"examples","page":661,"items":[{"printed":"ለብእሲ እኍ","am":"የለውም አልኖረውም","lead":"አልቦቱ","en":"The man has no brother (he has not, he did not have)."}]},
+{"type":"note","en":"ፈለገ ግስ settles the open question on አልቦ ኃጥእ above: it renders አልቦ as የለም 'there is not', and never as ኣይደለም 'is not'. The lesson's book gives ኣይደለም there; both readings are set here for Samuel to choose.","ti":"ፈለገ ግስ ነቲ ኣብ ላዕሊ ዘሎ ሕቶ ብዛዕባ አልቦ ኃጥእ ይምልስ፤ ንአልቦ 'የለም' (የለን) ኢሉ ይትርጕሞ፣ 'ኣይደለም' (ኣይኮነን) ኣይብልን። መጽሓፍ ናይዚ ትምህርቲ ግን ኣብኡ 'ኣይደለም' ይህብ፤ ክልቲኡ ንሳሙኤል ይቐርብ።","am":"ፈለገ ግስ ከላይ ስላለው ስለ አልቦ ኃጥእ ጥያቄ መልስ ይሰጣል፤ አልቦን 'የለም' ብሎ ይፈታዋል እንጂ 'ኣይደለም' አይልም። የዚህ ትምህርት መጽሐፍ ግን እዚያ 'ኣይደለም' ይሰጣል፤ ሁለቱም ለሳሙኤል ቀርበዋል።"},
+{"type":"text","en":"Last, ሎ (ሎቱ 'to him', ለከ 'to you') goes through the ten persons just like ቦ. The book closes with a short rule of use: ለ is said of good things, በ of good and bad alike.","ti":"ኣብ መወዳእታ፣ ሎ (ሎቱ 'ንዕኡ'፣ ለከ 'ንዓኻ') ከም ቦ ኣብ ዓሰርተ ሰባት ትረብሕ። እቲ መጽሓፍ ብሓጺር ሕጊ ይዛዝም፤ ለ ንጽቡቕ ነገር ይበሃል፣ በ ግን ንጽቡቕን ንሕማቕን።","am":"በመጨረሻም ሎ (ሎቱ 'ለእርሱ'፣ ለከ 'ለአንተ') እንደ ቦ በአሥሩ መደቦች ትረባለች። መጽሐፉ በአጭር ሕግ ይዘጋል፤ ለ ለመልካም ነገር ይባላል፣ በ ግን ለመልካምም ለክፉም።"},
+{"type":"book","page":661,"text":"እንደ ቦ ይረባል ሎቱ ለእርሱ እርሱን ለከ ለአንተ አንተን እያለ እስከ ፲ ይረባል"}
+]}],
+"questions":["fg-teradagn-1: ፈለገ ግስ p661 (file 661) has 'ቦ ብክ ንሕነ አኃው' between ብከ and ቦሙ; the OCR looks broken (2nd masc. pl. ብክሙ?). What does the page print?","fg-teradagn-2: p661 'ቦ ቦቱ በረባበት አርባ ሎ ሎቱ' and the last line 'ለ ለመልካም ነው በ ለመልካም ለክፋም ነው' read poorly; is the rule 'ለ for good, በ for good and bad'?","fg-teradagn-3: ቦ was placed in lesson maesarya (after the ነባር binders ቦ/አልቦ), not teradagn, which has no ቦ. Keep it there?"],
+"glossary":[]}

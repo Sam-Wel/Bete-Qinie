@@ -1,0 +1,366 @@
+{
+ "lesson": "gebir-tegebro",
+ "sections": [
+  {
+   "id": "fg-gt-verbs",
+   "after": "two-forms",
+   "title": "የገቢር ና የተገብሮ አንቀጽ",
+   "name": {
+    "en": "Active and passive verbs",
+    "ti": "ናይ ገቢርን ተገብሮን ግሳት",
+    "am": "የገቢርና የተገብሮ ግሶች"
+   },
+   "blocks": [
+    {
+     "type": "note",
+     "en": "ፈለገ ግስ teaches the same split of the orders: ግዕዝ, ኃምስ, ሳብዕ for ገቢር; ካዕብ, ሣልስ, ሳድስ for ተገብሮ; and ራብዕ for both, which it calls ተፈቃቃሪ in Amharic and ተሳማማዒ in Tigrinya ('the one that agrees with all').",
+     "ti": "ፈለገ ግስ እዚ ምምቃል እዚ ይምህር፡ ግዕዝ፣ ኃምስ፣ ሳብዕ ንገቢር፤ ካዕብ፣ ሣልስ፣ ሳድስ ንተገብሮ፤ ራብዕ ድማ ንክልቲኡ፣ ብትግርኛ 'ተሳማማዒ' ብኣምሓርኛ ድማ 'ተፈቃቃሪ' ይብሎ።",
+     "am": "ፈለገ ግስም ይህንኑ ክፍፍል ያስተምራል፡ ግዕዝ፣ ኃምስ፣ ሳብዕ ለገቢር፤ ካዕብ፣ ሣልስ፣ ሳድስ ለተገብሮ፤ ራብዕ ደግሞ ለሁለቱም፤ በአማርኛ 'ተፈቃቃሪ'፣ በትግርኛ 'ተሳማማዒ' ይለዋል።"
+    },
+    {
+     "type": "book",
+     "page": 643,
+     "text": "የገቢር አንቀጽ ቀለሞች ፫ ናቸው ማን ማን ናቸው ቢሉ ቀተለ አቅተለ አስተቃተለ ናቸው ። የተገብሮ አንቀጽ ቀለሞች ፪ ናቸው ማን ማን ናቸው ቢሉ ተቀትለ ተቃተለ ናቸው ።"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ adds which verbs go with which ending. Three verb forms take a ገቢር noun: ቀተለ 'he killed', አቅተለ 'he had killed', አስተቃተለ 'he set killing'. Two take a ተገብሮ noun, which is then the subject: ተቀትለ 'he was killed', ተቃተለ 'they fought each other'. So the same noun ends in ሰብአ after ቀተለ but in ሰብእ after ተቀትለ.",
+     "ti": "ፈለገ ግስ ኣየናይ ግሲ ምስ ኣየናይ መወዳእታ ከም ዝኸይድ ይውስኽ። ሰለስተ ግሳት ናይ ገቢር ስም ይሓዙ፡ ቀተለ (ቐተለ)፣ አቅተለ (ኣቕተለ)፣ አስተቃተለ (ኣቓተለ)። ክልተ ድማ ናይ ተገብሮ ስም ይሓዙ፣ እቲ ስም ከኣ ባዕለቤት ይኸውን፡ ተቀትለ (ተቐትለ)፣ ተቃተለ (ተቓተለ)። ስለዚ ሓደ ስም ድሕሪ ቀተለ ሰብአ፣ ድሕሪ ተቀትለ ግና ሰብእ ይኸውን።",
+     "am": "ፈለገ ግስ የትኛው ግስ ከየትኛው መድረሻ ጋር እንደሚሄድ ይጨምራል። ሦስት ግሶች የገቢር ስም ይይዛሉ፡ ቀተለ (ገደለ)፣ አቅተለ (አስገደለ)፣ አስተቃተለ (አገዳደለ)። ሁለቱ ደግሞ የተገብሮ ስም ይይዛሉ፤ ስሙም ባለቤት ይሆናል፡ ተቀትለ (ተገደለ)፣ ተቃተለ (ተገዳደለ)። ስለዚህ አንድ ስም ከቀተለ በኋላ ሰብአ፣ ከተቀትለ በኋላ ግን ሰብእ ይሆናል።"
+    },
+    {
+     "type": "examples",
+     "page": 643,
+     "items": [
+      {
+       "printed": "ቀተለ ሰብአ",
+       "page": 640,
+       "en": "ግዕዝ, ገቢር: he killed a man",
+       "ti_book": "ንሰብ ቐተለ"
+      },
+      {
+       "printed": "አቅተለ ሰብአ",
+       "page": 640,
+       "en": "he had a man killed",
+       "ti_book": "ንሰብ ኣቕተለ"
+      },
+      {
+       "printed": "አስተቃተለ ሰብአ",
+       "page": 640,
+       "en": "he set men killing one another",
+       "ti_book": "ንሰብ ኣቓተለ"
+      },
+      {
+       "printed": "ቀተለ ብእሴ",
+       "page": 640,
+       "en": "ኃምስ, ገቢር: he killed a man",
+       "ti_book": "ንሰብ ቐተለ"
+      },
+      {
+       "printed": "ቀተለ ጸሮ",
+       "page": 640,
+       "en": "ሳብዕ, ገቢር: he killed his enemy",
+       "ti_book": "ንጸላኢኡ ቐተለ"
+      },
+      {
+       "printed": "ተቀትለ ጸሩ",
+       "page": 640,
+       "en": "ካዕብ, ተገብሮ: his enemy was killed",
+       "ti_book": "ጸላኢኡ ተቐትለ"
+      },
+      {
+       "printed": "ተቃተለ ጸሩ",
+       "page": 640,
+       "en": "his enemy fought (them) to the death",
+       "ti_book": "ጸላኢኡ ተቓተለ ተቓታተል"
+      },
+      {
+       "printed": "ተቀትለ ብእሲ",
+       "page": 640,
+       "en": "ሣልስ, ተገብሮ: a man was killed",
+       "ti_book": "ሰብ ተቐትለ"
+      },
+      {
+       "printed": "ተቀትለ ሰብእ",
+       "page": 640,
+       "en": "ሳድስ, ተገብሮ: a man was killed",
+       "ti_book": "ሰብ ተቐትለ"
+      },
+      {
+       "printed": "ቀተለ አንበሳ",
+       "page": 644,
+       "en": "ራብዕ, ገቢር: he killed a lion"
+      },
+      {
+       "printed": "ተቀትለ አንበሳ",
+       "page": 644,
+       "en": "ራብዕ, ተገብሮ: a lion was killed"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ፈለገ ግስ heads the ሰብእ example 'በሳብዕ' in both languages, but ሰብእ ends in ሳድስ, which is what its own list of ተገብሮ orders needs. It is copied as printed; see the question. Its Amharic also renders አስተቃተለ ብእሴ as ሰውን አስገደለ, where the other two give አገዳደለ.",
+     "ti": "ፈለገ ግስ ንኣብነት ሰብእ ብክልቲኡ ቋንቋ 'በሳብዕ' ይብሎ፣ ሰብእ ግና ብሳድስ እዩ ዝውዳእ፣ እቲ ናይ ተገብሮ ዝርዝሩ ዝደልዮ ከኣ ሳድስ እዩ። ከም ዝተጻሕፈ ተቐዲሑ ኣሎ፤ ሕቶ ርአ። ብኣምሓርኛ ድማ አስተቃተለ ብእሴ 'ሰውን አስገደለ' ኢሉ ይትርጉሞ፣ ኣብቶም ካልኦት 'አገዳደለ' እናበለ።",
+     "am": "ፈለገ ግስ የሰብእን ምሳሌ በሁለቱም ቋንቋ 'በሳብዕ' ይለዋል፤ ሰብእ ግን የሚጨርሰው በሳድስ ነው፤ የተገብሮ ዝርዝሩ የሚፈልገውም ሳድስ ነው። እንደተጻፈ ተቀድቷል፤ ጥያቄውን ይመልከቱ። በአማርኛውም አስተቃተለ ብእሴን 'ሰውን አስገደለ' ብሎ ይፈታዋል፤ በሌሎቹ ግን 'አገዳደለ' ይላል።"
+    }
+   ]
+  },
+  {
+   "id": "fg-gt-fixed",
+   "after": "exceptions",
+   "title": "ደረቅ ነባር",
+   "name": {
+    "en": "Words that stay the same in both",
+    "ti": "ኣብ ክልቲኡ ዘይቅየሩ ቃላት",
+    "am": "በሁለቱም የማይለወጡ ቃላት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 644,
+     "text": "በደረቅ ነበርና በጥሬ ዘር አወጣጥ ጊዜ ለገቢር ለተገብሮ የሚችሉ ቀለሞች ፯ ናቸው ። ማን ማን ናቸው ቢሉ ግዕዝ ካዕብ ሣልስ ራብዕ ኃምስ ሳድስ ሳብዕ ናቸው ።"
+    },
+    {
+     "type": "text",
+     "en": "The lesson lists a few words that never change (ደብተራ, ጽጌ, ከበሮ). ፈለገ ግስ widens this: for a ደረቅ ነባር (a fixed word) and a ጥሬ ዘር, every one of the seven orders can serve both ገቢር and ተገብሮ. It gives one pair per order: the same word stands after the active verb and after the passive one. Look at the endings: ህየ (ግዕዝ), እግዚኡ (ካዕብ, 'his lord'), አረሚ (ሣልስ), ደብተራ (ራብዕ), ቅዳሴ (ኃምስ), ጸሎትየ and ገዐርየ (filed under ሳድስ: the noun ጸሎት itself ends in ሳድስ before የ 'my'), ከበሮ (ሳብዕ). Many of them end in a possessive like ኡ 'his' or የ 'my', which is why they cannot change.",
+     "ti": "እቲ ትምህርቲ ዘይቅየሩ ሒደት ቃላት ይዝርዝር (ደብተራ፣ ጽጌ፣ ከበሮ)። ፈለገ ግስ ነዚ የስፍሖ፡ ኣብ ደረቅ ነባርን ጥሬ ዘርን ሸውዓቲኦም ቀለማት ንገቢርን ንተገብሮን ይኽእሉ። ንነፍሲ ወከፍ ቀለም ሓደ ጽምዲ ይህብ፡ እቲ ሓደ ቃል ድሕሪ ገቢር ግስን ድሕሪ ተገብሮ ግስን ከይተቐየረ ይቐውም። ነቶም መወዳእታታት ርአ፡ ህየ፣ እግዚኡ (ጐይትኡ)፣ አረሚ፣ ደብተራ፣ ቅዳሴ፣ ጸሎትየ (ጸሎተይ)፣ ከበሮ። ብዙሓት ካብኣቶም ከም ኡ ወይ የ ዝኣመሰሉ ናይ ዋንነት መወዳእታ ስለ ዘለዎም እዮም ዘይቅየሩ።",
+     "am": "ትምህርቱ የማይለወጡ ጥቂት ቃላትን ይዘረዝራል (ደብተራ፣ ጽጌ፣ ከበሮ)። ፈለገ ግስ ይህን ያሰፋዋል፡ በደረቅ ነባርና በጥሬ ዘር ሰባቱም ቀለማት ለገቢርም ለተገብሮም ይችላሉ። ለእያንዳንዱ ቀለም አንድ ጥንድ ይሰጣል፡ ያው ቃል ከገቢር ግስም ከተገብሮ ግስም በኋላ ሳይለወጥ ይቆማል። መድረሻዎቹን ይመልከቱ፡ ህየ፣ እግዚኡ (ጌታው)፣ አረሚ፣ ደብተራ፣ ቅዳሴ፣ ጸሎትየ (ጸሎቴ)፣ ከበሮ። ብዙዎቹ እንደ ኡ ወይም የ ያለ የባለቤትነት መድረሻ ስላላቸው ነው የማይለወጡት።"
+    },
+    {
+     "type": "examples",
+     "page": 644,
+     "items": [
+      {
+       "printed": "ወረደ ህየ",
+       "page": 641,
+       "en": "ግዕዝ, ገቢር: he went down there",
+       "ti_book": "በቲ አብቲ ወረደ"
+      },
+      {
+       "printed": "ወረደ በህየ",
+       "page": 641,
+       "en": "ግዕዝ, ተገብሮ: he went down there",
+       "ti_book": "በቲ ኣብቲ ወረደ"
+      },
+      {
+       "printed": "ሴጠ እግዚኡ",
+       "page": 641,
+       "en": "ካዕብ, ገቢር: he sold his master",
+       "ti_book": "ንጐይትኡ ሸጠ"
+      },
+      {
+       "printed": "ተሰይጠ እግዚኡ",
+       "page": 641,
+       "en": "ካዕብ, ተገብሮ: his master was sold",
+       "ti_book": "ጐይትኡ ተሸጠ"
+      },
+      {
+       "printed": "ቀተለ አረሚ",
+       "page": 641,
+       "en": "ሣልስ, ገቢር: he killed the heathen",
+       "ti_book": "ንከሓዲ ቐተለ"
+      },
+      {
+       "printed": "ተቀትለ አረሚ",
+       "page": 644,
+       "en": "ሣልስ, ተገብሮ: the heathen was killed",
+       "am": "ከሐዲ ተገደለ"
+      },
+      {
+       "printed": "ተከለ ደብተራ",
+       "page": 641,
+       "en": "ራብዕ, ገቢር: he pitched the tent",
+       "ti_book": "ድንኳን ተከለ"
+      },
+      {
+       "printed": "ተተክለ ደብተራ",
+       "page": 644,
+       "en": "ራብዕ, ተገብሮ: the tent was pitched",
+       "am": "ድንኳን ተተከለ"
+      },
+      {
+       "printed": "ቀደሰ ቅዳሴ",
+       "page": 641,
+       "en": "ኃምስ, ገቢር: he celebrated the liturgy",
+       "ti_book": "ቅዳሴ ቀደሰ"
+      },
+      {
+       "printed": "ተቀደሰ ቅዳሴ",
+       "page": 641,
+       "en": "ኃምስ, ተገብሮ: the liturgy was celebrated",
+       "am": "ቅዳሴ ተቀደሰ",
+       "ti_book": "ቅዳሴ ተቀደሰ"
+      },
+      {
+       "printed": "ስምአኒ እግዚኦ ጸሎትየ",
+       "page": 641,
+       "en": "ሳድስ, ገቢር: hear my prayer, O Lord",
+       "ti_book": "ኦ ጐይታ ንጸሎተይ ስምዓኒ"
+      },
+      {
+       "printed": "ወይብጻሕ ቅድሜከ ገዐርየ",
+       "page": 641,
+       "en": "ሳድስ, ተገብሮ: and let my cry come before you",
+       "ti_book": "ኣውያተይውን ኣባኻ ይብጻሕ"
+      },
+      {
+       "printed": "ዘበጠ ከበሮ",
+       "page": 641,
+       "en": "ሳብዕ, ገቢር: he beat the drum",
+       "ti_book": "ንከበሮ ሃረመ"
+      },
+      {
+       "printed": "ተዘብጠ ከበሮ",
+       "page": 641,
+       "en": "ሳብዕ, ተገብሮ: the drum was beaten",
+       "ti_book": "ከበሮ ተሃረመ"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "The same holds for a noun carrying a pronoun ending. ፈለገ ግስ shows it with four persons (አነ, ውእቶሙ, ይእቲ, ውእቶን): ቤትየ 'my house', ቤቶሙ, ቤታ, ቤቶን stay as they are whether the house is built or was built. The book closes: do the same with everything like these.",
+     "ti": "እዚ ንስም ናይ ተውላጠ ስም መወዳእታ ዝሓዘ እውን ይሰርሕ። ፈለገ ግስ ብኣርባዕተ መራሕያን (አነ፣ ውእቶሙ፣ ይእቲ፣ ውእቶን) የርእዮ፡ ቤትየ (ገዛይ)፣ ቤቶሙ፣ ቤታ፣ ቤቶን እቲ ገዛ ይሰርሕ ወይ ይስራሕ ብዘየገድስ ከም ዘለዉ ይጸንሑ። እቲ መጽሓፍ 'ከምዚ ዝመሰል ኩሉ ከምዚ እንዳ ገበርካ ኣእትው' ይብል።",
+     "am": "ይህ የተውላጠ ስም መድረሻ ለያዘ ስምም ይሠራል። ፈለገ ግስ በአራት መራሕያን (አነ፣ ውእቶሙ፣ ይእቲ፣ ውእቶን) ያሳየዋል፡ ቤትየ (ቤቴ)፣ ቤቶሙ፣ ቤታ፣ ቤቶን ቤቱ ቢሠራም ቢሠራለትም እንዳሉ ይቆያሉ። መጽሐፉም 'ይህን የመሰለው ሁሉ እንዲህ እያደረግህ አግባ' ይላል።"
+    },
+    {
+     "type": "examples",
+     "page": 645,
+     "items": [
+      {
+       "printed": "ሐነጽኩ ቤትየ",
+       "page": 641,
+       "en": "አነ, ገቢር: I built my house",
+       "ti_book": "ገዛይ ሰራሕኹ"
+      },
+      {
+       "printed": "ተሐንጸ ቤትየ",
+       "page": 641,
+       "en": "አነ, ተገብሮ: my house was built",
+       "ti_book": "ገዛይ ተሰርሐ"
+      },
+      {
+       "printed": "ሐነጹ ቤቶሙ",
+       "page": 641,
+       "en": "ውእቶሙ, ገቢር: they built their house",
+       "ti_book": "ገዝኦም ሰርሑ"
+      },
+      {
+       "printed": "ተሐንጸ ቤቶሙ",
+       "page": 645,
+       "en": "ውእቶሙ, ተገብሮ: their house was built",
+       "am": "ቤታቸው ተሰራ"
+      },
+      {
+       "printed": "ሐነጸት ቤታ",
+       "page": 645,
+       "en": "ይእቲ, ገቢር: she built her house",
+       "am": "ቤቷን ሰራች"
+      },
+      {
+       "printed": "ተሐንጸ ቤታ",
+       "page": 645,
+       "en": "ይእቲ, ተገብሮ: her house was built",
+       "am": "ቤቷ ተሰራ"
+      },
+      {
+       "printed": "ሐነጻ ቤቶን",
+       "page": 641,
+       "en": "ውእቶን, ገቢር: they (women) built their house",
+       "ti_book": "ገዝአን ሰርሓ"
+      },
+      {
+       "printed": "ተሐንጸ ቤቶን",
+       "page": 645,
+       "en": "ውእቶን, ተገብሮ: their (women's) house was built",
+       "am": "ቤታቸው ተሰራ"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The lesson's ዝንቱ, ዛቲ (ካዕብ, ሣልስ) do change to ግዕዝ, while ፈለገ ግስ shows እግዚኡ (ካዕብ) and አረሚ (ሣልስ) not changing. These are different kinds of word (a pronoun against a noun with a fixed or possessive ending), so the two books need not clash.",
+     "ti": "ናይቲ ትምህርቲ ዝንቱ፣ ዛቲ (ካዕብ፣ ሣልስ) ናብ ግዕዝ ይቕየሩ፣ ፈለገ ግስ ግና እግዚኡ (ካዕብ)ን አረሚ (ሣልስ)ን ከም ዘይቅየሩ የርኢ። እዚኣቶም ዝተፈላለዩ ዓይነት ቃላት እዮም (ተውላጠ ስምን ዘይቅየር ወይ ናይ ዋንነት መወዳእታ ዘለዎ ስምን)፣ ስለዚ እቶም ክልተ መጻሕፍቲ ኣይጋጨዉን።",
+     "am": "የትምህርቱ ዝንቱ፣ ዛቲ (ካዕብ፣ ሣልስ) ወደ ግዕዝ ይለወጣሉ፤ ፈለገ ግስ ግን እግዚኡ (ካዕብ) እና አረሚ (ሣልስ) እንደማይለወጡ ያሳያል። እነዚህ የተለያዩ ዓይነት ቃላት ናቸው (ተውላጠ ስምና የማይለወጥ ወይም የባለቤትነት መድረሻ ያለው ስም)፤ ስለዚህ ሁለቱ መጻሕፍት አይጋጩም።"
+    }
+   ]
+  },
+  {
+   "id": "fg-gt-names",
+   "after": "names",
+   "title": "ስመ ተጸውዖ ና ስመ ጭፍራ",
+   "name": {
+    "en": "More on names",
+    "ti": "ብዛዕባ ኣስማት ተወሳኺ",
+    "am": "ስለ ስሞች ተጨማሪ"
+   },
+   "blocks": [
+    {
+     "type": "note",
+     "en": "ፈለገ ግስ teaches the ሀ rule too, with its own examples: a plain given name (ተጸውዖ ስም) adds ሀ when a verb acts on it, while a name with a ዘርፍ (ተቀብኦ ስም, like ተክለሃይማኖት, ገብረመንፈስ ቅዱስ, በትረ ማርያም) adds nothing.",
+     "ti": "ፈለገ ግስ እዚ ናይ ሀ ሕጊ እውን ብናቱ ኣብነታት ይምህር፡ ተጸውዖ ስም ግሲ ክወርዶ ከሎ ሀ ይውስኽ፣ ዘርፍ ዝሓዘ ተቀብኦ ስም (ከም ተክለሃይማኖት፣ ገብረመንፈስ ቅዱስ፣ በትረ ማርያም) ግና ሀ ኣይውስኽን።",
+     "am": "ፈለገ ግስም ይህን የሀ ሕግ በራሱ ምሳሌዎች ያስተምራል፡ የተጸውዖ ስም ግስ ሲያርፍበት ሀ ይጨምራል፤ ዘርፍ የያዘ የተቀብኦ ስም (እንደ ተክለሃይማኖት፣ ገብረመንፈስ ቅዱስ፣ በትረ ማርያም) ግን ሀ አይጨምርም።"
+    },
+    {
+     "type": "examples",
+     "page": 645,
+     "items": [
+      {
+       "printed": "ፈነወ ሙሴሀ ገብሮ ወአሮንሀ ሕሩዮ",
+       "page": 645,
+       "en": "he sent Moses his servant and Aaron his chosen one"
+      },
+      {
+       "printed": "ወአእኰቱ እግዚአብሔርሀ ፈጣሬሆሙ",
+       "page": 645,
+       "en": "and they praised God their creator"
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 646,
+     "text": "የመላእክት የሰው የሀገር የሰማእታት የጻድቃን ስም ሁሉ ዘርፍ ይሆናል እንጅ ዘርፍ አይዝም የዚህ ማስረጃ ክንፈ ሚካኤል ክንፈ ገብርኤል አፅመ ጊዮርጊስ እግረ ተክለአብ ንጉሠ ባቢሎን ሰብአ ሰዶም ይላል ።"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ adds two rules. First, names of angels, people, countries, martyrs and saints are always the ዘርፍ (the second, 'owner' word) of a pair, never its head: ክንፈ ሚካኤል 'Michael's wing', አፅመ ጊዮርጊስ 'George's bones', ንጉሠ ባቢሎን 'the king of Babylon'. One never says ሚካኤለ ክንፍ or ባቢሎነ ንጉሥ. Second, names of a host or people (ስመ ጭፍራ) like ሱራፌል, ኪሩቤል, እስራኤል, አይሁድ do not add ሀ; they take the ግዕዝ ending instead: ሱራፌለ, ኪሩቤለ, እስራኤለ, አይሁደ.",
+     "ti": "ፈለገ ግስ ክልተ ሕግታት ይውስኽ። ቀዳማይ፡ ኣስማት መላእክቲ፣ ሰባት፣ ሃገራት፣ ሰማእታትን ጻድቃንን ኩሉ ግዜ ዘርፍ እዮም ዝኾኑ፣ ዘርፍ ኣይሕዙን፡ ክንፈ ሚካኤል፣ አፅመ ጊዮርጊስ፣ ንጉሠ ባቢሎን። ሚካኤለ ክንፍ ወይ ባቢሎነ ንጉሥ ኣይበሃልን። ካልኣይ፡ ከም ሱራፌል፣ ኪሩቤል፣ እስራኤል፣ አይሁድ ዝኣመሰሉ ስመ ጭፍራ ሀ ኣይውስኹን፣ ኣብ ክንዲኡ ብግዕዝ ይውድኡ፡ ሱራፌለ፣ ኪሩቤለ፣ እስራኤለ፣ አይሁደ።",
+     "am": "ፈለገ ግስ ሁለት ሕጎችን ይጨምራል። አንደኛ፡ የመላእክት፣ የሰው፣ የሀገር፣ የሰማዕታትና የጻድቃን ስሞች ሁልጊዜ ዘርፍ ይሆናሉ እንጂ ዘርፍ አይይዙም፡ ክንፈ ሚካኤል፣ አፅመ ጊዮርጊስ፣ ንጉሠ ባቢሎን። ሚካኤለ ክንፍ ወይም ባቢሎነ ንጉሥ አይባልም። ሁለተኛ፡ እንደ ሱራፌል፣ ኪሩቤል፣ እስራኤል፣ አይሁድ ያሉ ስመ ጭፍራዎች ሀ አይጨምሩም፤ ይልቁንም በግዕዝ ይጨርሳሉ፡ ሱራፌለ፣ ኪሩቤለ፣ እስራኤለ፣ አይሁደ።"
+    },
+    {
+     "type": "note",
+     "en": "On country names both books agree that ግብጽ, ምስር, ጽርዕ, ቅምር (ending in ሳድስ) change to ግብጸ, ምስረ, ጽርዐ, ቅምረ and take no ሀ. ፈለገ ግስ adds that other place names serve both forms unchanged, citing ዐርገ እግዚእ ኢየሱስ ኢየሩሳሌም, and says the hymn line ንግደትኪ ማርያም ቁስቋመ … broke that rule.",
+     "ti": "ብዛዕባ ኣስማት ሃገር ክልቲኦም መጻሕፍቲ ይሰማምዑ፡ ግብጽ፣ ምስር፣ ጽርዕ፣ ቅምር (ብሳድስ ዝውድኡ) ናብ ግብጸ፣ ምስረ፣ ጽርዐ፣ ቅምረ ይቕየሩ፣ ሀ ኣይውስኹን። ፈለገ ግስ ካልኦት ኣስማት ቦታ ከይተቐየሩ ንክልቲኡ ከም ዝኽእሉ ይውስኽ፣ 'ዐርገ እግዚእ ኢየሱስ ኢየሩሳሌም' ጠቒሱ፣ እታ 'ንግደትኪ ማርያም ቁስቋመ …' እትብል መስመር ነዚ ሕጊ ከም ዘፍረሰቶ ይብል።",
+     "am": "ስለ ሀገር ስሞች ሁለቱም መጻሕፍት ይስማማሉ፡ ግብጽ፣ ምስር፣ ጽርዕ፣ ቅምር (በሳድስ የሚጨርሱ) ወደ ግብጸ፣ ምስረ፣ ጽርዐ፣ ቅምረ ይለወጣሉ፤ ሀ አይጨምሩም። ፈለገ ግስ ሌሎች የቦታ ስሞች ሳይለወጡ ለሁለቱም እንደሚችሉ ይጨምራል፤ 'ዐርገ እግዚእ ኢየሱስ ኢየሩሳሌም'ን ጠቅሶ 'ንግደትኪ ማርያም ቁስቋመ …' የሚለው ስንኝ ይህን ሕግ እንዳፈረሰ ይናገራል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-gebir-tegebro-1: p640/643-644 head the ተቀትለ ሰብእ example 'በሳብዕ', but ሰብእ is ሳድስ; slip for ሳድስ?",
+  "fg-gebir-tegebro-2: p641/644 give ግዕዝ ገቢር 'ወረደ ህየ' and ተገብሮ 'ወረደ በህየ' with the same verb and rendering; what makes the second ተገብሮ?",
+  "fg-gebir-tegebro-3: p641 Tigrinya for ተተክለ ደብተራ reads 'ንድንኳን ተከለ' (Amharic: ድንኳን ተተከለ), and for ተቀትለ አረሚ 'ከሓዲተቐትለ' (OCR join); left out of ti_book. Confirm.",
+  "fg-gebir-tegebro-4: p642/645-646: how exactly did 'ንግደትኪ ማርያም ቁስቋመ እምሎዛ' break the 'ዐርገ እግዚእ ኢየሱስ ኢየሩሳሌም ወአደወ ዮርዳኖስ' rule (ቁስቋመ taking ግዕዝ?)",
+  "fg-gebir-tegebro-5: p645 'ከ ጁ መራሕያን' / p641 'ካብïቱ' misread; probably ከ፲ መራሕያን (of the ten pronouns, four ...). Confirm.",
+  "fg-gebir-tegebro-6: p641 prints ስምአኒ (Tigrinya part), p644 ስምዓኒ (Amharic part); the Tigrinya spelling is quoted. Also, are ጸሎትየ/ገዐርየ filed under ሳድስ for the stem's last letter?"
+ ],
+ "glossary": [
+  {
+   "id": "gebir",
+   "agrees": true,
+   "note": "ፈለገ ግስ: ግዕዝ ኃምስ ሳብዕ are ገቢር, taken by ቀተለ አቅተለ አስተቃተለ (p643)."
+  },
+  {
+   "id": "tegebro",
+   "agrees": true,
+   "note": "ፈለገ ግስ: ካዕብ ሣልስ ሳድስ are ተገብሮ, the subject of ተቀትለ ተቃተለ (p643)."
+  },
+  {
+   "id": "afeqaqari",
+   "agrees": true,
+   "note": "ፈለገ ግስ calls ራብዕ ተፈቃቃሪ (am) / ተሳማማዒ (ti), serving both (p640, p643)."
+  }
+ ]
+}

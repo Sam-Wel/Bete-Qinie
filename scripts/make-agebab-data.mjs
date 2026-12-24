@@ -37,11 +37,27 @@ const PAGES = {};
 for (const f of fs.readdirSync(path.join(SRC, "pages")).filter((f) => /^\d{3}\.md$/.test(f))) {
   PAGES[Number(f.slice(0, 3))] = fs.readFileSync(path.join(SRC, "pages", f), "utf8").replace(/^---\n[\s\S]*?\n---\n/, "");
 }
+// other books that enrich the lessons: data/grammar/<source>/pages/NNN.md (Vision text, as read).
+// A block or example with "source": "<id>" is checked against that book instead.
+const OTHER = {};
+for (const src of ["felege-gis"]) {
+  const dir = path.join(SRC, "..", src, "pages");
+  OTHER[src] = {};
+  if (!fs.existsSync(dir)) continue;
+  for (const f of fs.readdirSync(dir).filter((f) => /^\d{3}\.md$/.test(f))) OTHER[src][Number(f.slice(0, 3))] = fs.readFileSync(path.join(dir, f), "utf8");
+}
 const squash = (s) => s.replace(/\s+/g, " ").trim();
 // bold, underline and colour off, the lines run together; the raised labels stay
 const plain = (s) => squash(s.replace(/\*\*/g, "").replace(/<\/?u>/g, "").replace(/<span[^>]*>|<\/span>/g, ""));
 // a page and the next, for what runs over a page break
-const onPage = (page) => plain(`${PAGES[page] || ""}\n${PAGES[page + 1] || ""}`);
+const onPage = (page, source) => {
+  if (source && source !== "agebab") {
+    const B = OTHER[source];
+    if (!B) return "";
+    return squash(`${B[page] || ""}\n${B[page + 1] || ""}`);
+  }
+  return plain(`${PAGES[page] || ""}\n${PAGES[page + 1] || ""}`);
+};
 
 const problems = [];
 const problem = (where, what) => problems.push(`${where}: ${what}`);
@@ -77,14 +93,29 @@ const outline = structure.parts.map((part) => {
     id: part.id,
     name: part.name,
     pages: part.pages,
-    lessons: part.lessons.map((l) => ({ id: l.id, n: ++number, title: l.title, pages: l.pages, ready: written.has(l.id) })),
+    lessons: part.lessons.map((l) => ({ id: l.id, n: ++number, title: l.title, pages: l.pages, ready: written.has(l.id), ...(l.source && { source: l.source }) })),
   };
 });
 const listed = outline.flatMap((p) => p.lessons);
 for (const id of written) if (!listed.some((l) => l.id === id)) problem(`lessons/${id}.json`, "not in structure.json");
 
 // ---- a lesson's blocks
-function readExample(item, page, where) {
+function readExample(item, page, where, source) {
+  source = item.source || source;
+  if (source && source !== "agebab") {
+    // an example from another book: the line and its book translation (am or ti) as that book has them; no raised labels
+    const text = onPage(page, source);
+    if (!text) problem(where, `no page ${page} of ${source}`);
+    if (!item.printed || !text.includes(squash(item.printed))) problem(where, `the line is not on ${source} p${page} as given: ${item.printed}`);
+    for (const k of ["am", "ti_book"]) {
+      // the book's rendering may stand on another page (e.g. its Tigrinya and Amharic chapters): am_page / ti_book_page
+      const at = item[`${k}_page`] ? onPage(item[`${k}_page`], source) : text;
+      if (item[k] && !at.includes(squash(item[k]))) problem(where, `the ${k} is not on ${source} p${item[`${k}_page`] || page}: ${item[k]}`);
+    }
+    if (!item.en) problem(where, "no English translation");
+    const { printed, ...rest } = item;
+    return { ...rest, source, page, words: squash(printed || "").split(" ").map((w) => ({ w })) };
+  }
   if (!PAGES[page]) {
     problem(where, `no page ${page}`);
     return null;
@@ -109,7 +140,7 @@ function readExample(item, page, where) {
 function readBlock(block, lesson, where) {
   switch (block.type) {
     case "book":
-      if (!onPage(block.page).includes(squash(block.text))) problem(where, `the quote is not on p${block.page}: ${block.text.slice(0, 50)}…`);
+      if (!onPage(block.page, block.source).includes(squash(block.text))) problem(where, `the quote is not on ${block.source || ""} p${block.page}: ${block.text.slice(0, 50)}…`);
       return block;
     case "text":
     case "note":
@@ -122,13 +153,13 @@ function readBlock(block, lesson, where) {
         row.forEach((cell, i) => {
           if (typeof cell !== "string" && !has3(cell)) problem(where, "a cell without the three languages");
           if (!(block.quote || []).includes(i)) return;
-          const pages = block.page ? [block.page] : lesson.pages;
-          if (!pages.some((p) => onPage(p).includes(squash(cell)))) problem(where, `the cell is not on p${pages.join(", ")}: ${cell}`);
+          const pages = block.pages || (block.page ? [block.page] : lesson.pages);
+          if (!pages.some((p) => onPage(p, block.source).includes(squash(cell)))) problem(where, `the cell is not on p${pages.join(", ")}: ${cell}`);
         });
       }
       return block;
     case "examples":
-      return { ...block, items: block.items.map((item, i) => readExample(item, item.page || block.page, `${where}, example ${i + 1}`)).filter(Boolean) };
+      return { ...block, items: block.items.map((item, i) => readExample(item, item.page || block.page, `${where}, example ${i + 1}`, block.source)).filter(Boolean) };
     default:
       problem(where, `unknown block type ${block.type}`);
       return block;
@@ -164,9 +195,55 @@ function runs(line) {
   return out.map(({ t, b, u, c, s }) => ({ t, ...(b && { b }), ...(u && { u }), ...(c && { c }), ...(s && { s }) }));
 }
 
+// What other books add to a lesson: enrich/<source>/<name>.json =
+// {lesson, source, sections: [{...section, after?: "<section id>"}], questions?: [...]}.
+// Each added section is marked with its book; its quotes and examples are checked against that book.
+const ENRICH = {};
+const enrichDir = path.join(SRC, "enrich");
+if (fs.existsSync(enrichDir)) {
+  for (const src of fs.readdirSync(enrichDir)) {
+    const dir = path.join(enrichDir, src);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+      const add = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+      const source = add.source || src;
+      if (!add.lesson) { problems.push(`enrich/${src}/${f}: no lesson`); continue; }
+      (ENRICH[add.lesson] ||= []).push({ ...add, source, file: `enrich/${src}/${f}` });
+    }
+  }
+}
+const QUOTED = new Set(["book", "table", "examples"]);
+function withEnrich(lesson) {
+  const adds = ENRICH[lesson.id] || [];
+  if (!adds.length) return lesson;
+  const sections = [...lesson.sections];
+  const questions = [...(lesson.questions || [])];
+  for (const add of adds) {
+    for (const sec of add.sections || []) {
+      const { after, ...rest } = sec;
+      const blocks = (rest.blocks || []).map((b) => (QUOTED.has(b.type) && !b.source && !b.mine ? { ...b, source: add.source } : b));
+      const placed = { ...rest, id: rest.id || `${add.source}-${sections.length}`, source: add.source, blocks };
+      const at = after ? sections.findIndex((x) => x.id === after) : -1;
+      if (after && at < 0) problems.push(`${add.file}: no section ${after} in lessons/${lesson.id}.json`);
+      if (at >= 0) {
+        // after that section and after anything already added behind it
+        let k = at + 1;
+        while (k < sections.length && sections[k].source && sections[k].after === after) k++;
+        sections.splice(k, 0, { ...placed, after });
+      } else sections.push(placed);
+    }
+    questions.push(...(add.questions || []));
+  }
+  const ids = new Set();
+  for (const x of sections) { if (ids.has(x.id)) problems.push(`lessons/${lesson.id}.json: two sections with id ${x.id}`); ids.add(x.id); }
+  return { ...lesson, sections: sections.map(({ after, ...x }) => x), questions };
+}
+
 const lessons = [];
 for (const meta of listed.filter((l) => l.ready && (!ONLY || l.id === ONLY))) {
-  const lesson = read(`lessons/${meta.id}.json`);
+  const raw = read(`lessons/${meta.id}.json`);
+  // a lesson taught from another book only: its pages are that book's, its quotes are checked there
+  const lesson = withEnrich(raw.source ? { ...raw, sections: raw.sections.map((s) => ({ ...s, source: raw.source, blocks: s.blocks.map((b) => (QUOTED.has(b.type) && !b.source && !b.mine ? { ...b, source: raw.source } : b)) })) } : raw);
   const where = `lessons/${meta.id}.json`;
   if (lesson.id !== meta.id) problem(where, `its id is ${lesson.id}`);
   if (!lesson.pages?.length) problem(where, "no pages");
@@ -185,7 +262,8 @@ for (const meta of listed.filter((l) => l.ready && (!ONLY || l.id === ONLY))) {
     summary: lesson.summary,
     sections,
     questions: lesson.questions || [],
-    printed: lesson.pages.map((p) => ({ page: p, lines: (PAGES[p] || "").trimEnd().split("\n").map(runs) })),
+    ...(lesson.source && { source: lesson.source }),
+    printed: lesson.pages.map((p) => ({ page: p, lines: ((lesson.source ? OTHER[lesson.source]?.[p] : PAGES[p]) || "").trimEnd().split("\n").map(runs) })),
   });
 }
 

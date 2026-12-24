@@ -1,10 +1,14 @@
 import { useEffect, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
-import { Card, Icon, ScreenContainer, Tabs } from "../../components/ui";
+import { Button, Card, Icon, ScreenContainer, Tabs } from "../../components/ui";
+import { MistakesList } from "../../components/agebab/MistakesList";
+import { Quiz } from "../../components/agebab/Quiz";
 import { Sheet } from "../../components/ui/Sheet";
 import { BoneCard } from "../../components/ui/Skeleton";
 import AGEBAB from "../../data/agebab.json";
+import { useAgebabProgress } from "../../hooks/useAgebabProgress";
+import { buildQuiz, buildReview } from "../../lib/agebabQuiz";
 import { toGeez } from "../../lib/geezNumerals";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { useLab } from "../../hooks/useLab";
@@ -38,6 +42,29 @@ const spanLabel = ([a, b], lang) => (a === b ? num(a, lang) : `${num(a, lang)}�
 const SITE = Platform.OS === "web" ? "" : process.env.EXPO_PUBLIC_SITE_URL || "https://bete-qinie.vercel.app";
 const lessonFiles = new Map(); // id -> the lesson, once loaded
 
+// the lessons that have a quiz so far
+const QUIZ_LESSONS = new Set(["maesarya"]);
+
+// a lesson file, from the cache or the site
+function loadLesson(meta) {
+  if (lessonFiles.has(meta.id)) return Promise.resolve(lessonFiles.get(meta.id));
+  return fetch(`${SITE}/agebab/${meta.id}.json?v=${meta.v}`)
+    .then((res) => {
+      if (!res.ok) throw new Error(`${res.status}`);
+      return res.json();
+    })
+    .then((data) => {
+      lessonFiles.set(meta.id, data);
+      return data;
+    });
+}
+
+// one of the book's examples as the quiz draws it: the words (with or without their labels), the
+// highlighted word, the book's Amharic and the English (unless `bare`)
+function quizExample(item, { labels, highlight, askAt, bare }) {
+  return <Example item={{ ...item, page: undefined, lead: undefined }} labels={labels} onWord={() => {}} blockPage={undefined} highlight={highlight} askAt={askAt} bare={bare} />;
+}
+
 function useLesson(meta) {
   const [state, setState] = useState({});
   const [attempt, setAttempt] = useState(0);
@@ -65,7 +92,7 @@ function useLesson(meta) {
 }
 
 // ---- the list of lessons, part by part
-function LessonList({ onOpen }) {
+function LessonList({ onOpen, best }) {
   const t = useT();
   const { lang } = useAppLanguage();
   return AGEBAB.outline.map((part) => (
@@ -84,7 +111,13 @@ function LessonList({ onOpen }) {
                 <Text style={[styles.rowTitle, !l.ready && styles.dim]}>{l.title}</Text>
                 <Text style={styles.gloss}>{l.ready ? pick(l.name, lang) : t("agebab.coming")}</Text>
               </View>
-              <Text style={styles.gloss}>{t("agebab.pages", { pages: pagesLabel(l.pages, lang) })}</Text>
+              {best[l.id] ? (
+                <View style={styles.bestBadge}>
+                  <Icon name="checkmark" size={14} color={colors.success} />
+                  <Text style={styles.bestText}>{t("agebab.quiz.best", { s: num(best[l.id].score, lang), n: num(best[l.id].total, lang) })}</Text>
+                </View>
+              ) : null}
+              <Text style={styles.gloss}>{`${l.source ? `${bookName(l.source, t)} · ` : ""}${t("agebab.pages", { pages: pagesLabel(l.pages, lang) })}`}</Text>
               {l.ready ? <Icon name="chevron-forward" size={18} color={colors.textSecondary} /> : null}
             </>
           );
@@ -133,13 +166,16 @@ function Paragraphs({ text, style }) {
   return text.split(/\n\n+/).map((p, i) => <Text key={i} style={style || styles.body}>{p}</Text>);
 }
 
+// which book a quote or example comes from: the lesson's own book, or another that enriches it
+const bookName = (source, t) => (source && source !== "agebab" ? t(`agebab.src.${source}`) : t("agebab.theBook"));
+
 function BookQuote({ block }) {
   const t = useT();
   const { lang } = useAppLanguage();
   return (
     <View style={styles.quote}>
       <Text style={styles.quoteText}>{block.text}</Text>
-      <Text style={styles.gloss}>{`${t("agebab.theBook")} · ${t("agebab.pages", { pages: pagesLabel([block.page], lang) })}`}</Text>
+      <Text style={styles.gloss}>{`${bookName(block.source, t)} · ${t("agebab.pages", { pages: pagesLabel([block.page], lang) })}`}</Text>
     </View>
   );
 }
@@ -163,28 +199,30 @@ function Table({ block }) {
 }
 
 // one of the book's examples: its words with their labels over them, the book's Amharic, the English
-function Example({ item, labels, onWord, blockPage }) {
+function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
   const t = useT();
   const { lang } = useAppLanguage();
   return (
     <View style={styles.example}>
-      {item.lead || item.page !== blockPage ? (
+      {item.lead || item.page !== blockPage || item.source ? (
         <View style={styles.exampleHead}>
           {item.lead ? <Text style={styles.lead}>{item.lead.replace(/[=፣\s]+$/, "")}</Text> : null}
-          {item.page !== blockPage ? <Text style={styles.gloss}>{t("agebab.pages", { pages: pagesLabel([item.page], lang) })}</Text> : null}
+          {item.source ? <Text style={styles.gloss}>{`${bookName(item.source, t)} · ${t("agebab.pages", { pages: pagesLabel([item.page], lang) })}`}</Text>
+            : item.page !== blockPage ? <Text style={styles.gloss}>{t("agebab.pages", { pages: pagesLabel([item.page], lang) })}</Text> : null}
         </View>
       ) : null}
       <View style={styles.line}>
         {item.words.map((w, k) => (
           <Pressable key={k} onPress={() => onWord(w)} accessibilityRole="button" accessibilityLabel={w.label ? `${w.w} · ${w.label}` : w.w}
-            style={({ hovered, pressed }) => [styles.wordStack, (hovered || pressed) && styles.wordHover]}>
-            <Text style={[styles.label, !labels && styles.labelHidden]}>{w.label || " "}</Text>
+            style={({ hovered, pressed }) => [styles.wordStack, k === highlight && styles.wordPicked, (hovered || pressed) && styles.wordHover]}>
+            <Text style={[styles.label, !labels && k !== askAt && styles.labelHidden]}>{k === askAt ? "?" : w.label || " "}</Text>
             <Text style={styles.word}>{w.w}</Text>
           </Pressable>
         ))}
       </View>
-      {item.am ? <Text style={styles.am}>{`/${item.am}/`}</Text> : null}
-      <Text style={styles.en}>{item.en}</Text>
+      {item.am && !bare ? <Text style={styles.am}>{`/${item.am}/`}</Text> : null}
+      {item.ti_book && !bare ? <Text style={styles.am}>{`/${item.ti_book}/`}</Text> : null}
+      {bare ? null : <Text style={styles.en}>{item.en}</Text>}
       {item.issue ? <Text style={styles.note}>{t("agebab.copyQuestion", { id: item.issue })}</Text> : null}
     </View>
   );
@@ -322,13 +360,24 @@ function Printed({ pages }) {
   );
 }
 
-function LessonView({ meta, onOpen, onBack }) {
+function LessonView({ meta, onOpen, onBack, progress, dev }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const lesson = useLesson(meta);
   const [labels, setLabels] = useState(true);
   const [word, setWord] = useState(null);
   const [open, setOpen] = useState(false);
+  const [quiz, setQuiz] = useState(null); // { questions, review } while the quiz is open
+  const startQuiz = () => setQuiz({ questions: buildQuiz(lesson.data, AGEBAB, { n: 10 }), review: false });
+  const startReview = () => {
+    const mine = progress.mistakes.filter((m) => m.lesson === meta.id);
+    setQuiz({ questions: buildReview(mine, { [meta.id]: lesson.data }, AGEBAB), review: true });
+  };
+  // screenshots only: ?quiz=1 opens the quiz, &pick=0 answers its first question, ?quiz=done runs it through
+  useEffect(() => {
+    if (dev.quiz && lesson.data && !quiz) startQuiz();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lesson.data]);
   const at = READY.findIndex((l) => l.id === meta.id);
   const prev = READY[at - 1];
   const next = READY[at + 1];
@@ -343,12 +392,16 @@ function LessonView({ meta, onOpen, onBack }) {
         <Text style={styles.backText}>{t("agebab.allLessons")}</Text>
       </Pressable>
       <View style={styles.lessonHead}>
-        <Text style={styles.kicker}>{`${t("agebab.lesson", { n: num(meta.n, lang) })} · ${t("agebab.pages", { pages: pagesLabel(meta.pages, lang) })}`}</Text>
+        <Text style={styles.kicker}>{`${t("agebab.lesson", { n: num(meta.n, lang) })} · ${meta.source ? `${bookName(meta.source, t)} · ` : ""}${t("agebab.pages", { pages: pagesLabel(meta.pages, lang) })}`}</Text>
         <Text style={styles.lessonTitle}>{meta.title}</Text>
         <Text style={styles.lessonName}>{pick(meta.name, lang)}</Text>
       </View>
-      {lesson.loading ? <BoneCard lines={6} /> : null}
-      {lesson.error ? (
+      {quiz ? (
+        <Quiz key={quiz.review ? "review" : "quiz"} questions={quiz.questions} review={quiz.review} renderExample={quizExample} progress={progress}
+          lessonId={meta.id} dev={dev.quiz ? dev : null} onBack={() => setQuiz(null)} onLesson={() => setQuiz(null)} onReview={startReview} />
+      ) : null}
+      {quiz ? null : lesson.loading ? <BoneCard lines={6} /> : null}
+      {!quiz && lesson.error ? (
         <Card style={styles.card}>
           <Text style={styles.body}>{t("agebab.loadError")}</Text>
           <Pressable onPress={lesson.retry} accessibilityRole="button" style={({ hovered }) => [styles.pill, hovered && styles.rowHover]}>
@@ -356,7 +409,7 @@ function LessonView({ meta, onOpen, onBack }) {
           </Pressable>
         </Card>
       ) : null}
-      {lesson.data ? (
+      {lesson.data && !quiz ? (
         <>
           <Card style={[styles.card, styles.short]}>
             <Text style={styles.kicker}>{t("agebab.inShort")}</Text>
@@ -375,14 +428,21 @@ function LessonView({ meta, onOpen, onBack }) {
               <View style={styles.sectionHead}>
                 <Text style={styles.sectionTitle}>{s.title}</Text>
                 <Text style={styles.sectionName}>{pick(s.name, lang)}</Text>
+                {s.source ? <Text style={styles.gloss}>{t("agebab.fromBook", { book: bookName(s.source, t) })}</Text> : null}
               </View>
               {s.blocks.map((b, i) => <Block key={i} block={b} labels={labels} onWord={showWord} />)}
             </Card>
           ))}
           <Printed pages={lesson.data.printed} />
+          {QUIZ_LESSONS.has(meta.id) ? (
+            <Card style={[styles.card, styles.quizCta]}>
+              <Text style={styles.sectionName}>{t("agebab.quiz.startHint")}</Text>
+              <Button onPress={startQuiz}>{t("agebab.quiz.start")}</Button>
+            </Card>
+          ) : null}
         </>
       ) : null}
-      <View style={styles.prevNext}>
+      {quiz ? null : <View style={styles.prevNext}>
         {prev ? (
           <Pressable onPress={() => onOpen(prev.id)} accessibilityRole="button" style={({ hovered }) => [styles.step, hovered && styles.rowHover]}>
             <Icon name="chevron-back" size={18} color={colors.primaryDark} />
@@ -401,7 +461,7 @@ function LessonView({ meta, onOpen, onBack }) {
             <Icon name="chevron-forward" size={18} color={colors.primaryDark} />
           </Pressable>
         ) : <View style={styles.flex} />}
-      </View>
+      </View>}
       <WordSheet word={word} open={open} onClose={() => setOpen(false)} />
     </>
   );
@@ -410,11 +470,32 @@ function LessonView({ meta, onOpen, onBack }) {
 export default function Agebab() {
   const t = useT();
   const lab = useLab();
-  const { l: lessonParam, tab: tabParam } = useLocalSearchParams();
-  const [tab, setTab] = useState(tabParam === "terms" ? "terms" : "lessons");
+  const { l: lessonParam, tab: tabParam, quiz: quizParam, pick: pickParam } = useLocalSearchParams();
+  const [tab, setTab] = useState(["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
+  const progress = useAgebabProgress();
+  const [review, setReview] = useState(null); // questions of a review run from the Mistakes tab
+  const [rebuilt, setRebuilt] = useState({ loading: true, items: [] }); // the missed questions, as they were asked
+  const dev = { quiz: quizParam, done: quizParam === "done", pick: pickParam == null ? null : Number(pickParam) };
   const meta = READY.find((l) => l.id === lessonParam);
   const open = (id) => router.setParams({ l: id });
   const back = () => router.setParams({ l: undefined });
+
+  // the missed questions rebuilt from their lessons, for the Mistakes tab
+  const missedKey = progress.mistakes.map((m) => m.id).join("|");
+  useEffect(() => {
+    if (!progress.loaded) return undefined;
+    let live = true;
+    const ids = [...new Set(progress.mistakes.map((m) => m.lesson))];
+    Promise.all(ids.map((id) => loadLesson(READY.find((l) => l.id === id) || { id }).catch(() => null))).then((files) => {
+      if (!live) return;
+      const byId = Object.fromEntries(ids.map((id, i) => [id, files[i]]).filter(([, f]) => f));
+      setRebuilt({ loading: false, items: buildReview(progress.mistakes, byId, AGEBAB) });
+    });
+    return () => {
+      live = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [progress.loaded, missedKey]);
 
   if (!lab.on) {
     return (
@@ -427,12 +508,16 @@ export default function Agebab() {
   return (
     <ScreenContainer key={meta?.id || "list"} scroll contentContainerStyle={styles.page}>
       {meta ? (
-        <LessonView meta={meta} onOpen={open} onBack={back} />
+        <LessonView meta={meta} onOpen={open} onBack={back} progress={progress} dev={dev} />
+      ) : review ? (
+        <Quiz review questions={review} renderExample={quizExample} progress={progress} onBack={() => setReview(null)} onReview={() => setReview(buildReview(progress.mistakes, Object.fromEntries(READY.filter((l) => lessonFiles.has(l.id)).map((l) => [l.id, lessonFiles.get(l.id)])), AGEBAB))} />
       ) : (
         <>
           <Text style={styles.intro}>{t("agebab.intro")}</Text>
-          <Tabs center tabs={[{ key: "lessons", label: t("agebab.tab.lessons") }, { key: "terms", label: t("agebab.tab.terms") }]} value={tab} onChange={setTab} style={styles.tabs} />
-          {tab === "lessons" ? <LessonList onOpen={open} /> : <TermList />}
+          <Tabs center tabs={[{ key: "lessons", label: t("agebab.tab.lessons") }, { key: "terms", label: t("agebab.tab.terms") }, { key: "mistakes", label: progress.mistakes.length ? `${t("agebab.tab.mistakes")} · ${progress.mistakes.length}` : t("agebab.tab.mistakes") }]} value={tab} onChange={setTab} style={styles.tabs} />
+          {tab === "lessons" ? <LessonList onOpen={open} best={progress.best} /> : null}
+          {tab === "terms" ? <TermList /> : null}
+          {tab === "mistakes" ? <MistakesList items={rebuilt.items} lessons={READY} loading={rebuilt.loading} onReview={() => setReview(buildReview(progress.mistakes, Object.fromEntries(rebuilt.items.map((q) => [q.lesson, lessonFiles.get(q.lesson)])), AGEBAB))} /> : null}
         </>
       )}
       <Text style={styles.sources}>{t("agebab.sources")}</Text>
@@ -495,6 +580,10 @@ const styles = StyleSheet.create({
   lead: { fontFamily: fontFamily.ethiopicBold, fontSize: 15, lineHeight: 23, color: colors.primaryDark },
   line: { flexDirection: "row", flexWrap: "wrap", alignItems: "flex-end", columnGap: 2, rowGap: 6 },
   wordStack: { alignItems: "center", paddingHorizontal: 4, paddingVertical: 2, borderRadius: radii.sm },
+  wordPicked: { backgroundColor: colors.primaryLight },
+  bestBadge: { flexDirection: "row", alignItems: "center", gap: 2 },
+  bestText: { ...typography.caption, color: colors.success },
+  quizCta: { alignItems: "stretch" },
   wordHover: { backgroundColor: colors.surfaceMuted },
   label: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, lineHeight: 17, color: colors.rubric },
   labelHidden: { opacity: 0 },

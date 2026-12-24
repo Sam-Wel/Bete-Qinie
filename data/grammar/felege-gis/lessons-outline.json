@@ -1,0 +1,200 @@
+[
+ {
+  "id": "qine",
+  "title": "ቅኔ",
+  "en": "What ቅኔ means",
+  "summary": "The book opens with a question: what does ቅኔ mean? Its answer: 'praise' (ምስጋና) or 'dominion' (ግዛት), and it proves each meaning with a verse where the verb ቀነየ is used. Then it says ቅኔ is likened to nine things, from a ladder to a rope."
+ },
+ {
+  "id": "arist",
+  "title": "ኣርእስትና ርባታቸው",
+  "en": "The eight heads and their tables",
+  "summary": "The Gonj school learns the verb from 8 model verbs, the heads (ኣርእስት), each with its followers (ሠራዊት, 22 in all). For each head the book gives a table of its forms: past, present-future, command, 'that he may', the verbal noun, 'who did' and 'who was done to', 'having done', and the nouns made from "
+ },
+ {
+  "id": "serawit",
+  "title": "ሠራዊት",
+  "en": "The troops: verbs that follow a head",
+  "summary": "Behind each of the eight heads march its ሠራዊት, 'troops': 22 verbs that are conjugated the way their head is. The book gives tables for 15 of them. Set beside its head, each troop makes the same moves: the troops of ቀተለ go ይገብር, ይግበር like ይቀትል, ይቅትል; those of ቀደሰ take ኃምስ in ትንቢት like ይቄድስ; those of "
+ },
+ {
+  "id": "merahut",
+  "title": "መራኁት፣ አዕማድ፣ አሥራው፣ መራሕያን",
+  "en": "How a verb is built: its first letters, five stems, four prefixes and ten persons",
+  "summary": "Four short lists that frame every verb. መራኁት: a verb can begin only in five orders (ግዕዝ, ራብዕ, ኃምስ, ሳድስ, ሳብዕ), never in ካዕብ or ሣልስ, and every past form ends in ግዕዝ. አዕማድ: the five past stems that build on one root (ቀተለ, ተቀትለ, አቅተለ, ተቃተለ, አስተቃተለ). አሥራው: the four prefix letters ተ, አ, የ, ነ that open the"
+ },
+ {
+  "id": "tsewatiw",
+  "title": "ጸዋትው",
+  "en": "ጸዋትው: verb families by their first letter, and the vowel of the prefix",
+  "summary": "ጸዋትው sorts verbs by the letter they begin with: (1) ሀ and አ (the throat letters), (2) ወ, (3) የ, (4) any other letter. Then the book gives six patterns for the order (vowel) of the prefix letter in the future (ትንቢት), command (ትእዛዝ) and ዘንድ forms: all ሳድስ; ሳድስ then ግእዝ; ግእዝ then ሳድስ; all ግእዝ; ግእዝ then"
+ },
+ {
+  "id": "gebir-tegebro",
+  "title": "ገቢርና ተገብሮ",
+  "en": "A noun's two endings",
+  "summary": "A noun changes its last letter by how the sentence pulls it. When a verb acts on it, it ends in ግዕዝ, ኃምስ or ሳብዕ: that is ገቢር (ሐነፀ ቤተ 'he built a house'). When the sentence speaks of it, it ends in ካዕብ, ሣልስ or ሳድስ: that is ተገብሮ (ተሓንፀ ቤት 'a house was built'). ራብዕ serves both. Some words never change, "
+ },
+ {
+  "id": "maesarya",
+  "title": "ማእሰርያ",
+  "en": "The word that binds the sentence",
+  "summary": "Every sentence is tied together by one word, its ማእሰርያ, 'the binder' (from አሰረ 'to bind'). The book counts 15 kinds of word that can bind: the verb in its 3 forms, the particles ለ and በ, and 10 fixed words such as ቦ 'there is', ይቤ 'said' and ውእቱ 'is'. Any other word can close a sentence too, except "
+ },
+ {
+  "id": "sabiwoch",
+  "title": "ሳቢዎች",
+  "en": "The words that take an object",
+  "summary": "A ሳቢ, 'drawer', is a word that draws another word to itself as its object (ተሳቢ). The book counts 8: 3 ዐቢያን 'major', which draw and also bind the sentence (the finite verb in the past, the future and the command), and 5 ንኡሳን 'minor', which draw but cannot bind. It then says how each draws: some only "
+ },
+ {
+  "id": "qitsil",
+  "title": "ቅጽል",
+  "en": "Words that describe a noun",
+  "summary": "A ቅጽል is a word that describes a noun and is 'joined' to it (ተቀጸለ). The book counts 7 kinds: the relative words ዘ, እለ, እንተ; the ሣልስ and ሳድስ ውስጠዘ forms; ጥሬ ቅጽል (a verbal noun, which must take a ዘርፍ); ነባር ቅጽል (a plain noun such as ኣብ, which may stand alone only before a person); ወገን ቅጽል (ኢትዮጵያዊ, ግብጻዊ)"
+ },
+ {
+  "id": "musha-zerf",
+  "title": "‘ተ’ን የሚያስቀሩና ሙሻ ዘርፍ",
+  "en": "Letters that drop ተ, and the ሙሻ ዘርፍ",
+  "summary": "Three short rules. First, 6 letters (ሰ ተ ዘ ደ ጠ ጸ) swallow the ተ of a ተ- verb when it is conjugated: the ተ disappears and the letter is doubled (ተሠወረ → ይሤወር). Second, 4 letters (ቀ ነ ከ ገ) are doubled and swallow the letter that follows them, as when ቀ in አጥመቀ takes in the ክ of the ending (ኣጥመቁ). Third"
+ },
+ {
+  "id": "letters",
+  "title": "የግሥ መነሻና መድረሻ፣ ኣብዥ፣ መሳግር",
+  "en": "Letters with a job",
+  "summary": "Page 12 gives short lists of letters that do a job: the 5 letters a verb can begin and end with (ሰ ተ ወ አ ፈ), the 8 ኣብዥ letters that make plurals, the rule that letters by ሀ and አ are not doubled, the 3 particles (መ ሰ ወ) that make a letter ተነሽ in reading, and the 7 መሳግር letters whose verbs cross betw"
+ },
+ {
+  "id": "tsiyaf",
+  "title": "የሰዋስው ጸያፍ",
+  "en": "Faults to avoid in a ቅኔ",
+  "summary": "ጸያፍ is a fault in a ቅኔ. The book lists pairs that must never be likened (male and female, near and far, good and bad, one and many …), then rules of order and case: no adjective across the verb, the right object ending with active and passive, wax before gold, man before woman. A ቅኔ opens with only "
+ },
+ {
+  "id": "sem-werq",
+  "title": "ሰምና ወርቅ",
+  "en": "Wax and gold",
+  "summary": "A ቅኔ says two things at once: the ሰም 'wax', the plain surface sense, and the ወርቅ 'gold', the meaning hidden under it. In a line the wax comes first and the gold follows; the gold may come first only when the two are not read together as one phrase. The wax lends the gold six things (its binder, adje"
+ },
+ {
+  "id": "semi",
+  "title": "ሰሚዎች",
+  "en": "The one addressed (the vocative)",
+  "summary": "A ሰሚ, 'hearer', is the person a sentence speaks to: 'O Mary', 'Father Merkorewos'. The book says the true hearers are the four second persons (you, man; you, men; you, woman; you, women). It names six kinds of ሰሚ by the word that carries the 'you' ending: the verb, the subject, a particle, an adject"
+ },
+ {
+  "id": "baed-zer",
+  "title": "ባዕድ ዘር፣ ሳቢ ዘር፣ ምዕላድ",
+  "en": "Added letters: ባዕድ ዘር, ሳቢ ዘር, ምዕላድ",
+  "summary": "How Ge'ez builds new words from a root by adding letters: ባዕድ ዘር puts መ, አ or ተ in front; ሳቢ ዘር comes only from the ቀተለ and ጥሕረ families and ends in ት; ምዕላድ puts one of four letters at the end; and the አመል ቀለም ተ, አ, አስተ give a verb a new sense."
+ },
+ {
+  "id": "medbel",
+  "title": "መድበል፣ ስርዋጽ፣ ባዕድ መስም",
+  "en": "Common nouns, the -ya ending, and nouns with an added first letter",
+  "summary": "Three short word classes from p15. A መድበል is a noun that serves for both man and woman (and, for some, for one and many alike). A ስርዋጽ is a noun with an added ending, like a ምዕላድ: ሐዋርያ, ኬንያ, ኖትያ. A ባዕድ መስም is a noun that takes a foreign letter (መ) at its start: መስተቃትል, መፈክር; and the ባዕድ 'ተ' ምዕላድ add"
+ },
+ {
+  "id": "zirzir",
+  "title": "ብትን ዝርዝርና ዘመድ ዝርዝር",
+  "en": "Loose and joined endings; nouns with a built-in ዘ; bare nouns",
+  "summary": "The last short definitions of the word-building chapter, each given with only a pair of examples: ብትን ቀለም (a loose letter at a word's end, ሓዳስዩ), ብትን ዝርዝር (an ending that sits loosely on a word, ጴጥሮስሀ), ዘመድ ዝርዝር (an ending that merges with the word, ብእሲቶ, ብእሲሁ), አካላዊ ውስጠዘ (nouns from a verb that alr"
+ },
+ {
+  "id": "na-sile",
+  "title": "ና፣ ስለ",
+  "en": "Particles read ‘ና’ and ‘ስለ’",
+  "summary": "The book sorts particles by the Amharic word they are read with. Five are read ‘ና’: እስመ, አምጣነ and ኣኮኑ 'for, since', ሰ in '… let alone …', and ወ 'and'. Sixteen are read ‘ስለ’ 'because of', in three groups: eight that take ዘ and open a reason clause (በእንተ ዘ …), three that open it straight onto a past v"
+ },
+ {
+  "id": "wede-inde",
+  "title": "ወደ፣ እንደ",
+  "en": "Particles meaning 'to' and 'like'",
+  "summary": "The particles that mean ወደ 'to' (ኀበ, መንገለ, ዘ, እንተ, ውስተ, እም, በ, ለ, ዲበ), then those that mean እንደ 'as, like' in three groups: followed by a verb, followed by ዘ and a verb, and followed by a noun; and how a verbal noun can mean 'like'."
+ },
+ {
+  "id": "zend-gize",
+  "title": "ዘንድ፣ ጊዜ",
+  "en": "Particles read ‘ዘንድ’ and ‘ጊዜ’",
+  "summary": "Particles read ‘ዘንድ’ give a reason or purpose after a verb (ኀበ, መንገለ, ወዕደ + ዘ, ከመ or a bare imperfect verb) or mean 'among' after a noun (በ ኵሉ). Particles read ‘ጊዜ’ say when: some open a clause (አመ, ሶበ, ሶበሁ, በዓመተ, በዕለተ, ዕለተ, ጊዜ), others govern a time noun (በ, ሰዓተ, ሰዓ, ፍና, ወ, አፈ). The top of p18 adds"
+ },
+ {
+  "id": "sa-be",
+  "title": "ሳ፣ ስ፣ በ",
+  "en": "Particles read as ሳ, ስ and በ",
+  "summary": "The book goes on sorting the particles by the Amharic letter that translates them. ሳ 'while' (እንዘ, ኣምጣነ) and, with a negative, 'before, without' (ቅድመ, እንበለ, ኢ). ስ 'when' (እንዘ) or the stress ending -ስ (ሰ, ወ). በ in two groups: with a verb it is the unreal condition 'had …, would have …' (እመ/ሶበ … እም); "
+ },
+ {
+  "id": "ke-iye",
+  "title": "ከ፣ እየ፣ ያህል፣ እንጂ",
+  "en": "Particles read ‘ከ’, ‘እየ’, ‘ያህል’ and ‘እንጂ’",
+  "summary": "Particles read ‘ከ’ open an 'if, once' clause (እመ, እም with ዘ or ከመ, ሶበ, ኀበ, መንገለ) or give a noun's 'of, from' (ውስተ, a construct word, ለ); ‘ኪ’, ‘ካ’ and ‘ክ’ are the same ከ fused with the Amharic verb. ‘እየ’ says one action goes with another (ለለ, እስመ, ከመ ከመ, ኀበ ኀበ, በበ, እንተ, አምጣነ, እንዘ, ዘዘ); ‘ያህል’ gives a "
+ },
+ {
+  "id": "fit-hwala",
+  "title": "ፊት፣ መካከል፣ ኋላ፣ እስከ፣ ኬሉታ",
+  "en": "Before, between, after, until, and 'having done'",
+  "summary": "The book goes on listing Ge'ez particles by the Amharic word they give. ፊት 'before' (ቅድመ, ፍጽመ, ገጸ), መካከል 'among' (ማእከለ, ውስተ), ኋላ 'after' (ድኅረ, እምዘ, ከዋላ, ወ), እስከ 'until' (እስከ, ኀበ), and ኬሉታ, the 'having done, being as' use (ምስለ, በ, ኢ, ወ, ዘ, እንዘ, or a bare noun in any vowel order). Last come the partic"
+ },
+ {
+  "id": "teradagn",
+  "title": "ተራዳኝና ኣጓላማሽ",
+  "en": "Helper verbs and adverb words",
+  "summary": "Two word lists open p23. First the ተራዳኝ verbs: Ge'ez verbs set side by side, each group with one Amharic meaning, so a reader learns which words can help or stand in for one another. Then the ኣጓላማሽ words: adverbs and small words (when, where, how, how much, calls like ኦ) that sit outside the main pa"
+ },
+ {
+  "id": "im",
+  "title": "እም",
+  "en": "The particle እም and its many readings",
+  "summary": "እም 'from' is one word read many ways: ከ, ጋራ, ወዲህ, ወዲያ, በ, ነበር, ይልቅ, ተለይቶ, ተመርጦ, ኣሻሽሎ, ወደ, ሁኖ, ከፍሎ. With ዘ it implies ተረክበ ('Light from Light'); hard against an ኣንቀጽ verb it is a ማእሰርያ; before a ም-row letter it is written እ with the joint doubled (እማርያም)."
+ },
+ {
+  "id": "we",
+  "title": "ወ",
+  "en": "The many readings of ወ",
+  "summary": "ወ is read in many ways, and its label gives the reading: as an Amharic word (ጊዜ, ጋራ, እንደ, የ, ሊ, ፈጽሞ, እንጅ, ኋላ, ስንኳን, ስ, ከ, በ) or as a named kind of joining (ጥቅልል in numbers, ውጥን ጥራሽ, ኬሉታ and ዘተረስዐ for the order of two verbs, ተቃራኒ/ኣዳጋሚ, ዋዌ, ኣጫፋሪ, ጥልቅ, ኣውራጅ). The list runs from p24 to the top of p25, w"
+ },
+ {
+  "id": "habe-sobe",
+  "title": "ግዕዝ፣ ኀበ፣ ሶበ፣ እመ",
+  "en": "The bare ግዕዝ noun, ኀበ, ሶበ and እመ",
+  "summary": "A noun ending in ግዕዝ (-ä) carries a particle's sense with no particle: read ለ, ስለ, በ, ን, እንደ, ወደ, ጋራ, ጊዜ, ሁኖ, ኣድርጎ, ከ, ና, ኛ, ነት. ኀበ is 'to, before, at', and before a verb 'once, where, ever more, until'. ሶበ 'when' and እመ 'if' open clauses; with a following እም both make 'had …, would have …'."
+ },
+ {
+  "id": "be-wiste",
+  "title": "በ፣ ኦ፣ ውስተ፣ መንገለ",
+  "en": "በ, ኦ, ውስተ and መንገለ",
+  "summary": "Four particles whose label gives the Amharic reading. በ is read as ዘንድ, ወደ, ያለ, ጊዜ, እንደ, ለ, ላይ, ጋራ, ኣድሮ, ታይቶ, ኣብሮ or as a named use (ተራዳኝ, ማድረጃ, መንጸርያ, ኬሉታ). ኦ is a name of God, a cry of wonder, or a cry of woe. ውስተ and መንገለ are place words ('into', 'towards') that also take the readings of other pa"
+ },
+ {
+  "id": "inze-kama",
+  "title": "እንዘ፣ እስመ፣ ኣምጣነ፣ መጠነ፣ ከመ",
+  "en": "እንዘ, እስመ, ኣምጣነ, መጠነ and ከመ",
+  "summary": "Five words that open clauses. እንዘ 'while' ties a verb to the main one. እስመ gives the reason, 'for, because'. ኣምጣነ and መጠነ run from cause to measure: 'because, as, as much as'. ከመ is 'as, like', doubled 'as it comes, when', and after 'it is fitting' 'to'."
+ },
+ {
+  "id": "le",
+  "title": "ለ",
+  "en": "The particle ለ",
+  "summary": "ለ is read by its label as ወደ, እንደ, ጋራ, ከ, በ or እየ, or by a named use: ኣቀባይ (receiver), ተጠቃሽ (object), ኣዳማጭ and አቀብሎ ሸሽ (silent openers), ደፊ and ዘርፍ ኣያጅ (owner), ይደልዎ (binder: 'is due'). The noun it falls on is labelled ለወደ."
+ },
+ {
+  "id": "ze-inte",
+  "title": "ዘ፣ እንተ",
+  "en": "The relatives ዘ and እንተ",
+  "summary": "ዘ and እንተ are the relative words ('who, which, of'). The book names their uses by label: ቅጽል, ቦጭ, ዘርፍ ኣያጅ, ደፊ, ወጭ ወራጅ, ወገን ቅጽል (describing and owning); ኣታላይ, ጠምጃጅ, ኣተላላፊ (word order); እንደ, ማእሰርያ, በር ከፋች, በ, እየ, ኬሉታ, ን (read by an Amharic word); ስም ተወራሽ, ተወራሽ, ኣዳማጭ. Before ለ, በ, እም, ዘ is a ቅጽል. እንተ r"
+ },
+ {
+  "id": "inbele-ame",
+  "title": "እንበለ፣ ኢ፣ እፎ፣ ህየንተ፣ ኣመ፣ በዘ፣ እምዘ",
+  "en": "እንበለ, ኢ, እፎ, ህየንተ, ኣመ, በዘ, እምዘ",
+  "summary": "Seven particles, each read several ways by its job: እንበለ 'even, except, without'; ኢ 'not, without, even'; እፎ 'how, how very, why, alas'; ህየንተ 'because, as, instead of, as much as'; ኣመ door-opener, 'when', 'on which'; በዘ 'because, as, by which'; እምዘ 'as, after'."
+ },
+ {
+  "id": "ille-misle",
+  "title": "እለ፣ ጊዜ፣ ባሕቱ፣ ወእደ፣ ምስለ",
+  "en": "እለ, ጊዜ, ባሕቱ, ወእደ, ምስለ",
+  "summary": "The last page teaches five words. እለ, the plural of ዘ, takes the same uses as ዘ and እንተ (ደፊ, ጠምዛዥ, ማእሰርያ, ዘርፍ ኣያዥ, ቅጽል, ቦጭ, ወጭ ወራጅ) and one new one, በቁም ቀሪ, 'standing alone' (እለ ጳውሎስ 'Paul and his company'). ጊዜ stands alone too: 'at the time of'. ባሕቱ after a denial reads እንጂ, ግን or ብቻ. ወእደ opens a '"
+ }
+]

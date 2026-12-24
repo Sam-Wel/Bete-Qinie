@@ -1,0 +1,145 @@
+{
+ "lesson": "musha-zerf",
+ "sections": [
+  {
+   "id": "fg-musha-ta",
+   "after": "ta",
+   "title": "ተ ን ውጠው የሚያስቀሩ ቀለማት",
+   "name": {
+    "en": "The six letters in ፈለገ ግስ, one proof each",
+    "ti": "እቶም ፮ ፊደላት ኣብ ፈለገ ግስ",
+    "am": "፮ቱ ፊደላት በፈለገ ግስ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 36,
+     "text": "ተ ን ውጠው የሚያስቀሩ ቀለማቶች ከራሱ ጋራ ፮ ናቸው ማን ማን ናቸው ቢሉ ሰ ተ ዘ ደ ጠ ጸ ናቸው።"
+    },
+    {
+     "type": "note",
+     "en": "ፈለገ ግስ teaches this too, with the same six letters, and gives one verb for each letter with three forms in which the ተ is gone. (It counts ተ 'with itself': ተ also swallows ተ.)",
+     "ti": "ፈለገ ግስ እውን ነዚ ይምህር፣ ብተመሳሳሊ ሽዱሽተ ፊደላት፤ ንነፍሲ ወከፍ ፊደል ሓደ ግስ ሂቡ 'ተ' ዝጠፍኣሉ ሰለስተ ቅርጽታት የርኢ። ('ተ' ባዕላ'ውን ንተ ስለ እትውሕጥ 'ምስ ባዕሉ' ኢሉ ይቖጽራ።)",
+     "am": "ፈለገ ግስም ይህንን ያስተምራል፣ በዚያው ስድስት ፊደላት፤ ለእያንዳንዱ ፊደል አንድ ግስ ሰጥቶ 'ተ' የቀረባቸውን ሦስት መልኮች ያሳያል። ('ተ' ራሷም ተን ስለምትውጥ 'ከራሱ ጋራ' ብሎ ይቆጥራታል።)"
+    },
+    {
+     "type": "table",
+     "page": 36,
+     "quote": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "columns": [
+      {
+       "en": "Letter",
+       "ti": "ፊደል",
+       "am": "ፊደል"
+      },
+      {
+       "en": "ተ- verb",
+       "ti": "ግስ ብተ",
+       "am": "በተ የሚጀምር ግስ"
+      },
+      {
+       "en": "Form 1",
+       "ti": "ቅርጺ 1",
+       "am": "መልክ 1"
+      },
+      {
+       "en": "Form 2",
+       "ti": "ቅርጺ 2",
+       "am": "መልክ 2"
+      },
+      {
+       "en": "Form 3",
+       "ti": "ቅርጺ 3",
+       "am": "መልክ 3"
+      }
+     ],
+     "rows": [
+      [
+       "ሰ",
+       "ተሠሀለ",
+       "ይሤሀል",
+       "ይሣሀል",
+       "ይሣሀል"
+      ],
+      [
+       "ተ",
+       "ተትሕተ",
+       "ይቴሐት",
+       "ይተሐት",
+       "ይተሐት"
+      ],
+      [
+       "ዘ",
+       "ተዝኅረ",
+       "ይዜኀር",
+       "ይዘኀር",
+       "ይዘኀር"
+      ],
+      [
+       "ደ",
+       "ተድኅረ",
+       "ይዳኀር",
+       "ይደኀር",
+       "ይደኀር"
+      ],
+      [
+       "ጠ",
+       "ተጥበበ",
+       "ይጠበብ",
+       "ይጠበብ",
+       "ይጠበብ"
+      ],
+      [
+       "ጸ",
+       "ተጽመመ",
+       "ይጸመም",
+       "ይጸመም",
+       "ይጸመም"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In every row no ት is written after ይ: ይሣሀል, not ይትሣሀል. The page does not name the three forms; forms 2 and 3 are printed the same (they likely differ only in doubling, which the script does not show). The ሰ row writes ሠ in the verb and ሤ/ሣ in the forms, as the lesson's ተሠወረ does.",
+     "ti": "ኣብ ኩሉ መስርዕ ድሕሪ 'ይ' 'ት' ኣይጽሓፍን፤ ይሣሀል እምበር ይትሣሀል ኣይኮነን። እቲ ገጽ ነቶም ሰለስተ ቅርጽታት ኣይሰምዮምን፤ 2ን 3ን ሓደ ዓይነት ተጻሒፎም (ብጽንቀቕ ጥራይ ክፈላለዩ ይኽእሉ፣ ፊደል ድማ ጽንቀቕ ኣየርእን)። መስርዕ 'ሰ' ኣብቲ ግስ 'ሠ'፣ ኣብቶም ቅርጽታት 'ሤ/ሣ' ይጽሕፍ፣ ከምቲ ናይቲ ትምህርቲ ተሠወረ።",
+     "am": "በሁሉም ረድፍ ከ'ይ' በኋላ 'ት' አይጻፍም፤ ይሣሀል እንጂ ይትሣሀል አይደለም። ገጹ ሦስቱን መልኮች አይሰይማቸውም፤ 2ና 3 አንድ ዓይነት ተጽፈዋል (በጥብቀት ብቻ ሊለያዩ ይችላሉ፣ ፊደሉ ደግሞ ጥብቀትን አያሳይም)። የ'ሰ' ረድፍ በግሱ 'ሠ'፣ በመልኮቹ 'ሤ/ሣ' ይጽፋል፣ እንደ ትምህርቱ ተሠወረ።"
+    }
+   ]
+  },
+  {
+   "id": "fg-musha-feminine",
+   "after": "swallow",
+   "title": "በሴት ውስጠዘ ዕርባታ ጊዜ",
+   "name": {
+    "en": "Three letters that swallow the feminine ት",
+    "ti": "ንናይ ኣንስተይቲ ት ዝውሕጡ ፫ ፊደላት",
+    "am": "የሴትን ት የሚውጡ ፫ ፊደላት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 33,
+     "text": "፮ በሴት ውስጠዘ ዕርባታ ጊዜ ቀለማቸውን እያጠበቁ መድረሻ ቀለም ውጠው የሚያስቀሩ ቀለማቶች ፫ ናቸው ። ማን ማን ናቸው ቢሉ ተ ደ ጠ ናቸው ።"
+    },
+    {
+     "type": "note",
+     "en": "A close cousin of this rule: ፈለገ ግስ also says ተ, ደ and ጠ swallow the feminine ending ት (ምውት, not ምውትት). It is taught with its examples in the lesson on letters (ፊደላት).",
+     "ti": "ዝቀርብ ሕጊ እዚ፡ ፈለገ ግስ ተ፣ ደ፣ ጠ ነቲ ናይ ኣንስታይ መወዳእታ ት ከም ዝውሕጥዎ ይነግር (ምውት እምበር ምውትት ኣይኮነን)። ምስ ኣብነታቱ ኣብቲ ብዛዕባ ፊደላት ዘሎ ትምህርቲ ተገሊጹ ኣሎ።",
+     "am": "የዚህ ሕግ ቅርብ ዘመድ፡ ፈለገ ግስ ተ፣ ደ፣ ጠ የሴቱን መድረሻ ት እንደሚውጡት ይናገራል (ምውት እንጂ ምውትት አይደለም)። ከምሳሌዎቹ ጋር ስለ ፊደላት በሚያስተምረው ትምህርት ተብራርቷል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-musha-1: p36 gives three forms per verb (ይሤሀል ይሣሀል ይሣሀል); which forms are they (ትንቢት, ዘንድ, ትእዛዝ?) and is ይሤሀል (ሤ, 5th order) as printed?",
+  "fg-musha-2: p33 ፍልጥ ውልጥ: of which masculine words are these the feminine, and what do they mean here?",
+  "fg-musha-3: p36 opens with a broken line (የዚኽውም _ ማሰረጃ ንዑ ኑፈር ... ይእመለከቷል) continuing p35; not quoted."
+ ],
+ "glossary": []
+}

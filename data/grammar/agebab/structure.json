@@ -75,6 +75,11 @@
         { "id": "inbele-ame", "title": "እንበለ፣ ኢ፣ እፎ፣ ህየንተ፣ ኣመ፣ በዘ፣ እምዘ", "pages": [30, 31] },
         { "id": "ille-misle", "title": "እለ፣ ጊዜ፣ ባሕቱ፣ ወእደ፣ ምስለ", "pages": [32] }
       ]
+    },
+    {
+      "id": "akhaz", "pages": [653, 659], "source": "felege-gis",
+      "name": { "en": "Numbers (from ፈለገ ግስ)", "ti": "ቍጽሪ (ካብ ፈለገ ግስ)", "am": "ቍጥር (ከፈለገ ግስ)" },
+      "lessons": [{ "id": "akhaz", "title": "ነገረ አኃዝ", "pages": [653, 654, 655, 656, 657, 658, 659], "source": "felege-gis" }]
     }
   ]
 }

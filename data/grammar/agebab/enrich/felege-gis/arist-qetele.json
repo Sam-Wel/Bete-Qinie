@@ -1,0 +1,540 @@
+{
+ "lesson": "arist",
+ "sections": [
+  {
+   "id": "fg-qatala-stems",
+   "after": "qatala",
+   "title": "አድራጊ ፡ አስደራጊ ፡ አደራራጊ ፡ ተደራጊ ፡ ተደራራጊ",
+   "name": {
+    "en": "ፈለገ ግስ: the five voices of ቀተለ",
+    "ti": "ፈለገ ግስ፡ ሓሙሽተ ገጻት ቀተለ",
+    "am": "ፈለገ ግስ፡ አምስቱ የቀተለ ገጾች"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ does not stop at the plain verb. It conjugates ቀተለ in five voices, each with a Tigrinya and an Amharic rendering beside the Ge'ez: አድራጊ 'the doer' (ቀተለ, he killed), አስደራጊ 'the one who makes another do it' (አቅተለ, he had him killed), አደራራጊ 'the one who makes people do it to each other' (አስተቃተለ, he set them killing each other), ተደራጊ 'the one it is done to' (ተቀትለ, he was killed) and ተደራራጊ 'those who do it to each other' (ተቃተለ, they killed one another). Learn the five prefixes and vowel shifts here: አ-, አስተ- with ራብዕ on the first letter, ተ-, and ተ- with ራብዕ on the first letter.",
+     "ti": "ፈለገ ግስ ኣብ ቀሊል ግሲ ጥራይ ኣይድረትን። ንቀተለ ብሓሙሽተ ገጻት የርብሖ፣ ኣብ ጎኒ እቲ ግዕዝ ድማ ትርጉሙ ብትግርኛን ብኣምሓርኛን ይህብ፡ ኣድራጊ 'እቲ ዝገብር' (ቀተለ)፣ ኣስደራጊ 'ንኻልእ ዘገብር' (ኣቅተለ፡ ኣቕተለ)፣ ኣደራራጊ 'ንሰባት ኣብ ንሓድሕዶም ዘገብር' (ኣስተቃተለ፡ ኣቓተለ)፣ ተደራጊ 'እቲ ዝግበሮ' (ተቀትለ፡ ተቐትለ) ከምኡ'ውን ተደራራጊ 'ኣብ ንሓድሕዶም ዝገብሩ' (ተቃተለ፡ ተቓተለ)። ኣብዚ እቶም ቅድመ-ፊደላትን ለውጢ ቀለምን ተማሃሩ፡ ኣ-፣ ኣስተ- ምስ ራብዕ ኣብ ቀዳማይ ፊደል፣ ተ-፣ ተ- ምስ ራብዕ ኣብ ቀዳማይ ፊደል።",
+     "am": "ፈለገ ግስ በቀላሉ ግስ ብቻ አይቆምም። ቀተለን በአምስት ገጽ ያረባዋል፣ ከግዕዙ ጎንም ትርጉሙን በትግርኛና በአማርኛ ይሰጣል፡ አድራጊ 'የሚያደርገው' (ቀተለ፡ ገደለ)፣ አስደራጊ 'ሌላውን የሚያሠራ' (አቅተለ፡ አስገደለ)፣ አደራራጊ 'ሰዎችን እርስ በርስ የሚያሠራ' (አስተቃተለ፡ አገዳደለ)፣ ተደራጊ 'የሚደረግበት' (ተቀትለ፡ ተገደለ)፣ ተደራራጊ 'እርስ በርስ የሚያደርጉ' (ተቃተለ፡ ተገዳደለ)። እዚህ መነሻ ፊደላቱንና የቀለም ለውጡን ተማሩ፡ አ-፣ አስተ- ከመጀመሪያው ፊደል ራብዕ ጋር፣ ተ-፣ ተ- ከመጀመሪያው ፊደል ራብዕ ጋር።"
+    },
+    {
+     "type": "examples",
+     "page": 38,
+     "items": [
+      {
+       "printed": "ቀተለ",
+       "page": 38,
+       "en": "አድራጊ: he killed",
+       "ti_book": "ቐተለ",
+       "am": "ገደለ"
+      },
+      {
+       "printed": "አቅተለ",
+       "page": 38,
+       "en": "አስደራጊ: he had (someone) killed",
+       "ti_book": "ኣቕተለ"
+      },
+      {
+       "printed": "አስተቃተለ",
+       "page": 38,
+       "en": "አደራራጊ: he set (people) killing each other",
+       "ti_book": "ኣቓተለ",
+       "am": "አገዳደለ"
+      },
+      {
+       "printed": "ተቀትለ",
+       "page": 38,
+       "en": "ተደራጊ: he was killed",
+       "ti_book": "ተቐትለ (ተ)",
+       "am": "ተገደለ"
+      },
+      {
+       "printed": "ተቃተለ",
+       "page": 39,
+       "en": "ተደራራጊ: they killed one another",
+       "ti_book": "ተቓተለ (ታተ)",
+       "am": "ተገዳደለ"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Each voice has its own ትንቢት and ትእዛዝ, and the pattern carries through: the ተ- voices keep a ት before the root in ትንቢት (ይትቀተል, ይትቃተል), while አ- and አስተ- give ያ- (ያቀትል, ያስተቃትል).",
+     "ti": "ነፍሲ ወከፍ ገጽ ናቱ ትንቢትን ትእዛዝን ኣለዎ፣ እቲ ስርዓት ድማ ይቕጽል፡ ናይ ተ- ገጻት ኣብ ትንቢት ቅድሚ ሱር ት ይሕዙ (ይትቀተል፣ ይትቃተል)፣ ናይ ኣ-ን ኣስተ-ን ግና ብያ- ይጅምሩ (ያቀትል፣ ያስተቃትል)።",
+     "am": "እያንዳንዱ ገጽ የራሱ ትንቢትና ትእዛዝ አለው፣ ሥርዓቱም ይቀጥላል፡ የተ- ገጾች በትንቢት ከሥሩ በፊት ት ይይዛሉ (ይትቀተል፣ ይትቃተል)፤ የአ-ና የአስተ- ግን በያ- ይጀምራሉ (ያቀትል፣ ያስተቃትል)።"
+    },
+    {
+     "type": "table",
+     "page": 38,
+     "quote": [
+      1,
+      2,
+      3
+     ],
+     "columns": [
+      {
+       "en": "Voice",
+       "ti": "ገጽ",
+       "am": "ገጽ"
+      },
+      {
+       "en": "Ge'ez",
+       "ti": "ግዕዝ",
+       "am": "ግዕዝ"
+      },
+      {
+       "en": "The book's Tigrinya",
+       "ti": "ትግርኛ መጽሓፍ",
+       "am": "የመጽሐፉ ትግርኛ"
+      },
+      {
+       "en": "The book's Amharic",
+       "ti": "ኣምሓርኛ መጽሓፍ",
+       "am": "የመጽሐፉ አማርኛ"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "አድራጊ, ትንቢት",
+        "ti": "ኣድራጊ፡ ትንቢት",
+        "am": "አድራጊ፡ ትንቢት"
+       },
+       "ይቀትል",
+       "ይቐትል",
+       "ይገድላል"
+      ],
+      [
+       {
+        "en": "አስደራጊ, ትንቢት",
+        "ti": "ኣስደራጊ፡ ትንቢት",
+        "am": "አስደራጊ፡ ትንቢት"
+       },
+       "ያቀትል",
+       "የቕትል እዩ",
+       "ያስገድላል"
+      ],
+      [
+       {
+        "en": "አደራራጊ, ትንቢት",
+        "ti": "ኣደራራጊ፡ ትንቢት",
+        "am": "አደራራጊ፡ ትንቢት"
+       },
+       "ያስተቃትል",
+       "የቓትል እዩ",
+       "ያገዳድላል"
+      ],
+      [
+       {
+        "en": "ተደራጊ, ትንቢት",
+        "ti": "ተደራጊ፡ ትንቢት",
+        "am": "ተደራጊ፡ ትንቢት"
+       },
+       "ይትቀተል",
+       "ይቕተል",
+       "ይገደላል"
+      ],
+      [
+       {
+        "en": "አድራጊ, ትእዛዝ",
+        "ti": "ኣድራጊ፡ ትእዛዝ",
+        "am": "አድራጊ፡ ትእዛዝ"
+       },
+       "ይቅትል",
+       "ይቕተል",
+       "ይግደል"
+      ],
+      [
+       {
+        "en": "አስደራጊ, ትእዛዝ",
+        "ti": "ኣስደራጊ፡ ትእዛዝ",
+        "am": "አስደራጊ፡ ትእዛዝ"
+       },
+       "ያቅትል",
+       "የቕትል",
+       "ያስገድል"
+      ],
+      [
+       {
+        "en": "ተደራጊ, ትእዛዝ",
+        "ti": "ተደራጊ፡ ትእዛዝ",
+        "am": "ተደራጊ፡ ትእዛዝ"
+       },
+       "ይትቀተል",
+       "ይቀተል",
+       "ይገደል"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fg-qatala-persons",
+   "after": "fg-qatala-stems",
+   "title": "ቀተለ በመራሕያን",
+   "name": {
+    "en": "ፈለገ ግስ: ቀተለ through the ten persons",
+    "ti": "ፈለገ ግስ፡ ቀተለ ብዓሰርተ መራሕያን",
+    "am": "ፈለገ ግስ፡ ቀተለ በዐሥሩ መራሕያን"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ then runs every voice through the ten persons (መራሕያን), heading each with the pronoun and whom it is for, e.g. 'ውእቱ ለዋሕድ ርሑቅ እድ', 'for one man who is far off'. The endings of the past are what a learner must know by heart: -ኡ for 'they' (men), -ት for 'she', -ኣ for 'they' (women), -ከ, -ክሙ, -ኪ, -ክን for 'you', -ኩ for 'I' and -ነ for 'we'.",
+     "ti": "ፈለገ ግስ ድሕሪኡ ነፍሲ ወከፍ ገጽ ብዓሰርተ መራሕያን የርብሖ፣ ኣብ ርእሲ ነፍሲ ወከፍ ድማ እቲ መራሒን ንመን ምዃኑን ይጽሕፍ፣ ንኣብነት 'ውእቱ ለዋሕድ ርሑቅ እድ'፡ ንሓደ ርሑቕ ወዲ። ተማሃራይ ብልቡ ክፈልጦም ዘለዎ መወዳእታታት ሓላፊ እዚኣቶም እዮም፡ -ኡ ንሳቶም፣ -ት ንሳ፣ -ኣ ንሳተን፣ -ከ፣ -ክሙ፣ -ኪ፣ -ክን ንስኻ/ንስኹም/ንስኺ/ንስኽን፣ -ኩ ኣነ፣ -ነ ንሕና።",
+     "am": "ፈለገ ግስ በመቀጠል እያንዳንዱን ገጽ በዐሥሩ መራሕያን ያረባዋል፣ በእያንዳንዱ ራስ ላይ መራሒውንና ለማን እንደሆነ ይጽፋል፤ ለምሳሌ 'ውእቱ ለዋሕድ ርሑቅ እድ'፡ ለአንድ ሩቅ ወንድ። ተማሪ በቃሉ ሊያውቃቸው የሚገቡ የሓላፊ መድረሻዎች እነዚህ ናቸው፡ -ኡ እነርሱ (ወንዶች)፣ -ት እርሷ፣ -ኣ እነርሱ (ሴቶች)፣ -ከ፣ -ክሙ፣ -ኪ፣ -ክን አንተ/እናንተ/አንቺ/እናንተ (ሴቶች)፣ -ኩ እኔ፣ -ነ እኛ።"
+    },
+    {
+     "type": "book",
+     "page": 38,
+     "text": "ውእቱ ለዋሕድ ርሑቅ እድ ንሓደ ርሑቕ ወዲ ለአንድ ሩቅ ወንድ"
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "printed": "ቀተለ",
+       "page": 38,
+       "en": "ውእቱ: he killed",
+       "am": "ገደለ"
+      },
+      {
+       "printed": "ቀተሉ",
+       "page": 39,
+       "en": "ውእቶሙ: they (men) killed",
+       "am": "ገደሉ"
+      },
+      {
+       "printed": "ቀተለት",
+       "page": 39,
+       "en": "ይእቲ: she killed",
+       "am": "ገደለች"
+      },
+      {
+       "printed": "ቀተላ",
+       "page": 40,
+       "en": "ውእቶን: they (women) killed",
+       "am": "ገደሉ"
+      },
+      {
+       "printed": "ቀተልከ",
+       "page": 41,
+       "en": "አንተ: you (man) killed"
+      },
+      {
+       "printed": "ቀተልክሙ",
+       "page": 42,
+       "en": "አንትሙ: you (men) killed"
+      },
+      {
+       "printed": "ቀተልኪ",
+       "page": 43,
+       "en": "አንቲ: you (woman) killed"
+      },
+      {
+       "printed": "ቀተልክን",
+       "page": 44,
+       "en": "አንትን: you (women) killed"
+      },
+      {
+       "printed": "ቀተልኩ",
+       "page": 45,
+       "en": "አነ: I killed",
+       "am": "ገደልኹ"
+      },
+      {
+       "printed": "ቀተልነ",
+       "page": 46,
+       "en": "ንሕነ: we killed",
+       "am": "ገደልን"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "In the second person the command drops the prefix: ፈለገ ግስ gives ቅትል (ግደል) for 'kill!' to a man, ቅትሉ for men, ቅትሊ for a woman and ቅትላ for women, but ይቅትል 'let him kill' for the third person and እቅትል (ልግደል) for 'let me kill'.",
+     "ti": "ኣብ ካልኣይ መራሒ ትእዛዝ ቅድመ-ፊደሉ የውድቕ፡ ፈለገ ግስ ንወዲ ቅትል (ቕተል)፣ ንኣወዳት ቅትሉ፣ ንጓል ቅትሊ፣ ንኣንስቲ ቅትላ ይህብ፤ ንሳልሳይ መራሒ ግና ይቅትል፣ ንኣነ ድማ እቅትል (እቕተል)።",
+     "am": "በሁለተኛ መራሒ ትእዛዙ መነሻ ፊደሉን ይጥላል፡ ፈለገ ግስ ለወንድ ቅትል (ግደል)፣ ለወንዶች ቅትሉ፣ ለሴት ቅትሊ፣ ለሴቶች ቅትላ ይሰጣል፤ ለሦስተኛ መራሒ ግን ይቅትል፣ ለእኔ ደግሞ እቅትል (ልግደል)።"
+    }
+   ]
+  },
+  {
+   "id": "fg-qatala-boz",
+   "after": "fg-qatala-persons",
+   "title": "ቦዝ አንቀጽ",
+   "name": {
+    "en": "ፈለገ ግስ: ቦዝ and ንኡስ for every person and voice",
+    "ti": "ፈለገ ግስ፡ ቦዝን ንኡስን ንኹሉ መራሒን ገጽን",
+    "am": "ፈለገ ግስ፡ ቦዝና ንኡስ ለመራሒና ለገጽ ሁሉ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The lesson gives ቦዝ only as ቀቲሎ. ፈለገ ግስ shows that the ቦዝ takes a person ending, just like a noun with a possessive: ቀቲሎ 'he having killed', ቀቲላ 'she having killed', ቀቲልየ 'I having killed'. The Tigrinya ቦዝ (ቀቲሉ, ቀቲላ, ቀቲለ) works the same way, which makes it easy to remember.",
+     "ti": "እቲ ትምህርቲ ቦዝ ብቀቲሎ ጥራይ ይህብ። ፈለገ ግስ ግና ቦዝ ከም ስም ምስ ናይ ዋንነት መወዳእታ፣ መወዳእታ መራሒ ከም ዝሕዝ የርኢ፡ ቀቲሎ (ቀቲሉ)፣ ቀቲላ (ቀቲላ)፣ ቀቲልየ (ቀቲለ)። ቦዝ ትግርኛ እውን ብተመሳሳሊ ስለ ዝሰርሕ ንምዝኽካሩ ቀሊል እዩ።",
+     "am": "ትምህርቱ ቦዝን በቀቲሎ ብቻ ይሰጣል። ፈለገ ግስ ግን ቦዝ ልክ እንደ ባለቤትነት ያለው ስም የመራሒ መድረሻ እንደሚይዝ ያሳያል፡ ቀቲሎ (ገድሎ)፣ ቀቲላ (ገድላ)፣ ቀቲልየ (ገድዬ)። የአማርኛው ቦዝም በዚሁ መንገድ ስለሚሠራ ለማስታወስ ቀላል ነው።"
+    },
+    {
+     "type": "table",
+     "page": 48,
+     "quote": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "columns": [
+      {
+       "en": "Person",
+       "ti": "መራሒ",
+       "am": "መራሒ"
+      },
+      {
+       "en": "Ge'ez",
+       "ti": "ግዕዝ",
+       "am": "ግዕዝ"
+      },
+      {
+       "en": "The book's Tigrinya",
+       "ti": "ትግርኛ መጽሓፍ",
+       "am": "የመጽሐፉ ትግርኛ"
+      },
+      {
+       "en": "The book's Amharic",
+       "ti": "ኣምሓርኛ መጽሓፍ",
+       "am": "የመጽሐፉ አማርኛ"
+      }
+     ],
+     "rows": [
+      [
+       "ውእቱ",
+       "ቀቲሎ",
+       "ቀቲሉ",
+       "ገድሎ"
+      ],
+      [
+       "ውእቶሙ",
+       "ቀቲሎሙ",
+       "ቀቲሎም",
+       "ገድለው"
+      ],
+      [
+       "ይእቲ",
+       "ቀቲላ",
+       "ቀቲላ",
+       "ገድላ"
+      ],
+      [
+       "ውእቶን",
+       "ቀቲሎን",
+       "ቀቲለን",
+       "ገድለው"
+      ],
+      [
+       "አንተ",
+       "ቀቲለከ",
+       "ቀቲልካ",
+       "ገድለህ"
+      ],
+      [
+       "አንትሙ",
+       "ቀቲለክሙ",
+       "ቀቲልኩም",
+       "ገድላችሁ"
+      ],
+      [
+       "አንቲ",
+       "ቀቲለኪ",
+       "ቀቲልኪ",
+       "ገድለሸ"
+      ],
+      [
+       "አንትን",
+       "ቀቲለክን",
+       "ቀቲልክን",
+       "ገድላችሁ"
+      ],
+      [
+       "አነ",
+       "ቀቲልየ",
+       "ቀቲለ",
+       "ገድዬ"
+      ],
+      [
+       "ንሕነ",
+       "ቀቲለነ",
+       "ቀቲልና",
+       "ገድለን"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Each voice also has its own ቦዝ (ውእቱ: ቀቲሎ, አቅቲሎ, ተቀቲሎ, ተቃቲሎ, አስተቃቲሎ) and its own ንኡስ አንቀጽ, the verb used as a noun:",
+     "ti": "ነፍሲ ወከፍ ገጽ እውን ናቱ ቦዝ (ውእቱ፡ ቀቲሎ፣ ኣቅቲሎ፣ ተቀቲሎ፣ ተቃቲሎ፣ ኣስተቃቲሎ) ከምኡ'ውን ናቱ ንኡስ ኣንቀጽ፣ ማለት ከም ስም ዝኸውን ግሲ፣ ኣለዎ፦",
+     "am": "እያንዳንዱ ገጽም የራሱ ቦዝ (ውእቱ፡ ቀቲሎ፣ አቅቲሎ፣ ተቀቲሎ፣ ተቃቲሎ፣ አስተቃቲሎ) እና የራሱ ንኡስ አንቀጽ፣ ማለትም እንደ ስም የሚያገለግል ግስ፣ አለው፦"
+    },
+    {
+     "type": "table",
+     "page": 51,
+     "quote": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "columns": [
+      {
+       "en": "Voice",
+       "ti": "ገጽ",
+       "am": "ገጽ"
+      },
+      {
+       "en": "Ge'ez",
+       "ti": "ግዕዝ",
+       "am": "ግዕዝ"
+      },
+      {
+       "en": "ንኡስ (second form)",
+       "ti": "ንኡስ (ካልኣይ ቅርጺ)",
+       "am": "ንኡስ (ሁለተኛ ቅርጽ)"
+      },
+      {
+       "en": "The book's Amharic",
+       "ti": "ኣምሓርኛ መጽሓፍ",
+       "am": "የመጽሐፉ አማርኛ"
+      }
+     ],
+     "rows": [
+      [
+       "አድራጊ",
+       "ቀቲል",
+       "ቀቲሎት",
+       "መግደል"
+      ],
+      [
+       "ተደራጊ",
+       "ተቀትሎ",
+       "ተቀትሎት",
+       "መገደል"
+      ],
+      [
+       "አስደራጊ",
+       "አቅትሎ",
+       "አቅትሎት",
+       "ማሰገደል"
+      ],
+      [
+       "ተደራራጊ",
+       "ተቃትሎ",
+       "ተቃትሎት",
+       "መገዳደል"
+      ],
+      [
+       "አደራራጊ",
+       "አስተቃትሎ",
+       "አስተቃትሎት",
+       "ማገዳደል"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fg-qatala-nouns",
+   "after": "fg-qatala-boz",
+   "title": "ውስጠ ዘ ፡ ዘር",
+   "name": {
+    "en": "ፈለገ ግስ: the nouns of ቀተለ by gender and number",
+    "ti": "ፈለገ ግስ፡ ኣስማት ቀተለ ብጾታን ብዝሒን",
+    "am": "ፈለገ ግስ፡ የቀተለ ስሞች በጾታና በቁጥር"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "For each noun of the root ፈለገ ግስ gives the masculine, the plural, the feminine and the feminine plural, and explains each with relative clauses in Tigrinya and Amharic ('who killed, who kills, who used to kill'). So ቀታሊ 'killer' has ቀታልያን, ቀታሊት, ቀታልያት; ቅቱል 'one killed' has ቅቱላን, ቅትልት, ቅቱላት; and the ባዕድ nouns come in sets of three: መቅትል, መስተቅትል, መስተቃትል, with -ን, -ት and -ት plurals.",
+     "ti": "ፈለገ ግስ ንነፍሲ ወከፍ ካብ ሱር ዝወጽእ ስም ተባዕታይ፣ ብዙሕ፣ ኣንስታይን ብዙሕ ኣንስታይን ይህብ፣ ብትግርኛን ብኣምሓርኛን ድማ ብ'ዝቐተለ፣ ዝቐትል፣ ዝቐትል ዝነበረ' ይገልጾ። ስለዚ ቀታሊ ቀታልያን፣ ቀታሊት፣ ቀታልያት ኣለዎ፤ ቅቱል ቅቱላን፣ ቅትልት፣ ቅቱላት፤ ባዕድ ኣስማት ድማ ብሰለስተ ይመጹ፡ መቅትል፣ መስተቅትል፣ መስተቃትል።",
+     "am": "ፈለገ ግስ ከሥሩ ለሚወጣ ለእያንዳንዱ ስም ወንድ፣ ብዙ፣ ሴትና የሴት ብዙ ቁጥሩን ይሰጣል፣ በትግርኛና በአማርኛም 'የገደለ፣ የሚገድል፣ ይገድል የነበረ' ብሎ ያብራራዋል። ስለዚህ ቀታሊ ቀታልያን፣ ቀታሊት፣ ቀታልያት አለው፤ ቅቱል ቅቱላን፣ ቅትልት፣ ቅቱላት፤ ባዕድ ስሞቹም በሦስት ይመጣሉ፡ መቅትል፣ መስተቅትል፣ መስተቃትል።"
+    },
+    {
+     "type": "book",
+     "page": 36,
+     "text": "ቀታሊ ሣ ው ዝቐተለ የገደለ ዝቐትል የሚገድል ዝቐትል ዝነበረ ይገድል የነበረ ቐታሊ ገዳይ"
+    },
+    {
+     "type": "table",
+     "page": 36,
+     "quote": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "columns": [
+      {
+       "en": "Noun",
+       "ti": "ስም",
+       "am": "ስም"
+      },
+      {
+       "en": "One man",
+       "ti": "ሓደ ተባዕታይ",
+       "am": "አንድ ወንድ"
+      },
+      {
+       "en": "Men",
+       "ti": "ብዙሓት ተባዕታይ",
+       "am": "ብዙ ወንዶች"
+      },
+      {
+       "en": "One woman",
+       "ti": "ሓንቲ ኣንስታይ",
+       "am": "አንዲት ሴት"
+      },
+      {
+       "en": "Women",
+       "ti": "ብዙሓት ኣንስታይ",
+       "am": "ብዙ ሴቶች"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "ሣልስ ውስጠ ዘ: 'killer'",
+        "ti": "ሣልስ ውስጠ ዘ፡ 'ቐታሊ'",
+        "am": "ሣልስ ውስጠ ዘ፡ 'ገዳይ'"
+       },
+       "ቀታሊ",
+       "ቀታልያን",
+       "ቀታሊት",
+       "ቀታልያት"
+      ],
+      [
+       {
+        "en": "ሳድስ ውስጠ ዘ: 'one killed'",
+        "ti": "ሳድስ ውስጠ ዘ፡ 'ዝተቐትለ'",
+        "am": "ሳድስ ውስጠ ዘ፡ 'የተገደለ'"
+       },
+       "ቅቱል",
+       "ቅቱላን",
+       "ቅትልት",
+       "ቅቱላት"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The two books name the bare nouns differently. The lesson calls ቀትል the ጥሬ ዘር and gives ቅትለት as ሳቢ ዘር and ምቅታል as ባዕድ ዘር (a place). ፈለገ ግስ (p37–38) gives ቅትለት as ሳ ዘ (ግድያ), ቅታሌ as ጥ ዘ (አገዳደል), puts ቀትል beside an abbreviation that looks like ዘመ ዘ, and lists ምቅታል እቅታል ትቅታል ምስትቅታል እስትቅታል as ባዕ ዘ with መቕተሊ, መግደያ 'the thing to kill with'. Both views are set here side by side; see the question.",
+     "ti": "ክልቲኦም መጻሕፍቲ ንጥሬ ኣስማት ብዝተፈላለየ ይሰምይዎም። እቲ ትምህርቲ ቀትል ጥሬ ዘር፣ ቅትለት ሳቢ ዘር፣ ምቅታል ድማ ባዕድ ዘር (ቦታ) ይብል። ፈለገ ግስ (ገጽ 37–38) ግና ቅትለት ሳ ዘ፣ ቅታሌ ጥ ዘ ይብል፣ ቀትል ምስ 'ዘመ ዘ' ዝመስል ሕጽረት የቐምጦ፣ ምቅታል እቅታል ትቅታል ምስትቅታል እስትቅታል ድማ ባዕ ዘ ኢሉ 'መቕተሊ' (ናውቲ ምቕታል) ይትርጉሞ። ክልቲኡ ርእይቶ ጎኒ ንጎኒ ቀሪቡ ኣሎ።",
+     "am": "ሁለቱ መጻሕፍት ጥሬ ስሞቹን በተለያየ ስም ይጠሯቸዋል። ትምህርቱ ቀትልን ጥሬ ዘር፣ ቅትለትን ሳቢ ዘር፣ ምቅታልን ባዕድ ዘር (ቦታ) ይላል። ፈለገ ግስ (ገጽ 37–38) ግን ቅትለትን ሳ ዘ፣ ቅታሌን ጥ ዘ ይላል፣ ቀትልን 'ዘመ ዘ' ከሚመስል ምሕጻረ ቃል ጋር ያስቀምጠዋል፣ ምቅታል እቅታል ትቅታል ምስትቅታል እስትቅታልን ደግሞ ባዕ ዘ ብሎ 'መግደያ' ይለዋል። ሁለቱም አመለካከቶች ጎን ለጎን ቀርበዋል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-arist-qetele-1: ፈለገ ግስ p37 labels ቅታሌ as ጥ ዘ (ጥሬ ዘር?) and ቀትል as 'ዘመ ዘ' (ዘመድ ዘር?), while the lesson calls ቀትል the ጥሬ ዘር; and it glosses the ባዕ ዘ set (ምቅታል …) as መቕተሊ/መግደያ 'instrument', where the lesson's book says ቦታ 'place'. Which naming should the app teach, and what is 'ዘመ ዘ'?",
+  "fg-arist-qetele-2: OCR on p38 reads the Amharic of አቅተለ as 'አሰገደለ' (ሰ for ስ) and p51 'ማሰገደል'; probably a misread of አስገደለ/ማስገደል — check the scan. The ማሰገደል cell is quoted as read.",
+  "fg-arist-qetele-3: the Amharic for አንተ ቀተልከ reads 'ገደልኽ' and many Amharic cells mix ኽ/ህ, ሸ/ሽ (e.g. ገድለሸ); left as printed — scan check wanted before showing them."
+ ],
+ "glossary": []
+}

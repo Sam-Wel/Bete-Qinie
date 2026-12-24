@@ -1,0 +1,338 @@
+{
+ "lesson": "arist",
+ "sections": [
+  {
+   "id": "fg-heads-list",
+   "after": "heads",
+   "title": "አርእስተ ግስ",
+   "name": {
+    "en": "The eight heads in ፈለገ ግስ",
+    "ti": "ሸሞንተ ኣርእስት ኣብ ፈለገ ግስ",
+    "am": "ስምንቱ አርእስት በፈለገ ግስ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 17,
+     "text": "የግስ አርእስቶች ፰ ወገን ናቸው ። ማን ማን ናቸው ቢሉ ቀተለ ቀደሰ ተንበለ ባረከ ማህረከ ሴሰየ ክህለ ጦመረ ናቸው ።"
+    },
+    {
+     "type": "note",
+     "en": "ፈለገ ግስ also counts eight heads, but its list differs from this lesson's book in two places: it puts ባረከ before ማህረከ, and its 7th head is ክህለ, where our book has ጥሕረ. Both are verbs whose first letter is in ሳድስ, so the slot is the same shape; the books simply choose a different model verb. This is the same list your teacher gave (issue 44). ፈለገ ግስ also spells the head ማህረከ (and later ማሕረከ), where our book writes ማኅረከ.",
+     "ti": "ፈለገ ግስ እውን ሸሞንተ ኣርእስት ይቖጽር፣ ግን ዝርዝሩ ካብ መጽሓፍ ናይዚ ትምህርቲ ብኽልተ ቦታ ይፈላለ፡ ባረከ ቅድሚ ማህረከ የቐምጥ፣ ሻውዓይ ርእሲ ድማ ክህለ እዩ፣ መጽሓፍና ግን ጥሕረ ይብል። ክልቲኦም ቀዳማይ ፊደሎም ሳድስ ዝኾነ ግሳት ስለ ዝኾኑ፣ እታ ቦታ ሓደ ቅርጺ እያ፤ መጽሓፍቲ ጥራይ ዝተፈላለየ ኣብነት መሪጾም። እዚ ምስቲ መምህርካ ዝሃበካ ዝርዝር ሓደ እዩ (ጉዳይ 44)። ፈለገ ግስ ነቲ ርእሲ ማህረከ (ደሓር ድማ ማሕረከ) ኢሉ ይጽሕፎ፣ መጽሓፍና ግን ማኅረከ ይብል።",
+     "am": "ፈለገ ግስም ስምንት አርእስት ይቆጥራል፣ ግን ዝርዝሩ ከዚህ ትምህርት መጽሐፍ በሁለት ቦታ ይለያል፡ ባረከን ከማህረከ በፊት ያስቀምጣል፣ ሰባተኛው ርእስም ክህለ ነው፤ የእኛ መጽሐፍ ግን ጥሕረ ይላል። ሁለቱም የመጀመሪያ ፊደላቸው ሳድስ የሆነ ግሶች ስለሆኑ ቦታው አንድ ዓይነት ቅርጽ ነው፤ መጻሕፍቱ የመረጡት ምሳሌ ብቻ ይለያል። ይህ መምህርህ ከሰጠህ ዝርዝር ጋር አንድ ነው (ጉዳይ 44)። ፈለገ ግስ ርእሱን ማህረከ (በኋላም ማሕረከ) ብሎ ይጽፈዋል፤ የእኛ መጽሐፍ ግን ማኅረከ ይላል።"
+    },
+    {
+     "type": "text",
+     "en": "For each head ፈለገ ግስ adds how it is read: ላልቶ (light, no doubled letter) or ጠብቆ (with the middle letter doubled). This is how ቀተለ and ቀደሰ, which look alike on paper, are told apart: ቀተለ is read light, ቀደሰ with its middle doubled. All the other heads are read light.",
+     "ti": "ፈለገ ግስ ንነፍሲ ወከፍ ርእሲ ብኸመይ ከም ዝንበብ ይውስኽ፡ ላልቶ (ብዘይ ምድራብ) ወይ ጠብቆ (እቲ ማእከላይ ፊደል ተደሪቡ)። ቀተለን ቀደሰን ብጽሑፍ ሓደ ዝመስሉ ብኸምዚ እዮም ዝፈላለዩ፡ ቀተለ ላሕሊሑ፣ ቀደሰ ድማ ማእከሉ ጠቢቑ ይንበብ። ካልኦት ኣርእስት ኩሎም ላሕሊሖም ይንበቡ።",
+     "am": "ፈለገ ግስ ለእያንዳንዱ ርእስ እንዴት እንደሚነበብ ይጨምራል፡ ላልቶ ወይም ጠብቆ (መካከለኛው ፊደል ጠብቆ)። በጽሑፍ የሚመሳሰሉት ቀተለና ቀደሰ የሚለዩት በዚህ ነው፡ ቀተለ ላልቶ፣ ቀደሰ ደግሞ መካከሉ ጠብቆ ይነበባል። ሌሎቹ አርእስት ሁሉ ላልቶ ይነበባሉ።"
+    },
+    {
+     "type": "book",
+     "page": 17,
+     "text": "ቀተለ ሦስት ፊደላት ያሉት ሁሉም ግዕዝ ፊደላት ግዕዝ + ግዕዝ +ግዕዝ ላሕሊሑ ይንበብ ላልቶ የሚነበብ ።"
+    },
+    {
+     "type": "table",
+     "page": 17,
+     "quote": [
+      0
+     ],
+     "columns": [
+      {
+       "en": "Head",
+       "ti": "ርእሲ",
+       "am": "ርእስ"
+      },
+      {
+       "en": "Letters by order",
+       "ti": "ፊደላት ብቀለም",
+       "am": "ፊደላት በቀለም"
+      },
+      {
+       "en": "Read",
+       "ti": "ኣንባብ",
+       "am": "አነባበብ"
+      }
+     ],
+     "rows": [
+      [
+       "ቀተለ",
+       {
+        "en": "ግዕዝ + ግዕዝ + ግዕዝ",
+        "ti": "ግዕዝ + ግዕዝ + ግዕዝ",
+        "am": "ግዕዝ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "light (ላልቶ)",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ],
+      [
+       "ቀደሰ",
+       {
+        "en": "ግዕዝ + ግዕዝ + ግዕዝ",
+        "ti": "ግዕዝ + ግዕዝ + ግዕዝ",
+        "am": "ግዕዝ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "middle doubled (ጠብቆ)",
+        "ti": "ማእከሉ ጠብቆ",
+        "am": "መካከሉ ጠብቆ"
+       }
+      ],
+      [
+       "ተንበለ",
+       {
+        "en": "ግዕዝ + ሳድስ + ግዕዝ + ግዕዝ",
+        "ti": "ግዕዝ + ሳድስ + ግዕዝ + ግዕዝ",
+        "am": "ግዕዝ + ሳድስ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "light",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ],
+      [
+       "ባረከ",
+       {
+        "en": "ራብዕ + ግዕዝ + ግዕዝ",
+        "ti": "ራብዕ + ግዕዝ + ግዕዝ",
+        "am": "ራብዕ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "light",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ],
+      [
+       "ማሕረከ",
+       {
+        "en": "ራብዕ + ሳድስ + ግዕዝ + ግዕዝ",
+        "ti": "ራብዕ + ሳድስ + ግዕዝ + ግዕዝ",
+        "am": "ራብዕ + ሳድስ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "light",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ],
+      [
+       "ሴሰየ",
+       {
+        "en": "ኃምስ + ግዕዝ + ግዕዝ",
+        "ti": "ኃምስ + ግዕዝ + ግዕዝ",
+        "am": "ኃምስ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "light",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ],
+      [
+       "ክህለ",
+       {
+        "en": "ሳድስ + ሳድስ + ግዕዝ; the 2nd letter is always ሳድስ",
+        "ti": "ሳድስ + ሳድስ + ግዕዝ፤ ካልኣይ ፊደል ኩሉ ግዜ ሳድስ",
+        "am": "ሳድስ + ሳድስ + ግዕዝ፤ ሁለተኛው ፊደል ሁልጊዜ ሳድስ"
+       },
+       {
+        "en": "light",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ],
+      [
+       "ጦመረ",
+       {
+        "en": "ሳብዕ + ግዕዝ + ግዕዝ",
+        "ti": "ሳብዕ + ግዕዝ + ግዕዝ",
+        "am": "ሳብዕ + ግዕዝ + ግዕዝ"
+       },
+       {
+        "en": "light",
+        "ti": "ላልቶ",
+        "am": "ላልቶ"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "book",
+     "page": 18,
+     "text": "ሦስት ፊደላት ብቻ ያሉት በሳድስ ፊደል የሚነሳ ሳድስ + ሳድስ + ግዕዝ ላልቶ የሚነበብ ድኅረ መነሻው ፊደል ሁልጊዜም ሳድስ ነው ።"
+    }
+   ]
+  },
+  {
+   "id": "fg-heads-followers",
+   "after": "followers",
+   "title": "የአርእስት ሠራዊቶች",
+   "name": {
+    "en": "The followers in ፈለገ ግስ",
+    "ti": "ሠራዊት ኣብ ፈለገ ግስ",
+    "am": "ሠራዊት በፈለገ ግስ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 18,
+     "text": "የቀተለ ሠራዊቶች ኀቤተ ተኬሰ ሰኮተ ናቸው ። የቀደሰ ሠርዌ ግን አንድ አንገለገ ብቻ ነው ። የተንበለ ሠራዊቶች ቀበያውበጠ ቀንጦሰጠ ዘርዜቀ ናቸው ። የባረከና የክህለ ግን ራስ ራሳቸውን ከመሳሰለ በቀር ሌላ አመል ያለው ግስ አይገኝላቸውም ። የማህረከ ሠራዊቶች አንቃዕደወ ሰካዕለወ አናሕሰየ ናቸው ። የሴሰየ ሠራዊቶች አሌለየ አቅዜዘየ አንጌገየ ናቸው ። የጦመረ ሠራዊቶች አልኆሰሰ አክሞሰሰ ሶርየመ ጎርየመ ናቸው ።"
+    },
+    {
+     "type": "note",
+     "en": "The two books name the followers differently. Our book gives 22 (e.g. ቀተለ: ሴመ, ቆመ, አእመረ, ገብረ, ጠበ, ሐተተ). ፈለገ ግስ gives other verbs for most heads (ቀተለ: ኀቤተ, ተኬሰ, ሰኮተ; ተንበለ: ቀበያውበጠ, ቀንጦሰጠ, ዘርዜቀ), and says ባረከ and ክህለ have no follower with a habit of its own: only verbs that are simply shaped like them. Some names agree in both: አንገለገ (ቀደሰ), አንቃዕደወ and ሰካዕለወ (ማኅረከ), አሌለየ (ሴሰየ), አልኆሰሰ (ጦመረ). Our book counts ሠራዊት as verbs that follow a head with a small difference; ፈለገ ግስ seems to pick verbs whose difference it wants to teach. Both views are kept here.",
+     "ti": "ክልቲኦም መጻሕፍቲ ሠራዊት ብዝተፈላለየ ይዝርዝሩ። መጽሓፍና 22 ይህብ (ንኣብነት ቀተለ፡ ሴመ፣ ቆመ፣ አእመረ፣ ገብረ፣ ጠበ፣ ሐተተ)። ፈለገ ግስ ንመብዛሕትኦም ኣርእስት ካልእ ግሳት ይህብ (ቀተለ፡ ኀቤተ፣ ተኬሰ፣ ሰኮተ፤ ተንበለ፡ ቀበያውበጠ፣ ቀንጦሰጠ፣ ዘርዜቀ)፣ ባረከን ክህለን ድማ ከምኦም ጥራይ ዝመስሉ እምበር ናይ ገዛእ ርእሱ ኣመል ዘለዎ ሰራዊት የብሎምን ይብል። ገሊኦም ኣብ ክልቲኡ ሓደ እዮም፡ አንገለገ (ቀደሰ)፣ አንቃዕደወን ሰካዕለወን (ማኅረከ)፣ አሌለየ (ሴሰየ)፣ አልኆሰሰ (ጦመረ)። ክልቲኡ ርእይቶ ኣብዚ ተቐሚጡ ኣሎ።",
+     "am": "ሁለቱ መጻሕፍት ሠራዊትን በተለያየ መንገድ ይዘረዝራሉ። የእኛ መጽሐፍ 22 ይሰጣል (ለምሳሌ ቀተለ፡ ሴመ፣ ቆመ፣ አእመረ፣ ገብረ፣ ጠበ፣ ሐተተ)። ፈለገ ግስ ለአብዛኞቹ አርእስት ሌሎች ግሶችን ይሰጣል (ቀተለ፡ ኀቤተ፣ ተኬሰ፣ ሰኮተ፤ ተንበለ፡ ቀበያውበጠ፣ ቀንጦሰጠ፣ ዘርዜቀ)፤ ባረከና ክህለ ደግሞ እነሱን ከመምሰል በቀር የራሱ አመል ያለው ሠራዊት የላቸውም ይላል። አንዳንዶቹ በሁለቱም አንድ ናቸው፡ አንገለገ (ቀደሰ)፣ አንቃዕደወና ሰካዕለወ (ማኅረከ)፣ አሌለየ (ሴሰየ)፣ አልኆሰሰ (ጦመረ)። ሁለቱም አመለካከቶች እዚህ ተቀምጠዋል።"
+    }
+   ]
+  },
+  {
+   "id": "fg-heads-orders",
+   "after": "fg-heads-followers",
+   "title": "ግስ የሚያስጀምሩ ቀለማቶች",
+   "name": {
+    "en": "Which vowel orders a verb can start and end in",
+    "ti": "ግሲ ብኣየናይ ቀለም ይጅምርን ይውድእን",
+    "am": "ግስ በየትኛው ቀለም ይጀምራል፣ ይጨርሳል"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 19,
+     "text": "ግስ የሚያስጀምሩ ቀለማቶች ፭ ናቸው ። ማን ማን ናቸው ቢሉ ግዕዝ ራብዕ ኃምስ ሳድስ ሳብዕ ናቸው ። አነሳሳቸውም በግዕዝ ቀተለ በራብዕ ባረከ በኃምስ ሴሰየ በሳድስ ክህለ በሳብዕ ጦመረ ናቸው ።"
+    },
+    {
+     "type": "text",
+     "en": "This is why the heads are what they are: a verb can begin in only five of the seven orders, and each has a head as its model (ግዕዝ ቀተለ, ራብዕ ባረከ, ኃምስ ሴሰየ, ሳድስ ክህለ, ሳብዕ ጦመረ). The other two, ካዕብ and ሣልስ, never begin a verb: we say ሖረ and ቴሀ, never ሑረ or ቲሀ. A verb also ends in only two orders: ግዕዝ (almost every verb) and ኃምስ, which has just one verb, ይቤ 'he said'. ፈለገ ግስ counts ይቤ as a verb because it has a ካልኣይ, a ዘንድ and a command.",
+     "ti": "ኣርእስት ስለምንታይ ከምዚ ኮይኖም፡ ግሲ ካብ ሸውዓተ ቀለማት ብሓሙሽተ ጥራይ ይጅምር፣ ነፍሲ ወከፎም ድማ ርእሲ ኣብነት ኣለዎ (ግዕዝ ቀተለ፣ ራብዕ ባረከ፣ ኃምስ ሴሰየ፣ ሳድስ ክህለ፣ ሳብዕ ጦመረ)። እቶም ክልተ ካልኦት፣ ካዕብን ሣልስን፣ ግሲ ኣየጀምሩን፡ ሖረ፣ ቴሀ ንብል እምበር ሑረ፣ ቲሀ ኣይንብልን። ግሲ ድማ ብክልተ ቀለማት ጥራይ ይውዳእ፡ ብግዕዝ (ዳርጋ ኩሉ ግሲ) ከምኡውን ብኃምስ፣ ንሱ ድማ ሓደ ግሲ ጥራይ እዩ፣ ይቤ 'በለ'። ፈለገ ግስ ንይቤ ካልኣይ፣ ዘንድን ትእዛዝን ስለ ዘለዎ ግሲ ይብሎ።",
+     "am": "አርእስት ለምን እንዲህ እንደሆኑ ይህ ያስረዳል፡ ግስ ከሰባቱ ቀለማት በአምስቱ ብቻ ይጀምራል፤ እያንዳንዳቸውም ምሳሌ ርእስ አላቸው (ግዕዝ ቀተለ፣ ራብዕ ባረከ፣ ኃምስ ሴሰየ፣ ሳድስ ክህለ፣ ሳብዕ ጦመረ)። ሁለቱ ሌሎች፣ ካዕብና ሣልስ፣ ግስ አያስጀምሩም፡ ሖረ፣ ቴሀ እንላለን እንጂ ሑረ፣ ቲሀ አንልም። ግስም የሚጨርሰው በሁለት ቀለማት ብቻ ነው፡ በግዕዝ (ከሞላ ጎደል ግሱ ሁሉ) እና በኃምስ፤ እሱም አንድ ግስ ብቻ ነው፣ ይቤ 'አለ'። ፈለገ ግስ ይቤን ካልኣይ፣ ዘንድና ትእዛዝ ስላለው ግስ ይለዋል።"
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "ግስ የማያስነሱ ቀለማቶች ፪ ናቸው ። ማን ማን ናቸው ቢሉ ካዕብና ሣልስ ናቸው ። የዚኸውም ማስረጃ ሖረ ቴሀ ይላል እንጅ ሑረ ቲሀ አይልም ።"
+    },
+    {
+     "type": "book",
+     "page": 19,
+     "text": "የግስ መድረሻ ቀለማቶች ፪ ናቸው። ማን ማን ናቸው ቢሉ ግዕዝና ኃምስ ናቸው ። በግዕዝ ከሀ አንስቶ እስከ ፐ ያለው ግስ ነው ። ኃምስ ግን አንድ ይቤ ብቻ ነው ።"
+    }
+   ]
+  },
+  {
+   "id": "fg-heads-boz",
+   "title": "ቦዝ በ፰ቱ አርእስት",
+   "name": {
+    "en": "The ቦዝ in all eight heads",
+    "ti": "ቦዝ ኣብ ሸሞንተ ኣርእስት",
+    "am": "ቦዝ በስምንቱ አርእስት"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 27,
+     "text": "ቦዝም በ ፰ አርዕስት በ ፪ ይሔዳል ይህም በአምስት አዕማድ ነው።"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ shows the ቦዝ ('having done') of a verb ending in ወ through all eight heads. Each head has two forms: one with the ሣልስ vowel before the last letter (ፈቲዎ) and one with ሳድስ (ፈትዎ). It notes that for ሴሰየ the Scriptures write ጼዊወከ.",
+     "ti": "ፈለገ ግስ ቦዝ ናይ ብወ ዝውዳእ ግሲ ኣብ ሸሞንቲኦም ኣርእስት የርኢ። ነፍሲ ወከፍ ርእሲ ክልተ ቅርጽታት ኣለዎ፡ ሓደ ቅድሚ መወዳእታ ፊደል ሣልስ ዘለዎ (ፈቲዎ)፣ ሓደ ድማ ሳድስ ዘለዎ (ፈትዎ)። ኣብ ሴሰየ ግን መጽሓፍ ጼዊወከ ከም ዝብል ይሕብር።",
+     "am": "ፈለገ ግስ በወ የሚጨርስ ግስ ቦዝን በስምንቱም አርእስት ያሳያል። እያንዳንዱ ርእስ ሁለት መልክ አለው፡ አንዱ ከመጨረሻው ፊደል በፊት ሣልስ ያለው (ፈቲዎ)፣ ሌላው ሳድስ ያለው (ፈትዎ)። በሴሰየ ግን መጽሐፍ ጼዊወከ እንደሚል ያስታውቃል።"
+    },
+    {
+     "type": "table",
+     "page": 27,
+     "quote": [
+      0,
+      1,
+      2
+     ],
+     "columns": [
+      {
+       "en": "Head",
+       "ti": "ርእሲ",
+       "am": "ርእስ"
+      },
+      {
+       "en": "ቦዝ with ሣልስ",
+       "ti": "ቦዝ ብሣልስ",
+       "am": "ቦዝ በሣልስ"
+      },
+      {
+       "en": "ቦዝ with ሳድስ",
+       "ti": "ቦዝ ብሳድስ",
+       "am": "ቦዝ በሳድስ"
+      }
+     ],
+     "rows": [
+      [
+       "ቀተለ",
+       "ፈቲዎ",
+       "ፈትዎ"
+      ],
+      [
+       "ቀደሰ",
+       "ፈኒዎ",
+       "ፈንዎ"
+      ],
+      [
+       "ተንበለ",
+       "ወርዚዎ",
+       "ወርዝዎ"
+      ],
+      [
+       "ባረከ",
+       "ባሪዎ",
+       "ባርዎ"
+      ],
+      [
+       "ማሕረከ",
+       "ባሕቲዎ",
+       "ባሕትዎ"
+      ],
+      [
+       "ክህለ",
+       "ምሒው",
+       "ምሕዎ"
+      ],
+      [
+       "ጦመረ",
+       "ኖሊዎ",
+       "ኖልዎ"
+      ],
+      [
+       "ሴሰየ",
+       "ጼዊዎ",
+       "ጼውዎ"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-arist-heads-1: ፈለገ ግስ (p17) lists ክህለ as the 7th head and puts ባረከ before ማህረከ; our book has ጥሕረ and ማኅረከ before ባረከ. Which should the lesson lead with?",
+  "fg-arist-heads-2: ፈለገ ግስ (p18) names different ሠራዊት (e.g. ቀተለ: ኀቤተ ተኬሰ ሰኮተ) and says ባረከ and ክህለ have none; how should the two lists be reconciled?",
+  "fg-arist-heads-3: the ቀደሰ line on p17 is broken by OCR (lines out of order); it seems to say ግዕዝ + ግዕዝ + ግዕዝ, middle read ጠብቆ. Please confirm.",
+  "fg-arist-heads-4: in the p27 ቦዝ list, ክህለ gives ምሒው (ending ው) where the others end ዎ; is this as printed or an OCR misread of ምሒዎ?"
+ ],
+ "glossary": [
+  {
+   "id": "boz",
+   "agrees": true,
+   "note": "ፈለገ ግስ p27 gives ቦዝ in two forms per head (ፈቲዎ/ፈትዎ)."
+  },
+  {
+   "id": "ending-orders",
+   "agrees": true,
+   "note": "ፈለገ ግስ p19 uses the same seven order names (ግዕዝ…ሳብዕ) for starting/ending letters."
+  }
+ ]
+}

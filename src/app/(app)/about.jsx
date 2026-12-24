@@ -28,6 +28,18 @@ const PART = {
 const keyOf = (part) => Object.keys(PART).find((k) => PART[k] === part);
 
 const SEBERE = { ti: ["ሰበረ"], am: ["ሰበረ"], en: ["break", "shatter"] };
+// Every book the app draws on, credited in the colophon (Samuel, Dec 24 2026: list them all).
+const BOOKS = [
+  { title: "መጽሐፈ ግስ ወሰዋስው", use: "words" },
+  { title: "ፈለገ ግስ", by: "መምህር ዮናስ ሓጎስ", use: "wordsGrammar" },
+  { title: "መጽሐፈ ግስ ወሰዋስው (ዘማር ይስሐቅ)", by: "ማር ይስሐቅ ተክለማርያም", use: "words" },
+  { title: "መጽሐፈ ሰዋስው ወግስ ወመዝገበ ቃላት ሐዲስ", by: "አለቃ ኪዳነ ወልድ ክፍሌ", use: "words" },
+  { title: "ቅኔ አገባብ ና ተገብሮ ና ገቢር", by: "የኔታ ዕዝራ (ቀሲስ ገብረሕይወት ተወፊዮ)", use: "grammar" },
+  { title: "የወር ታሪክ", use: "calendar" },
+  { title: "ሰምና ወርቅ", use: "calendar" },
+  { title: "ስንክሳር · ግጻዌ", use: "readings" },
+];
+
 // The paintings on this page, credited again in the colophon.
 const PAINTINGS = [ART.ewostatewos, ART.luke];
 
@@ -186,7 +198,13 @@ export default function About() {
         </View>
       </View>
       <Text style={styles.label}>{t("colophon.books")}</Text>
-      <Text style={styles.body}>መጽሐፈ ግስ ወሰዋስው · ፈለገ ግስ · መጽሐፈ ግስ ወሰዋስው (ዘማር ይስሐቅ)</Text>
+      {BOOKS.map((b) => (
+        <Text key={b.title} style={styles.credit}>
+          <Text style={styles.rubric}>{b.title}</Text>
+          {b.by ? ` · ${b.by}` : ""}
+          {` · ${t(`colophon.use.${b.use}`)}`}
+        </Text>
+      ))}
       <Text style={styles.body}>{t("colophon.bible")}</Text>
       <Text style={styles.label}>{t("colophon.paintings")}</Text>
       {PAINTINGS.map((art) => (

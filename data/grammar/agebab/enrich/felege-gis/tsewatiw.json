@@ -1,0 +1,74 @@
+{"lesson":"tsewatiw",
+"sections":[
+{"id":"fg-tsewatiw-gutturals","after":"sidistu","title":"ሀ ና አ","name":{"en":"Verbs with ሀ and አ: worked forms (ፈለገ ግስ)","ti":"ብሀን ብአን ዘለዉ ግሳት፦ ኣብነታት (ፈለገ ግስ)","am":"ሀ እና አ ያላቸው ግሶች፦ ምሳሌዎች (ፈለገ ግስ)"},
+"blocks":[
+{"type":"text","en":"Our book names the throat-letter verbs (ኀየለ, አኀዘ) but prints none of their forms. ፈለገ ግስ does. Its first rule is about a throat letter at the end of the verb: in the ዘንድ and command forms, the letter before it goes to ራብዕ (the a-order).","ti":"መጽሓፍና ነቶም ብፊደላት ጎረሮ ዝጅምሩ ግሳት (ኀየለ፣ አኀዘ) ይጠቅሶም እምበር ቅርጽታቶም ኣይጽሕፍን። ፈለገ ግስ ግን ይጽሕፎም። ቀዳማይ ሕጊ ብዛዕባ ኣብ መወዳእታ ግስ ዝመጽእ ፊደል ጎረሮ እዩ፦ ኣብ ዘንድን ትእዛዝን እቲ ቅድሚኡ ዘሎ ፊደል ናብ ራብዕ ይቕየር።","am":"መጽሐፋችን በጉሮሮ ፊደላት የሚጀምሩትን ግሶች (ኀየለ፣ አኀዘ) ይጠራል እንጂ መልካቸውን አይጽፍም። ፈለገ ግስ ግን ይጽፋቸዋል። የመጀመሪያው ሕግ በግሱ መጨረሻ ስለሚመጣ የጉሮሮ ፊደል ነው፤ በዘንድና በትእዛዝ ከእሱ በፊት ያለው ፊደል ራብዕ ይሆናል።"},
+{"type":"book","page":20,"text":"በቀተለ ቤት ሀና አ መድረሻ የኾኑበት ግስ በዘንድ በትእዘዙ የመድረሻውን ተከታይ ራብዕ ያደርጋል ።"},
+{"type":"examples","page":20,"items":[
+{"printed":"መርሐ ይመርሕ ይምራሕ ይምራሕ","page":20,"en":"መርሐ 'he led': future ይመርሕ, then ዘንድ and command ይምራሕ, where ር has become ራ."},
+{"printed":"መጽአ ይመጽእ ይምጻእ ይምጻእ","page":20,"en":"መጽአ 'he came': future ይመጽእ, ዘንድ and command ይምጻእ (ጽ becomes ጻ)."}]},
+{"type":"text","en":"Second rule: when the verb begins with a throat letter and has another one right after it, the prefix of the ዘንድ and command stands in ግእዝ (የ…), while the future keeps ይ. This is the lesson's pattern 2 with real forms.","ti":"ካልኣይ ሕጊ፦ ግስ ብፊደል ጎረሮ ጀሚሩ ካልእ ፊደል ጎረሮ ምስ ዝስዕቦ፣ ሥርው ናይ ዘንድን ትእዛዝን ግእዝ (የ…) ይኸውን፤ ትንቢት ግን ይ ሒዙ ይጸንሕ። እዚ እቲ ኣብ ትምህርትና ዘሎ ካልኣይ ኣካይዳ እዩ፣ ምስ ቅርጽታቱ።","am":"ሁለተኛው ሕግ፦ ግሱ በጉሮሮ ፊደል ጀምሮ ሌላ የጉሮሮ ፊደል ቢከተለው፣ የዘንድና የትእዛዝ ሥርው ግእዝ (የ…) ይሆናል፤ ትንቢቱ ግን ይ እንደያዘ ይቀራል። ይህ በትምህርታችን ያለው ሁለተኛው አካሄድ ነው፣ ከነመልኩ።"},
+{"type":"book","page":20,"text":"በቀተለ ቤት ሀና አ ተደራርበው መነሻ የኾኑበት ግስ የዘንድና የትእዛዙ ሥርወ ቀለም ግዕዝ ይኾናል ።"},
+{"type":"examples","page":20,"items":[
+{"printed":"አኀረ ብሎ ይእኅር የአኀር የአኀር","page":20,"en":"አኀረ: future ይእኅር, ዘንድ and command የአኀር."},
+{"printed":"አኀዘ ብሎ ይእኅዝ የአኀዝ የአኀዝ","page":20,"en":"አኀዘ 'he seized': future ይእኅዝ, ዘንድ and command የአኀዝ."},
+{"printed":"አሐደ ብሎ ይእሕድ የአሐድ የአሐድ","page":20,"en":"አሐደ: future ይእሕድ, ዘንድ and command የአሐድ."}]},
+{"type":"book","page":21,"text":"በቀደሰ ቤት በሀና በአ የተነሳ ግስ የዘንድና የትእዛዙ ሥርወ ቀለም ግዕዝ ይኾናል ።"},
+{"type":"examples","page":21,"items":[
+{"printed":"ኀየለ ብሎ ይኄይል የኀይል የኀይል","page":21,"en":"ኀየለ 'he was strong' (ቀደሰ type): future ይኄይል, ዘንድ and command የኀይል."},
+{"printed":"አዘዘ ብሎ ይኤዝዝ የአዝዝ የአዝዝ","page":21,"en":"አዘዘ 'he commanded': future ይኤዝዝ, ዘንድ and command የአዝዝ."}]},
+{"type":"note","en":"ፈለገ ግስ teaches this too: it puts ኀየለ and አኀዘ in the same place as our book's pattern 2 (future with ይ, ዘንድ and command with የ), and its forms confirm the pattern.","ti":"ፈለገ ግስ እዚ ውን ይምህሮ፦ ንኀየለን አኀዘን ኣብቲ ናይ መጽሓፍና ካልኣይ ኣካይዳ (ትንቢት ብይ፣ ዘንድን ትእዛዝን ብየ) የእትዎም፤ ቅርጽታቱ ድማ ነቲ ኣካይዳ የረጋግጽዎ።","am":"ፈለገ ግስም ይህንን ያስተምራል፤ ኀየለንና አኀዘን በመጽሐፋችን ሁለተኛ አካሄድ (ትንቢቱ በይ፣ ዘንድና ትእዛዙ በየ) ያስገባቸዋል፤ መልኮቹም አካሄዱን ያረጋግጣሉ።"}]},
+{"id":"fg-tsewatiw-wa","after":"fg-tsewatiw-gutturals","title":"ዘለቀ ና ጎረደ","name":{"en":"ወ and የ verbs: full or cut short (ፈለገ ግስ)","ti":"ብወን ብየን ዘለዉ ግሳት፦ ይዝልቑ ወይ ይጎርዱ (ፈለገ ግስ)","am":"ወ እና የ ያላቸው ግሶች፦ ይዘልቃሉ ወይስ ይጎርዳሉ (ፈለገ ግስ)"},
+"blocks":[
+{"type":"text","en":"ፈለገ ግስ uses two words for what a weak letter (ወ or የ) does in a form. ይዘልቃል: the form stays full and keeps the letter. ይጎርዳል: the form is cut short and the letter drops out. Where the weak letter stands decides which happens. First, a verb that begins with ወ may do either in the ዘንድ and command:","ti":"ፈለገ ግስ ነቲ ፊደል ወ ወይ የ ኣብ ቅርጺ ግስ ዝገብሮ ብኽልተ ቃላት ይገልጾ። ይዘልቃል፦ እቲ ቅርጺ ምሉእ ኮይኑ ነቲ ፊደል ሒዙ ይኸይድ። ይጎርዳል፦ እቲ ቅርጺ ይሓጽር፣ እቲ ፊደል ድማ ይወድቕ። እቲ ፊደል ኣበይ ከም ዘሎ እዩ ዝውስኖ። መጀመርታ፣ ብወ ዝጅምር ግስ ኣብ ዘንድን ትእዛዝን ክልቲኡ ክገብር ይኽእል፦","am":"ፈለገ ግስ ደካማው ፊደል (ወ ወይም የ) በግሱ መልክ ላይ የሚያደርገውን በሁለት ቃላት ይገልጻል። ይዘልቃል፦ መልኩ ሙሉ ሆኖ ፊደሉን ይዞ ይሄዳል። ይጎርዳል፦ መልኩ ያጥራል፣ ፊደሉም ይወድቃል። የትኛው እንደሚሆን የሚወስነው ፊደሉ ያለበት ቦታ ነው። በመጀመሪያ፣ በወ የሚጀምር ግስ በዘንድና በትእዛዝ ሁለቱንም ሊያደርግ ይችላል፦"},
+{"type":"book","page":20,"text":"በቀተለ ቤት በወ በክህለ ቤት በወ የተነሳ ግስ ዘንድና ትእዛዙ ይዘልቃልም ይጎርዳልም ።"},
+{"type":"examples","page":20,"items":[
+{"printed":"ወለደ ብሎ ይወልድ ይውልድ ይውልድ ይላል","page":20,"en":"ወለደ 'he begot', full: future ይወልድ, ዘንድ and command ይውልድ."},
+{"printed":"ሲጎርድ ግን ይወልድ ይለድ ይለድ ይላል","page":20,"en":"Cut short: ይወልድ, then ይለድ, ይለድ (the ወ is gone)."},
+{"printed":"ውኅደ ብሎ ይውኅድ ይውኅድ ይውኅድ ይላል","page":20,"en":"ውኅደ (ክህለ type), full: ይውኅድ in all three."},
+{"printed":"ሲጎርድ ግን የኀድ የኀድ ይላል","page":20,"en":"Cut short: የኀድ, የኀድ."}]},
+{"type":"text","en":"A ወ or የ in the middle of a ቀተለ-type verb also allows both:","ti":"ኣብ ማእከል ግስ ዓይነት ቀተለ ዘሎ ወ ወይ የ ውን ክልቲኡ የፍቅድ፦","am":"በቀተለ ዓይነት ግስ መካከል ያለ ወ ወይም የ ደግሞ ሁለቱንም ይፈቅዳል፦"},
+{"type":"examples","page":21,"items":[
+{"printed":"ኀየሰ ብሎ ይኄይስ ይኅይስ ይኅይስ ይላል","page":21,"en":"ኀየሰ 'it was better', full: future ይኄይስ, ዘንድ and command ይኅይስ."},
+{"printed":"ሲጎርድ ግን ይኂስ ይኂስ ይላል","page":21,"en":"Cut short: ይኂስ, ይኂስ."}]},
+{"type":"text","en":"But when ወ or የ is the last letter, the form is only ever cut short:","ti":"ወ ወይ የ ናይ መወዳእታ ፊደል ምስ ዝኸውን ግን እቲ ቅርጺ ዝጎርድ ጥራይ እዩ፦","am":"ወ ወይም የ የመጨረሻ ፊደል ሲሆን ግን መልኩ የሚጎርድ ብቻ ነው፦"},
+{"type":"book","page":21,"text":"ወና የ መድረሻ የኾኑበት ግስ ይጎርዳል እንጅ አይዘልቅም ።"},
+{"type":"examples","page":21,"items":[
+{"printed":"ሀለወ ብሎ ይሄሉ የሀሉ የሀሉ","page":21,"en":"ሀለወ 'he was': future ይሄሉ, ዘንድ and command የሀሉ (no ወ left)."},
+{"printed":"ፈነወ ብሎ ይፌኑ ይፈኑ ይፈኑ","page":21,"en":"ፈነወ 'he sent': ይፌኑ, then ይፈኑ, ይፈኑ."},
+{"printed":"ኀለየ ብሎ ይኄሊ የኀሊ የኀሊ","page":21,"en":"ኀለየ 'he thought': ይኄሊ, then የኀሊ, የኀሊ."},
+{"printed":"ሠነየ ብሎ ይሤኒ ይሠኒ ይሠኒ","page":21,"en":"ሠነየ 'it was fine': ይሤኒ, then ይሠኒ, ይሠኒ."}]},
+{"type":"text","en":"What happens to the vowel when the last ወ drops: the letter before it takes ካዕብ (u) in the active and ሳብዕ (o) in the passive.","ti":"እቲ ናይ መወዳእታ ወ ምስ ወደቐ፣ እቲ ቅድሚኡ ዘሎ ፊደል ኣብ ገቢር ካዕብ፣ ኣብ ተገብሮ ድማ ሳብዕ ይኸውን።","am":"የመጨረሻው ወ ሲወድቅ ከእሱ በፊት ያለው ፊደል በገቢር ካዕብ፣ በተገብሮ ደግሞ ሳብዕ ይሆናል።"},
+{"type":"book","page":31,"text":"ወ መድረሻ ወይም መጨረሻ ሲሆን ካልዓዩ ሳድስ ይሆን የነበረውን ጐርዶ ካዕቡ ና ሳብዕ ያደርጋል ይህም በገቢር ዘረወ ይዘሩ ሠረወ ይሤሩ ፈነወ ይፌኑ ማለቱን በተገብሮም ተዘርወ ይዘሮ ተሠረወ ይሤሮ ተፈነወ ይትፌኖ ማለቱን ያሳያል ።"},
+{"type":"text","en":"The one exception: a verb with a doubled letter (ደጊመ ቃል) never cuts short, even with ወ or የ at the end.","ti":"እቲ ሓደ ፍሉይ፦ ደጊመ ቃል ዘለዎ ግስ፣ ወ ወይ የ ኣብ መወዳእታ እንተሃለወ እኳ፣ ፈጺሙ ኣይጎርድን።","am":"ብቸኛው ልዩ፦ ደጊመ ቃል ያለው ግስ፣ ወ ወይም የ መጨረሻ ቢሆንም እንኳ ፈጽሞ አይጎርድም።"},
+{"type":"book","page":21,"text":"ደጊመ ቃል ካለው ግን ይዘልቃል እንጅ አይጎርድም ።"},
+{"type":"examples","page":21,"items":[
+{"printed":"ሌወወ ብሎ ይሌውው ይሌውው ይሌውው","page":21,"en":"ሌወወ: ይሌውው in all three; the ወ stays."},
+{"printed":"ጻሕየየ ብሎ ይጸሐይይ ይጻሕይይ ይጻሕይይ","page":21,"en":"ጻሕየየ: future ይጸሐይይ, ዘንድ and command ይጻሕይይ; the የ stays."}]},
+{"type":"table","pages":[20,21],"quote":[1],"columns":[{"en":"Where ወ/የ stands","ti":"ወ/የ ኣበይ ኣሎ","am":"ወ/የ የት አለ"},{"en":"Example","ti":"ኣብነት","am":"ምሳሌ"},{"en":"What happens","ti":"እንታይ ይኸውን","am":"ምን ይሆናል"}],
+"rows":[
+[{"en":"first letter (ቀተለ, ክህለ)","ti":"ቀዳማይ ፊደል (ቀተለ፣ ክህለ)","am":"የመጀመሪያ ፊደል (ቀተለ፣ ክህለ)"},"ወለደ",{"en":"full or short","ti":"ይዘልቕ ወይ ይጎርድ","am":"ይዘልቃል ወይም ይጎርዳል"}],
+[{"en":"middle letter (ቀተለ)","ti":"ማእከላይ ፊደል (ቀተለ)","am":"መካከለኛ ፊደል (ቀተለ)"},"ኀየሰ",{"en":"full or short","ti":"ይዘልቕ ወይ ይጎርድ","am":"ይዘልቃል ወይም ይጎርዳል"}],
+[{"en":"last letter","ti":"ናይ መወዳእታ ፊደል","am":"የመጨረሻ ፊደል"},"ፈነወ",{"en":"short only","ti":"ዝጎርድ ጥራይ","am":"የሚጎርድ ብቻ"}],
+[{"en":"last letter, doubled (ደጊመ ቃል)","ti":"ናይ መወዳእታ፣ ደጊመ ቃል","am":"የመጨረሻ፣ ደጊመ ቃል"},"ሌወወ",{"en":"full only","ti":"ዝዝልቕ ጥራይ","am":"የሚዘልቅ ብቻ"}]]}]},
+{"id":"fg-tsewatiw-ye","after":"fg-tsewatiw-wa","title":"የ መድረሻ","name":{"en":"Verbs ending in የ (ፈለገ ግስ)","ti":"ብየ ዝውድኡ ግሳት (ፈለገ ግስ)","am":"በየ የሚጨርሱ ግሶች (ፈለገ ግስ)"},
+"blocks":[
+{"type":"text","en":"When የ is the last letter and drops, the letter before it takes ሣልስ (i): ሐቀየ gives ይሐቂ, not a form with ሳድስ.","ti":"የ ናይ መወዳእታ ፊደል ኮይኑ ምስ ወደቐ፣ እቲ ቅድሚኡ ዘሎ ፊደል ሣልስ ይኸውን፤ ሐቀየ ይሐቂ ይኸውን።","am":"የ የመጨረሻ ፊደል ሆኖ ሲወድቅ ከእሱ በፊት ያለው ፊደል ሣልስ ይሆናል፤ ሐቀየ ይሐቂ ይሆናል።"},
+{"type":"book","page":31,"text":"የ መድረሻ ወይም መጨረሻ ሲሆን ካልአዩ ሳድስ ይሆን የነበረውን ጐርዶ ሣልስ ያደርጋል"},
+{"type":"examples","page":31,"items":[
+{"printed":"ሐቀየ ይሐቂ ሰቀየ ይሰቂ ፈደየ ይፈዲ ገነየ ይገኒ ኀረየ ይኀሪ","page":31,"en":"Five verbs with their future: ሐቀየ ይሐቂ, ሰቀየ ይሰቂ, ፈደየ ይፈዲ ('he repays'), ገነየ ይገኒ ('he bows, gives thanks'), ኀረየ ይኀሪ ('he chooses')."}]},
+{"type":"text","en":"In ቀተለ and ክህለ verbs, the future of a የ-final verb is short, but the ዘንድ and command can be either. ፈለገ ግስ shows it from Scripture:","ti":"ኣብ ግሳት ቀተለን ክህለን፣ ትንቢት ናይ ብየ ዝውድእ ግስ ዝጎርድ እዩ፤ ዘንድን ትእዛዝን ግን ክልቲኡ ክኸውን ይኽእል። ፈለገ ግስ ካብ መጽሓፍ ቅዱስ የርእዮ፦","am":"በቀተለና በክህለ ግሶች፣ በየ የሚጨርስ ግስ ትንቢቱ ይጎርዳል፤ ዘንድና ትእዛዙ ግን ሁለቱንም ሊሆን ይችላል። ፈለገ ግስ ከመጽሐፍ ቅዱስ ያሳየዋል፦"},
+{"type":"book","page":29,"text":"የ የግስ በቀተለና በክህለ ቤት በአድራጊ ካልአይ ጐርዶ ዘንድና ትዕዛዝ ዘልቆም ጐርዶ ይነገራል"},
+{"type":"examples","page":29,"items":[
+{"printed":"ርዕየ ይሬዒ ይሪዒ ይርዒ ይርዐይ ይርዐይ","page":29,"en":"ርእየ 'he saw' (spelled ርዕየ here): future ይሬዒ, then short ይሪዒ / ይርዒ and full ይርዐይ."},
+{"printed":"ርዒ እግዚእ ወኢታርምም","page":29,"en":"'See, O Lord, and do not keep silent': ርዒ is the short command."},
+{"printed":"በብርሃንከ ንርዐይ ብርሃነ","page":29,"en":"'In your light we shall see light': ንርዐይ is the full form."}]},
+{"type":"note","en":"ፈለገ ግስ spells the root here with ዕ and ዐ (ርዕየ, ይርዐይ), where the usual spelling is with እ/አ (ርእየ). Kept as printed.","ti":"ፈለገ ግስ ኣብዚ ነቲ ሱር ብዕን ብዐን (ርዕየ፣ ይርዐይ) ይጽሕፎ፤ ልሙድ ጽሕፈቱ ግን ብእ/አ (ርእየ) እዩ። ከም ዝተጻሕፈ ተሓዲጉ።","am":"ፈለገ ግስ እዚህ ሥሩን በዕና በዐ (ርዕየ፣ ይርዐይ) ይጽፈዋል፤ የተለመደው አጻጻፍ ግን በእ/አ (ርእየ) ነው። እንደተጻፈ ቀርቷል።"},
+{"type":"note","en":"ፈለገ ግስ goes on (pp. 22–30) through each voice (ተደራጊ, አስደራጊ…) and the ቆመ, ሤመ and ነደ families; that detail belongs with the lessons on those verb groups and is not repeated here.","ti":"ፈለገ ግስ (ገጽ 22–30) ብዛዕባ ነፍሲ ወከፍ ዓምድ (ተደራጊ፣ አስደራጊ…) ከምኡ ውን ቤት ቆመ፣ ሤመን ነደን ይቕጽል፤ እዚ ዝርዝር ናይቶም ብዛዕባ እዞም ጉጅለታት ግሳት ዝምህሩ ትምህርትታት እዩ፣ ኣብዚ ኣይተደገመን።","am":"ፈለገ ግስ (ገጽ 22–30) ስለ እያንዳንዱ ዐምድ (ተደራጊ፣ አስደራጊ…) እንዲሁም ስለ ቆመ፣ ሤመና ነደ ቤቶች ይቀጥላል፤ ይህ ዝርዝር ስለነዚህ የግስ ቡድኖች የሚያስተምሩት ትምህርቶች ነው፣ እዚህ አልተደገመም።"}]}
+],
+"questions":[
+"fg-tsewatiw-1: p20 prints ሐወለ's full forms as 'የሐውል ይሕውል ይሕውል'; the first looks like a misread of ይሐውል (left out). Which is right?",
+"fg-tsewatiw-2: p29 lists ሰትየ as 'ይሰቲ ይሰቲ ይስቲ ይስተይ ይሰተይ' without saying which is future, ዘንድ or command (left out). How should they be read?",
+"fg-tsewatiw-3: pp22–30 (each voice; ቆመ/ሎሐ, ሤመ/ጼሐ, ነደ families) were left to other lessons. Should any of it come into tsewatiw?"
+],
+"glossary":[]}

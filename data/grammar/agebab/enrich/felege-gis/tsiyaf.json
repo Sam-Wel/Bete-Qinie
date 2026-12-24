@@ -1,0 +1,269 @@
+{
+ "lesson": "tsiyaf",
+ "sections": [
+  {
+   "id": "fg-tsiyaf-minor",
+   "after": "seven",
+   "title": "ንዑሳን ጸያፋት",
+   "name": {
+    "en": "The lesser faults a ቅኔ may carry",
+    "ti": "ናብ ቅኔ ክኣትዉ ዝኽእሉ ንኣሽቱ ጸያፋት",
+    "am": "በቅኔ ሊገቡ የሚችሉ ንዑሳን ጸያፎች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 648,
+     "text": "በስመ አብ ወወልድ ወመንፈስቅዱስ አሐዱ አምላክ ። ጸያፎች ፲፭ ናቸው ማን ማን ናቸው ቢሉ"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ counts fifteen faults in all, and sorts them into two kinds. Ten are real faults: a ቅኔ that has them is broken. Five are lesser faults (ንዑሳን ጸያፋት): they are faults in name, but a master may let them into a ቅኔ. The book gives each with a short ቅኔ line, first in Tigrinya (pp. 647–648) and then the same list again in Amharic (pp. 649–650).",
+     "ti": "ፈለገ ግስ ብጠቕላላ ዓሰርተው ሓሙሽተ ጸያፋት ይቖጽር፣ ኣብ ክልተ ድማ ይመቕሎም። ዓሰርተ ሓቀኛ ጸያፋት እዮም፤ ዝሓዞም ቅኔ ይበላሾ። እቶም ሓሙሽተ ግና ንዑሳን ጸያፋት እዮም፤ ብስም ጸያፍ ይበሃሉ እምበር ናብ ቅኔ ክኣትዉ ይፍቀዶም። ነፍሲ ወከፍ ብሓጺር መስመር ቅኔ ኣብነት ይህቦ፤ መጀመርታ ብትግርኛ (ገጽ 647–648)፣ ደሓር ድማ ብኣምሓርኛ (ገጽ 649–650)።",
+     "am": "ፈለገ ግስ በጠቅላላ ዐሥራ አምስት ጸያፎችን ይቆጥራል፤ በሁለትም ይከፍላቸዋል። ዐሥሩ እውነተኛ ጸያፎች ናቸው፤ ያለባቸው ቅኔ ይበላሻል። አምስቱ ግን ንዑሳን ጸያፎች ናቸው፤ በስም ጸያፍ ይባላሉ እንጂ በቅኔ ሊገቡ ይፈቀዳሉ። ለእያንዳንዱ በአጭር የቅኔ መስመር ምሳሌ ይሰጣል፤ መጀመሪያ በትግርኛ (ገጽ 647–648)፣ ቀጥሎ በአማርኛ (ገጽ 649–650)።"
+    },
+    {
+     "type": "book",
+     "page": 647,
+     "text": "እዚኦም ጸያፋት ፭ቱ ንዑሳን ጽያፋት ኢዮም ። ተባሂሎም በቅኔ ይኣትዉ እዮም ።"
+    },
+    {
+     "type": "table",
+     "page": 647,
+     "quote": [
+      0,
+      1
+     ],
+     "columns": [
+      {
+       "en": "Lesser fault",
+       "ti": "ንኡስ ጸያፍ",
+       "am": "ንዑስ ጸያፍ"
+      },
+      {
+       "en": "Book's example",
+       "ti": "ኣብነት መጽሓፍ",
+       "am": "የመጽሐፉ ምሳሌ"
+      },
+      {
+       "en": "What is set together",
+       "ti": "እንታይ ምስ እንታይ",
+       "am": "ምን ከምን"
+      }
+     ],
+     "rows": [
+      [
+       "ቦታን ባዓለ ቦታ",
+       "ዕዝራ ወሄኖክ አህጉረ ሰማይ",
+       {
+        "en": "a place and those who dwell in it: 'Ezra and Enoch, cities of heaven'",
+        "ti": "ቦታን ተቐማጢኡን፡ 'ዕዝራን ሄኖክን ኣህጉር ሰማይ'",
+        "am": "ቦታና ባለቦታ፡ 'ዕዝራና ሄኖክ የሰማይ ከተሞች'"
+       }
+      ],
+      [
+       "ሰምን ግብር",
+       "ካህነ ሰማይ መልክጼዴቅ",
+       {
+        "en": "a name and a deed: 'the priest of heaven, Melchizedek'",
+        "ti": "ስምን ግብርን፡ 'ካህን ሰማይ መልከጼዴቅ'",
+        "am": "ስምና ግብር፡ 'የሰማይ ካህን መልከጼዴቅ'"
+       }
+      ],
+      [
+       "ነባቢ ኢነባቢ",
+       "በግዕ ዮሐንስ",
+       {
+        "en": "one who speaks and one who does not: 'John, a lamb'",
+        "ti": "ዝዛረብን ዘይዛረብን፡ 'ዮሓንስ በጊዕ'",
+        "am": "ተናጋሪና የማይናገር፡ 'ዮሐንስ በግ'"
+       }
+      ],
+      [
+       "ዝርው",
+       "ቤቱ ር",
+       {
+        "en": "a likening that spills past the rhyme (the book: when the rhyme is ር)",
+        "ti": "ካብ ቤት ሓሊፉ ዝኸይድ ምምሳል (ቤቱ ር ክኸውን ከሎ)",
+        "am": "ከቤት ያለፈ መመሰል (ቤቱ ር ሲሆን)"
+       }
+      ],
+      [
+       "ብዘይ ወገኑ ተነባቢ",
+       "አምላክ መዓት",
+       {
+        "en": "a construct with a word not of its kind: 'God of wrath'",
+        "ti": "ምስ ዘይዓይነቱ ዝተናበበ፡ 'ኣምላኽ መዓት'",
+        "am": "ከወገኑ ውጪ የተናበበ፡ 'የቍጣ አምላክ'"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "en": "A further allowance sits in the same paragraph. Two enemies, death and the grave (ሞት ወመቃብር), may be likened; but then they must stand side by side as equals, with no adjective and no possessor (ዘርፍ) coming in between them.",
+     "ti": "ኣብቲ ሓደ ክፍሊ ሓንቲ ተወሳኺት ፍቓድ ኣላ። ክልተ ጸላእቲ፣ ሞትን መቓብርን፣ ክመሳሰሉ ይኽእሉ እዮም፤ ግናኸ ብማዕረ ጎኒ ንጎኒ ክቐሙ ኣለዎም፣ ኣብ መንጎኦም ቅጽል ይኹን ዘርፍ ክኣቱ የብሉን።",
+     "am": "በዚያው ክፍል ውስጥ አንድ ተጨማሪ ፈቃድ አለ። ሁለት ጠላቶች፣ ሞትና መቃብር፣ ሊመሰሉ ይችላሉ፤ ግን እኩል ጎን ለጎን መቆም አለባቸው፣ በመካከላቸውም ቅጽልም ዘርፍም መግባት የለበትም።"
+    },
+    {
+     "type": "book",
+     "page": 649,
+     "text": "ትይዩ መሆን አለባቸው እንጂ በመካከላቸው ቅጽልም ዘርፍም አይገባቸውም አስተውል ።"
+    },
+    {
+     "type": "note",
+     "en": "This is where ፈለገ ግስ and the lesson's book part. The lesson's book lists አምላከ መዓት 'God of wrath' as a fault of construct (የሰውነት መናበብ) and gives no reason; ፈለገ ግስ names the same phrase as its example of a lesser fault, 'a construct with a word not of its kind', and says such faults may enter a ቅኔ. Likewise the lesson forbids near and far and bad and good outright, as ፈለገ ግስ does too (see the next section), while ፈለገ ግስ alone adds that place and dweller, name and deed, and speaker and non-speaker are tolerated. Both views are kept here; see question fg-tsiyaf-1.",
+     "ti": "ኣብዚ ፈለገ ግስን መጽሓፍ እዚ ትምህርትን ይፈላለዩ። መጽሓፍ ትምህርቲ ንኣምላከ መዓት ከም ጌጋ መናበብ (የሰውነት መናበብ) ይቖጽሮ፣ ምኽንያት ግን ኣይህብን። ፈለገ ግስ ነዛ ሓንቲ ሓረግ ከም ኣብነት ንኡስ ጸያፍ፣ 'ምስ ዘይዓይነቱ ዝተናበበ'፣ የቕርባ፣ ከምዚ ዝበለ ድማ ናብ ቅኔ ክኣቱ ይኽእል ይብል። ቀረባን ርሑቕን፣ ሕማቕን ጽቡቕን ክልቲኦም መጻሕፍቲ ይኽልክሉ፤ ቦታን ተቐማጢኡን፣ ስምን ግብርን፣ ዝዛረብን ዘይዛረብን ከም ዝፍቀዱ ዝብል ግና ፈለገ ግስ ጥራይ እዩ። ክልቲኡ ርእይቶ ኣብዚ ተቐሚጡ ኣሎ፤ ሕቶ fg-tsiyaf-1 ርአ።",
+     "am": "እዚህ ላይ ፈለገ ግስና የትምህርቱ መጽሐፍ ይለያያሉ። የትምህርቱ መጽሐፍ አምላከ መዓትን የመናበብ ጸያፍ (የሰውነት መናበብ) አድርጎ ይቆጥረዋል፤ ምክንያት ግን አይሰጥም። ፈለገ ግስ ይህንኑ ሐረግ ለንዑስ ጸያፍ፣ 'ከወገኑ ውጪ የተናበበ'፣ ምሳሌ አድርጎ ያቀርበዋል፤ እንዲህ ያለውም በቅኔ ሊገባ ይችላል ይላል። ሩቅና ቅርብ፣ ክፉና በጎ ሁለቱም መጻሕፍት ይከለክላሉ፤ ቦታና ባለቦታ፣ ስምና ግብር፣ ተናጋሪና የማይናገር እንደሚፈቀዱ የሚናገረው ግን ፈለገ ግስ ብቻ ነው። ሁለቱም አመለካከቶች እዚህ ተቀምጠዋል፤ ጥያቄ fg-tsiyaf-1ን ተመልከት።"
+    }
+   ]
+  },
+  {
+   "id": "fg-tsiyaf-ten",
+   "after": "fg-tsiyaf-minor",
+   "title": "ብቅኔ ዘይኣትዉ ጽያፋት",
+   "name": {
+    "en": "The faults that never enter a ቅኔ",
+    "ti": "ናብ ቅኔ ፈጺሞም ዘይኣትዉ ጸያፋት",
+    "am": "በቅኔ ፈጽሞ የማይገቡ ጸያፎች"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 647,
+     "text": "፳፬ ብቅኔ ዘይኣትዉ ፲ ጽያፋት ኢዮም"
+    },
+    {
+     "type": "text",
+     "en": "Here are the faults ፈለገ ግስ never allows, each with the book's line and its own Tigrinya explanation (or its Amharic where the Tigrinya line reads badly). Several match the lesson: one and many, near and far, the adjective after the verb, gold before wax, swapping ግዕዝ and ሳድስ, bad and good. New are the faults of the particle: a particle may not leap over a word to govern a later one (ግስ ግስ, ክፍል ጥብቅ), and a particle or possessor may not be 'buried' (ድፍኣት) under another word that does the same work.",
+     "ti": "ፈለገ ግስ ፈጺሙ ዘይፈቕዶም ጸያፋት እዚኦም እዮም፤ ነፍሲ ወከፎም ምስ መስመር መጽሓፍን ናይ ባዕሉ ትግርኛ መብርሂን (ትግርኛ ብንጹር ኣብ ዘይንበበሉ ድማ ኣምሓርኛኡ)። ብዙሓት ምስቲ ትምህርቲ ይሰማምዑ፡ ሓደን ብዙሕን፣ ቀረባን ርሑቕን፣ ድሕሪ ኣንቀጽ ዝመጽእ ቅጽል፣ ወርቂ ቅድሚ ሰም ምቕዳም፣ ግዕዝን ሳድስን ምልውዋጥ፣ ሕማቕን ጽቡቕን። ሓድሽ ዘሎ ጸያፋት ኣገባብ እዩ፤ ኣገባብ ንሓደ ቃል ዘሊሉ ንዝቕጽል ክስሕብ ኣይግባእን (ግስ ግስ፣ ክፍል ጥብቅ)፣ ኣገባብ ወይ ዘርፍ ድማ ብኻልእ ተመሳሳሊ ስራሕ ዝሰርሕ ቃል ክድፋእ (ድፍኣት) የብሉን።",
+     "am": "ፈለገ ግስ ፈጽሞ የማይፈቅዳቸው ጸያፎች እነዚህ ናቸው፤ እያንዳንዱ ከመጽሐፉ መስመርና ከራሱ የትግርኛ ማብራሪያ ጋር (ትግርኛው በግልጽ በማይነበብበት ደግሞ ከአማርኛው ጋር)። ብዙዎቹ ከትምህርቱ ጋር ይስማማሉ፤ አንድና ብዙ፣ ሩቅና ቅርብ፣ ከአንቀጽ በኋላ የሚመጣ ቅጽል፣ ወርቁን ከሰም ማስቀደም፣ ግዕዝና ሳድስን ማለዋወጥ፣ ክፉና በጎ። አዲሱ የአገባብ ጸያፎች ነው፤ አገባብ አንድን ቃል ዘልሎ የኋለኛውን ሊስብ አይገባም (ግስ ግስ፣ ክፍል ጥብቅ)፤ አገባብ ወይም ዘርፍም ተመሳሳይ ሥራ በሚሠራ ሌላ ቃል ሊደፋ (ድፍኣት) አይገባም።"
+    },
+    {
+     "type": "examples",
+     "page": 647,
+     "items": [
+      {
+       "printed": "ሥላሴ ነፋስ ነሰቱ ጥቅመ ሰናኦር",
+       "page": 647,
+       "en": "One and many: 'The Trinity, a wind, tore down the walls of Shinar.' The Trinity and the wind are likened, so one and many meet.",
+       "ti_book": "ሥላሴን ነፋስን ምሳሌ ስለዝኮኑ ሓደን ብዙሑን ኮይኑ"
+      },
+      {
+       "printed": "ወድቀ ጳውሎስ ዘግባ ከደንከ አወደ ሮሜ",
+       "page": 647,
+       "en": "Near and far: 'Paul fell, the tree that covered the square of Rome.' (The book's Tigrinya gives the sense; the -ከ 'you' in ከደንከ seems to be the near person set against the far Paul.)",
+       "ti_book": "ንናይ ሮሜ አደባባይ ዝሸፈነ ጳውሎስ ገረብ ወደቐ"
+      },
+      {
+       "printed": "ጳውሎስ ላሕም ተጠብሐ ነዋኀ ሃይማኖት ቀርን",
+       "page": 647,
+       "en": "An adjective beyond the verb: 'Paul, the ox, was slaughtered, long of horn of faith.' ነዋኀ is placed past ተጠብሐ.",
+       "ti_book": "ንተጠብሐ ኣሕሊፉ ንነዊህ ምቀጸሉ ኢዩ"
+      },
+      {
+       "printed": "ዝናም መጽአ ሆሳእና",
+       "page": 647,
+       "en": "ፍርቅ: 'Rain came: Hosanna.' Rain and Hosanna are likened; the book gives no further reason.",
+       "ti_book": "ዝናምን ሆሳአና ምማሳሰሉ ነው"
+      },
+      {
+       "printed": "ለተቀንዎ አምላክ ዘኢያሕጸርከ አዕጋረ",
+       "page": 647,
+       "en": "ግስ ግስ: 'God, who did not hold back your feet from those who nailed them.' The particle ለ of ለተቀንዎ is drawn across አምላክ to the verb ኢያሕጸርከ.",
+       "ti_book": "ንዝተሸንከሩ እግርካ ዘይሕጸርካ አምላክ"
+      },
+      {
+       "printed": "ሃይማኖተ ሐረግ ሰሐበ ምትረተ ኅብስት በልዐ",
+       "page": 649,
+       "en": "ግንባር ጸያፍ: the gold is put in front ('faith's vine he drew'), but it is the wax that must lead.",
+       "am": "ወርቁ ማስቀደሙ አይገባም ስም ነው ሚቀድም"
+      },
+      {
+       "printed": "ነበረ አምላክ ለኪሩብ ሠራገላ ላዕሌሁ",
+       "page": 649,
+       "en": "Burying a particle (ደቂቅ ድፍኣት): 'God sat on the cherub as a chariot, upon him.' ላዕሌሁ 'upon him' is buried by the ለ before it.",
+       "am": "ላዕሌሁን በለ መድፋቱ ነው"
+      },
+      {
+       "printed": "ለነዌ መዛግብተ ወርቁ",
+       "page": 648,
+       "en": "Burying a possessor (ዘርፍ ድፍኣት): 'To ነዌ (the rich man), the treasures of his gold.' The book gives the line only."
+      },
+      {
+       "printed": "ጽዕድው ለጴጥሮስ መርዓዊ ልብሰ ሃይማኖቱ",
+       "page": 648,
+       "en": "Burying a construct (ተናባቢ ድፍኣት): 'White is the garment of faith of Peter the bridegroom.' The book says both of these are buried by ለ.",
+       "ti_book": "እዚ ክልተ ለድፍኣት ኢሉ እዩ"
+      },
+      {
+       "printed": "ተበልዐ ኅብስተ",
+       "page": 650,
+       "en": "The object's ending passed on wrongly: a passive verb with a ግዕዝ ending, 'the bread was eaten' written as if 'bread' were an object.",
+       "am": "ግዕዝ የማያናገረውን ግዕዝ ማናገር"
+      },
+      {
+       "printed": "ኀበ ማርያም ድንግል ምድረ ገሞራ ተፈነወ ገብርኤል መከራ",
+       "page": 648,
+       "en": "Bad and good: 'Gabriel, a calamity, was sent to the Virgin Mary, the land of Gomorrah.' Mary is likened to the land, Gabriel to calamity.",
+       "ti_book": "ማርያምን ምድር ገብርኤልን መከራ መምምስሳሉ"
+      },
+      {
+       "printed": "እም ድንግል ለዘ ተወልደ አምላክ ሰቀልዎ አይሁድ",
+       "page": 648,
+       "en": "ክፍል ጥብቅ: 'The Jews crucified God, who was born of the Virgin.' እም leaps past ለ and is drawn onto ተወልደ.",
+       "ti_book": "ካብ ድንግል ዝተወለደ ንአምላክ አይሁድ ሰቒለሞ"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The counts do not quite add up in the book itself. The heading says ten faults never enter, but both the Tigrinya and the Amharic lists run to twelve (፲፪ joins 'the child's child' and ክፍል ጥብቅ as one kind). The Amharic list of fifteen puts ክፋና በጎ last and then says 'five of these kinds' are lesser, without saying which; the five are given in the next paragraph. ሰምን ግብር is spelt with ሰ in the Tigrinya and in the Amharic example line, but ስምና ግብር in the Amharic list. All kept as printed.",
+     "ti": "ኣብ መጽሓፍ ባዕሉ ቍጽሪ ኣይሰማማዕን። ኣርእስቱ ዓሰርተ ናብ ቅኔ ዘይኣትዉ ይብል፤ ክልቲኡ ዝርዝር ትግርኛን ኣምሓርኛን ግና ክሳብ ዓሰርተ ክልተ ይበጽሕ (፲፪ ንወዲ ወድን ክፍል ጥብቅን ሓደ ዓይነት ይገብሮም)። ናይ ኣምሓርኛ ዝርዝር ዓሰርተ ሓሙሽተ ንክፋና በጎ ኣብ መወዳእታ የቐምጦ፣ ደሓር 'ካብዞም ዓይነታት ሓሙሽተ' ንኣሽቱ እዮም ይብል፣ እንታይ ምዃኖም ግና ኣብቲ ዝቕጽል ክፍሊ እዩ ዝገልጾም። ሰምን ግብር ኣብ ትግርኛን ኣብ ኣምሓርኛ ኣብነትን ብሰ ተጻሒፉ፣ ኣብ ዝርዝር ኣምሓርኛ ግና ስምና ግብር። ኩሉ ከም ዝተሓትመ ተሓዲጉ።",
+     "am": "በመጽሐፉ ውስጥ ራሱ ቍጥሩ አይገጥምም። ርእሱ ዐሥር በቅኔ የማይገቡ ይላል፤ የትግርኛውም የአማርኛውም ዝርዝር ግን እስከ ዐሥራ ሁለት ይደርሳል (፲፪ የልጅ ልጅንና ክፍል ጥብቅን አንድ ዓይነት ያደርጋቸዋል)። የአማርኛው የዐሥራ አምስቱ ዝርዝር ክፋና በጎን መጨረሻ ላይ ያስቀምጠዋል፣ ከዚያ 'ከእነዚህ ዓይነቶች አምስቱ' ንዑሳን ናቸው ይላል፤ የትኞቹ እንደሆኑ የሚገልጸው ግን በሚቀጥለው ክፍል ነው። ሰምን ግብር በትግርኛውና በአማርኛው ምሳሌ በሰ ተጽፏል፣ በአማርኛው ዝርዝር ግን ስምና ግብር። ሁሉም እንደታተመ ቀርቷል።"
+    }
+   ]
+  },
+  {
+   "id": "fg-tsiyaf-hear",
+   "after": "fg-tsiyaf-ten",
+   "title": "ዝሰምዑን ዘይሰምዑን",
+   "name": {
+    "en": "Creatures that hear and creatures that do not",
+    "ti": "ዝሰምዑን ዘይሰምዑን",
+    "am": "የሚሰሙና የማይሰሙ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 650,
+     "text": "ካብ ሰብ ስም ወጻኢ ዘለዉ በቕሊ ከልቢ አድጊ ላም ብዕራይ ነብሪ ዝብኢ ኣንበሳ ኣሞራ ብጥቅላላ ናይ ቤት ናይ ዱር እንስሳታት ዝመሰሉ ኩሉ እንተዘይተዛረቡ ውጻእ ውረድ ኪድ ተመለስ ክብሉ ይሰምዑ ስለ ዝኮኑ ተናቢቦም ኣይምሰሉን ።"
+    },
+    {
+     "type": "book",
+     "page": 651,
+     "text": "ከመሳሰሉት ውጭ የማይሰሙ እባብ እሸኮኮ ዝንብ ጉንዳን ቅማል ቁንጫ ትንኝ ሸረሪት ጊንጥ እንሸላሊት እሰስት እሊህን የመሰሉ ሁሉ ተናቦው እያመሳሰልክ አስገባ ።"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ ends the faults with a rule about animals. Beasts of house and field, the mule, dog, donkey, cow, ox, leopard, hyena, lion and eagle, do not speak, yet they hear: told 'go out, go down, go, come back', they obey. So they are not to be read together (in construct) and likened. Small creatures that do not hear, the snake, squirrel, fly, ant, louse, flea, gnat, spider, scorpion, lizard and the like, may be read together and likened freely. Things such as house, field, place, wood and grain stand apart from both lists.",
+     "ti": "ፈለገ ግስ ንጸያፋት ብሕጊ እንስሳታት ይዛዝሞ። ናይ ገዛን ናይ ዱርን እንስሳታት፣ በቕሊ፣ ከልቢ፣ ኣድጊ፣ ላም፣ ብዕራይ፣ ነብሪ፣ ዝብኢ፣ ኣንበሳ፣ ኣሞራ፣ ኣይዛረቡን እምበር ይሰምዑ እዮም፤ 'ውጻእ፣ ውረድ፣ ኪድ፣ ተመለስ' ምስ በልካዮም ይእዘዙ። ስለዚ ተናቢቦም ኣይመሳሰሉን። ዘይሰምዑ ንኣሽቱ ፍጥረታት ግና፣ ተመን፣ ዝንቢ፣ ጻጸ፣ ቁማል፣ ቁንጪ፣ ትንኝ፣ ሳሬት፣ ዕንቅርቢት ዝኣመሰሉ፣ ተናቢቦም ብነጻ ክመሳሰሉ ይኽእሉ። ከም ገዛ፣ ሕርሻ፣ ቦታ፣ ዕንጨይቲ፣ እኽሊ ዝበሉ ካብ ክልቲኡ ዝርዝር ወጻኢ እዮም።",
+     "am": "ፈለገ ግስ ጸያፎችን በእንስሳት ሕግ ይዘጋል። የቤትና የዱር እንስሶች፣ በቅሎ፣ ውሻ፣ አህያ፣ ላም፣ በሬ፣ ነብር፣ ጅብ፣ አንበሳ፣ አሞራ፣ ባይናገሩም ይሰማሉ፤ 'ውጣ፣ ውረድ፣ ሂድ፣ ተመለስ' ሲሏቸው ይታዘዛሉ። ስለዚህ ተናበው አይመሰሉም። የማይሰሙ ትናንሽ ፍጥረታት ግን፣ እባብ፣ ሽኮኮ፣ ዝንብ፣ ጉንዳን፣ ቅማል፣ ቁንጫ፣ ትንኝ፣ ሸረሪት፣ ጊንጥ፣ እንሽላሊትና የመሳሰሉት፣ ተናበው በነጻ ሊመሰሉ ይችላሉ። እንደ ቤት፣ እርሻ፣ ቦታ፣ እንጨት፣ እህል ያሉት ከሁለቱም ዝርዝር ውጪ ናቸው።"
+    },
+    {
+     "type": "note",
+     "en": "How this fits the lesser fault ነባቢ ኢነባቢ ('John, a lamb', allowed) is not said: a lamb hears, so by this rule it should not be likened in construct. The Tigrinya second list also reads 'ዝሰምዑ' where the Amharic has 'የማይሰሙ'. See question fg-tsiyaf-2.",
+     "ti": "እዚ ምስቲ ንኡስ ጸያፍ ነባቢ ኢነባቢ ('ዮሓንስ በጊዕ'፣ ዝተፈቕደ) ብኸመይ ከም ዝሰማማዕ ኣይተገልጸን፤ በጊዕ ይሰምዕ እዩ፣ ብዚ ሕጊ ድማ ተናቢቡ ክመሳሰል ኣይነበሮን። ካልኣይ ዝርዝር ትግርኛ'ውን ኣምሓርኛ 'የማይሰሙ' ኣብ ዝብሎ 'ዝሰምዑ' ይብል። ሕቶ fg-tsiyaf-2 ርአ።",
+     "am": "ይህ ከንዑሱ ጸያፍ ነባቢ ኢነባቢ ('ዮሐንስ በግ'፣ የተፈቀደ) ጋር እንዴት እንደሚስማማ አልተገለጸም፤ በግ ይሰማል፣ በዚህ ሕግ ደግሞ ተናቦ ሊመሰል አይገባውም ነበር። ሁለተኛው የትግርኛ ዝርዝርም አማርኛው 'የማይሰሙ' ባለበት 'ዝሰምዑ' ይላል። ጥያቄ fg-tsiyaf-2ን ተመልከት።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-tsiyaf-1: አምላከ መዓት is a fault in the lesson's book but a tolerated lesser fault (ብዘይ ወገኑ ተነባቢ) in ፈለገ ግስ, which also tolerates place/dweller, name/deed and speaker/non-speaker. Which ruling should the app teach, or both as two schools?",
+  "fg-tsiyaf-2: ፈለገ ግስ forbids likening animals that hear (lamb, ox…) in construct, yet allows 'በግዕ ዮሐንስ' as a lesser fault; and its Tigrinya second list says ዝሰምዑ where the Amharic says የማይሰሙ. How do these fit?",
+  "fg-tsiyaf-3: ድፍኣት ('burying'): I read ደቂቅ/ዘርፍ/ተናባቢ ድፍኣት as a particle or possessor made redundant by ለ (ለኪሩብ … ላዕሌሁ; ለነዌ … ወርቁ; ለጴጥሮስ … ሃይማኖቱ). Is that the meaning? And what is the fault ፍርቅ in 'ዝናም መጽአ ሆሳእና', and ዝርው ('ቤቱ ር')?",
+  "fg-tsiyaf-4: the book says ten faults never enter ቅኔ but lists twelve; ሞት 'ዐመቃብር' on p647 is a misread for ወመቃብር (p649). Which twelve-to-ten merge is meant?"
+ ],
+ "glossary": []
+}

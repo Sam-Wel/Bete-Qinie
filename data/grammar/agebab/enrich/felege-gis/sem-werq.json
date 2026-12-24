@@ -1,0 +1,102 @@
+{
+ "lesson": "sem-werq",
+ "sections": [
+  {
+   "id": "fg-sw-five",
+   "after": "six",
+   "title": "ሰም ለወርቅ ፭ ነገር ያተርፍለታል",
+   "name": {
+    "en": "What the wax carries for the gold: the five of ፈለገ ግስ",
+    "ti": "ሰም ንወርቂ እንታይ የትርፈሉ፡ ሓሙሽተ ናይ ፈለገ ግስ",
+    "am": "ሰም ለወርቅ የሚያተርፍለት፡ የፈለገ ግስ አምስቱ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 651,
+     "text": "ስም ንወርቂ ፭ ነገር የትርፈሉ መን መን ኢዮም ። ፩ ዝርዝር ኣፈታትሐ ፪ ኣቕራቢ ጠቃሲ ፫ ቅጽል ፬ ዓንቀጽ ፭ ተሳሐቢ ተናባቢ ኢዮም ።"
+    },
+    {
+     "type": "text",
+     "en": "ፈለገ ግስ teaches the same idea as the lesson: the gold is a bare word, and the wax lends it what it needs. But it counts five things, not six, and groups them differently: (1) the pronoun ending and its reading (ዝርዝር, ኣፈታትሓ), (2) the near-bringer and the pointer (ኣቕራቢ, ጠቃሲ), (3) the adjective, (4) the verb, (5) the governed word and the construct (ተሳሓቢ, ተናባቢ). Its new point is that the lending runs one way only: what the wax has passes to the gold, never the gold's to the wax.",
+     "ti": "ፈለገ ግስ ከምቲ ትምህርቲ እዩ ዝምህር፤ ወርቂ ጥራዩ ዝቖመ ቃል እዩ፣ ሰም ድማ ዘድልዮ ይልቅሓሉ። ግናኸ ሽዱሽተ ዘይኮነስ ሓሙሽተ ይቖጽር፣ ብኻልእ መገዲ ድማ ይጠርነፎም፡ (1) ዝርዝርን ኣፈታትሓኡን፣ (2) ኣቕራብን ጠቓስን፣ (3) ቅጽል፣ (4) ኣንቀጽ፣ (5) ተሳሓብን ተናባብን። ሓድሽ ዘምጽኦ ነጥቢ፣ እዚ ምልቃሕ ብሓደ ወገን ጥራይ ምዃኑ እዩ፤ ናይ ሰም ናብ ወርቂ ይሓልፍ፣ ናይ ወርቂ ግና ናብ ሰም ኣይሓልፍን።",
+     "am": "ፈለገ ግስ እንደ ትምህርቱ ያስተምራል፤ ወርቅ ብቻውን የቆመ ቃል ነው፣ ሰሙ የሚያስፈልገውን ያበድረዋል። ነገር ግን ስድስት ሳይሆን አምስት ይቆጥራል፣ በሌላ መንገድም ያደራጃቸዋል፡ (1) ዝርዝርና አፈታቱ፣ (2) አቅራቢና ጠቃሽ፣ (3) ቅጽል፣ (4) አንቀጽ፣ (5) ተሳቢና ተናባቢ። አዲስ የሚያመጣው ነጥብ ማበደሩ በአንድ አቅጣጫ ብቻ መሆኑ ነው፤ የሰሙ ወደ ወርቁ ያልፋል፣ የወርቁ ግን ወደ ሰሙ አያልፍም።"
+    },
+    {
+     "type": "examples",
+     "page": 651,
+     "items": [
+      {
+       "printed": "ጊዮርጊስ ርኁብ በልዐ ኅብስቶ",
+       "page": 651,
+       "en": "ዝርዝር: 'George, hungry, ate his bread.' The -ኦ 'his' on the wax ኅብስቶ is lent to the hidden gold: he received his faith.",
+       "ti_book": "ናይ ዝርዝር ውስጠ ወይራ ሃይማኖትን የምጽእ"
+      },
+      {
+       "printed": "ኅብስቶ ሃይማኖተ",
+       "page": 651,
+       "en": "So 'his bread, faith' is read: the wax's ዝርዝር serves the gold too.",
+       "ti_book": "ሰም ለወርቅ ዝርዝር የትርፍ"
+      },
+      {
+       "printed": "ጊዮርጊስ በልዐ ኅብስተ ሃይማኖቶ",
+       "page": 651,
+       "en": "But 'George ate the bread of his faith' does not work the other way: the gold's -ኦ is not lent back to the wax.",
+       "ti_book": "ናይ ወርቅ ዝርዝር ለሰም አይተርፍን"
+      },
+      {
+       "printed": "መርቆሬዎስ አብ ደቂቅከ ሰቃያት በዝኁ",
+       "page": 651,
+       "en": "ኣቕራቢ (bringing near, the second person): 'Merkorewos, father, the tormentors of your children have multiplied.'"
+      },
+      {
+       "printed": "ጳውሎስ ነዓዊሁ ለወንጌል ከራድዮን",
+       "page": 651,
+       "en": "ጠቃሲ (the pointer -ሁ 'his'): 'Paul, the hunter of the Gospel, a ከራድዮን bird.' A rough reading."
+      },
+      {
+       "printed": "ቃኤል መርድእ ቀታሊሁ ለኢያእምሮ እኁኁ",
+       "page": 651,
+       "en": "A second ጠቃሲ line: 'Cain, the killer of his brother, Not-Knowing.' A rough reading; the book gives no translation."
+      },
+      {
+       "printed": "አእመሮ ለኃያል ጊዮርጊስ ለጊዮርጊስ ኃያል",
+       "page": 651,
+       "en": "With the governed word and the verb, both orders are fine: 'he knew the mighty George' and 'George the mighty'."
+      },
+      {
+       "printed": "በልዐ ኅብስተ ሃይማኖት ጥዑመ",
+       "page": 651,
+       "en": "ቅጽል: 'he ate the sweet bread of faith.' The wax's adjective ጥዑመ 'sweet' also yields one for the gold: ጽኑዐ 'firm'.",
+       "ti_book": "ጽኑዐ ን የትርፍ"
+      },
+      {
+       "printed": "ላዕለ ጊዮርጊስ ኃያል ላዕለ ኃያል ጊዮርጊስ",
+       "page": 651,
+       "en": "A particle falls on whichever word comes first: 'upon George the mighty' and 'upon the mighty George'.",
+       "ti_book": "አገባብ ግን በቀደመው ይወድቅ"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The two books count the borrowings differently. The lesson's book names six (binder, adjective, possessor, particle with its ዝርዝር, verb clause, pronoun) and shows them in one long line. ፈለገ ግስ names five, puts the ዝርዝር first and on its own, and adds ኣቕራቢ and ጠቃሲ (the near person and the pointing suffix), which the lesson does not name. Both lists agree that the adjective and the verb are lent. Both are kept; see question fg-sw-1.",
+     "ti": "ክልቲኦም መጻሕፍቲ ነቲ ዝልቃሕ ብዝተፈላለየ ይቖጽርዎ። መጽሓፍ ትምህርቲ ሽዱሽተ ይጠቅስ (ማእሰርያ፣ ቅጽል፣ ዘርፍ፣ ኣገባብ ምስ ዝርዝሩ፣ ኣንቀጽ፣ ተውላጠ ስም)፣ ብሓደ ነዊሕ መስመር ድማ የርእዮም። ፈለገ ግስ ሓሙሽተ ይጠቅስ፣ ንዝርዝር ንበይኑ ኣብ ቅድሚት የቐምጦ፣ ትምህርቲ ዘይጠቕሶም ኣቕራብን ጠቓስን ድማ ይውስኽ። ቅጽልን ኣንቀጽን ከም ዝልቀሑ ክልቲኦም ይሰማምዑ። ክልቲኡ ተቐሚጡ ኣሎ፤ ሕቶ fg-sw-1 ርአ።",
+     "am": "ሁለቱ መጻሕፍት የሚበደረውን በተለያየ መንገድ ይቆጥሩታል። የትምህርቱ መጽሐፍ ስድስት ይጠቅሳል (ማሰሪያ፣ ቅጽል፣ ዘርፍ፣ አገባብ ከዝርዝሩ ጋር፣ አንቀጽ፣ ተውላጠ ስም)፣ በአንድ ረጅም መስመርም ያሳያቸዋል። ፈለገ ግስ አምስት ይጠቅሳል፣ ዝርዝርን ለብቻው ፊት ያስቀምጣል፣ ትምህርቱ ያልጠቀሳቸውን አቅራቢና ጠቃሽንም ይጨምራል። ቅጽልና አንቀጽ እንደሚበደሩ ሁለቱም ይስማማሉ። ሁለቱም ተቀምጠዋል፤ ጥያቄ fg-sw-1ን ተመልከት።"
+    },
+    {
+     "type": "note",
+     "en": "Two lines read unclearly. The book first says a particle 'does not fall from the gold or from the wax' (ኣገባብ ከትርፍ ካብ ወርቂ ካብ ስም ኣይወድቅን), then that it 'falls on the one that comes first'. And 'በልዐ ኅብስተ ሃይማኖት ኢሉ ሓደ ን የትርፍ' (the construct lends one ን?) is not clear. The Amharic copy on p652 says the same, and its list numbers ተናባቢ ፯ for ፭ (a slip).",
+     "ti": "ክልተ መስመራት ብንጹር ኣይንበቡን። መጽሓፍ መጀመርታ ኣገባብ 'ካብ ወርቂ ካብ ስም ኣይወድቅን' ይብል፣ ደሓር 'ኣብቲ ዝቐደመ ይወድቅ' ይብል። 'በልዐ ኅብስተ ሃይማኖት ኢሉ ሓደ ን የትርፍ' ድማ ብንጹር ኣይርደእን። ናይ ገጽ 652 ኣምሓርኛ ተመሳሳሊ ይብል፣ ኣብ ዝርዝሩ ድማ ተናባቢ ብጌጋ ፯ ተቘጺሩ (ኣብ ክንዲ ፭)።",
+     "am": "ሁለት መስመሮች በግልጽ አይነበቡም። መጽሐፉ መጀመሪያ አገባብ 'ከወርቅ ላይ ከሰም ላይ አይወድቅም' ይላል፣ ቀጥሎ 'በቀደመው ይወድቃል' ይላል። 'በልዐ ኅብስተ ሃይማኖት ብሎ አንድ ን ያተርፋል' ደግሞ በግልጽ አይገባም። የገጽ 652 አማርኛው ተመሳሳይ ይላል፣ በዝርዝሩም ተናባቢ በስሕተት ፯ ተብሎ ተቆጥሯል (በ፭ ፋንታ)።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "fg-sw-1: the lesson's book counts six things the wax lends the gold; ፈለገ ግስ counts five (ዝርዝር, ኣቕራቢ/ጠቃሲ, ቅጽል, ዓንቀጽ, ተሳሐቢ/ተናባቢ). Teach both lists side by side?",
+  "fg-sw-2: what is meant by 'ኣገባብ ከትርፍ ካብ ወርቂ ካብ ስም ኣይወድቅን' against 'አገባብ ግን በቀደመው ይወድቅ', and by 'ሓደ ን የትርፍ' / 'ጽኑዐ ን የትርፍ'? I read ጽኑዐ as the adjective lent to the gold.",
+  "fg-sw-3: my English for the ኣቕራቢ/ጠቃሲ lines (መርቆሬዎስ…, ጳውሎስ ነዓዊሁ…, ቃኤል መርድእ…) is a rough reading; please confirm, and which word is wax and which gold."
+ ],
+ "glossary": []
+}
