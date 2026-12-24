@@ -70,6 +70,8 @@ export const AGEBAB = {
   "agebab.next": { en: "Next lesson", ti: "ዝቕጽል ትምህርቲ", am: "የሚቀጥለው ትምህርት" },
   "agebab.allLessons": { en: "All lessons", ti: "ኩሎም ትምህርትታት", am: "ሁሉም ትምህርቶች" },
   "agebab.notInBook": { en: "Not in the book", ti: "ኣብቲ መጽሓፍ የለን", am: "በመጽሐፉ የለም" },
+  "agebab.askTeacher": { en: "Ask your teacher", ti: "ንመምህርካ ሕተት", am: "መምህርህን ጠይቅ" },
+  "agebab.reviewQuestions": { en: "Open questions for review ({n}) · admins only", ti: "ንምርኣይ ዝተረፉ ሕቶታት ({n}) · ንኣመሓደርቲ ጥራይ", am: "ለግምገማ የቀሩ ጥያቄዎች ({n}) · ለአስተዳዳሪዎች ብቻ" },
   "agebab.question": { en: "Question for the teacher ({id})", ti: "ሕቶ ንመምህር ({id})", am: "ለመምህሩ ጥያቄ ({id})" },
   "agebab.copyQuestion": { en: "Kept as printed; see question {id} on the copy.", ti: "ከምቲ ዝተሓተመ ተሓዲጉ፤ ሕቶ {id} ናይቲ ቅዳሕ ርአዩ።", am: "እንደ ታተመ ተትቷል፤ የቅጂውን ጥያቄ {id} ይመልከቱ።" },
   "agebab.label": { en: "Label as printed", ti: "ምልክት ከምቲ ዝተሓተመ", am: "ምልክቱ እንደ ታተመ" },

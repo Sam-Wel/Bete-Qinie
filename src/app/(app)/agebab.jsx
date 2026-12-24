@@ -11,7 +11,7 @@ import { useAgebabProgress } from "../../hooks/useAgebabProgress";
 import { allQuestions, buildQuiz, buildReview, MIN_QUESTIONS } from "../../lib/agebabQuiz";
 import { toGeez } from "../../lib/geezNumerals";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
-import { useLab } from "../../hooks/useLab";
+import { useAuth } from "../../context/AuthContext";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
 // አገባብ: the book ቅኔ አገባብ ና ተገብሮ ና ገቢር (data/grammar/agebab), taught lesson by lesson in its
@@ -228,15 +228,31 @@ function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
 function Note({ block }) {
   const t = useT();
   const { lang } = useAppLanguage();
-  const lab = useLab();
-  // questions for the teacher show only to those reviewing the page
-  if (block.question && !lab.on) return null;
-  const kicker = block.mine ? t("agebab.notInBook") : block.question ? t("agebab.question", { id: block.question }) : null;
+  const { isAdmin } = useAuth();
+  // my open questions (what I'm not sure of) show only to admins, who review the page;
+  // "ask your teacher" notes are for every learner (Samuel, Dec 24 2026)
+  if (block.question && !isAdmin) return null;
+  const kicker = block.ask ? t("agebab.askTeacher") : block.mine ? t("agebab.notInBook") : block.question ? t("agebab.question", { id: block.question }) : null;
   return (
-    <View style={[styles.noteBox, block.question && styles.noteQuestion]}>
+    <View style={[styles.noteBox, (block.question || block.ask) && styles.noteQuestion]}>
       {kicker ? <Text style={styles.noteKicker}>{kicker}</Text> : null}
       <Text style={styles.noteText}>{pick(block, lang)}</Text>
     </View>
+  );
+}
+
+// the lesson's open questions for review, for admins only
+function ReviewQuestions({ questions }) {
+  const t = useT();
+  const { isAdmin } = useAuth();
+  if (!isAdmin || !questions?.length) return null;
+  return (
+    <Card style={styles.card}>
+      <Text style={styles.noteKicker}>{t("agebab.reviewQuestions", { n: questions.length })}</Text>
+      {questions.map((q, i) => (
+        <Text key={i} style={[styles.noteText, { marginTop: 6 }]}>{`• ${typeof q === "string" ? q : q.en || JSON.stringify(q)}`}</Text>
+      ))}
+    </Card>
   );
 }
 
@@ -427,6 +443,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
               {s.blocks.map((b, i) => <Block key={i} block={b} labels={labels} onWord={showWord} />)}
             </Card>
           ))}
+          <ReviewQuestions questions={lesson.data.questions} />
           <Printed pages={lesson.data.printed} />
           {canQuiz ? (
             <Card style={[styles.card, styles.quizCta]}>
