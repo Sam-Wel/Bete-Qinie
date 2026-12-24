@@ -8,6 +8,7 @@ import { Sheet } from "../../components/ui/Sheet";
 import { BoneCard } from "../../components/ui/Skeleton";
 import AGEBAB from "../../data/agebab.json";
 import { useAgebabProgress } from "../../hooks/useAgebabProgress";
+import { recordActivity } from "../../hooks/useActivity";
 import { allQuestions, buildQuiz, buildReview, MIN_QUESTIONS } from "../../lib/agebabQuiz";
 import { toGeez } from "../../lib/geezNumerals";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
@@ -377,6 +378,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const lesson = useLesson(meta);
+  useEffect(() => recordActivity("lesson"), [meta.id]); // a lesson opened is a day at work (home page)
   const [labels, setLabels] = useState(true);
   const [word, setWord] = useState(null);
   const [open, setOpen] = useState(false);
@@ -481,7 +483,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
 export default function Agebab() {
   const t = useT();
   const { l: lessonParam, tab: tabParam } = useLocalSearchParams();
-  const [tab, setTab] = useState(__DEV__ && ["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
+  const [tab, setTab] = useState(["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
   const progress = useAgebabProgress();
   const [review, setReview] = useState(null); // questions of a review run from the Mistakes tab
   const [rebuilt, setRebuilt] = useState({ loading: true, items: [] }); // the missed questions, as they were asked

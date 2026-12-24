@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { recordActivity } from "../hooks/useActivity";
 import { Platform } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useAuth } from "./AuthContext";
@@ -281,7 +282,10 @@ export function WordProgressProvider({ children }) {
     (wordId, correct, opts) => {
       const before = statsRef.current[wordId];
       const after = applyAnswer(before, correct, Date.now(), opts);
-      if (after && after !== before) update({ [wordId]: after });
+      if (after && after !== before) {
+        update({ [wordId]: after });
+        recordActivity("verbs"); // a day at work, for the home page's streak
+      }
     },
     [update]
   );

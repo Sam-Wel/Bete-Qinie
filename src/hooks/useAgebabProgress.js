@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useAuth } from "../context/AuthContext";
 import { supabase } from "../lib/supabaseClient";
+import { recordActivity } from "./useActivity";
 import { applyAnswer, applyScore, emptyProgress, makeStore, mergeProgress, sameProgress } from "../lib/agebabMistakes";
 
 const TABLE = "agebab_progress";
@@ -78,7 +79,13 @@ export function useAgebabProgress() {
       timer.current = setTimeout(push, SAVE_DELAY);
     }
   }, [store, push]);
-  const answer = useCallback((q, choice, opts) => commit(applyAnswer(ref.current, q, choice, opts)), [commit]);
-  const finish = useCallback((lesson, score, total) => commit(applyScore(ref.current, lesson, score, total)), [commit]);
+  const answer = useCallback((q, choice, opts) => {
+    recordActivity("quiz");
+    commit(applyAnswer(ref.current, q, choice, opts));
+  }, [commit]);
+  const finish = useCallback((lesson, score, total) => {
+    recordActivity("quiz");
+    commit(applyScore(ref.current, lesson, score, total));
+  }, [commit]);
   return { ...progress, loaded, answer, finish };
 }
