@@ -93,7 +93,7 @@ export function Quiz({ questions, review, renderExample, progress, lessonId, onB
       setScore(s);
       if (!review && lessonId) progress.finish(lessonId, s, questions.length);
       setFinished(true);
-    } else if (dev.pick != null) {
+    } else if (dev.pick != null && q) {
       choose(q.choices[dev.pick]);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
