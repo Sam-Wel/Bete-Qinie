@@ -7,6 +7,7 @@ import { ACTIVITY_KEY, parseLog, record } from "../lib/activity";
 // any number of times a day: it writes only when the day's kind is new.
 let log = {};
 let started = false;
+let loaded = false; // the stored log has been read: until then a write would wipe it
 const listeners = new Set();
 
 function start() {
@@ -16,11 +17,16 @@ function start() {
     .then((text) => {
       // anything recorded while this was loading is kept
       const stored = parseLog(text);
-      for (const [key, kinds] of Object.entries(log)) stored[key] = [...new Set([...(stored[key] || []), ...kinds])];
+      const early = Object.entries(log);
+      for (const [key, kinds] of early) stored[key] = [...new Set([...(stored[key] || []), ...kinds])];
       log = stored;
+      loaded = true;
+      if (early.length) AsyncStorage.setItem(ACTIVITY_KEY, JSON.stringify(log)).catch(() => {});
       listeners.forEach((l) => l());
     })
-    .catch(() => {});
+    .catch(() => {
+      loaded = true;
+    });
 }
 
 export function recordActivity(kind, now = Date.now()) {
@@ -28,7 +34,7 @@ export function recordActivity(kind, now = Date.now()) {
   const next = record(log, kind, now);
   if (next === log) return;
   log = next;
-  AsyncStorage.setItem(ACTIVITY_KEY, JSON.stringify(log)).catch(() => {});
+  if (loaded) AsyncStorage.setItem(ACTIVITY_KEY, JSON.stringify(log)).catch(() => {});
   listeners.forEach((l) => l());
 }
 

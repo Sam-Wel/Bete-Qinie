@@ -174,6 +174,7 @@ function localDay(d = new Date()) {
 }
 
 const dayMemory = new Map(); // local date → [word], the day's word first
+const dayPending = new Map(); // local date → the call in flight
 
 // The word of the day (lexicon_word_of_day, supabase/lexicon_word_of_day.sql): one lexicon
 // word with a Bible passage, the same for everyone each day; one call a day per session. The
@@ -199,13 +200,25 @@ export function useLexiconWordOfDay() {
     }
     setWords(null);
     let cancelled = false;
-    supabase.rpc("lexicon_word_of_day", { p_day: day }).then(({ data, error }) => {
-      // Kept after success, and after the errors that last (no such function yet, the day's
-      // cap): not asked again this session. Others, a refusal too, are asked again next time.
-      // Verbs only: the word of the day is a verb with its head (the book's nouns have none).
-      const found = error ? [] : (data || []).map(wordFromRow).filter((w) => !wordKind(w));
-      if (!error || error.code === "PGRST202" || isDailyLimit(error)) dayMemory.set(day, found);
-      if (found.length) wordMemory.set(found[0].headword, found);
+    // One call at a time per day: the home page and the dictionary share the one in flight.
+    let call = dayPending.get(day);
+    if (!call) {
+      call = supabase
+        .rpc("lexicon_word_of_day", { p_day: day })
+        .then(({ data, error }) => {
+          // Kept after success, and after the errors that last (no such function yet, the day's
+          // cap): not asked again this session. Others, a refusal too, are asked again next time.
+          // Verbs only: the word of the day is a verb with its head (the book's nouns have none).
+          const found = error ? [] : (data || []).map(wordFromRow).filter((w) => !wordKind(w));
+          if (!error || error.code === "PGRST202" || isDailyLimit(error)) dayMemory.set(day, found);
+          if (found.length) wordMemory.set(found[0].headword, found);
+          return found;
+        })
+        .catch(() => [])
+        .finally(() => dayPending.delete(day));
+      dayPending.set(day, call);
+    }
+    call.then((found) => {
       if (!cancelled) setWords(found);
     });
     return () => {
