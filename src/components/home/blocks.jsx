@@ -1,6 +1,7 @@
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { router } from "expo-router";
 import { toast } from "../Toast";
+import { Icon } from "../ui";
 import { useWordProgress } from "../../context/WordProgressContext";
 import { formsByName } from "../../lib/lexicon";
 import { toGeez } from "../../lib/geezNumerals";
@@ -205,6 +206,9 @@ export function WordBlock({ d }) {
     <Block label={t("home.word.label")}>
       <View style={styles.titleRow}>
         <Eyebrow>{t("home.word.label")}</Eyebrow>
+        <Pressable onPress={() => router.navigate("/day-note")} accessibilityRole="link" accessibilityLabel={t("daynote.title")} hitSlop={8} style={({ hovered }) => [styles.bell, hovered && { backgroundColor: colors.surfaceMuted }]}>
+          <Icon name="notifications-outline" size={18} color={colors.primaryDark} />
+        </Pressable>
         {head ? (
           <View accessibilityLabel={t("home.word.headNote", { head })} style={styles.headChip}>
             <Text style={styles.headChipText}>{t("home.word.head", { head })}</Text>
@@ -439,6 +443,7 @@ const styles = StyleSheet.create({
   ideaText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 22, color: colors.textPrimary },
   headChip: { paddingVertical: 3, paddingHorizontal: 9, borderRadius: radii.pill, backgroundColor: colors.primaryLight },
   headChipText: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, lineHeight: 16, color: colors.primaryDark },
+  bell: { width: 44, height: 44, marginVertical: -10, alignItems: "center", justifyContent: "center", borderRadius: radii.md, marginLeft: "auto" },
   wordRow: { flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: spacing.md },
   headword: { fontFamily: fontFamily.ethiopicBold, fontSize: 36, lineHeight: 48, color: colors.rubric },
   meaning: { flexShrink: 1, fontFamily: fontFamily.ethiopicRegular, fontSize: 16, lineHeight: 24, color: colors.textPrimary },

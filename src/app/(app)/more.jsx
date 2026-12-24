@@ -70,11 +70,15 @@ export default function More() {
         <Text style={styles.groupLabel}>{t("nav.group.you")}</Text>
       <View style={styles.list}>
         {user ? (
-          <Row icon="person-circle-outline" title={profile?.display_name || t("nav.account")} english={t("nav.account")} latin last onPress={() => router.navigate("/account")} />
+          <>
+            <Row icon="person-circle-outline" title={profile?.display_name || t("nav.account")} english={t("nav.account")} latin onPress={() => router.navigate("/account")} />
+            <Row icon="notifications-outline" title={t("daynote.title")} english={t("daynote.menuNote")} latin last onPress={() => router.navigate("/day-note")} />
+          </>
         ) : (
           <>
             <Row icon="log-in-outline" title={t("auth.signIn")} english={t("auth.keepEverywhere")} latin onPress={() => router.navigate("/auth/sign-in")} />
-            <Row icon="person-add-outline" title={t("auth.createAccount")} latin last onPress={() => router.navigate("/auth/sign-up")} />
+            <Row icon="person-add-outline" title={t("auth.createAccount")} latin onPress={() => router.navigate("/auth/sign-up")} />
+            <Row icon="notifications-outline" title={t("daynote.title")} english={t("daynote.menuNote")} latin last onPress={() => router.navigate("/day-note")} />
           </>
         )}
       </View>

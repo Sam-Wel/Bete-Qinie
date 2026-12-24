@@ -67,6 +67,7 @@ const EXTRA_PAGES = {
   "boss-battle": GAME_T("game.boss"),
   heads: GAME("ርእስ", "game.heads"),
   account: { titleKey: "nav.account" },
+  "day-note": { titleKey: "daynote.title", backTo: "/more" },
   about: { title: "በእንተ ቤተ ቅኔ", englishKey: "nav.about" },
   more: { title: "ቤተ ቅኔ", englishKey: "nav.menuTitle" },
 };

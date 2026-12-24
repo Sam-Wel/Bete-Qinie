@@ -58,6 +58,7 @@ export default function AppLayout() {
         <Drawer.Screen name="verb-quiz" options={{ title: "ግሲ ፈተና" }} />
         <Drawer.Screen name="blog" options={{ title: "ቅኔ" }} />
         <Drawer.Screen name="account" options={{ title: t("nav.account") }} />
+        <Drawer.Screen name="day-note" options={{ title: t("daynote.title") }} />
         <Drawer.Screen name="about" options={{ title: "በእንተ ቤተ ቅኔ" }} />
         <Drawer.Screen name="more" options={{ title: "ቤተ ቅኔ" }} />
       </Drawer>

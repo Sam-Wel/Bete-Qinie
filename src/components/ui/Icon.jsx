@@ -53,6 +53,7 @@ import {
   BowArrow,
   Flame,
   House,
+  Bell,
 } from "lucide-react-native";
 import { colors } from "../../theme";
 
@@ -111,6 +112,7 @@ const ICONS = {
   "bow-arrow": BowArrow,
   flame: Flame,
   "home-outline": House,
+  "notifications-outline": Bell,
 };
 
 export function Icon({ name, size = 20, color = colors.textPrimary, strokeWidth = 1.75, style }) {
