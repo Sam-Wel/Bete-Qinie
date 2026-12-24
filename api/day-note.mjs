@@ -10,7 +10,7 @@ import { createRequire } from "node:module";
 import { timingSafeEqual } from "node:crypto";
 import { createClient } from "@supabase/supabase-js";
 import * as webpush from "web-push";
-import { buildNote, dueRows, fatherOf, localParts, wordOfRow } from "../src/lib/dayNote.js";
+import { buildNote, dueRows, fatherOf, localParts, pushEndpoint, wordOfRow } from "../src/lib/dayNote.js";
 import { zikirFor } from "../src/lib/zikirCore.js";
 
 const require = createRequire(import.meta.url);
@@ -53,8 +53,13 @@ export async function runDayNote({ rows, now = new Date(), wordFor, fatherFor, s
       out.skipped++;
       continue;
     }
-    // Marked before sending: if the send dies half way, the person gets no note rather than two.
-    await mark(row, local.day);
+    // Claimed before sending: if the send dies half way, the person gets no note rather than two.
+    // mark resolves false when the row could not be claimed (a database error, or another run
+    // already marked it today); then nothing is sent, so a failed mark can never mean a repeat.
+    if ((await mark(row, local.day)) === false) {
+      out.failed++;
+      continue;
+    }
     const res = await send(row, JSON.stringify({ title: note.title, body: note.body, url: "/", tag: `day-note-${local.day}` }));
     if (res === "ok") out.sent++;
     else if (res === "gone") {
@@ -88,6 +93,7 @@ function live() {
       return fatherOf(post);
     },
     send: async (row, payload) => {
+      if (!pushEndpoint(row.endpoint)) return "gone"; // not a browser push service: never fetched, row removed
       try {
         await webpush.sendNotification({ endpoint: row.endpoint, keys: { p256dh: row.p256dh, auth: row.auth } }, payload, { TTL: 6 * 3600, urgency: "normal" });
         return "ok";
@@ -95,7 +101,16 @@ function live() {
         return err?.statusCode === 404 || err?.statusCode === 410 ? "gone" : "failed";
       }
     },
-    mark: (row, day) => db.from("day_note_subscriptions").update({ last_sent_on: day }).eq("id", row.id),
+    // Only claims a row not yet marked for that day, so two overlapping runs cannot both send.
+    mark: async (row, day) => {
+      const { data, error } = await db
+        .from("day_note_subscriptions")
+        .update({ last_sent_on: day })
+        .eq("id", row.id)
+        .or(`last_sent_on.is.null,last_sent_on.lt.${day}`)
+        .select("id");
+      return !error && Boolean(data?.length);
+    },
     remove: (row) => db.from("day_note_subscriptions").delete().eq("id", row.id),
   };
 }

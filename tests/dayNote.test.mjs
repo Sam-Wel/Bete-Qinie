@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildNote, dueRows, isDue, localParts, wordOfRow, fatherOf, LATE_MINUTES } from "../src/lib/dayNote.js";
+import { buildNote, dueRows, isDue, localParts, pushEndpoint, wordOfRow, fatherOf, LATE_MINUTES } from "../src/lib/dayNote.js";
 import { zikirFor } from "../src/lib/zikirCore.js";
 import { zikirToday } from "../src/lib/zikirToday.js";
 import CALENDAR from "../src/data/calendar.json";
@@ -73,4 +73,16 @@ test("toggles decide what is in the note; nothing to say means no note", () => {
 test("the server's saints (zikirFor with the data passed in) are the app's", () => {
   const d = new Date(2026, 11, 24, 12);
   assert.deepEqual(zikirFor(CALENDAR, d, 2), zikirToday(d, 2));
+});
+
+test("only browser push services are sent to", () => {
+  assert.equal(pushEndpoint("https://fcm.googleapis.com/fcm/send/abc"), true);
+  assert.equal(pushEndpoint("https://web.push.apple.com/QW"), true);
+  assert.equal(pushEndpoint("http://fcm.googleapis.com/x"), false);
+  assert.equal(pushEndpoint("https://127.0.0.1:9001/x"), false);
+  assert.equal(pushEndpoint("https://169.254.169.254/x"), false);
+  assert.equal(pushEndpoint("https://[::1]/x"), false);
+  assert.equal(pushEndpoint("https://localhost/x"), false);
+  assert.equal(pushEndpoint("https://a.b.com:8443/x"), false);
+  assert.equal(pushEndpoint("not a url"), false);
 });

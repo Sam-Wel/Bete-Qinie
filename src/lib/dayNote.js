@@ -58,6 +58,22 @@ export function dueRows(rows, now = new Date()) {
   });
 }
 
+// Endpoints come from the browser through the app, so a person could store any address. The
+// sender only posts to https addresses with a domain name (browser push services), never to an
+// IP address or localhost.
+export function pushEndpoint(endpoint) {
+  try {
+    const u = new URL(String(endpoint));
+    const host = u.hostname.toLowerCase();
+    if (u.protocol !== "https:" || u.username || u.password || (u.port && u.port !== "443")) return false;
+    if (!host.includes(".") || host.endsWith(".localhost") || host.endsWith(".local") || host.endsWith(".internal")) return false;
+    if (/^[\d.]+$/.test(host) || host.startsWith("[")) return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 const clean = (t) => (t || "").replace(/\s+/g, " ").trim();
 
 // The word of the day as a note says it, from lexicon_word_of_day's rows (or a lexicon word, same

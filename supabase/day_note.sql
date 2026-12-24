@@ -8,7 +8,7 @@
 create table if not exists public.day_note_subscriptions (
   id           uuid primary key default gen_random_uuid(),
   user_id      uuid not null references auth.users (id) on delete cascade,
-  endpoint     text not null unique,
+  endpoint     text not null unique check (endpoint like 'https://%' and length(endpoint) <= 2048),
   p256dh       text not null,
   auth         text not null,
   send_at      time not null default '07:00',
