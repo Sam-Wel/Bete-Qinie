@@ -5,7 +5,7 @@ import { useWordProgress } from "../context/WordProgressContext";
 import { useAppLanguage } from "./useAppLanguage";
 import { useActivityLog } from "./useActivity";
 import { useAgebabProgress } from "./useAgebabProgress";
-import { useBlogPosts } from "./useBlogPosts";
+import { useHomePosts } from "./useHomePosts";
 import { useBadges } from "./useDueCount";
 import { useLexiconWordOfDay } from "./useLexicon";
 import { useVerbBank } from "./useVerbBank";
@@ -14,9 +14,8 @@ import { todayProgress } from "../lib/daily";
 import { ETH_MONTHS, ETH_WEEKDAYS, ethDayLabel, toEthiopian } from "../lib/ethiopianDate";
 import { dateLocale } from "../i18n";
 import { dayVerse, glossesOf, headsOf } from "../lib/lexicon";
-import { fathersPick, masteryLevels, mistakesByLesson, nextLesson, pathStats, pathWindow, qineToday, readyLessons, reviewMinutes } from "../lib/homeWeek";
+import { masteryLevels, mistakesByLesson, nextLesson, pathStats, pathWindow, qineToday, readyLessons, reviewMinutes } from "../lib/homeWeek";
 import { dueQueue } from "../lib/verbQuiz";
-import { isOwnPost } from "../util/blogPostScope";
 import { zikirToday } from "../lib/zikirToday";
 import { useNow } from "../lib/appResume";
 
@@ -31,14 +30,14 @@ export function useHomeData(wide) {
   const { user } = useAuth();
   const wp = useWordProgress();
   const agebab = useAgebabProgress();
-  const blog = useBlogPosts({ userId: user?.id });
   const log = useActivityLog();
   const badges = useBadges();
   const { bank } = useVerbBank();
   const lexDay = useLexiconWordOfDay();
   const userId = user?.id ?? null;
+  const blog = useHomePosts(userId, now);
 
-  const ownPosts = useMemo(() => (userId ? blog.posts.filter((p) => isOwnPost(p, userId)) : null), [blog.posts, userId]);
+  const ownPosts = blog.ownPosts;
   const stats = wp.stats;
 
   const saints = useMemo(() => zikirToday(new Date(now), 2), [now]);
@@ -63,7 +62,7 @@ export function useHomeData(wide) {
   const today = {
     words: { total: progressNow.total, done: progressNow.learned + progressNow.skipped },
     agebab: agebabToday(activity, now),
-    qineDone: qineToday(blog.posts, userId, now) > 0,
+    qineDone: qineToday(ownPosts, userId, now) > 0,
     signedIn: Boolean(userId),
   };
 
@@ -112,7 +111,7 @@ export function useHomeData(wide) {
     review,
     word,
     mastery: bank && wp.ready ? masteryLevels(bank, stats) : null,
-    fathers: fathersPick(blog.posts, now),
+    fathers: blog.fathers,
   };
 }
 
