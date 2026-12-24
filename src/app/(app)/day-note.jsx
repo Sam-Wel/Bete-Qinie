@@ -207,7 +207,7 @@ const styles = StyleSheet.create({
   pushApp: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, color: colors.textPrimary },
   pushTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 15, lineHeight: 22, color: colors.textPrimary },
   pushBody: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 22, color: colors.textPrimary },
-  ios: { gap: 4, padding: 14, borderRadius: radii.lg, backgroundColor: colors.accentLight },
+  ios: { gap: 4, padding: 14, borderRadius: radii.lg, backgroundColor: colors.primaryLight },
   iosTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, color: "#4a3517" },
   iosBody: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 22, color: "#4a3517" },
 });
