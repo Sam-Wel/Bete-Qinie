@@ -73,11 +73,12 @@ export function useDayNote() {
     const local = localParts(new Date(), tz);
     // Turned on after today's time has already passed: the first note is tomorrow's.
     const passed = local.minutes >= toMinutes(settings.send_at);
-    const base = { ...keys, ...settings, tz, lang };
+    // endpoint, user_id and last_sent_on are not updatable by the app (supabase/day_note.sql grants), so an update sends only the rest.
+    const base = { p256dh: keys.p256dh, auth: keys.auth, ...settings, tz, lang };
     const { data: mine } = await supabase.from(TABLE).select("id").eq("user_id", userId).eq("endpoint", keys.endpoint).maybeSingle();
     const { data, error: e } = mine
       ? await supabase.from(TABLE).update(base).eq("id", mine.id).select("*").maybeSingle()
-      : await supabase.from(TABLE).insert({ ...base, user_id: userId, last_sent_on: passed ? local.day : null }).select("*").maybeSingle();
+      : await supabase.from(TABLE).insert({ ...base, endpoint: keys.endpoint, user_id: userId, last_sent_on: passed ? local.day : null }).select("*").maybeSingle();
     if (e || !data) {
       await res.sub.unsubscribe().catch(() => {});
       setError("save");
