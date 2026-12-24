@@ -1,4 +1,5 @@
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { useState } from "react";
+import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { router } from "expo-router";
 import { DueBadge } from "../../components/DrawerContent";
 import { ThemeSwitch } from "../../components/nav/ThemeSwitch";
@@ -27,18 +28,23 @@ export default function More() {
   const { user, profile, canEdit } = useAuth();
   const t = useT();
   const badges = useBadges();
+  const [query, setQuery] = useState("");
+  const search = () => query.trim() && router.navigate({ pathname: "/dictionary", params: { q: query.trim() } });
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
-      <View style={styles.list}>
-        {user ? (
-          <Row icon="person-circle-outline" title={profile?.display_name || t("nav.account")} english={t("nav.account")} latin last onPress={() => router.navigate("/account")} />
-        ) : (
-          <>
-            <Row icon="log-in-outline" title={t("auth.signIn")} english={t("auth.keepEverywhere")} latin onPress={() => router.navigate("/auth/sign-in")} />
-            <Row icon="person-add-outline" title={t("auth.createAccount")} latin last onPress={() => router.navigate("/auth/sign-up")} />
-          </>
-        )}
+      <View style={styles.searchBox}>
+        <Icon name="search-outline" size={20} color={colors.primaryDark} />
+        <TextInput
+          value={query}
+          onChangeText={setQuery}
+          onSubmitEditing={search}
+          returnKeyType="search"
+          placeholder={t("home.searchHint")}
+          placeholderTextColor={colors.textMuted}
+          accessibilityLabel={t("home.searchLabel")}
+          style={styles.searchInput}
+        />
       </View>
 
       {NAV_GROUPS.map((group) => (
@@ -60,6 +66,21 @@ export default function More() {
         </View>
       ))}
 
+      <View style={styles.group}>
+        <Text style={styles.groupLabel}>{t("nav.group.you")}</Text>
+      <View style={styles.list}>
+        {user ? (
+          <Row icon="person-circle-outline" title={profile?.display_name || t("nav.account")} english={t("nav.account")} latin last onPress={() => router.navigate("/account")} />
+        ) : (
+          <>
+            <Row icon="log-in-outline" title={t("auth.signIn")} english={t("auth.keepEverywhere")} latin onPress={() => router.navigate("/auth/sign-in")} />
+            <Row icon="person-add-outline" title={t("auth.createAccount")} latin last onPress={() => router.navigate("/auth/sign-up")} />
+          </>
+        )}
+      </View>
+
+      </View>
+
       {canEdit ? (
         <View style={styles.list}>
           <Row icon="shield-checkmark-outline" title={t("more.admin")} latin last onPress={() => router.navigate("/admin")} />
@@ -79,6 +100,8 @@ export default function More() {
 const styles = StyleSheet.create({
   page: { gap: spacing.lg },
   group: { gap: 6 },
+  searchBox: { flexDirection: "row", alignItems: "center", gap: spacing.sm + 2, height: 50, paddingHorizontal: spacing.md + 2, borderRadius: radii.lg, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
+  searchInput: { flex: 1, minWidth: 0, height: "100%", fontFamily: fontFamily.ethiopicRegular, fontSize: 16, color: colors.textPrimary, outlineStyle: "none" },
   groupLabel: { fontFamily: fontFamily.latinSemiBold, fontSize: 12, letterSpacing: 1, color: colors.textSecondary, paddingLeft: 4 },
   list: {
     backgroundColor: colors.surface,

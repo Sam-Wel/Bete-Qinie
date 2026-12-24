@@ -1,7 +1,7 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { useWindowDimensions } from "../../hooks/useWindowDimensions";
-import { router } from "expo-router";
+import { router, useLocalSearchParams } from "expo-router";
 import { useDictionarySearch } from "../../hooks/useDictionarySearch";
 import { useRecentSearches } from "../../hooks/useRecentSearches";
 import { useBadges } from "../../hooks/useDueCount";
@@ -54,6 +54,7 @@ function LanguageChips({ languages, value, onChange }) {
 // መዝገበ ቃላት: search a word in any language and see it in the others.
 export default function Dictionary() {
   const t = useT();
+  const { q } = useLocalSearchParams(); // /dictionary?q=word searches that word at once (home page, old /?q= links)
   const {
     query,
     onQueryChange,
@@ -109,6 +110,9 @@ export default function Dictionary() {
     }
   };
 
+  useEffect(() => {
+    if (typeof q === "string" && q.trim()) runSearch(q.trim());
+  }, [q]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <ScreenContainer scroll keyboardAvoiding contentContainerStyle={styles.page}>

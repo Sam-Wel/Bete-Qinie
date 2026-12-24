@@ -3,45 +3,52 @@
 
 export const NAV_GROUPS = [
   {
+    labelKey: "nav.group.daily",
+    items: [
+      { route: "index", href: "/", title: "ቤተ ቅኔ", englishKey: "nav.home", icon: "home-outline" },
+      { route: "today", href: "/today", title: "ዮም", englishKey: "nav.today", icon: "today-outline", badge: "today" },
+    ],
+  },
+  {
     labelKey: "nav.group.learn",
     items: [
-      { route: "index", href: "/", title: "መዝገበ ቃላት", englishKey: "nav.dictionary", icon: "book-outline" },
       { route: "verb-roots", href: "/verb-roots", title: "ግሲ", englishKey: "nav.verbs", icon: "list-outline" },
+      { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline" },
+      { route: "blog", href: "/blog", title: "ቅኔ", englishKey: "nav.qine", icon: "create-outline" },
+      { route: "review", href: "/review", title: "ቀጸላ", englishKey: "nav.review", icon: "refresh-outline" },
+    ],
+  },
+  {
+    labelKey: "nav.group.library",
+    items: [
+      { route: "dictionary", href: "/dictionary", title: "መዝገበ ቃላት", englishKey: "nav.dictionary", icon: "book-outline" },
+      { route: "zikir", href: "/zikir", title: "ዝክረ ዕለት", englishKey: "nav.zikir", icon: "scroll-text" },
       { route: "meaqeni", href: "/meaqeni", title: "መዐቀኒ", englishKey: "nav.meters", icon: "grid-outline" },
       { route: "zema", href: "/zema", title: "ዜማ", englishKey: "nav.chant", icon: "musical-notes-outline" },
-      { route: "zikir", href: "/zikir", title: "ዝክረ ዕለት", englishKey: "nav.zikir", icon: "scroll-text" },
-      // on trial: listed only where ?lab=1 is on (see labItems), until Samuel approves it
-      { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline" },
     ],
   },
   {
     labelKey: "nav.group.practise",
     items: [
-      { route: "today", href: "/today", title: "ዮም", englishKey: "nav.today", icon: "today-outline", badge: "today" },
-      { route: "review", href: "/review", title: "ቀጸላ", englishKey: "nav.review", icon: "refresh-outline" },
-      { route: "progress", href: "/progress", title: "ልህቀት", englishKey: "nav.progress", icon: "stats-chart-outline" },
-      { route: "verb-quiz", href: "/verb-quiz", title: "ግሲ ፈተና", englishKey: "nav.quiz", icon: "quiz-outline" },
       { route: "game", href: "/game", title: "ተውኔት", englishKey: "nav.games", icon: "game-controller-outline" },
+      { route: "verb-quiz", href: "/verb-quiz", title: "ግሲ ፈተና", englishKey: "nav.quiz", icon: "quiz-outline" },
+      { route: "progress", href: "/progress", title: "ልህቀት", englishKey: "nav.progress", icon: "stats-chart-outline" },
     ],
-  },
-  {
-    labelKey: "nav.group.read",
-    items: [{ route: "blog", href: "/blog", title: "ቅኔ አበው", englishKey: "nav.blog", icon: "newspaper-outline" }],
   },
 ];
 
 // A group's items as this device lists them: items on trial (lab: true) only with ?lab=1 on.
 export const labItems = (items, lab) => items.filter((item) => !item.lab || lab?.on);
 
-// Phone bottom tabs; everything else is one tap away under More. There is no room for
-// a translation under a tab, so tabs are in the learner's own language; the page they
-// open carries the ግዕዝ name as its title.
+// Phone bottom tabs; the full menu (every section, in groups) is the last tab. There is no room
+// for a translation under a tab, so tabs are in the learner's own language; the page they open
+// carries the ግዕዝ name as its title.
 export const TABS = [
-  { route: "index", href: "/", labelKey: "tab.dictionary", icon: "book-outline" },
+  { route: "index", href: "/", labelKey: "tab.home", icon: "home-outline", badge: "today" },
   { route: "verb-roots", href: "/verb-roots", labelKey: "tab.verbs", icon: "list-outline" },
-  { route: "today", href: "/today", labelKey: "tab.today", icon: "today-outline", badge: "today" },
-  { route: "game", href: "/game", labelKey: "tab.games", icon: "game-controller-outline" },
-  { route: "more", href: "/more", labelKey: "nav.more", icon: "more-horizontal" },
+  { route: "agebab", href: "/agebab", labelKey: "tab.agebab", icon: "school-outline" },
+  { route: "blog", href: "/blog", labelKey: "tab.qine", icon: "create-outline" },
+  { route: "more", href: "/more", labelKey: "tab.menu", icon: "more-horizontal" },
 ];
 
 // title: a ግዕዝ name, or titleKey for a name that is translated.
@@ -61,7 +68,7 @@ const EXTRA_PAGES = {
   heads: GAME("ርእስ", "game.heads"),
   account: { titleKey: "nav.account" },
   about: { title: "በእንተ ቤተ ቅኔ", englishKey: "nav.about" },
-  more: { title: "ቤተ ቅኔ", englishKey: "nav.everything" },
+  more: { title: "ቤተ ቅኔ", englishKey: "nav.menuTitle" },
 };
 
 const SECTIONS = Object.fromEntries(NAV_GROUPS.flatMap((g) => g.items.map((item) => [item.route, { ...item, sectionKey: g.labelKey }])));

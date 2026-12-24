@@ -52,6 +52,7 @@ import {
   GitMerge,
   BowArrow,
   Flame,
+  House,
 } from "lucide-react-native";
 import { colors } from "../../theme";
 
@@ -109,6 +110,7 @@ const ICONS = {
   "git-merge": GitMerge,
   "bow-arrow": BowArrow,
   flame: Flame,
+  "home-outline": House,
 };
 
 export function Icon({ name, size = 20, color = colors.textPrimary, strokeWidth = 1.75, style }) {

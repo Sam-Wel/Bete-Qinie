@@ -35,7 +35,8 @@ export default function AppLayout() {
         }}
         drawerContent={(props) => <DrawerContent {...props} />}
       >
-        <Drawer.Screen name="index" options={{ title: "መዝገበ ቃላት" }} />
+        <Drawer.Screen name="index" options={{ title: "ቤተ ቅኔ", headerShown: false }} />
+        <Drawer.Screen name="dictionary" options={{ title: "መዝገበ ቃላት" }} />
         <Drawer.Screen name="verb-roots" options={{ title: "ግሲ" }} />
         <Drawer.Screen name="meaqeni" options={{ title: "መዐቀኒ" }} />
         <Drawer.Screen name="zema" options={{ title: "ዜማ" }} />
@@ -55,7 +56,7 @@ export default function AppLayout() {
         <Drawer.Screen name="boss-battle" options={{ title: t("game.boss") }} />
         <Drawer.Screen name="heads" options={{ title: "ርእስ" }} />
         <Drawer.Screen name="verb-quiz" options={{ title: "ግሲ ፈተና" }} />
-        <Drawer.Screen name="blog" options={{ title: "ቅኔ አበው" }} />
+        <Drawer.Screen name="blog" options={{ title: "ቅኔ" }} />
         <Drawer.Screen name="account" options={{ title: t("nav.account") }} />
         <Drawer.Screen name="about" options={{ title: "በእንተ ቤተ ቅኔ" }} />
         <Drawer.Screen name="more" options={{ title: "ቤተ ቅኔ" }} />

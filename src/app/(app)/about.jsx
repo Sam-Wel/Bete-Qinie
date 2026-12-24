@@ -14,7 +14,7 @@ const CONTACT_EMAIL = "samuel.fessehaye477@gmail.com";
 
 // Each part of the app, told in the chapter where a learner meets it.
 const PART = {
-  dictionary: { href: "/", title: "መዝገበ ቃላት", nameKey: "nav.dictionary" },
+  dictionary: { href: "/dictionary", title: "መዝገበ ቃላት", nameKey: "nav.dictionary" },
   verbs: { href: "/verb-roots", title: "ግሲ", nameKey: "nav.verbs" },
   today: { href: "/today", title: "ዮም", nameKey: "nav.today" },
   review: { href: "/review", title: "ቀጸላ", nameKey: "nav.review" },
