@@ -203,3 +203,17 @@ test("merging progress: union of mistakes, newer record wins, best scores are th
   assert.ok(!sameProgress(r, a));
   assert.deepEqual(mergeProgress(emptyProgress(), emptyProgress()), emptyProgress());
 });
+
+test("a mistake cleared on one device stays cleared when merged with an older copy", () => {
+  const q = { id: "x:1", lesson: "x", kind: "term", answer: "a" };
+  let p = applyAnswer(emptyProgress(), q, "b", { now: 100 });
+  const otherDevice = p; // still holds the mistake
+  p = applyAnswer(p, q, "a", { review: true, now: 200 });
+  p = applyAnswer(p, q, "a", { review: true, now: 300 });
+  assert.equal(p.mistakes.length, 0);
+  assert.equal(mergeProgress(p, otherDevice).mistakes.length, 0);
+  assert.equal(mergeProgress(otherDevice, p).mistakes.length, 0);
+  // missed again later: it comes back
+  const again = applyAnswer(otherDevice, q, "b", { now: 400 });
+  assert.equal(mergeProgress(p, again).mistakes.length, 1);
+});

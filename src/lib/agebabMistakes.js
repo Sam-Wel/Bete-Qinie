@@ -4,7 +4,7 @@
 
 export const MASTERED_AT = 2; // right answers in a row, in review, that clear a mistake
 
-export const emptyProgress = () => ({ mistakes: [], best: {} });
+export const emptyProgress = () => ({ mistakes: [], best: {}, cleared: {} });
 
 // a wrong answer adds the mistake or starts its streak over; a right one in review counts toward clearing it
 export function applyAnswer(progress, q, choice, { review = false, now = Date.now() } = {}) {
@@ -16,7 +16,11 @@ export function applyAnswer(progress, q, choice, { review = false, now = Date.no
     mistakes = [...rest, { id: q.id, lesson: q.lesson, kind: q.kind, wrongChoice: choice, answer: q.answer, missedAt: now, streak: 0 }];
   } else if (review && old) {
     const streak = old.streak + 1;
-    mistakes = streak >= MASTERED_AT ? rest : progress.mistakes.map((m) => (m.id === q.id ? { ...old, streak } : m));
+    if (streak >= MASTERED_AT) {
+      // remember when it was cleared, so another device's older copy of the mistake doesn't bring it back
+      return { ...progress, mistakes: rest, cleared: { ...(progress.cleared || {}), [q.id]: now } };
+    }
+    mistakes = progress.mistakes.map((m) => (m.id === q.id ? { ...old, streak } : m));
   }
   return mistakes === progress.mistakes ? progress : { ...progress, mistakes };
 }
@@ -59,8 +63,12 @@ export function mergeProgress(a, b) {
     const old = best[lesson];
     if (!old || r.score / r.total > old.score / old.total || (r.score / r.total === old.score / old.total && (r.at || 0) > (old.at || 0))) best[lesson] = r;
   }
-  return { mistakes: [...mistakes.values()], best };
+  // cleared: the later time per question; a mistake missed no later than its clearing is gone
+  const cleared = { ...(a?.cleared || {}) };
+  for (const [id, at] of Object.entries(b?.cleared || {})) if (!cleared[id] || at > cleared[id]) cleared[id] = at;
+  const kept = [...mistakes.values()].filter((m) => !(cleared[m.id] && (m.missedAt || 0) <= cleared[m.id]));
+  return { mistakes: kept, best, cleared };
 }
 
-const canon = (p) => JSON.stringify({ m: [...(p?.mistakes || [])].sort((x, y) => (x.id < y.id ? -1 : 1)), b: Object.entries(p?.best || {}).sort(([x], [y]) => (x < y ? -1 : 1)) }, (k, v) => (v && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1))) : v));
+const canon = (p) => JSON.stringify({ m: [...(p?.mistakes || [])].sort((x, y) => (x.id < y.id ? -1 : 1)), b: Object.entries(p?.best || {}).sort(([x], [y]) => (x < y ? -1 : 1)), c: Object.entries(p?.cleared || {}).sort(([x], [y]) => (x < y ? -1 : 1)) }, (k, v) => (v && typeof v === "object" && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([x], [y]) => (x < y ? -1 : 1))) : v));
 export const sameProgress = (a, b) => canon(a) === canon(b);
