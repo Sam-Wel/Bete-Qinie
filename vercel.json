@@ -4,9 +4,46 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/blog/:id", "destination": "/blog/%5Bid%5D" },
-    { "source": "/zema/:id", "destination": "/zema/%5Bid%5D" },
-    { "source": "/admin/update-blog/:id", "destination": "/admin/update-blog/%5Bid%5D" },
-    { "source": "/admin/update-word/:id", "destination": "/admin/update-word/%5Bid%5D" }
-  ]
+    {
+      "source": "/blog/:id",
+      "destination": "/blog/%5Bid%5D"
+    },
+    {
+      "source": "/zema/:id",
+      "destination": "/zema/%5Bid%5D"
+    },
+    {
+      "source": "/admin/update-blog/:id",
+      "destination": "/admin/update-blog/%5Bid%5D"
+    },
+    {
+      "source": "/admin/update-word/:id",
+      "destination": "/admin/update-word/%5Bid%5D"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/javascript; charset=utf-8"
+        },
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/day-note.mjs": {
+      "includeFiles": "src/data/calendar.json",
+      "maxDuration": 30
+    }
+  }
 }
