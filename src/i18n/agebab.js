@@ -86,7 +86,6 @@ export const AGEBAB = {
     am: "ይህ ትምህርት ሊጫን አልቻለም። ግንኙነትዎን ያረጋግጡና እንደገና ይሞክሩ።",
   },
   "agebab.retry": { en: "Try again", ti: "እንደገና ፈትን", am: "እንደገና ሞክር" },
-  "agebab.lab": { en: "This page is not open yet.", ti: "እዚ ገጽ ገና ኣይተኸፍተን።", am: "ይህ ገጽ ገና አልተከፈተም።" },
   "agebab.sources": {
     en: "From the book ቅኔ አገባብ ና ተገብሮ ና ገቢር, the teaching of የኔታ ዕዝራ of ደብረ ድማኅ ኣቡነ መርቆሬዎስ. The explanations and the English translations are the app's.",
     ti: "ካብ መጽሓፍ ቅኔ አገባብ ና ተገብሮ ና ገቢር፣ ትምህርቲ የኔታ ዕዝራ ናይ ደብረ ድማኅ ኣቡነ መርቆሬዎስ። መግለጺታትን ትርጉማት እንግሊዝኛን ናይቲ መተግበሪ እዮም።",

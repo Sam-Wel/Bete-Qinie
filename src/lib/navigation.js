@@ -11,7 +11,7 @@ export const NAV_GROUPS = [
       { route: "zema", href: "/zema", title: "ዜማ", englishKey: "nav.chant", icon: "musical-notes-outline" },
       { route: "zikir", href: "/zikir", title: "ዝክረ ዕለት", englishKey: "nav.zikir", icon: "scroll-text" },
       // on trial: listed only where ?lab=1 is on (see labItems), until Samuel approves it
-      { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline", lab: true },
+      { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline" },
     ],
   },
   {

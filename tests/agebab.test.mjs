@@ -63,10 +63,8 @@ test("the built outline and lessons agree, and every label part is a glossary te
   }
 });
 
-test("the አገባብ menu entry shows only where ?lab=1 is on", () => {
+test("the አገባብ menu entry shows for everyone (opened Dec 24 2026)", () => {
   const learn = NAV_GROUPS.find((g) => g.items.some((i) => i.route === "agebab"));
   assert.ok(learn);
-  assert.ok(!labItems(learn.items, { on: false }).some((i) => i.route === "agebab"));
-  assert.ok(labItems(learn.items, { on: true }).some((i) => i.route === "agebab"));
-  assert.equal(labItems(learn.items, { on: false }).length, learn.items.length - 1);
+  assert.ok(labItems(learn.items, { on: false }).some((i) => i.route === "agebab"));
 });

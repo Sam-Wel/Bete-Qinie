@@ -463,7 +463,6 @@ function LessonView({ meta, onOpen, onBack, progress }) {
 
 export default function Agebab() {
   const t = useT();
-  const lab = useLab();
   const { l: lessonParam, tab: tabParam } = useLocalSearchParams();
   const [tab, setTab] = useState(__DEV__ && ["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
   const progress = useAgebabProgress();
@@ -490,13 +489,6 @@ export default function Agebab() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [progress.loaded, missedKey]);
 
-  if (!lab.on) {
-    return (
-      <ScreenContainer scroll contentContainerStyle={styles.page}>
-        <Text style={styles.note}>{t("agebab.lab")}</Text>
-      </ScreenContainer>
-    );
-  }
   // keyed by the lesson, so a lesson opens at its top
   return (
     <ScreenContainer key={meta?.id || "list"} scroll contentContainerStyle={styles.page}>
