@@ -59,13 +59,6 @@ export default function DayNote() {
 
       {dn.loading ? (
         <ActivityIndicator color={colors.primary} />
-      ) : !dn.user ? (
-        <Block label={t("daynote.title")}>
-          <Text style={styles.body}>{t("daynote.signIn")}</Text>
-          <Pressable onPress={() => router.navigate("/auth/sign-in")} accessibilityRole="button" style={styles.primaryBtn}>
-            <Text style={styles.primaryText}>{t("home.signIn")}</Text>
-          </Pressable>
-        </Block>
       ) : (
         <>
           <View accessibilityLabel={t("daynote.switch")} style={[styles.card, styles.switchRow]}>
@@ -114,6 +107,8 @@ export default function DayNote() {
             {badTime ? <Text accessibilityRole="alert" style={styles.errorText}>{t("daynote.otherBad")}</Text> : null}
           </View>
 
+          {dn.user ? (
+          <>
           <View accessibilityLabel={t("daynote.shows")} style={[styles.card, { paddingVertical: 6 }]}>
             <Eyebrow style={{ paddingTop: 8, paddingBottom: 4 }}>{t("daynote.shows")}</Eyebrow>
             <Check on={s.show_word} title={t("daynote.word")} note={t("daynote.wordNote")} onPress={() => dn.change({ show_word: !s.show_word })} />
@@ -139,6 +134,15 @@ export default function DayNote() {
               <Text style={styles.small}>{t("daynote.previewEmpty")}</Text>
             )}
           </View>
+          </>
+          ) : (
+            <Block label={t("daynote.title")}>
+              <Text style={styles.body}>{t("daynote.signIn")}</Text>
+              <Pressable onPress={() => router.navigate("/auth/sign-in")} accessibilityRole="button" style={styles.primaryBtn}>
+                <Text style={styles.primaryText}>{t("home.signIn")}</Text>
+              </Pressable>
+            </Block>
+          )}
         </>
       )}
 

@@ -4,6 +4,7 @@ import { Redirect, router, useLocalSearchParams } from "expo-router";
 import Svg, { Path } from "react-native-svg";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { BLOCK_VIEWS } from "../../components/home/blocks";
+import { DayNoteCard } from "../../components/home/DayNoteCard";
 import { EditSheet } from "../../components/home/EditSheet";
 import { Hero } from "../../components/home/Hero";
 import { Block, StreakChip, TextLink } from "../../components/home/parts";
@@ -84,6 +85,7 @@ function HomePage() {
           </View>
         ) : null}
         <AnnouncementBanner />
+        <DayNoteCard />
         <Hero d={heroData} wide={wide} onIdeas={toIdeas} />
         <View style={wide ? styles.grid : styles.column}>
           {blocks.map((key) => {

@@ -43,6 +43,12 @@ export const DAYNOTE = {
   },
   "daynote.unsupported": { en: "This browser can't show notifications.", ti: "እዚ ብራውዘር መልእኽትታት ኣየርእን።", am: "ይህ አሳሽ መልእክቶችን ማሳየት አይችልም።" },
   "daynote.notReady": { en: "The day's note is not ready yet.", ti: "ናይ መዓልቲ መልእኽቲ ገና ኣይተዳለወን።", am: "የዕለቱ መልእክት ገና አልተዘጋጀም።" },
-  "daynote.signIn": { en: "Sign in to get the day's note on this device.", ti: "ናይ መዓልቲ መልእኽቲ ኣብዚ መሳርሒ ንምርካብ እቶ።", am: "የዕለቱን መልእክት በዚህ መሣሪያ ለማግኘት ይግቡ።" },
+  "daynote.signIn": { en: "Sign in to choose what the note shows and to get it on all your devices.", ti: "እቲ መልእኽቲ እንታይ ከርኢ ከምዝደልዩን ኣብ ኩሉ መሳርሒታትኩም ንምርካብን እቶ።", am: "መልእክቱ የሚያሳየውን ለመምረጥና በሁሉም መሣሪያዎ ለማግኘት ይግቡ።" },
+  // The home page's one-tap card. DRAFTS: ትግርኛ/አማርኛ written for meaning, awaiting Samuel's corrections.
+  "daynote.card.text": { en: "Get the day's word every morning at 6:00", ti: "ናይ መዓልቲ ቃል መዓልቲ መዓልቲ ንግሆ ሰዓት 6:00 ተቐበሉ", am: "የዕለቱን ቃል በየማለዳው ጠዋት 6:00 ያግኙ" },
+  "daynote.card.allow": { en: "Allow", ti: "ፍቐድ", am: "ፍቀድ" },
+  "daynote.card.notNow": { en: "Not now", ti: "ሕጂ ኣይኮነን", am: "አሁን አይደለም" },
+  "daynote.card.ios": { en: "Add this site to your Home Screen to get the day's word", ti: "ናይ መዓልቲ ቃል ንምርካብ እዚ ሳይት ናብ Home Screen ወስኽዎ", am: "የዕለቱን ቃል ለማግኘት ይህን ድረ ገጽ ወደ Home Screen ያክሉ" },
+  "daynote.card.dismiss": { en: "Close", ti: "ዕጸው", am: "ዝጋ" },
   "daynote.error": { en: "Could not save that. Try again.", ti: "ኣይተዓቀበን። ደጊምኩም ፈትኑ።", am: "አልተቀመጠም። እንደገና ይሞክሩ።" },
 };
