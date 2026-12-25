@@ -1,0 +1,9 @@
+{"corrections":[],"quotes_ok":20,"quotes_fixed_by_corrections":0,
+"quotes_wrong_other":[
+{"file":"data/grammar/goha-tsibah/exercises/ch3.json","where":"gt3-mc-4 q","problem":"image p129 prints 'አምላከ ግብርከ ... (አምላከ ሥራህ ...' (ከ, 1st order) both times; item has አምላክ"},
+{"file":"data/grammar/goha-tsibah/exercises/ch3.json","where":"gt3-mc-5 context, gt3-mc-6 context","problem":"same: image has አምላከ, item has አምላክ (twice)"},
+{"file":"data/grammar/goha-tsibah/exercises/ch3.json","where":"gt3-mc-7 choices[0]","problem":"image p129: 'ዘሐመ ወሞተ አምላከ', item has አምላክ"}],
+"answers":[
+{"question":"answer indices vs key p217","finding":"Key ምርጫ ፩መ ፪መ ፫መ ፬ለ ፭ሐ ፮መ ፯ሐ ፰መ ፱ሀ ፲ለ; አዛምድ ፩ለ ፪መ ፫ሐ ፬ረ ፭ሀ ፮ሠ: all 16 answer indices match"},
+{"question":"አምላከ/አምላክ","finding":"Book prints አምላከ in the p129 sentence and choices; it is the author's spelling, keep it"}],
+"unreadable":[{"page":130,"what":"last letter of ኲሎ/ኵሎ in match choice ረ not certain at this resolution"}]}

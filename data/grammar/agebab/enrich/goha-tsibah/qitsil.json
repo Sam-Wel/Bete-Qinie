@@ -1,0 +1,417 @@
+{
+  "lesson": "qitsil",
+  "sections": [
+    {
+      "id": "gt-qitsil-two",
+      "after": "ze",
+      "title": "ግልጠዘ ወውስጠዘ",
+      "name": {
+        "en": "Two kinds: ዘ written out, ዘ hidden inside",
+        "ti": "ክልተ ዓይነት፤ ዘ ዝተጻሕፎ፣ ዘ ኣብ ውሽጡ ዘሎ",
+        "am": "ሁለት ዓይነት፤ ዘ የተጻፈበትና ዘ በውስጡ ያለ"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 114,
+          "text": "በቅኔ ፍች ውስጥ የሆነ የሚል ፍቺ (አንድ ነገር የሚገልጥ) ካለ ቅጽል ይባላል።"
+        },
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ gives a simple test for a ቅጽል when you translate a ቅኔ: if your Amharic rendering needs 'የሆነ' ('who is, which is'), the word is a ቅጽል, a describer. It may stand before or after its noun.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ቅጽል ንምፍላጥ ቀሊል መፈተኒ ይህብ፤ ቅኔ ክትፈትሕ ከለኻ ትርጉምካ 'ዝኾነ' ዘድልዮ እንተኾይኑ፣ እቲ ቃል ቅጽል (ገላጺ) እዩ። ቅድሚ ስሙ ወይ ድሕሪኡ ክኣቱ ይኽእል።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ቅጽልን ለመለየት ቀላል መፈተኛ ይሰጣል፤ ቅኔ ስትፈታ ፍችህ 'የሆነ' የሚል ቃል ከፈለገ፣ ያ ቃል ቅጽል (ገላጭ) ነው። ከስሙ በፊትም በኋላም ሊገባ ይችላል።"
+        },
+        {
+          "type": "examples",
+          "page": 114,
+          "items": [
+            {
+              "printed": "ቀይሕ ወልድ",
+              "page": 114,
+              "en": "a red (ruddy) child",
+              "am": "ቀይ የሆነ ልጅ"
+            }
+          ]
+        },
+        {
+          "type": "book",
+          "page": 114,
+          "text": "ቅጽል ሁለት አይነት ነው። ይኸውም ግልጠዘ እና ውስጠዘ ነው፡፡"
+        },
+        {
+          "type": "text",
+          "en": "Where the lesson counts seven kinds side by side, this book first splits every ቅጽል in two. ግልጠዘ ('open ዘ') writes a relative word (ዘ, እንተ, እለ) and rests on a verb. ውስጠዘ ('ዘ inside') is joined with no relative word written, because the meaning of ዘ is already inside the word.",
+          "ti": "እቲ ትምህርቲ ሸውዓተ ዓይነት ጎኒ ንጎኒ ክቖጽር ከሎ፣ እዚ መጽሓፍ ቅድም ንኹሉ ቅጽል ኣብ ክልተ ይመቕሎ። ግልጠዘ (ዘ ዝተጻሕፎ) ከም ዘ፣ እንተ፣ እለ ዝኣመሰሉ ኣገባባት ሒዙ ኣብ ኣንቀጽ ይዓርፍ። ውስጠዘ ድማ ዘ ከይተጻሕፈ ይቅጸል፣ ትርጉም ዘ ኣብ ውሽጢ እቲ ቃል ስለዘሎ።",
+          "am": "ትምህርቱ ሰባት ዓይነቶችን ጎን ለጎን ሲቆጥር፣ ይህ መጽሐፍ መጀመሪያ ቅጽልን ሁሉ ለሁለት ይከፍላል። ግልጠዘ እንደ ዘ፣ እንተ፣ እለ ያሉ አገባቦችን ይዞ በአንቀጽ ላይ ያርፋል። ውስጠዘ ግን ዘ ሳይጻፍ ይቀጸላል፤ የዘ ትርጉም በቃሉ ውስጥ ስላለ።"
+        },
+        {
+          "type": "examples",
+          "page": 115,
+          "items": [
+            {
+              "printed": "አምላክ እንተ ፈጠረ ዓለመ",
+              "page": 115,
+              "en": "God who created the world",
+              "am": "ዓለምን የፈጠረ አምላክ"
+            },
+            {
+              "printed": "ቅኔያት እለ አእመሩ አርድእት",
+              "page": 115,
+              "en": "the ቅኔ that the students came to know",
+              "am": "ተማሪዎች ያወቋቸው ቅኔዎች"
+            },
+            {
+              "printed": "መና ዘበልእዎ እስራኤል",
+              "page": 114,
+              "en": "the manna that Israel ate"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "ጎሐ ጽባሕ ዘቅኔ teaches the same rule as the lesson for ዘ, እንተ and እለ (ዘ for one or many, እንተ for one only, እለ for many only). Note its own example joins እንተ to አምላክ, a masculine noun, like the lesson's line with ኣብ: both books state the rule as one/many, not masculine/feminine.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ'ውን ብዛዕባ ዘ፣ እንተ፣ እለ ከምቲ ትምህርቲ እዩ ዝምህር (ዘ ንሓደን ንብዙሓትን፣ እንተ ንሓደ ጥራይ፣ እለ ንብዙሓት ጥራይ)። ኣብ ናቱ ኣብነት እንተ ምስ ኣምላክ (ተባዕታይ ስም) ተቐጺሉ ኣሎ፣ ከምቲ ኣብ ትምህርቲ ምስ ኣብ ዘሎ፤ ክልቲኦም መጻሕፍቲ ሕጊ ብሓደን ብዙሕን እምበር ብተባዕታይን ኣንስተይትን ኣይገልጹዎን።",
+          "am": "ጎሐ ጽባሕ ዘቅኔም ስለ ዘ፣ እንተ፣ እለ እንደ ትምህርቱ ያስተምራል (ዘ ለአንድም ለብዙም፣ እንተ ለአንድ ብቻ፣ እለ ለብዙ ብቻ)። በራሱ ምሳሌ እንተ ከአምላክ (የወንድ ስም) ጋር ተቀጽሏል፣ ትምህርቱ ከኣብ ጋር እንዳደረገው፤ ሁለቱም መጻሕፍት ሕጉን በአንድና በብዙ እንጂ በወንድና በሴት አይገልጹትም።"
+        }
+      ]
+    },
+    {
+      "id": "gt-qitsil-tenabibo",
+      "after": "wusta-ze",
+      "title": "ተናበው ወሳይናበቡ",
+      "name": {
+        "en": "Which forms need a ዘርፍ and which do not",
+        "ti": "ዘርፍ ዘድልዮምን ዘየድልዮምን ቅርጽታት",
+        "am": "ዘርፍ የሚያስፈልጋቸውና የማያስፈልጋቸው መልኮች"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "This book sorts the ውስጠዘ words by one question: can the word describe a noun on its own, or only when it is read together (ተናበበ) with a ዘርፍ? Forms that have ዘ inside them (ውስጠዘ, ዘር ውስጠዘ, ባዕድ ቅጽል, ጥሬ ውስጠዘ, መድበል, ባዕድ ዘር ውስጠ ዘር) can do both. Forms with no ዘ inside (ነባር, ጥሬ ምዕላድ, ጥሬ ዘር, ምዕላድ, ዘመድ ዘር, ባዕድ ከምዕላድ, ባዕድ ዘር) describe a noun only in a ዘርፍ pair. This is the reason behind the lesson's rule that a ጥሬ ቅጽል must take a ዘርፍ.",
+          "ti": "እዚ መጽሓፍ ንውስጠዘ ቃላት ብሓደ ሕቶ ይመቕሎም፤ እቲ ቃል በይኑ ንስም ክገልጽ ይኽእል ድዩ፣ ወይስ ምስ ዘርፍ ተናቢቡ ጥራይ? ዘ ኣብ ውሽጦም ዘለዎም (ውስጠዘ፣ ዘር ውስጠዘ፣ ባዕድ ቅጽል፣ ጥሬ ውስጠዘ፣ መድበል፣ ባዕድ ዘር ውስጠ ዘር) ተናቢቦም'ውን ከይተናበቡ'ውን ይቅጸሉ። ዘ ኣብ ውሽጦም ዘይብሎም (ነባር፣ ጥሬ ምዕላድ፣ ጥሬ ዘር፣ ምዕላድ፣ ዘመድ ዘር፣ ባዕድ ከምዕላድ፣ ባዕድ ዘር) ግን ብዘርፍ ተናቢቦም ጥራይ ይቅጸሉ። እዚ እዩ ምኽንያት እቲ ኣብ ትምህርቲ ዘሎ 'ጥሬ ቅጽል ብዘይ ዘርፍ ኣይቅጸልን' ዝብል ሕጊ።",
+          "am": "ይህ መጽሐፍ ውስጠዘ ቃላትን በአንድ ጥያቄ ይለያቸዋል፤ ቃሉ ብቻውን ስምን ሊገልጽ ይችላል ወይስ ከዘርፍ ጋር ተናቦ ብቻ? ዘ በውስጣቸው ያለ (ውስጠዘ፣ ዘር ውስጠዘ፣ ባዕድ ቅጽል፣ ጥሬ ውስጠዘ፣ መድበል፣ ባዕድ ዘር ውስጠ ዘር) ተናበውም ሳይናበቡም ይቀጸላሉ። ዘ በውስጣቸው የሌለ (ነባር፣ ጥሬ ምዕላድ፣ ጥሬ ዘር፣ ምዕላድ፣ ዘመድ ዘር፣ ባዕድ ከምዕላድ፣ ባዕድ ዘር) ግን በዘርፍ ተናበው ብቻ ይቀጸላሉ። በትምህርቱ ያለው 'ጥሬ ቅጽል ያለ ዘርፍ አይቀጸልም' የሚለው ሕግ ምክንያቱ ይህ ነው።"
+        },
+        {
+          "type": "book",
+          "page": 115,
+          "text": "እነዚህ መቀጸላቸው በውስጣቸው ‹‹ዘ›› ስላለ ነው፡፡"
+        },
+        {
+          "type": "examples",
+          "page": 115,
+          "items": [
+            {
+              "printed": "መሐሪ አምላክ",
+              "page": 115,
+              "en": "God who is merciful (alone)",
+              "am": "ይቅር የሚል (የሚምር) የሆነ አምላክ"
+            },
+            {
+              "printed": "መበስር ገብርኤል",
+              "page": 115,
+              "en": "Gabriel who brought the good news (alone)",
+              "am": "ያበሰረ የሆነ ገብርኤል"
+            },
+            {
+              "printed": "መበስረ ማርያም ገብርኤል",
+              "page": 115,
+              "en": "Gabriel, the one who brought the news to Mary (in a ዘርፍ pair)",
+              "am": "የማርያም አብሳሪ የሆነ ገብርኤል"
+            },
+            {
+              "printed": "ዐበይት ነቢያት",
+              "page": 115,
+              "en": "the great prophets",
+              "am": "ከፍ ከፍ ያሉ (ታላላቅ) የሆኑ ነቢያት"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Now the forms with no ዘ inside: ግብረ and ሐራ cannot describe a noun alone; read with their ዘርፍ they can.",
+          "ti": "ሕጂ ዘ ኣብ ውሽጦም ዘይብሎም፤ ግብረ፣ ሐራ በይኖም ንስም ክገልጹ ኣይኽእሉን፣ ምስ ዘርፎም ተናቢቦም ግን ይኽእሉ።",
+          "am": "አሁን ዘ በውስጣቸው የሌለ፤ ግብረ፣ ሐራ ብቻቸውን ስምን መግለጽ አይችሉም፣ ከዘርፋቸው ጋር ተናበው ግን ይችላሉ።"
+        },
+        {
+          "type": "examples",
+          "page": 115,
+          "items": [
+            {
+              "printed": "አዳም ግብረ አምላክ",
+              "page": 115,
+              "en": "Adam, God's creature",
+              "am": "የአምላክ ፍጡር የሆነ አዳም"
+            },
+            {
+              "printed": "ገብርኤል ሐራ ሰማይ",
+              "page": 115,
+              "en": "Gabriel, soldier of heaven",
+              "am": "የሰማይ ጭፍራ የሆነ ገብርኤል"
+            }
+          ]
+        },
+        {
+          "type": "book",
+          "page": 116,
+          "text": "የተቀብዖ ስም ዘርፍ ሳይዝ ለተጸውዖ ስም መቀጸሉ ውስጠዘነት ስላለው ነው።"
+        },
+        {
+          "type": "text",
+          "en": "A title of anointing (ተቀብዖ ስም) joins a personal name without any ዘርፍ, because it too has ዘ inside: ክርስቶስ 'the Anointed' in ኢየሱስ ክርስቶስ, ጴጥሮስ 'the rock-like' in ስምዖን ጴጥሮስ. (The OCR reads ከርስቶስ here; the page itself has ክርስቶስ.)",
+          "ti": "ስም ቅብኣት (ተቀብዖ ስም) ብዘይ ዘርፍ ንስም ተጸውዖ ይቅጸል፣ ንሱ'ውን ዘ ኣብ ውሽጡ ስለዘለዎ፤ ኣብ ኢየሱስ ክርስቶስ 'ክርስቶስ' (ቅቡእ)፣ ኣብ ስምዖን ጴጥሮስ 'ጴጥሮስ' (ከም ከውሒ)።",
+          "am": "የቅብዓት ስም (ተቀብዖ ስም) ያለ ዘርፍ ለተጸውዖ ስም ይቀጸላል፣ እርሱም ዘ በውስጡ ስላለ፤ በኢየሱስ ክርስቶስ 'ክርስቶስ' (ቅቡዕ)፣ በስምዖን ጴጥሮስ 'ጴጥሮስ' (ዐለታዊ)።"
+        }
+      ]
+    },
+    {
+      "id": "gt-qitsil-kinds",
+      "title": "ካልኣት ዓይነታት ቅጽል",
+      "name": {
+        "en": "Twelve more names for a ቅጽል",
+        "ti": "ካልኦት ዓሰርተው ክልተ ኣስማት ቅጽል",
+        "am": "ሌሎች ዐሥራ ሁለት የቅጽል ስሞች"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 116,
+          "text": "ሌሎች የቅጽል አይነቶች"
+        },
+        {
+          "type": "text",
+          "en": "Beyond the two main kinds, the book names a ቅጽል by what it is made of (origin word, doer-noun, question word, pointing word, number) and by how it sits in the line (two joined by ወ, mixed, set in the middle, with ዘ dropped, in a row) and by meaning (true of all, true of some). Knowing these names helps you say exactly what a ቅጽል is doing when you explain a ቅኔ.",
+          "ti": "ብዘይካ እቶም ክልተ ዓበይቲ ዓይነታት፣ እቲ መጽሓፍ ንቅጽል ብዝተሰርሓሉ (ወገን፣ መስም፣ ናይ ሕቶ ቃል፣ መመልከቲ፣ ኣኃዝ)፣ ብኣቀማምጣኡ ኣብ መስመር (ብወ ዝተኣሳሰሩ፣ ዝተሓወሱ፣ ኣብ ማእከል ዝኣተዉ፣ ዘ ዝተረስዖም፣ ብተርታ) ከምኡ'ውን ብትርጉሙ (ንኹሉ ዝሰማማዕ፣ ንገሊኡ ጥራይ) ይሰምዮ። እዞም ኣስማት ቅኔ ክትፈትሕ ከለኻ እቲ ቅጽል እንታይ ይገብር ከም ዘሎ ብልክዕ ክትዛረብ ይሕግዙኻ።",
+          "am": "ከሁለቱ ዋና ዓይነቶች ሌላ፣ መጽሐፉ ቅጽልን በተሠራበት ነገር (ወገን፣ መስም፣ የጥያቄ ቃል፣ አመልካች፣ አኃዝ)፣ በስንኙ ውስጥ ባለው አቀማመጥ (በወ የተያያዙ፣ የተቀላቀሉ፣ መካከል የገቡ፣ ዘ የተረሳባቸው፣ በተርታ) እና በትርጉሙ (ለሁሉ የሚስማማ፣ ለአንዳንዱ ብቻ) ይሰይመዋል። እነዚህ ስሞች ቅኔ ስትፈታ ቅጽሉ ምን እየሠራ እንደሆነ በትክክል እንድትናገር ይረዱሃል።"
+        },
+        {
+          "type": "table",
+          "page": 116,
+          "quote": [
+            0
+          ],
+          "columns": [
+            "",
+            {
+              "en": "What it is",
+              "ti": "እንታይ እዩ",
+              "am": "ምንድን ነው"
+            }
+          ],
+          "rows": [
+            [
+              "ወገን ቅጽል",
+              {
+                "en": "origin or people",
+                "ti": "ወገን",
+                "am": "ወገን"
+              }
+            ],
+            [
+              "መስም ቅጽል",
+              {
+                "en": "a doer-noun (መ-)",
+                "ti": "መስም",
+                "am": "መስም"
+              }
+            ],
+            [
+              "ንዑስ ቅጽል",
+              {
+                "en": "a question word",
+                "ti": "ናይ ሕቶ ቃል",
+                "am": "የጥያቄ ቃል"
+              }
+            ],
+            [
+              "ደቂቅ ቅጽል",
+              {
+                "en": "a pointing word",
+                "ti": "መመልከቲ ቃል",
+                "am": "አመልካች ቃል"
+              }
+            ],
+            [
+              "አኃዝ ቅጽል",
+              {
+                "en": "a number",
+                "ti": "ኣኃዝ",
+                "am": "አኃዝ"
+              }
+            ],
+            [
+              "መንታ ቅጽል",
+              {
+                "en": "two of the same kind joined by ወ",
+                "ti": "ክልተ ተመሳሰልቲ ብወ ዝተኣሳሰሩ",
+                "am": "ሁለት ተመሳሳዮች በወ የተያያዙ"
+              }
+            ],
+            [
+              "ክብ ቅጽል",
+              {
+                "en": "one ግልጠዘ and one ውስጠዘ",
+                "ti": "ሓደ ግልጠዘን ሓደ ውስጠዘን",
+                "am": "አንድ ግልጠዘና አንድ ውስጠዘ"
+              }
+            ],
+            [
+              "ማኅፀን ቅጽል",
+              {
+                "en": "set between two things compared",
+                "ti": "ኣብ መንጎ ክልተ ዝመሳሰሉ",
+                "am": "በሁለት በሚመሳሰሉ መካከል"
+              }
+            ],
+            [
+              "ዘ ተረሳ ቅጽል",
+              {
+                "en": "ግልጠዘ with its ዘ left out",
+                "ti": "ግልጠዘ ዘ ዝተረስዖ",
+                "am": "ግልጠዘ ዘ የተረሳበት"
+              }
+            ],
+            [
+              "ጉንዳን ቅጽል",
+              {
+                "en": "ግልጠዘ and ውስጠዘ in a row on one noun",
+                "ti": "ግልጠዘን ውስጠዘን ብተርታ",
+                "am": "ግልጠዘና ውስጠዘ በተርታ"
+              }
+            ],
+            [
+              "ዐቢይ ቅጽል",
+              {
+                "en": "true of every member of the class",
+                "ti": "ንኹሉ ዝሰማማዕ",
+                "am": "ለሁሉም የሚስማማ"
+              }
+            ],
+            [
+              "ንዑስ ቅጽል",
+              {
+                "en": "true of only some",
+                "ti": "ንገሊኦም ጥራይ",
+                "am": "ለአንዳንዶቹ ብቻ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "page": 116,
+          "items": [
+            {
+              "printed": "አቤሜሌክ ኢትዮጵያዊ",
+              "page": 116,
+              "en": "Abimelech the Ethiopian",
+              "am": "ኢትዮጵያዊ የሆነ አቤሜሌክ"
+            },
+            {
+              "printed": "ዳዊት መዘምር",
+              "page": 116,
+              "en": "David the singer",
+              "am": "ዘማሪ የሆነ ዳዊት"
+            },
+            {
+              "printed": "አይ ልሳን ወአይ ነቢብ",
+              "page": 116,
+              "en": "what a tongue, what speech!"
+            },
+            {
+              "printed": "ውእቱ ሚካኤል",
+              "page": 116,
+              "en": "that Michael"
+            },
+            {
+              "printed": "ሠለስቱ ደቂቅ",
+              "page": 116,
+              "en": "the three children"
+            },
+            {
+              "printed": "ዘአምነ ወዘተጠምቀ ብእሲ ይድኅን",
+              "page": 117,
+              "en": "the man who believed and was baptised will be saved",
+              "am": "ያመነና የተጠመቀ ሰው ይድናል"
+            },
+            {
+              "printed": "ዘኢያስተርኢ",
+              "page": 117,
+              "en": "(ልዑል … ዘኢያስተርኢ) the Most High … who is not seen"
+            },
+            {
+              "printed": "ጊዮርጊስ ቅዱስ ሐራ ተመትሮ ንጉሥ",
+              "page": 117,
+              "en": "George, the holy soldier of the King of martyrdom"
+            },
+            {
+              "printed": "ገብረ ሰማየ ወምድረ አምላክ",
+              "page": 117,
+              "en": "God who made heaven and earth"
+            },
+            {
+              "printed": "አርዑተ ስቃይ ዘፆረ",
+              "page": 117,
+              "en": "(ጊዮርጊስ … ኃያል …) who bore the yoke of suffering"
+            },
+            {
+              "printed": "መዋቲ ሰብእ",
+              "page": 117,
+              "en": "mortal man (every man dies)",
+              "am": "ሟች የሆነ ሰው"
+            },
+            {
+              "printed": "ሐጺር ብእሲ",
+              "page": 117,
+              "en": "a short man (some are tall)",
+              "am": "አጭር የሆነ ሰው"
+            }
+          ]
+        },
+        {
+          "type": "book",
+          "page": 117,
+          "text": "በወ ሳይጫፈር ሁለት ግልጠዘ ወይም ሁለት ውስጠዘ ለአንድ ባለቤት መቀጸል አይቻልም።"
+        },
+        {
+          "type": "text",
+          "en": "A rule for writing ቅኔ: two ግልጠዘ or two ውስጠዘ on one noun must be tied with ወ (መንታ ቅጽል). One of each may stand together without ወ (ክብ ቅጽል), as in ልዑል … ዘኢያስተርኢ 'the Most High who is not seen'.",
+          "ti": "ሕጊ ኣጸሓሕፋ ቅኔ፤ ክልተ ግልጠዘ ወይ ክልተ ውስጠዘ ንሓደ ባለቤት እንተተቐጽሉ ብወ ክተኣሳሰሩ ኣለዎም (መንታ ቅጽል)። ሓደ ካብ ነፍሲ ወከፍ ግን ብዘይ ወ ክቅጸሉ ይኽእሉ (ክብ ቅጽል)፤ ከም 'ልዑል … ዘኢያስተርኢ'።",
+          "am": "የቅኔ አጻጻፍ ሕግ፤ ሁለት ግልጠዘ ወይም ሁለት ውስጠዘ ለአንድ ባለቤት ሲቀጸሉ በወ መያያዝ አለባቸው (መንታ ቅጽል)። ከእያንዳንዱ አንድ አንድ ግን ያለ ወ ሊቀጸሉ ይችላሉ (ክብ ቅጽል)፤ እንደ 'ልዑል … ዘኢያስተርኢ'።"
+        },
+        {
+          "type": "note",
+          "en": "The name ንዑስ ቅጽል is used twice on these pages: for a question word like አይ (p.116) and for a describer true of only some, like ሐጺር (p.117). The lesson puts አይ, ዝንቱ and ኲሉ together as ጨበጣ or ደቂቅ ቅጽል, while this book splits them into ንዑስ (አይ) and ደቂቅ (ውእቱ, ዝኩ). Both views are given here side by side.",
+          "ti": "ስም 'ንዑስ ቅጽል' ኣብዘን ገጻት ክልተ ግዜ ይመጽእ፤ ንናይ ሕቶ ቃል ከም አይ (ገ.116)፣ ንገሊኡ ጥራይ ዝሰማማዕ ገላጺ ድማ ከም ሐጺር (ገ.117)። እቲ ትምህርቲ አይ፣ ዝንቱ፣ ኲሉ ብሓደ ጨበጣ ወይ ደቂቅ ቅጽል ይብሎም፣ እዚ መጽሓፍ ግን ናብ ንዑስ (አይ) ን ደቂቅ (ውእቱ፣ ዝኩ) ይመቕሎም። ክልቲኡ ርእይቶ ጎኒ ንጎኒ ቐሪቡ ኣሎ።",
+          "am": "'ንዑስ ቅጽል' የሚለው ስም በእነዚህ ገጾች ሁለት ጊዜ ይመጣል፤ ለጥያቄ ቃል እንደ አይ (ገ.116)፣ ለአንዳንዱ ብቻ ለሚስማማ ገላጭ ደግሞ እንደ ሐጺር (ገ.117)። ትምህርቱ አይ፣ ዝንቱ፣ ኲሉን በአንድ ጨበጣ ወይም ደቂቅ ቅጽል ይላቸዋል፤ ይህ መጽሐፍ ግን ወደ ንዑስ (አይ) እና ደቂቅ (ውእቱ፣ ዝኩ) ይከፍላቸዋል። ሁለቱም አስተያየቶች ጎን ለጎን ቀርበዋል።",
+          "question": true
+        },
+        {
+          "type": "note",
+          "en": "Ask your teacher: the book says ደቂቅ and ንዑስ ቅጽል (ውእቱ, አይ) are joined ወደፊት, not ወደኋላ. Which direction is meant, and why?",
+          "ti": "መምህርካ ሕተት፤ እቲ መጽሓፍ ደቂቅን ንዑስን ቅጽል (ውእቱ፣ አይ) ወደፊት እምበር ወደኋላ ኣይቅጸሉን ይብል። እዚ ናበየናይ ኣንፈት እዩ፣ ስለምንታይከ?",
+          "am": "መምህርህን ጠይቅ፤ መጽሐፉ ደቂቅና ንዑስ ቅጽል (ውእቱ፣ አይ) ወደፊት እንጂ ወደኋላ አይቀጸሉም ይላል። የትኛው አቅጣጫ ነው፣ ለምንስ?",
+          "ask": true
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-qitsil-1: p.116 OCR numbers the list ፩, (none), ፫, ፬, ፭, ፯ and p.117 ፯ again; the image shows ፪ before መስም ቅጽል and seems to show ፮ for መንታ ቅጽል. Please confirm the numbering. [image check, Dec 25: p116 numbers ፩, ፪ (መስም), ፫, ፬, ፭, ፮ (መንታ); p117 continues ፯ ክብ, ፰ ... ፲፪. Numbering is regular.]",
+    "gt-qitsil-2: p.116 መስም ቅጽል, I read it as the doer-noun (መ-) describer (መዘምር); please confirm what መስም means here.",
+    "gt-qitsil-3: p.114 ዘተከለለ ከሳዶ ጊዮርጊስ and p.117 አምላከ ዘኢያስተርኢ / ኢየሱስ ከርስቶስ: the OCR vowels (ከሳዶ/ክሳዶ, አምላከ/አምላክ, ከርስቶስ) could not be confirmed from the photo, so these were not quoted whole. [image check, Dec 25: p117 prints አምላክ ዘኢያስተርኢ (ክ, not ከ); p116 prints ከርስቶስ as OCR has it (author's spelling).]",
+    "gt-qitsil-4: p.117 ዘ ተረሳ ቅጽል is also called እርጉዝ ቅጽል while the next ጉንዳን and earlier ማኅፀን use other names; is እርጉዝ a second name of ዘ ተረሳ, as the text reads? [image check, Dec 25: Image indeed reads ግልጠዘ ያለ “ዘ” ሲቀጸል እርጉዝ ቅጽል ይባላል። ይህም “ዘ” ተረሳ በመባል ይታወቃል — both names given as printed.]"
+  ],
+  "glossary": [
+    {
+      "id": "qitsil",
+      "agrees": true,
+      "note": "ጎሐ ጽባሕ ዘቅኔ: a ቅጽል is a describer; test: the rendering needs 'የሆነ'."
+    },
+    {
+      "id": "wegen-qitsil",
+      "agrees": true,
+      "note": "Same term, example አቤሜሌክ ኢትዮጵያዊ (p.116)."
+    }
+  ]
+}

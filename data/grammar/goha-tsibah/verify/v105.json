@@ -1,0 +1,22 @@
+{"corrections":[
+{"page":105,"old":"ዘ ዘርፍ ኢያያዥ","new":"ዘ ዘርፍ አያያዥ","why":"image: አያያዥ"},
+{"page":105,"old":"(ከብዙ ወደ አንድ\n","new":"(ከብዙ ወደ አንድ)\n","why":"closing bracket printed"},
+{"page":106,"old":"ልገተ እርድእተ ቅኔ","new":"ልገተ አርድእተ ቅኔ","why":"image: አርድእተ"},
+{"page":107,"old":"ንቡረ አምላከ ብሎ","new":"ንቡረ አምላክ ብሎ","why":"image: sadis ክ"},
+{"page":107,"old":"ለአምላከ የተወደደ","new":"ለአምላክ የተወደደ","why":"image: ክ"},
+{"page":107,"old":"ሐዋሬ አምላከ - ወደ አምላከ የሄደ","new":"ሐዋሬ አምላክ - ወደ አምላክ የሄደ","why":"image: ክ twice"},
+{"page":109,"old":"ገባኤ፣ገባሬ - አ","new":"ገባኤ፣ገባሬ","why":"stray OCR noise"},
+{"page":109,"old":"ወላዲቱ፣መካ\n","new":"ወላዲቱ፣መካኑ\n","why":"image: መካኑ"}
+],
+"quotes_ok":17,"quotes_fixed_by_corrections":1,"quotes_wrong_other":[],
+"answers":[
+{"question":"p106 ልገተ/ልገት እለ ቅኔ አርድእት","finding":"image prints ልገት እለ ቅኔ አርድእት (sadis ት), as OCR has"},
+{"question":"p107 heading '5 ሌሎች የዘርፍ አይነቶች'","finding":"image indeed prints 5 (author numbering)"},
+{"question":"p108 ፯ መንታ ዘርፍ ends 'መከዳ ዘርፍ ይባላል'","finding":"image really prints መከዳ: author slip, not OCR"},
+{"question":"p107 ንቡረ አምላከ","finding":"image shows ንቡረ አምላክ (sadis)"}
+],
+"unreadable":[
+{"page":105,"what":"ink blot over 'እለ ጻድቅ ፍካሬያት - የጻድቅ ትርጒሞች' and 'ዘርፍ ደፊ' in the ሙያ line (OCR ^ኀድቅ, ፪)"},
+{"page":105,"what":"'እለ ዳድቃን' last list line: ዳ vs ጻ unclear"},
+{"page":109,"what":"example words ሔኔሌዎቱ, ሜላኒ፣ዳሂ፣ሜፌቲ, ቢዖላ not clear enough to confirm"}
+]}

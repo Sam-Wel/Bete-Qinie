@@ -1,0 +1,174 @@
+{
+  "lesson": "na-sile",
+  "sections": [
+    {
+      "id": "gt-na-sile-classes",
+      "after": "na",
+      "title": "ዐቢይ አገባብ ና ደቂቅ አገባብ",
+      "name": {
+        "en": "Big and small particles (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "ዓበይትን ደቀቕትን ኣገባባት (ጎሐ ጽባሕ ዘቅኔ)",
+        "am": "ዐበይትና ደቂቅ አገባቦች (ጎሐ ጽባሕ ዘቅኔ)"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 93,
+          "text": "አገባባት በ፫ት ዋና ዋና ምድብ ይመደባሉ። እነርሱም ዐቢይ አገባብ ፣ ንዑስ አገባብና ደቂቅ አገባብ ናቸው።"
+        },
+        {
+          "type": "text",
+          "en": "This lesson sorts particles by the Amharic word they are read with (‘ና’, ‘ስለ’). ጎሐ ጽባሕ ዘቅኔ adds a second way to sort them: by what they do to the verb. A ዐቢይ አገባብ 'big particle' falls on a verb and stops it from being the binder (ማሠሪያ) of the sentence; a ደቂቅ አገባብ 'small particle' can stand before a word and the verb still binds. (The third class, ንዑስ አገባብ, covers words like እንቋዕ 'welcome!' that colour a verb and never stop it.)\n\nAlmost every particle of this lesson is in the book's ዐቢይ list: እስመ, አኮኑ, አምጣነ, and of the ‘ስለ’ particles በእንተ, በይነ, እንበይነ, ህየንተ, ተውላጠ and ፍዳ. That is exactly why the verb after them is labelled አንቀ and not ማእ. ቤዛ and ዐስበ, on the other hand, are in its ደቂቅ list, which fits their use before a noun (ቤዛ ኣዳም).",
+          "ti": "እዚ ትምህርቲ ንኣገባባት ብዝትርጎምሉ ናይ ኣምሓርኛ ቃል (‘ና’፣ ‘ስለ’) ይመድቦም። ጎሐ ጽባሕ ዘቅኔ ካልእ መመደቢ ይውስኽ፤ ኣብ ግሲ ብዝገብርዎ። ዐቢይ ኣገባብ ኣብ ግሲ ወዲቑ ነቲ ግሲ ማሠሪያ ናይቲ ሓረግ ከይኸውን ይከልክሎ፤ ደቂቅ ኣገባብ ግና ቅድሚ ቃል ይኣቱ፣ እቲ ግሲ ድማ ገና ይኣስር። (እቲ ሳልሳይ ክፍሊ፣ ንዑስ ኣገባብ፣ ከም እንቋዕ ዝኣመሰሉ ንግሲ ዘድምቑ ግና ፈጺሞም ዘይከልክልዎ ቃላት እዩ።)\n\nዳርጋ ኩሎም ኣገባባት ናይዚ ትምህርቲ ኣብ ዝርዝር ዐቢይ ኣገባብ ናይቲ መጽሓፍ ኣለዉ፤ እስመ፣ አኮኑ፣ አምጣነ፣ ካብቶም ‘ስለ’ ዝኾኑ ድማ በእንተ፣ በይነ፣ እንበይነ፣ ህየንተ፣ ተውላጠን ፍዳን። ስለዚ እዩ እቲ ድሕሪኦም ዘሎ ግሲ 'ማእ' ዘይኮነስ 'አንቀ' ዝበሃል። ቤዛን ዐስበን ግና ኣብ ዝርዝር ደቂቅ ኣለዉ፤ እዚ ድማ ቅድሚ ስም ምእታዎም (ቤዛ ኣዳም) ይሰማማዕ።",
+          "am": "ይህ ትምህርት አገባቦችን በሚተረጎሙበት የአማርኛ ቃል (‘ና’፣ ‘ስለ’) ይመድባቸዋል። ጎሐ ጽባሕ ዘቅኔ ሌላ መመደቢያ ይጨምራል፤ በግሱ ላይ በሚሠሩት ሥራ። ዐቢይ አገባብ በግስ ላይ ወድቆ ግሱ የዓረፍተ ነገሩ ማሠሪያ እንዳይሆን ያደርገዋል፤ ደቂቅ አገባብ ግን ከቃል በፊት ይገባል፣ ግሱም አሁንም ያሥራል። (ሦስተኛው ክፍል፣ ንዑስ አገባብ፣ እንደ እንቋዕ ያሉ ግሱን የሚያጎላምሱ እንጂ ፈጽሞ የማያስቀሩ ቃላት ናቸው።)\n\nየዚህ ትምህርት አገባቦች ከሞላ ጎደል በመጽሐፉ የዐቢይ አገባብ ዝርዝር ውስጥ አሉ፤ እስመ፣ አኮኑ፣ አምጣነ፣ ከ‘ስለ’ዎቹ ደግሞ በእንተ፣ በይነ፣ እንበይነ፣ ህየንተ፣ ተውላጠና ፍዳ። ከእነርሱ በኋላ ያለው ግስ 'ማእ' ሳይሆን 'አንቀ' የሚባለው ለዚህ ነው። ቤዛና ዐስበ ግን በደቂቅ ዝርዝር ውስጥ ናቸው፤ ይህም ከስም በፊት መግባታቸውን (ቤዛ ኣዳም) ይስማማል።"
+        },
+        {
+          "type": "examples",
+          "page": 93,
+          "items": [
+            {
+              "printed": "እስመ በልዐ ጸግበ",
+              "page": 93,
+              "am": "በልቷልና ጠገበ",
+              "en": "For he ate, he was full. እስመ keeps በልዐ from binding; ጸግበ binds, so እስመ is a ዐቢይ አገባብ."
+            },
+            {
+              "printed": "በከነፈ ነፋስ ይሠርር",
+              "page": 94,
+              "am": "በነፋስ ክንፍ ይበራል።",
+              "en": "He flies on the wings of the wind. በ does not stop ይሠርር from binding, so በ is a ደቂቅ አገባብ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gt-na-sile-muya",
+      "title": "የአገባባት ፍችና ሙያ",
+      "name": {
+        "en": "Reading and role of these particles (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "ትርጉምን ሙያን ናይዞም ኣገባባት (ጎሐ ጽባሕ ዘቅኔ)",
+        "am": "የእነዚህ አገባቦች ፍችና ሙያ (ጎሐ ጽባሕ ዘቅኔ)"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "The book then gives a table of each particle with its Amharic reading (ፍቺ) and its ሙያ, the role it plays in a ቅኔ. For this lesson's particles it agrees on the readings and adds the role names. እስመ, አምጣነ and አኮኑ, read ‘ና’, are አስረጅ 'explainers': they give the reason, the same አስ the lesson's labels use. ወ read ‘ና’ 'and' is an አጫፋሪ 'one that joins in, chimes with'.",
+          "ti": "ድሕሪኡ እቲ መጽሓፍ ነፍሲ ወከፍ ኣገባብ ምስ ናይ ኣምሓርኛ ትርጉሙ (ፍቺ)ን ኣብ ቅኔ ዘለዎ ሙያን ዘርኢ ሰንጠረዥ ይህብ። ንኣገባባት ናይዚ ትምህርቲ ኣብ ትርጉም ይሰማማዕ፣ ኣስማት ሙያ ድማ ይውስኽ። እስመ፣ አምጣነን አኮኑን ብ‘ና’ ዝትርጎሙ አስረጅ እዮም፤ ምኽንያት ይህቡ፣ እዚ ድማ እቲ ኣብ ምልክታት ትምህርቲ ዘሎ 'አስ' እዩ። ወ ብ‘ና’ ('ን') ክትርጎም ከሎ አጫፋሪ እዩ፤ ዘሰንይ፣ ዘራኽብ።",
+          "am": "ከዚያም መጽሐፉ እያንዳንዱን አገባብ ከአማርኛ ፍቺውና በቅኔ ውስጥ ካለው ሙያ ጋር የሚያሳይ ሠንጠረዥ ይሰጣል። ለዚህ ትምህርት አገባቦች በፍቺው ይስማማል፣ የሙያ ስሞችንም ይጨምራል። በ‘ና’ የሚተረጎሙት እስመ፣ አምጣነና አኮኑ አስረጅ ናቸው፤ ምክንያት ይሰጣሉ፤ ይህም በትምህርቱ ምልክቶች ያለው 'አስ' ነው። ወ በ‘ና’ ('እና') ሲተረጎም አጫፋሪ ነው፤ የሚያጅብ፣ የሚያያይዝ።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Particle",
+              "ti": "ኣገባብ",
+              "am": "አገባብ"
+            },
+            "ፍቺ",
+            {
+              "en": "ሙያ (role)",
+              "ti": "ሙያ",
+              "am": "ሙያ"
+            }
+          ],
+          "quote": [
+            1,
+            2
+          ],
+          "pages": [
+            96,
+            98,
+            99
+          ],
+          "rows": [
+            [
+              "እስመ",
+              "ና",
+              "አስረጅ"
+            ],
+            [
+              "አምጣነ",
+              "ና",
+              "አስረጅ"
+            ],
+            [
+              "አኮኑ",
+              "ና",
+              "አስረጅ"
+            ],
+            [
+              "ወ",
+              "ና",
+              "አጫፋሪ"
+            ],
+            [
+              "ዐስበ፣ በእንተ፣ ህየንተ፣ በይነ + ዘ",
+              "ስለ",
+              "ማንጸሪያ"
+            ],
+            [
+              "ተውላጠ፣ ፍዳ፣ ቤዛ (before a noun)",
+              "ስለ",
+              "አስፈች"
+            ]
+          ]
+        },
+        {
+          "type": "book",
+          "page": 99,
+          "text": "ማንጸሪያ - አገባቡ አንቀጹን(ግሡን) እንዳያሥር ሲያደርግ የሚሰጠው ሙያ ነው"
+        },
+        {
+          "type": "book",
+          "page": 99,
+          "text": "አስፈች - አገባቡ ከሰዋስው ላይ ሲወድቅ"
+        },
+        {
+          "type": "book",
+          "page": 99,
+          "text": "ዐስበ፣በእንተ፣ህየንተና በይነ - “ዘ”ን በር ከፋች ይዘው ግሱ እንዳያሥር"
+        },
+        {
+          "type": "text",
+          "en": "So the book has two roles where the lesson has one reading ‘ስለ’. When the particle takes ዘ and falls on a verb (ህየንተ ዘነሥአ 'because he took'), it stops that verb from binding, and its role is ማንጸሪያ; the ዘ is its በር ከፋች 'door-opener', as in the lesson. When it falls on a plain word (ሰዋስው), a noun with no verb to stop, its role is አስፈች.",
+          "ti": "ስለዚ እቲ ትምህርቲ ሓደ ትርጉም ‘ስለ’ ኣብ ዝህበሉ፣ እቲ መጽሓፍ ክልተ ሙያ ይፈልጥ። እቲ ኣገባብ ዘ ሒዙ ኣብ ግሲ ምስ ዝወድቕ (ህየንተ ዘነሥአ 'ስለ ዝወሰደ')፣ ነቲ ግሲ ከይኣስር ይገብሮ፣ ሙያኡ ድማ ማንጸሪያ እዩ፤ እቲ ዘ ድማ ከምቲ ኣብ ትምህርቲ ዘሎ በር ከፋች እዩ። ኣብ ልሙድ ቃል (ሰዋስው)፣ ማለት ዝኽልክሎ ግሲ ዘይብሉ ስም፣ ምስ ዝወድቕ ግና ሙያኡ አስፈች እዩ።",
+          "am": "ስለዚህ ትምህርቱ አንድ ፍቺ ‘ስለ’ በሚሰጥበት፣ መጽሐፉ ሁለት ሙያ ይለያል። አገባቡ ዘን ይዞ በግስ ላይ ሲወድቅ (ህየንተ ዘነሥአ 'ስለ ያዘ')፣ ግሱ እንዳያሥር ያደርገዋል፣ ሙያውም ማንጸሪያ ነው፤ ዘ ደግሞ እንደ ትምህርቱ በር ከፋች ነው። በተራ ቃል (ሰዋስው)፣ ማለትም የሚያስቀረው ግስ በሌለው ስም ላይ ሲወድቅ ግን ሙያው አስፈች ነው።"
+        },
+        {
+          "type": "examples",
+          "page": 99,
+          "items": [
+            {
+              "printed": "ህየንተ ዘነሥአ",
+              "page": 99,
+              "am": "ስለያዘ",
+              "en": "Because he took (it). ዘ is the በር ከፋች of ህየንተ."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "question": true,
+          "en": "The two books name the noun-governing ‘ስለ’ particles differently. The lesson's book labels ተውላጠ, ዐስብ, ቤዛ … before a noun መንጸ (መንጸርያ). ጎሐ ጽባሕ ዘቅኔ calls ተውላጠ/ፍዳ/ቤዛ there አስፈች, and keeps ማንጸሪያ for a particle that stops a verb (ዐስበ, በእንተ, ህየንተ, በይነ + ዘ). The lesson's book also puts ፍዳ with the ዘ-clause group, while ጎሐ ጽባሕ ዘቅኔ lists it beside ተውላጠ and ቤዛ. Both are shown here as each book has it.",
+          "ti": "ክልቲኦም መጻሕፍቲ ንስም ዝገዝኡ ‘ስለ’ ኣገባባት ብዝተፈለየ ስም ይጽውዕዎም። መጽሓፍ ናይቲ ትምህርቲ ንተውላጠ፣ ዐስብ፣ ቤዛ … ቅድሚ ስም 'መንጸ' (መንጸርያ) ይብሎም። ጎሐ ጽባሕ ዘቅኔ ግና ንተውላጠ/ፍዳ/ቤዛ ኣብኡ አስፈች ይብሎም፣ ማንጸሪያ ድማ ንግሲ ዝኽልክል ኣገባብ (ዐስበ፣ በእንተ፣ ህየንተ፣ በይነ + ዘ) ይገድፎ። መጽሓፍ ናይቲ ትምህርቲ ፍዳ ምስቶም ዘ ዝሕዙ የእትዎ፣ ጎሐ ጽባሕ ዘቅኔ ግና ምስ ተውላጠን ቤዛን ይዝርዝሮ። ኣብዚ ክልቲኡ ከምቲ ኣብ ነፍሲ ወከፍ መጽሓፍ ዘሎ ቀሪቡ ኣሎ።",
+          "am": "ሁለቱ መጻሕፍት ስምን የሚገዙትን የ‘ስለ’ አገባቦች በተለያየ ስም ይጠሯቸዋል። የትምህርቱ መጽሐፍ ተውላጠ፣ ዐስብ፣ ቤዛ … ከስም በፊት ሲገቡ 'መንጸ' (መንጸርያ) ይላቸዋል። ጎሐ ጽባሕ ዘቅኔ ግን ተውላጠ/ፍዳ/ቤዛን እዚያ አስፈች ይላቸዋል፤ ማንጸሪያን ደግሞ ግስን ለሚያስቀር አገባብ (ዐስበ፣ በእንተ፣ ህየንተ፣ በይነ + ዘ) ያስቀራል። የትምህርቱ መጽሐፍ ፍዳን ዘ ከሚይዙት ጋር ይመድበዋል፤ ጎሐ ጽባሕ ዘቅኔ ግን ከተውላጠና ከቤዛ ጋር ይዘረዝረዋል። እዚህ ሁለቱም እያንዳንዱ መጽሐፍ እንዳለው ቀርበዋል።"
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "Ask your teacher: in your school, is ቤዛ before a noun (ቤዛ ኣዳም) called መንጸርያ or አስፈች?",
+          "ti": "ንመምህርካ ሕተት፤ ኣብ ቤት ትምህርትኹም ቤዛ ቅድሚ ስም (ቤዛ ኣዳም) መንጸርያ ድዩ ዝበሃል ወይስ አስፈች?",
+          "am": "መምህርህን ጠይቅ፤ በእናንተ ጉባኤ ቤዛ ከስም በፊት (ቤዛ ኣዳም) መንጸርያ ነው የሚባለው ወይስ አስፈች?"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-na-sile-1: p93 OCR reads 'ወእንተ' in the ዐቢይ list; the image shows በእንተ. Not quoted. [image check, Dec 25: p93 image shows በእንተ (corrected)]",
+    "gt-na-sile-2: p96 OCR reads 'እምጣነ' and '[አኮኑ'; image shows አምጣነ, አኮኑ. p98 OCR 'ተውላጠ/ፍጻ/ቤዛ'; image ተውላጠ/ፍዳ/ቤዛ. Particle cells typed from the image, not quoted. [image check, Dec 25: p96 image: አምጣነ and አኮኑ (corrected). p98 image: ተውላጠ/ፍዳ/ቤዛ | ስለ | አስፈች (OCR text for p98 is empty, so no correction is possible there)]",
+    "gt-na-sile-3: p99 አስፈች definition: OCR '(አንቀጽ እንዲያሥር ሳያደርግ ሲቀር' vs image apparently 'እንዳያሥር', and the ዐስበ… line is cut at the binding (ሲያደር…); quoted only the safe part. [image check, Dec 25: p99 image really prints 'እንዲያሥር ሳያደርግ' in the አስፈች line (author's wording, OCR right); ዐስበ line is cut at binding: 'ሲያደር…']",
+    "gt-na-sile-4: the last row of the p97 table (several ስለ particles, ሙያ apparently አስፈች) is unreadable in the OCR and the photo is upside down/blurred; left out. [image check, Dec 25: p97 last row, partly readable: ዐስበ/በእንተ/ህየንተ/በ…ይነ (ይነ wraps to the next line) | ስለ | አስፈች; the first cell is blurred]",
+    "gt-na-sile-5: terminology differs: lesson's መንጸ (noun-governing ስለ particles) vs ጎሐ ጽባሕ ዘቅኔ አስፈች; ፍዳ grouped differently. Which should the app lead with?"
+  ]
+}

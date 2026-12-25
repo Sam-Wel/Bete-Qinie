@@ -1,0 +1,403 @@
+{
+  "lesson": "musha-zerf",
+  "sections": [
+    {
+      "id": "gt-zerf-four",
+      "after": "swallow",
+      "title": "ዘርፍ፤ በአራት መንገድ",
+      "name": {
+        "en": "ዘርፍ, the owner word: four ways to build it",
+        "ti": "ዘርፍ፤ ብኣርባዕተ መንገዲ ዝመጽእ",
+        "am": "ዘርፍ፤ በአራት መንገድ የሚመጣ"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 104,
+          "text": "ዘርፍ ባለቤትነትን (ባለንብረትነትን) አመልካች ነዉ። ይህም በፍቺ ውስጥ “የ” የሚል ፊደል ካለ የሚሰጥ ሙያ ነዉ።"
+        },
+        {
+          "type": "text",
+          "en": "Before the ሙሻ ዘርፍ, ጎሐ ጽባሕ ዘቅኔ teaches what a ዘርፍ is. A ዘርፍ is the owner (ባለንብረት) in an 'X of Y' phrase: whenever the Amharic rendering needs የ ('of'), the word that takes የ is the ዘርፍ, and the thing owned is the ንብረት. Ge'ez can build this in four ways:\n\n1. መናበብ (construct): the owned thing ends in -ኧ and is read straight on to the owner: ማዕጠንተ ወርቅ 'a censer of gold', በትረ አሮን 'the rod of Aaron'. Here ወርቅ and አሮን are the ዘርፍ.\n2. ዘርፍ አያያዥ (the joiner): a particle ለ, ዘ, እንተ or እለ stands between owned and owner, holding them together 'as glue holds paper to board': ፍካሬ ዘጻድቃን, ፍካሬሁ ለጻድቅ.\n3. ዘርፍ ደፊ (the one pushed forward): the particle and the owner come first, the owned thing last: ዘጻድቃን ፍካሬያት, ለጻድቅ ፍካሬሁ.\n4. ዘርፍ ጠምዛዥ (the twister): the particle goes inside an existing construct, as in ልገተ ዘቅኔ መርድእ (below).",
+          "ti": "ቅድሚ ሙሻ ዘርፍ፣ ጎሐ ጽባሕ ዘቅኔ ዘርፍ እንታይ ምዃኑ ይምህር። ዘርፍ ኣብ 'ናይ እገሌ እገሌ' ዝብል ሓረግ እቲ ዋና (ባለንብረት) እዩ፤ ኣብ ትርጉም ብኣምሓርኛ 'የ' ዘድሊ እንተኾይኑ፣ እቲ 'የ' ዝወስድ ቃል ዘርፍ እዩ፣ እቲ ዝውነን ድማ ንብረት። ግእዝ ነዚ ብኣርባዕተ መንገዲ ይሃንጾ፤\n\n፩. ብመናበብ፤ እቲ ንብረት ብ'-ኧ' ተዛዚሙ ምስቲ ዋና ተኣሳሲሩ ይንበብ፤ ማዕጠንተ ወርቅ 'ናይ ወርቂ ማዕጠንቲ'፣ በትረ አሮን 'በትሪ ኣሮን'። ኣብዚ ወርቅን አሮንን ዘርፍ እዮም።\n፪. ዘርፍ ኣያያዥ፤ ለ፣ ዘ፣ እንተ ወይ እለ ኣብ መንጎ ንብረትን ዋናን ኮይኖም ከም ኮላ ወረቐት ምስ ቦርድ ዘጣብቕ የተኣሳስርዎም፤ ፍካሬ ዘጻድቃን፣ ፍካሬሁ ለጻድቅ።\n፫. ዘርፍ ደፊ፤ እቲ ኣገባብን ዋናን ቀዲሞም፣ ንብረት ድሕሪኦም ይመጽእ፤ ዘጻድቃን ፍካሬያት፣ ለጻድቅ ፍካሬሁ።\n፬. ዘርፍ ጠምዛዥ፤ እቲ ኣገባብ ኣብ ማእከል ዝተናበበ ሓረግ ይኣቱ፤ ከም ልገተ ዘቅኔ መርድእ (ኣብ ታሕቲ)።",
+          "am": "ከሙሻ ዘርፍ በፊት ጎሐ ጽባሕ ዘቅኔ ዘርፍ ምን እንደሆነ ያስተምራል። ዘርፍ 'የእገሌ እገሌ' በሚል ሐረግ ውስጥ ባለንብረቱ ነው፤ በፍቺው 'የ' ካስፈለገ 'የ'ን የሚወስደው ቃል ዘርፍ ነው፣ የሚወረሰው ደግሞ ንብረት። ግእዝ ይህን በአራት መንገድ ይሠራዋል፤\n\n፩. በመናበብ፤ ንብረቱ በ'-ኧ' ጨርሶ ከባለንብረቱ ጋር ተናብቦ ይነበባል፤ ማዕጠንተ ወርቅ 'የወርቅ ማዕጠንት'፣ በትረ አሮን 'የአሮን በትር'። እዚህ ወርቅና አሮን ዘርፍ ናቸው።\n፪. ዘርፍ አያያዥ፤ ለ፣ ዘ፣ እንተ ወይም እለ በንብረትና በባለንብረት መካከል ገብተው ኮላ ወረቀትን ከቦርድ እንደሚያያይዝ ያያይዟቸዋል፤ ፍካሬ ዘጻድቃን፣ ፍካሬሁ ለጻድቅ።\n፫. ዘርፍ ደፊ፤ አገባቡና ባለንብረቱ ቀድመው ንብረቱ በኋላ ይመጣል፤ ዘጻድቃን ፍካሬያት፣ ለጻድቅ ፍካሬሁ።\n፬. ዘርፍ ጠምዛዥ፤ አገባቡ በተናበበው ሐረግ መካከል ይገባል፤ እንደ ልገተ ዘቅኔ መርድእ (ከታች)።"
+        },
+        {
+          "type": "text",
+          "en": "Which joiner for which number? The book says: ለ and ዘ join one to one, one to many, many to many and many to one; እንተ joins one to one and many to one; እለ joins one to many and many to many (that is, እለ is used when the owned thing is plural). It adds that ለ joins only with the possessive suffix on the owned thing (በዝርዝር: ፍካሬ-ሁ ለጻድቅ, 'his explanation, of the righteous'), while ዘ, እለ and እንተ join without it.",
+          "ti": "ኣየናይ ኣያያዥ ንኣየናይ ቁጽሪ፧ እቲ መጽሓፍ ይብል፤ ለን ዘን ካብ ሓደ ናብ ሓደ፣ ካብ ሓደ ናብ ብዙሕ፣ ካብ ብዙሕ ናብ ብዙሕን ካብ ብዙሕ ናብ ሓደን የተኣሳስሩ፤ እንተ ካብ ሓደ ናብ ሓደን ካብ ብዙሕ ናብ ሓደን፤ እለ ድማ ካብ ሓደ ናብ ብዙሕን ካብ ብዙሕ ናብ ብዙሕን (ማለት እቲ ንብረት ብዙሕ ክኸውን ከሎ)። ብተወሳኺ ለ ምስ ዝርዝር ጥራይ (ማለት ኣብቲ ንብረት መወከሲ ተጸጊዑ፤ ፍካሬ-ሁ ለጻድቅ) ከም እተተኣሳስር፣ ዘ፣ እለን እንተን ግን ብዘይ ዝርዝር ከም ዘተኣሳስሩ ይገልጽ።",
+          "am": "የትኛው አያያዥ ለየትኛው ቁጥር? መጽሐፉ እንዲህ ይላል፤ ለ እና ዘ ከአንድ ወደ አንድ፣ ከአንድ ወደ ብዙ፣ ከብዙ ወደ ብዙና ከብዙ ወደ አንድ ያያይዛሉ፤ እንተ ከአንድ ወደ አንድና ከብዙ ወደ አንድ፤ እለ ደግሞ ከአንድ ወደ ብዙና ከብዙ ወደ ብዙ (ንብረቱ ብዙ ሲሆን ማለት ነው)። ደግሞም ለ በዝርዝር ብቻ (በንብረቱ ላይ ተሳቢ ቅጥያ ተጨምሮ፤ ፍካሬ-ሁ ለጻድቅ) እንደምታያይዝ፣ ዘ፣ እለና እንተ ግን ሳይዘረዝሩ እንደሚያያይዙ ይናገራል።"
+        },
+        {
+          "type": "examples",
+          "page": 105,
+          "items": [
+            {
+              "lead": "ዘ -",
+              "printed": "ፍካሬ ዘጻድቃን",
+              "page": 105,
+              "am": "የጻድቃን ትርጒም",
+              "en": "the interpretation of the righteous (ዘ as joiner)"
+            },
+            {
+              "lead": "ለ -",
+              "printed": "ፍካሬሁ ለጻድቅ",
+              "page": 105,
+              "am": "የጻድቅ ትርጒሙ",
+              "en": "the righteous man's interpretation (ለ with the suffix -ሁ)"
+            },
+            {
+              "lead": "እንተ -",
+              "printed": "ፍካሬ እንተ ጻድቅ",
+              "page": 105,
+              "am": "የጻድቅ ትርጒም",
+              "en": "the interpretation of the righteous man (one to one)"
+            },
+            {
+              "lead": "እለ -",
+              "printed": "ፍካሬያት እለ ጻድቅ",
+              "page": 105,
+              "am": "የጻድቅ ትርጒሞች",
+              "en": "the interpretations of the righteous man (one to many)"
+            },
+            {
+              "lead": "ደፊ -",
+              "printed": "ዘጻድቃን ፍካሬያት",
+              "page": 105,
+              "en": "the interpretations of the righteous (ዘርፍ ደፊ: owner first)"
+            },
+            {
+              "lead": "ደፊ -",
+              "printed": "ለጻድቅ ፍካሬሁ",
+              "page": 105,
+              "am": "የጻድቅ ትርጒሙ",
+              "en": "the righteous man's interpretation (ዘርፍ ደፊ with ለ)"
+            },
+            {
+              "lead": "ደፊ -",
+              "printed": "እንተ ጻድቃን ፍካሬ",
+              "page": 105,
+              "am": "የጻድቃን ትርጒም",
+              "en": "the interpretation of the righteous (ዘርፍ ደፊ with እንተ)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "How the role is named (ሙያ አሰጣጥ): the particle is named with what it 'makes the phrase say'. ፍካሬ ዘጻድቃን is given as: ዘ is a ዘርፍ አያያዥ, and as joiner it makes it read ፍካሬ ጻድቃን. In ዘርፍ ደፊ the same: ዘ is ዘርፍ ደፊ, making it read ፍካሬ ጻድቃን. In other words, every joined form can be folded back into a plain construct, and naming that construct is how you prove the role.",
+          "ti": "ሙያ ኣሰጣጥ፤ እቲ ኣገባብ ምስቲ ነቲ ሓረግ 'ዘብሎ' ይስየም። ፍካሬ ዘጻድቃን ከምዚ ይወሃብ፤ ዘ ዘርፍ ኣያያዥ እያ፣ ኣያያዥነታ ድማ 'ፍካሬ ጻድቃን' እተብል። ኣብ ዘርፍ ደፊ'ውን ከምኡ፤ ዘ ዘርፍ ደፊ፣ ደፊነታ 'ፍካሬ ጻድቃን' እተብል። ብኻልእ ኣዘራርባ፣ ኩሉ ብኣገባብ ዝተኣሳሰረ ናብ ቀሊል መናበብ ክምለስ ይኽእል፣ ነቲ መናበብ ምጥቃስ ድማ እቲ ሙያ ዘረጋግጽ እዩ።",
+          "am": "የሙያ አሰጣጥ፤ አገባቡ ሐረጉን 'ከሚያሰኘው' ጋር ይጠራል። ፍካሬ ዘጻድቃን እንዲህ ይሰጣል፤ ዘ ዘርፍ አያያዥ፣ ዘርፍ አያያዥነቱ ፍካሬ ጻድቃን የሚያሰኝ። በዘርፍ ደፊም እንዲሁ፤ ዘ ዘርፍ ደፊ፣ ዘርፍ ደፊነቷ ፍካሬ ጻድቃን የምታሰኝ። በሌላ አነጋገር በአገባብ የተያያዘ ሁሉ ወደ ቀላል መናበብ ይመለሳል፤ ያንን መናበብ መጥራት ሙያውን ማረጋገጫ ነው።"
+        },
+        {
+          "type": "book",
+          "page": 106,
+          "text": "አገባቡ በተናበበዉ መካከል ሲገባ ነው። “ለ” ጠምዛዥ መሆን አትችልም። “እንተ” እና “እለ” ግን ይችላሉ።"
+        },
+        {
+          "type": "examples",
+          "page": 106,
+          "items": [
+            {
+              "printed": "ልገተ ዘቅኔ መርድእ",
+              "page": 106,
+              "am": "የቅኔ ተማሪ የተማሪ ጎጆ",
+              "en": "the hut of the student of ቅኔ"
+            },
+            {
+              "printed": "ልገተ ዘቅኔያት መርድእ",
+              "page": 106,
+              "am": "የቅኔያት ተማሪ የተማሪ ጎጆ",
+              "en": "the hut of the student of ቅኔs"
+            },
+            {
+              "printed": "ልገተ ዘቅኔ አርድእት",
+              "page": 106,
+              "am": "የቅኔ ተማሪዎች የተማሪዎች ጎጆ",
+              "en": "the hut of the students of ቅኔ"
+            },
+            {
+              "printed": "ልገተ እንተ ቅኔያት መርድእ",
+              "page": 106,
+              "am": "የቅኔያት ተማሪ የተማሪ ጎጆ",
+              "en": "the hut of the student of ቅኔs (with እንተ)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "How to read the twister: start from a double construct ልገተ መርድእ ቅኔ, 'the hut of the student of ቅኔ'. ዘርፍ ጠምዛዥ pulls the inner owner ቅኔ forward, puts the particle in front of it, and leaves the outer owner መርድእ outside, in the particle's old place: ልገተ ዘቅኔ መርድእ. So, as the book analyses it, ልገት is the property of መርድእ (owner 2), ዘ is the ዘርፍ ጠምዛዥ, and ቅኔ is the ዘርፍ of መርድእ (owner 1). Its role is given as: ዘ is ዘርፍ ጠምዛዥ, making it read ልገተ መርድእ ቅኔ. Only ዘ, እንተ and እለ can twist; ለ cannot.",
+          "ti": "ጠምዛዥ ብኸመይ ይንበብ፤ ካብ ድርብ መናበብ ጀምር፤ ልገተ መርድእ ቅኔ 'ናይ ተምሃራይ ቅኔ ጎጆ'። ዘርፍ ጠምዛዥ ነቲ ውሽጣዊ ዋና ቅኔ ናብ ቅድሚት የምጽኦ፣ ኣገባብ ቅድሚኡ የእቱ፣ ነቲ ደጋዊ ዋና መርድእ ድማ ኣብ ቦታ እቲ ኣገባብ ይገድፎ፤ ልገተ ዘቅኔ መርድእ። ስለዚ ከም ትንተና መጽሓፍ፣ ልገት ንብረት መርድእ (ባለንብረት ፪) እዩ፣ ዘ ዘርፍ ጠምዛዥ እያ፣ ቅኔ ድማ ዘርፍ መርድእ (ባለንብረት ፩) እዩ። ሙያኡ፤ ዘ ዘርፍ ጠምዛዥ፣ ጠምዛዥነታ 'ልገተ መርድእ ቅኔ' እተብል። ዘ፣ እንተን እለን ጥራይ ይጥምዝዙ፤ ለ ኣይትኽእልን።",
+          "am": "ጠምዛዥን እንዴት ማንበብ፤ ከድርብ መናበብ ጀምር፤ ልገተ መርድእ ቅኔ 'የቅኔ ተማሪ ጎጆ'። ዘርፍ ጠምዛዥ ውስጠኛውን ባለንብረት ቅኔን ወደ ፊት አውጥቶ አገባቡን ከፊቱ ያስገባል፤ ውጪኛውን ባለንብረት መርድእን አገባቡ በነበረበት ይተወዋል፤ ልገተ ዘቅኔ መርድእ። ስለዚህ መጽሐፉ እንደሚተነትነው ልገት የመርድእ (ባለንብረት ፪) ንብረት፣ ዘ ዘርፍ ጠምዛዥ፣ ቅኔ የመርድእ (ባለንብረት ፩) ዘርፍ ነው። ሙያው፤ ዘ ዘርፍ ጠምዛዥ፣ ዘርፍ ጠምዛዥነቷ ልገተ መርድእ ቅኔ የምታሰኝ። መጠምዘዝ የሚችሉ ዘ፣ እንተና እለ ብቻ ናቸው፤ ለ አትችልም።"
+        },
+        {
+          "type": "note",
+          "question": true,
+          "en": "The book's rule says እለ joins only toward a plural owned thing, yet its twister example with እለ (p 106) is ልገተ እለ ቅኔ አርድእት with singular ልገተ, and it gives the role as 'ልገተ እርድእተ ቅኔ'. This may be a slip, or እለ here agrees with the plural owner አርድእት.",
+          "ti": "ሕጊ መጽሓፍ እለ ናብ ብዙሕ ንብረት ጥራይ ከም እተተኣሳስር ይብል፤ ኣብ ገጽ 106 ግን ምሳሌ ጠምዛዥ ብእለ 'ልገተ እለ ቅኔ አርድእት' ምስ ንጽል ልገተ ይመጽእ። ጌጋ ሕትመት ክኸውን ይኽእል፣ ወይ እለ ምስቲ ብዙሕ ዋና አርድእት ትሰማማዕ ትኸውን።",
+          "am": "የመጽሐፉ ሕግ እለ ወደ ብዙ ንብረት ብቻ ታያይዛለች ይላል፤ በገጽ 106 ግን የጠምዛዥ ምሳሌ በእለ 'ልገተ እለ ቅኔ አርድእት' ከነጠላ ልገተ ጋር ይመጣል። የሕትመት ስሕተት ሊሆን ይችላል፣ ወይም እለ ከብዙው ባለንብረት አርድእት ጋር ትስማማ ይሆናል።"
+        }
+      ]
+    },
+    {
+      "id": "gt-zerf-kinds",
+      "after": "musha",
+      "title": "ስምንቱ የዘርፍ አይነቶች",
+      "name": {
+        "en": "Eight kinds of ዘርፍ (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "ሸሞንተ ዓይነታት ዘርፍ",
+        "am": "ስምንቱ የዘርፍ አይነቶች"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "Beyond the four constructions, ጎሐ ጽባሕ ዘቅኔ sorts ዘርፍ by meaning into eight kinds. The ሙሻ ዘርፍ of this lesson is the first of them. Each kind is a way of saying what relation the 'of' really stands for when you translate.",
+          "ti": "ብዘይካ እተን ኣርባዕተ ኣሃናንጻ፣ ጎሐ ጽባሕ ዘቅኔ ንዘርፍ ብትርጉሙ ናብ ሸሞንተ ዓይነታት ይመቕሎ። ሙሻ ዘርፍ ናይዚ ትምህርቲ ቀዳማዩ እዩ። ነፍሲ ወከፍ ዓይነት፣ ኣብ ትርጉም እቲ 'ናይ' ብሓቂ እንታይ ዝምድና ከም ዝሕዝ ዝገልጽ እዩ።",
+          "am": "ከአራቱ አሠራሮች በተጨማሪ ጎሐ ጽባሕ ዘቅኔ ዘርፍን በትርጉሙ ለስምንት ይከፍለዋል። የዚህ ትምህርት ሙሻ ዘርፍ የመጀመሪያው ነው። እያንዳንዱ አይነት ሲተረጎም 'የ' በእውነት ምን ግንኙነትን እንደሚያመለክት የሚነግር ነው።"
+        },
+        {
+          "type": "book",
+          "page": 107,
+          "text": "ሙሻ ዘርፍ የሚባለው ከተናበበው ነገር ላይ ደቂቅ አገባብ ሲወጣ ነው"
+        },
+        {
+          "type": "examples",
+          "page": 107,
+          "items": [
+            {
+              "lead": "ምስለ -",
+              "printed": "ንቡረ አምላክ",
+              "page": 107,
+              "am": "ከአምላክ ጋር የተቀመጠ",
+              "en": "seated with God"
+            },
+            {
+              "lead": "ከመ -",
+              "printed": "ሥሙረ አምላክ",
+              "page": 107,
+              "am": "እንደ አምላክ የተወደደ",
+              "en": "loved like God (the same pair can also mean 'loved by God' or 'loved because of God')"
+            },
+            {
+              "lead": "ወደ -",
+              "printed": "ተሰዳዴ ግብፅ",
+              "page": 107,
+              "am": "ወደ ግብፅ የተሰደደ",
+              "en": "fled into Egypt"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "question": true,
+          "en": "Two books, two ways of naming. The lesson (ቅኔ አገባብ) calls the adjective in construct (ልኂቀ, ስቁለ) the ሙሻ ዘርፍ and labels the noun as the word the preposition comes out of (በ ወጣበ). ጎሐ ጽባሕ ዘቅኔ names the noun: 'ሥሙረ አምላክ: አምላክ is the ሙሻ ዘርፍ of ሥሙር'. Both agree on the substance: a hidden preposition (ምስለ, ከመ, በእንተ, በ, ለ, ወደ) is brought out of a construct. The lesson's 12 prepositions also go further than this book's short list.",
+          "ti": "ክልተ መጻሕፍቲ፣ ክልተ ኣሰያይማ። እቲ ትምህርቲ (ቅኔ አገባብ) ነቲ ተናቢቡ ዝመጽእ ቅጽል (ልኂቀ፣ ስቁለ) ሙሻ ዘርፍ ይብሎ፣ ነቲ ስም ድማ እቲ መስተዋድድ ዝወጸሉ (በ ወጣበ) ይብሎ። ጎሐ ጽባሕ ዘቅኔ ግን ነቲ ስም እዩ ዝሰምዮ፤ 'ሥሙረ አምላክ፤ አምላክ ሙሻ ዘርፍ ናይ ሥሙር'። ኣብቲ ቁምነገር ግን ይሰማምዑ፤ ካብ መናበብ ዝተሓብአ መስተዋድድ (ምስለ፣ ከመ፣ በእንተ፣ በ፣ ለ፣ ወደ) ይወጽእ።",
+          "am": "ሁለት መጻሕፍት፣ ሁለት አሰያየም። ትምህርቱ (ቅኔ አገባብ) ተናብቦ የሚመጣውን ቅጽል (ልኂቀ፣ ስቁለ) ሙሻ ዘርፍ ይለዋል፤ ስሙን ደግሞ አገባቡ የወጣበት (በ ወጣበ) ይለዋል። ጎሐ ጽባሕ ዘቅኔ ግን ስሙን ነው የሚጠራው፤ 'ሥሙረ አምላክ ያለው አምላክ የሥሙር ሙሻ ዘርፍ'። በቁም ነገሩ ግን ይስማማሉ፤ ከተናበበው ሐረግ የተሰወረ አገባብ (ምስለ፣ ከመ፣ በእንተ፣ በ፣ ለ፣ ወደ) ይወጣል።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Kind",
+              "ti": "ዓይነት",
+              "am": "አይነት"
+            },
+            {
+              "en": "What it is",
+              "ti": "እንታይ እዩ",
+              "am": "ምንድን ነው"
+            },
+            {
+              "en": "Example",
+              "ti": "ምሳሌ",
+              "am": "ምሳሌ"
+            },
+            {
+              "en": "Meaning",
+              "ti": "ትርጉም",
+              "am": "ትርጉም"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "ተሳቢ ዘርፍ",
+                "ti": "ተሳቢ ዘርፍ",
+                "am": "ተሳቢ ዘርፍ"
+              },
+              {
+                "en": "the owner is really the object of an agent noun",
+                "ti": "እቲ ዋና ብሓቂ ተሳቢ ናይ ገባሪ ስም እዩ",
+                "am": "ባለንብረቱ በእውነት የአድራጊ ስም ተሳቢ ነው"
+              },
+              {
+                "en": "ወሃቤ ሕይወት",
+                "ti": "ወሃቤ ሕይወት",
+                "am": "ወሃቤ ሕይወት"
+              },
+              {
+                "en": "giver of life: who gives life",
+                "ti": "ህይወት ዝህብ",
+                "am": "ሕይወትን የሚሰጥ"
+              }
+            ],
+            [
+              {
+                "en": "ዘርፍ ከባለቤት",
+                "ti": "ዘርፍ ከባለቤት",
+                "am": "ዘርፍ ከባለቤት"
+              },
+              {
+                "en": "the owner is the doer of the action hidden in the first noun",
+                "ti": "እቲ ዋና ገባሪ ናይቲ ኣብ ቀዳማይ ስም ዘሎ ግብሪ እዩ",
+                "am": "ባለንብረቱ በመጀመሪያው ስም ውስጥ ያለው ተግባር ባለቤት ነው"
+              },
+              {
+                "en": "መንበረ ንጉስ",
+                "ti": "መንበረ ንጉስ",
+                "am": "መንበረ ንጉስ"
+              },
+              {
+                "en": "the throne the king sits on",
+                "ti": "ንጉስ ዝቕመጠሉ መንበር",
+                "am": "ንጉስ የተቀመጠበት ወንበር"
+              }
+            ],
+            [
+              {
+                "en": "መተርጒም ዘርፍ",
+                "ti": "መተርጒም ዘርፍ",
+                "am": "መተርጒም ዘርፍ"
+              },
+              {
+                "en": "two words for the same thing: the second names the first",
+                "ti": "ክልተ ሓደ ትርጉም ዘለዎም ቃላት፤ እቲ ካልኣይ ነቲ ቀዳማይ ይሰምዮ",
+                "am": "አንድ ትርጉም ያላቸው ሁለት ቃላት፤ ሁለተኛው የመጀመሪያውን ይሰይማል"
+              },
+              {
+                "en": "ኅብስተ መና",
+                "ti": "ኅብስተ መና",
+                "am": "ኅብስተ መና"
+              },
+              {
+                "en": "the bread called manna",
+                "ti": "መና ዝበሃል ኅብስቲ",
+                "am": "መና የተሰኘ ኅብስት"
+              }
+            ],
+            [
+              {
+                "en": "ጉንጉን ዘርፍ",
+                "ti": "ጉንጉን ዘርፍ",
+                "am": "ጉንጉን ዘርፍ"
+              },
+              {
+                "en": "the owner has its own adjective, which comes after",
+                "ti": "እቲ ዋና ናቱ ቅጽል ኣለዎ",
+                "am": "ባለንብረቱ የራሱ ቅጽል አለው"
+              },
+              {
+                "en": "ዘማርያም ወልድ ንጽሕት",
+                "ti": "ዘማርያም ወልድ ንጽሕት",
+                "am": "ዘማርያም ወልድ ንጽሕት"
+              },
+              {
+                "en": "the son of Mary the pure",
+                "ti": "ወዲ ንጽሕቲ ማርያም",
+                "am": "ንጽሕት የሆነች የማርያም ልጅ"
+              }
+            ],
+            [
+              {
+                "en": "መሰሪ ዘርፍ",
+                "ti": "መሰሪ ዘርፍ",
+                "am": "መሰሪ ዘርፍ"
+              },
+              {
+                "en": "the owner is the maker or cause, by its nature",
+                "ti": "እቲ ዋና ብባህርዩ ገባሪ ወይ ምኽንያት እዩ",
+                "am": "ባለንብረቱ በባሕርዩ ሠሪ ወይም ምክንያት ነው"
+              },
+              {
+                "en": "እከለ ዝናም",
+                "ti": "እከለ ዝናም",
+                "am": "እከለ ዝናም"
+              },
+              {
+                "en": "grain that the rain made grow",
+                "ti": "ዝናብ ዘብቆሎ እኽሊ",
+                "am": "ዝናም ያበቀለው እህል"
+              }
+            ],
+            [
+              {
+                "en": "መንታ ዘርፍ",
+                "ti": "መንታ ዘርፍ",
+                "am": "መንታ ዘርፍ"
+              },
+              {
+                "en": "two owners of one thing",
+                "ti": "ክልተ ዋናታት ንሓደ ነገር",
+                "am": "ለአንድ ነገር ሁለት ባለንብረቶች"
+              },
+              {
+                "en": "አምላከ ሰማይ ወምድር",
+                "ti": "አምላከ ሰማይ ወምድር",
+                "am": "አምላከ ሰማይ ወምድር"
+              },
+              {
+                "en": "God of heaven and earth",
+                "ti": "ኣምላኽ ሰማይን ምድርን",
+                "am": "የሰማይና የምድር አምላክ"
+              }
+            ],
+            [
+              {
+                "en": "መከዳ ዘርፍ",
+                "ti": "መከዳ ዘርፍ",
+                "am": "መከዳ ዘርፍ"
+              },
+              {
+                "en": "more than two owners",
+                "ti": "ካብ ክልተ ንላዕሊ ዋናታት",
+                "am": "ከሁለት በላይ ባለንብረቶች"
+              },
+              {
+                "en": "በስመ አብ ወወልድ ወመንፈስ ቅዱስ",
+                "ti": "በስመ አብ ወወልድ ወመንፈስ ቅዱስ",
+                "am": "በስመ አብ ወወልድ ወመንፈስ ቅዱስ"
+              },
+              {
+                "en": "in the name of the Father, the Son and the Holy Spirit",
+                "ti": "ብስም ኣብ ወወልድ ወመንፈስ ቅዱስ",
+                "am": "በአብ በወልድ በመንፈስ ቅዱስ ስም"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "question": true,
+          "en": "Two slips on these pages: the heading on p 107 reads '5 ሌሎች የዘርፍ አይነቶች' though eight kinds follow, and the definition of ፯ መንታ ዘርፍ on p 108 ends 'መከዳ ዘርፍ ይባላል', the name of kind ፰. The table follows the headings (መንታ = two owners, መከዳ = more than two).",
+          "ti": "ኣብዞም ገጻት ክልተ ጌጋታት፤ ኣርእስቲ ገጽ 107 '5 ሌሎች የዘርፍ አይነቶች' ይብል፣ ሸሞንተ ዓይነታት ግን ይስዕቡ፤ ትርጓሜ ፯ መንታ ዘርፍ ኣብ ገጽ 108 ድማ 'መከዳ ዘርፍ ይባላል' ብምባል ይዛዘም። እቲ ሰንጠረዥ ነቲ ኣርእስቲ ይስዕብ።",
+          "am": "በእነዚህ ገጾች ሁለት ስሕተቶች፤ የገጽ 107 ርእስ '5 ሌሎች የዘርፍ አይነቶች' ይላል፣ የሚከተሉት ግን ስምንት ናቸው፤ የ፯ መንታ ዘርፍ ፍቺ በገጽ 108 'መከዳ ዘርፍ ይባላል' ብሎ ይጨርሳል። ሰንጠረዡ ርእሶቹን ይከተላል።"
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "Ask your teacher: after the ጉንጉን ዘርፍ the book lists መናሁ ለኤልያስ ጥዑም, መና ጥዑም ዘኤልያስ and ዘኤልያስ ጥዑም መና with 'አይልም' ('it does not say'). Which word order is right when the owned thing, not the owner, has the adjective, and why are these not said?",
+          "ti": "ንመምህርካ ሕተቶ፤ ድሕሪ ጉንጉን ዘርፍ እቲ መጽሓፍ 'መናሁ ለኤልያስ ጥዑም'፣ 'መና ጥዑም ዘኤልያስ'ን 'ዘኤልያስ ጥዑም መና'ን ዘርዚሩ 'አይልም' ይብል። ቅጽል ናይቲ ንብረት (ዘይኮነስ ናይቲ ዋና) ክኸውን ከሎ ኣየናይ ስርዓተ ቃላት እዩ ቅኑዕ፣ ስለምንታይከ እዚኦም ኣይበሃሉን?",
+          "am": "መምህርህን ጠይቅ፤ ከጉንጉን ዘርፍ በኋላ መጽሐፉ 'መናሁ ለኤልያስ ጥዑም'፣ 'መና ጥዑም ዘኤልያስ' እና 'ዘኤልያስ ጥዑም መና' ዘርዝሮ 'አይልም' ይላል። ቅጽሉ የባለንብረቱ ሳይሆን የንብረቱ ሲሆን የትኛው የቃላት ቅደም ተከተል ትክክል ነው፣ እነዚህስ ለምን አይባሉም?"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-musha-zerf-1: p 104 OCR of the ለ/ዘ/እንተ/እለ number rule is garbled ('ከብዙ ... `የይዛል'); taught from the image, not quoted.",
+    "gt-musha-zerf-2: p 105 'ፍካሬያት እለ ዳድቃን' (image ጻድቃን, ከብዙ) and 'እለ ጻድቅ ፍካሬያት^ኀድቅ' are OCR misreads; not quoted.",
+    "gt-musha-zerf-3: ሙሻ ዘርፍ naming: lesson names the adjective, ጎሐ ጽባሕ names the noun (p 107). Which should the app's labels follow?",
+    "gt-musha-zerf-4: p 106 እለ twister with singular ልገተ vs the rule that እለ joins to plural; slip or intended?",
+    "gt-musha-zerf-5: p 107 heading '5 ሌሎች' for 8 kinds; p 108 መንታ defined as 'መከዳ ዘርፍ ይባላል'. Slips?",
+    "gt-musha-zerf-6: p 107 OCR ከ/ክ in 'ንቡረ አምላክ', 'ሐዋሬ አምላከ' unclear in the image; the ሥሙረ ለ line not quoted."
+  ],
+  "glossary": []
+}

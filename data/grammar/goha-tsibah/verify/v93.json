@@ -1,0 +1,131 @@
+{
+ "corrections": [
+  {
+   "page": 93,
+   "old": "ደቂቅ አገባብ ናቸው::",
+   "new": "ደቂቅ አገባብ ናቸው።",
+   "why": "image has ። not ::"
+  },
+  {
+   "page": 93,
+   "old": "ወእንተ",
+   "new": "በእንተ",
+   "why": "image shows በእንተ"
+  },
+  {
+   "page": 93,
+   "old": "ሆን\n",
+   "new": "ህየንተ\n",
+   "why": "image shows ህየንተ"
+  },
+  {
+   "page": 93,
+   "old": "እርእያ",
+   "new": "አርአያ",
+   "why": "image shows አርአያ"
+  },
+  {
+   "page": 93,
+   "old": "እምሳለ፣ሕገ",
+   "new": "አምሳለ፣ሕገ",
+   "why": "image shows አምሳለ"
+  },
+  {
+   "page": 93,
+   "old": "2000",
+   "new": "ዳዕሙ",
+   "why": "image shows ዳዕሙ"
+  },
+  {
+   "page": 93,
+   "old": "ብሃል",
+   "new": "ብሂል",
+   "why": "image shows ብሂል"
+  },
+  {
+   "page": 99,
+   "old": "ሲያደረግ",
+   "new": "ሲያደርግ",
+   "why": "image shows ሲያደርግ"
+  },
+  {
+   "page": 94,
+   "old": "እርኣያ",
+   "new": "አርአያ",
+   "why": "image shows አርአያ"
+  },
+  {
+   "page": 96,
+   "old": "[አኮኑ",
+   "new": "አኮኑ",
+   "why": "stray bracket; image shows አኮኑ"
+  },
+  {
+   "page": 96,
+   "old": "እምጣነ",
+   "new": "አምጣነ",
+   "why": "image shows አምጣነ"
+  },
+  {
+   "page": 96,
+   "old": "[ እለ",
+   "new": "እለ",
+   "why": "stray bracket; image shows እለ"
+  },
+  {
+   "page": 96,
+   "old": "ጎበ",
+   "new": "ኀበ",
+   "why": "image shows ኀበ (ኀ not ጎ)"
+  },
+  {
+   "page": 97,
+   "old": "ሊወድቅ",
+   "new": "ሲወድቅ",
+   "why": "image shows ሲወድቅ"
+  }
+ ],
+ "quotes_ok": 6,
+ "quotes_fixed_by_corrections": 2,
+ "quotes_wrong_other": [],
+ "answers": [
+  {
+   "question": "gt-na-sile-1",
+   "finding": "p93 image shows በእንተ (corrected)"
+  },
+  {
+   "question": "gt-na-sile-3",
+   "finding": "p99 image really prints 'እንዲያሥር ሳያደርግ' in the አስፈች line (author's wording, OCR right); ዐስበ line is cut at binding: 'ሲያደር…'"
+  },
+  {
+   "question": "gt-na-sile-2",
+   "finding": "p96 image: አምጣነ and አኮኑ (corrected). p98 image: ተውላጠ/ፍዳ/ቤዛ | ስለ | አስፈች (OCR text for p98 is empty, so no correction is possible there)"
+  },
+  {
+   "question": "gt-na-sile-4",
+   "finding": "p97 last row, partly readable: ዐስበ/በእንተ/ህየንተ/በ…ይነ (ይነ wraps to the next line) | ስለ | አስፈች; the first cell is blurred"
+  },
+  {
+   "question": "na-sile table cells",
+   "finding": "all 6 rows match the images: እስመ/አምጣነ/አኮኑ ና አስረጅ (p96); ወ ና አጫፋሪ (p98); ተውላጠ/ፍዳ/ቤዛ ስለ አስፈች (p98); ዐስበ… ዘ ማንጸሪያ (p99 prose)"
+  }
+ ],
+ "unreadable": [
+  {
+   "page": 94,
+   "what": "circled last-row cells ዝየ፣ለ? and ህየ፣ከሃ¹⁵ not certain"
+  },
+  {
+   "page": 93,
+   "what": "footnote 14 line small"
+  },
+  {
+   "page": 97,
+   "what": "lower rows blurred (አንበለ/እምዘ/በዘ/እመ cells) and last-row first cell"
+  },
+  {
+   "page": 98,
+   "what": "OCR file empty; table not transcribed"
+  }
+ ]
+}

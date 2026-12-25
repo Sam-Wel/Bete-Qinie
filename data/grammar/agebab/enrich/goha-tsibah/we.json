@@ -1,0 +1,64 @@
+{
+  "lesson": "we",
+  "sections": [
+    {
+      "id": "gt-we-wawe",
+      "after": "we-verbs",
+      "title": "ዋዌ",
+      "name": {
+        "en": "ዋዌ as a family of joining particles (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "ዋዌ ከም ስድራ ዘራኽቡ ኣገባባት (ጎሐ ጽባሕ ዘቅኔ)",
+        "am": "ዋዌ እንደ አያያዥ አገባቦች ቤተሰብ (ጎሐ ጽባሕ ዘቅኔ)"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 118,
+          "text": "ዋዌ ማለት ደጋሚ ማለት ሲሆን ይህም በቅኔ ውስጥ ሐሳብን ከሐሳብ ለማያያዝና የቅኔውን ፍሰት ለመቀጠል የምንጠቀምበት ነው፡፡"
+        },
+        {
+          "type": "book",
+          "page": 118,
+          "text": "ዋዌ የሚሆኑ አገባባት ሂ፣ወ፣ሰ፣ኒ፣ጥቀ፣ዓዲ፣ባሕቱ ናቸው።"
+        },
+        {
+          "type": "text",
+          "en": "The lesson met ‘ዋዌ’ as one reading of ወ: a plain ወ that carries the story on. ጎሐ ጽባሕ ዘቅኔ widens the name. For it ዋዌ means ‘repeater’ (ደጋሚ), and it is a ሙያ that several particles can fill, not ወ alone: ሂ, ወ, ሰ, ኒ, ጥቀ, ዓዲ and ባሕቱ. Whatever its form, a ዋዌ ties one thought to the next and keeps the ቅኔ flowing. So when you meet ሂ, ኒ or ሰ at the end of a word in a ቅኔ, ask whether it is doing the same work as ወ.",
+          "ti": "ኣብቲ ትምህርቲ ‘ዋዌ’ ከም ሓደ ካብ ትርጉማት ወ ተራኺቡ ነይሩ፤ ነቲ ዛንታ ዘቐጽል ቀሊል ወ። ጎሐ ጽባሕ ዘቅኔ ነዚ ስም የስፍሖ። ንዕኡ ዋዌ ‘ደጋሚ’ ማለት እዩ፣ ወ ጥራይ ዘይኮነስ ብዙሓት ኣገባባት ዝሕዝዎ ሙያ እዩ፤ ሂ፣ ወ፣ ሰ፣ ኒ፣ ጥቀ፣ ዓዲ፣ ባሕቱ። ቅርጹ ዝኾነ ይኹን፣ ዋዌ ንሓደ ሓሳብ ምስ ዝቕጽል ሓሳብ የራኽቦ፣ ንውሕዘት እቲ ቅኔ ድማ የቐጽሎ። ስለዚ ኣብ ቅኔ ኣብ መወዳእታ ቃል ሂ፣ ኒ ወይ ሰ እንተ ረኺብካ፣ ከም ወ ዝገብሮ ስራሕ ይገብር እንተ ኾይኑ ሕተት።",
+          "am": "በትምህርቱ ‘ዋዌ’ ከወ ትርጉሞች እንደ አንዱ ታይቷል፤ ታሪኩን የሚያስቀጥል ተራ ወ። ጎሐ ጽባሕ ዘቅኔ ይህን ስም ያሰፋዋል። ለእርሱ ዋዌ ‘ደጋሚ’ ማለት ነው፤ ወ ብቻ ሳይሆን ብዙ አገባቦች የሚይዙት ሙያ ነው፤ ሂ፣ ወ፣ ሰ፣ ኒ፣ ጥቀ፣ ዓዲ፣ ባሕቱ። ቅርጹ ምንም ይሁን፣ ዋዌ አንዱን ሐሳብ ከሚቀጥለው ጋር ያያይዛል፤ የቅኔውንም ፍሰት ያስቀጥላል። ስለዚህ በቅኔ ውስጥ በቃል መጨረሻ ሂ፣ ኒ ወይም ሰ ስታገኝ እንደ ወ ያለ ሥራ እየሠራ እንደሆነ ጠይቅ።"
+        },
+        {
+          "type": "examples",
+          "page": 118,
+          "items": [
+            {
+              "printed": "ገብረ ሕይወት ኢበልዐ እከለ አምጣነ መልአከ ውእቱ ይትርፍሰ ነገረ ዝንቱ ጥበ እሙሂ፣ጥበ እሙኒ፣ወጥበ እሙ ኢጠበወ",
+              "page": 118,
+              "en": "Gabra Hiwot ate no food, for he is an angel. More than that: his mother's breast, his mother's breast too, and his mother's breast he did not suck. (The same thought is joined on three times, by ሂ, by ኒ and by ወ; ሰ in ይትርፍሰ also carries the line on.)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "The two books name things a little differently. The lesson's book keeps ‘ዋዌ’ for one use of ወ and gives the name ‘ኣዳጋሚ’ (repeater) to ወ joining two equal actions; ጎሐ ጽባሕ ዘቅኔ explains ዋዌ itself as ‘ደጋሚ’ and counts ሂ, ሰ, ኒ, ጥቀ, ዓዲ, ባሕቱ in it. Both describe a word that links one thought to the next.",
+          "ti": "ክልቲኦም መጻሕፍቲ ብቑሩብ ፍልይ ዝበለ ስም ይህቡ። መጽሓፍ እቲ ትምህርቲ ‘ዋዌ’ ንሓደ ኣጠቓቕማ ወ ይህቦ፣ ‘ኣዳጋሚ’ ድማ ንወ ክልተ ማዕረ ተግባራት ዘራኽብ ይብሎ፤ ጎሐ ጽባሕ ዘቅኔ ግን ንዋዌ ባዕሉ ‘ደጋሚ’ ኢሉ ይገልጾ፣ ሂ፣ ሰ፣ ኒ፣ ጥቀ፣ ዓዲ፣ ባሕቱ ድማ ኣብኡ ይቖጽሮም። ክልቲኦም ንሓደ ሓሳብ ምስ ዝቕጽል ዘራኽብ ቃል ይገልጹ።",
+          "am": "ሁለቱ መጻሕፍት ስሞቹን በጥቂቱ ለያይተው ይሰጣሉ። የትምህርቱ መጽሐፍ ‘ዋዌ’ን ለአንድ የወ አገልግሎት ይሰጠዋል፤ ‘ኣዳጋሚ’ን ደግሞ ሁለት እኩል ድርጊቶችን ለሚያያይዝ ወ ይለዋል፤ ጎሐ ጽባሕ ዘቅኔ ግን ዋዌን ራሱን ‘ደጋሚ’ ብሎ ይፈታዋል፤ ሂ፣ ሰ፣ ኒ፣ ጥቀ፣ ዓዲ፣ ባሕቱንም በውስጡ ይቈጥራቸዋል። ሁለቱም አንዱን ሐሳብ ከሚቀጥለው የሚያያይዝ ቃልን ይገልጻሉ።",
+          "question": true
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "Ask your teacher: when ሂ, ኒ or ሰ is labelled ዋዌ in a ቅኔ, how is it read in Amharic, and how do you tell it from ሂ or ሰ used as ትራስ (an added ‘pillow’ letter)?",
+          "ti": "ንመምህርካ ሕተቶ፤ ሂ፣ ኒ ወይ ሰ ኣብ ቅኔ ዋዌ ተባሂሉ ክምልከት ከሎ ብኣምሓርኛ ብኸመይ ይትርጎም፣ ካብቲ ከም ትራስ ዝመጽእ ሂ ወይ ሰ ድማ ብኸመይ ይፈሊ?",
+          "am": "መምህርህን ጠይቅ፤ ሂ፣ ኒ ወይም ሰ በቅኔ ውስጥ ዋዌ ተብሎ ሲመለከት በአማርኛ እንዴት ይፈታል? እንደ ትራስ ከሚመጣው ሂ ወይም ሰ እንዴት ይለያል?"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-we-1: p118 the lesson's book uses ‘ዋዌ’ for one sentence-head ወ and ‘ኣዳጋሚ’ for ወ between equal actions; ጎሐ ጽባሕ glosses ዋዌ as ደጋሚ and adds ሂ/ሰ/ኒ/ጥቀ/ዓዲ/ባሕቱ. Is the side-by-side note right?",
+    "gt-we-2: p118 example prints መልአከ (not መልአክ) after አምጣነ … ውእቱ; quoted as printed, image too small to confirm the vowel letter by letter. Please confirm. [image check, Dec 25: Image prints መልአከ (ከ) after አምጣነ; author's form, keep as printed.]",
+    "gt-we-3: my reading that ሰ in ይትርፍሰ is also a ዋዌ is my interpretation; the book does not mark it."
+  ],
+  "glossary": []
+}

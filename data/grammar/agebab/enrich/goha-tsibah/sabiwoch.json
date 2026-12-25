@@ -1,0 +1,236 @@
+{
+  "lesson": "sabiwoch",
+  "sections": [
+    {
+      "id": "gt-test",
+      "after": "eight",
+      "title": "ተሳቢ",
+      "name": {
+        "en": "How to recognise a ተሳቢ",
+        "ti": "ተሳቢ ብኸመይ ይለለ",
+        "am": "ተሳቢን እንዴት እንለያለን"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ gives a simple test. Read the line in Amharic: if a word comes out with the ending -ን ('-n', the Amharic object mark) and no ለ stands before it in the Ge'ez, its ሙያ is ተሳቢ. But if that -ን comes from the particle ለ, the word is a ተጠቃሽ (the word ለ points to), not a ተሳቢ.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ቀሊል መፈተኒ ይህበና። ነቲ ሓረግ ብኣምሓርኛ ምስ ተርጎምካዮ፣ ሓደ ቃል '-ን' ሒዙ እንተ መጺኡ እሞ ኣብቲ ግእዝ ቅድሚኡ ለ እንተ ዘየለ፣ ሙያኡ ተሳቢ እዩ። እቲ '-ን' ካብ ለ እንተ መጺኡ ግን፣ እቲ ቃል ተጠቃሽ እዩ እምበር ተሳቢ ኣይበሃልን።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ቀላል መፈተኛ ይሰጠናል። ስንኙን በአማርኛ ስንፈታው አንድ ቃል '-ን' ይዞ ቢመጣና በግእዙ ከፊቱ ለ ከሌለ፣ ሙያው ተሳቢ ነው። ያ '-ን' የመጣው ከለ ከሆነ ግን ቃሉ ተጠቃሽ እንጂ ተሳቢ አይባልም።"
+        },
+        {
+          "type": "book",
+          "page": 90,
+          "text": "ፍች የመጣው በ“ለ” ከሆነ ግን “ለ” ተጠቃሽ ስለሆነች ተጠቃሽ እንጂ ተሳቢ አትባልም።"
+        },
+        {
+          "type": "examples",
+          "page": 90,
+          "items": [
+            {
+              "printed": "በቀዳሚ ገብረ እግዚአብሔር ሰማየ ወምድረ",
+              "page": 90,
+              "am": "በመጀመሪያ እግዚአብሔር ሰማይንና ምድርን ፈጠረ",
+              "en": "In the beginning God made heaven and earth: ሰማየ and ምድረ read 'heaven-n, earth-n', so both are objects of ገብረ."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "page": 91,
+          "items": [
+            {
+              "printed": "ሐነፀ ቤቶ",
+              "page": 91,
+              "en": "He built his house: ቤቶ is the ተሳቢ of ሐነፀ."
+            },
+            {
+              "printed": "ኮነ ብእሴ",
+              "page": 91,
+              "en": "He became a man: ብእሴ is the ተሳቢ of ኮነ."
+            },
+            {
+              "printed": "ቀተለ ጎልያድሃ",
+              "page": 91,
+              "en": "He killed Goliath: the name takes -ሃ as its object ending."
+            },
+            {
+              "printed": "አፍቀረ ሥና",
+              "page": 91,
+              "en": "He loved her beauty."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "When giving the ሙያ, the book names the drawer: ሰማይ and ምድር, joined by ወ, are 'the ተሳቢዎች of ገብረ'; ቤት is 'the ተሳቢ of ሐነፀ'; ብእሲ is 'the ተሳቢ of ኮነ'. It adds that only verbs and the drawing derived forms (ዘሮች) can have a ተሳቢ.",
+          "ti": "ሙያ ክህብ ከሎ፣ እቲ መጽሓፍ ነቲ ሳቢ ብስሙ ይጠቅሶ፤ ሰማይን ምድርን ብወ ተኣሳሲሮም 'ናይ ገብረ ተሳብያት' እዮም፣ ቤት 'ናይ ሐነፀ ተሳቢ'፣ ብእሲ 'ናይ ኮነ ተሳቢ'። ተሳቢ ክህልዎም ዝኽእሉ ኣናቅጽን ዝስሕቡ ዘራትን ጥራይ ምዃኖም'ውን ይውስኽ።",
+          "am": "ሙያ ሲሰጥ መጽሐፉ ሳቢውን በስሙ ይጠራዋል፤ ሰማይና ምድር በወ ተያይዘው 'የገብረ ተሳቢዎች'፣ ቤት 'የሐነፀ ተሳቢ'፣ ብእሲ 'የኮነ ተሳቢ' ናቸው። ተሳቢ ሊኖራቸው የሚችሉ አናቅጽና የሚስቡ ዘሮች ብቻ መሆናቸውንም ያክላል።"
+        }
+      ]
+    },
+    {
+      "id": "gt-selam",
+      "after": "eight",
+      "title": "ገብረ ሰላመ",
+      "name": {
+        "en": "One verb through all the drawers",
+        "ti": "ሓደ ግስ ብኹሎም ሳብያት",
+        "am": "አንድ ግስ በሁሉም ሳቢዎች"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ runs a single phrase, ገብረ ሰላመ 'he made peace', through every form that draws, so you can see that ሰላመ keeps its object ending -ä whatever the drawer is.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ሓንቲ ሓረግ፣ ገብረ ሰላመ 'ሰላም ገበረ'፣ ብኹሎም ዝስሕቡ ቅርጽታት የሕልፋ፤ ሳቢ ዝኾነ ይኹን፣ ሰላመ ነቲ ናይ ተሳቢ መወዳእታኡ (ግእዝ) ከም ዝሕዝ ንክትርእይ።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ አንዲት ሐረግ፣ ገብረ ሰላመ 'ሰላምን አደረገ'፣ በሁሉም በሚስቡ መልኮች ያሳልፋታል፤ ሳቢው ማንም ቢሆን ሰላመ የተሳቢ መድረሻውን (ግእዝ) እንደሚይዝ እንድታይ።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Form",
+              "ti": "ዓይነት",
+              "am": "ዓይነት"
+            },
+            "",
+            {
+              "en": "Meaning",
+              "ti": "ትርጉም",
+              "am": "ትርጉም"
+            }
+          ],
+          "quote": [
+            0,
+            1
+          ],
+          "page": 91,
+          "rows": [
+            [
+              "ቀዳማይ",
+              "ገብረ ሰላመ",
+              {
+                "en": "he made peace",
+                "ti": "ሰላም ገበረ",
+                "am": "ሰላምን አደረገ"
+              }
+            ],
+            [
+              "ካልኣይ",
+              "ይገብር ሰላመ",
+              {
+                "en": "he makes peace",
+                "ti": "ሰላም ይገብር",
+                "am": "ሰላምን ያደርጋል"
+              }
+            ],
+            [
+              "ትእዛዝ",
+              "ይግበር ሰላመ",
+              {
+                "en": "let him make peace",
+                "ti": "ሰላም ይግበር",
+                "am": "ሰላምን ያድርግ"
+              }
+            ],
+            [
+              "ቦዝ አንቀጽ",
+              "ገቢሮ ሰላመ",
+              {
+                "en": "having made peace",
+                "ti": "ሰላም ገይሩ",
+                "am": "ሰላምን አድርጎ"
+              }
+            ],
+            [
+              "ውስጠዘ",
+              "ግቡር ሰላመ",
+              {
+                "en": "who made peace",
+                "ti": "ሰላም ዝገበረ",
+                "am": "ሰላምን ያደረገ"
+              }
+            ],
+            [
+              "መድበል",
+              "ገበርት ሰላመ",
+              {
+                "en": "they who made peace",
+                "ti": "ሰላም ዝገበሩ",
+                "am": "ሰላምን ያደረጉ"
+              }
+            ],
+            [
+              "ሳቢ ዘር",
+              "ግብረት ሰላመ",
+              {
+                "en": "the making of peace",
+                "ti": "ሰላም ምግባር",
+                "am": "ሰላምን ማድረግ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "book",
+          "page": 91,
+          "text": "ከላይ እንደምናየው የሚስቡ አናቅጽ ስምንት ናቸው።"
+        },
+        {
+          "type": "note",
+          "en": "The two books group the drawers a little differently, and both lists are worth knowing. Our lesson counts 3 ዐቢያን and 5 ንኡሳን with ንኡስ አንቀጽ among them. ጎሐ ጽባሕ ዘቅኔ also says 8 (3 ዐበይት, 5 ንዑሳን), but its list on p. 91 shows ten lines, and its summary on p. 92 gives the five ንዑሳን as ዘንድ አንቀጽ, ሳቢ ዘር, ሣልስ ቅጽል, ቦዝ and ቅጽል (ውስጠዘ, ባዕድ ቅጽል, መድበል, ባዕድ ሣልስ ቅጽል), without ንዑስ አንቀጽ, which it had listed on p. 91 as ገቢር ሰላመ.",
+          "ti": "ክልቲኦም መጻሕፍቲ ንሳብያት ብቑሩብ ፍልልይ ይጠራንፍዎም፤ ክልቲኡ ምፍላጥ ይጠቅም። ትምህርትና ፫ ዐቢያንን ፭ ንኡሳንን ይቖጽር፣ ንኡስ ኣንቀጽ ድማ ኣብ ውሽጦም ኣሎ። ጎሐ ጽባሕ ዘቅኔ'ውን ፰ ይብል (፫ ዐበይት፣ ፭ ንዑሳን)፣ ግን ኣብ ገጽ 91 ዘሎ ዝርዝሩ ዓሰርተ መስመር ይሕዝ፤ ኣብ ገጽ 92 ዘሎ ጽማቝ ድማ ነቶም ፭ ንዑሳን ዘንድ ኣንቀጽ፣ ሳቢ ዘር፣ ሣልስ ቅጽል፣ ቦዝን ቅጽልን (ውስጠዘ፣ ባዕድ ቅጽል፣ መድበል፣ ባዕድ ሣልስ ቅጽል) ይብሎም፤ ኣብ ገጽ 91 ከም ገቢር ሰላመ ዝጠቐሶ ንዑስ ኣንቀጽ ግን የለን።",
+          "am": "ሁለቱ መጻሕፍት ሳቢዎችን በጥቂት ልዩነት ይመድቧቸዋል፤ ሁለቱንም ማወቅ ይጠቅማል። ትምህርታችን ፫ ዐቢያንና ፭ ንኡሳን ይቆጥራል፤ ንኡስ አንቀጽም ከነሱ ውስጥ አለ። ጎሐ ጽባሕ ዘቅኔም ፰ ይላል (፫ ዐበይት፣ ፭ ንዑሳን)፤ ነገር ግን በገጽ 91 ያለው ዝርዝሩ ዐሥር መስመር ይዟል፤ በገጽ 92 ያለው ማጠቃለያ ደግሞ ፭ቱን ንዑሳን ዘንድ አንቀጽ፣ ሳቢ ዘር፣ ሣልስ ቅጽል፣ ቦዝና ቅጽል (ውስጠዘ፣ ባዕድ ቅጽል፣ መድበል፣ ባዕድ ሣልስ ቅጽል) ይላቸዋል፤ በገጽ 91 እንደ ገቢር ሰላመ የጠቀሰውን ንዑስ አንቀጽ ግን አያካትትም።",
+          "question": true
+        }
+      ]
+    },
+    {
+      "id": "gt-yibe",
+      "title": "ይቤ፣ አልቦ፣ ውእቱ",
+      "name": {
+        "en": "What ይቤ, አልቦ and ውእቱ draw",
+        "ti": "ይቤ፣ አልቦን ውእቱን እንታይ ይስሕቡ",
+        "am": "ይቤ፣ አልቦና ውእቱ ምን ይስባሉ"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "In a short reminder after a worked ቅኔ, the book adds three special drawers. ይቤ 'he said' draws a ገቢር word, a ተገብሮ word, and even whole verbs (what was said). ነባር verbs like አልቦ 'there is not' and አኮ 'it is not' draw only a ተገብሮ word, and may draw it from in front or from behind. ውእቱ 'he is' also draws only a ተገብሮ word, but only one that comes after it.",
+          "ti": "ድሕሪ ሓደ ዝተመሃዘ ቅኔ፣ እቲ መጽሓፍ ብሓጺር መዘኻኸሪ ሰለስተ ፍሉያት ሳብያት ይውስኽ። ይቤ 'በለ' ገቢር ቃል፣ ተገብሮ ቃል፣ ኣናቅጽ'ውን (እቲ ዝተባህለ) ይስሕብ። ከም አልቦ 'የለን'፣ አኮ 'ኣይኮነን' ዝኣመሰሉ ነባር ኣናቅጽ ተገብሮ ጥራይ ይስሕቡ፣ ካብ ቅድሚኦም ይኹን ካብ ድሕሪኦም። ውእቱ ግን ተገብሮ ጥራይ፣ ንሱ'ውን ድሕሪኡ ዝመጽእ ጥራይ ይስሕብ።",
+          "am": "መጽሐፉ አንድ ቅኔ ከፈታ በኋላ በአጭር ማስታወሻ ሦስት ልዩ ሳቢዎችን ይጨምራል። ይቤ 'አለ' ገቢር ቃልን፣ ተገብሮ ቃልን፣ አናቅጽንም (የተባለውን) ይስባል። እንደ አልቦ 'የለም'፣ አኮ 'አይደለም' ያሉ ነባር አናቅጽ ተገብሮን ብቻ ይስባሉ፤ ከፊታቸውም ከኋላቸውም። ውእቱ ግን ተገብሮን ብቻ፣ ያውም ከኋላው የሚመጣውን ብቻ ይስባል።"
+        },
+        {
+          "type": "book",
+          "page": 122,
+          "text": "ውእቱ ግን ተለይቶ ተገብሮን ብቻ ወደፊት ብቻ ይስባል።"
+        },
+        {
+          "type": "text",
+          "en": "The book shows ይቤ drawing a verb in the ሙያ of the ዘአምላኪየ ቅኔ on p. 122: the verb ኢይልከፈኒ 'let it not touch me' is given as the ተሳቢ of ይብል 'he says'.",
+          "ti": "እቲ መጽሓፍ ኣብ ገጽ 122፣ ኣብ ሙያ ናይቲ ዘአምላኪየ ቅኔ፣ ይቤ ግስ ከም ዝስሕብ የርኢ፤ እቲ ግስ ኢይልከፈኒ 'ኣይትትንክፈኒ' ናይ ይብል 'ይብል' ተሳቢ ተባሂሉ ይወሃብ።",
+          "am": "መጽሐፉ በገጽ 122፣ በዘአምላኪየ ቅኔ ሙያ ውስጥ፣ ይቤ ግስን እንደሚስብ ያሳያል፤ ግሱ ኢይልከፈኒ 'አይንካኝ' የይብል 'ይላል' ተሳቢ ተብሎ ተሰጥቶታል።"
+        },
+        {
+          "type": "note",
+          "en": "Our lesson's 8 drawers are all verb forms that take a noun object. ጎሐ ጽባሕ ዘቅኔ also calls ይቤ a drawer of whole verbs, and treats ነባር verbs and ውእቱ as drawers of a ተገብሮ word: what we would call their subject or predicate. The two books use ሳቢ in a narrower and a wider sense.",
+          "ti": "እቶም ኣብ ትምህርትና ዘለዉ ፰ ሳብያት ኩሎም ስም ተሳቢ ዝሕዙ ቅርጽታት ግስ እዮም። ጎሐ ጽባሕ ዘቅኔ ግን ንይቤ ኣናቅጽ ዝስሕብ ይብሎ፣ ንነባር ኣናቅጽን ንውእቱን ድማ ተገብሮ ዝስሕቡ ይገብሮም፤ ንሕና ባለቤቶም ወይ መግለጺኦም ንብሎ። ክልቲኦም መጻሕፍቲ ንሳቢ ብጸቢብን ብሰፊሕን ትርጉም ይጥቀሙሉ።",
+          "am": "በትምህርታችን ያሉት ፰ ሳቢዎች ሁሉም ስም ተሳቢ የሚይዙ የግስ መልኮች ናቸው። ጎሐ ጽባሕ ዘቅኔ ግን ይቤን አናቅጽን የሚስብ ይለዋል፤ ነባር አናቅጽንና ውእቱን ደግሞ ተገብሮን የሚስቡ ያደርጋቸዋል፤ እኛ ባለቤታቸው ወይም መግለጫቸው የምንለውን። ሁለቱ መጻሕፍት ሳቢን በጠባብና በሰፊ ትርጉም ይጠቀሙበታል።"
+        },
+        {
+          "type": "note",
+          "en": "Ask your teacher: when ውእቱ examines a noun, as in ሰብእ ውእቱ, do we give that noun the ሙያ ተሳቢ of ውእቱ, or call it something else?",
+          "ti": "ንመምህርካ ሕተቶ፤ ውእቱ ንሓደ ስም ክምርምር ከሎ፣ ከም ሰብእ ውእቱ፣ ነቲ ስም 'ናይ ውእቱ ተሳቢ' ኢልና ሙያ ንህቦ ድዩ፣ ወይስ ካልእ ስም ኣለዎ?",
+          "am": "መምህርህን ጠይቅ፤ ውእቱ አንድን ስም ሲመረምር፣ እንደ ሰብእ ውእቱ፣ ያን ስም 'የውእቱ ተሳቢ' ብለን ሙያ እንሰጠዋለን ወይስ ሌላ ስም አለው?",
+          "ask": true
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-sabiwoch-1: p91 list says 8 drawers but prints 10 lines; p92 summary drops ንዑስ አንቀጽ from the 5 ንዑሳን (lesson includes it). Which five does the tradition count? [image check, Dec 25: image p91 lists 10 lines yet text says ስምንት; as printed]",
+    "gt-sabiwoch-2: OCR misreads not quoted: p91 'ዘንድ=ይግበር ሰላሙ' (image ሰላመ), 'ካልኣይ … ያረጋል' (likely ያደርጋል), Amharic glosses on p91 lost their quote marks (ቤቱ\"ን\"); p90 ተሳቢ rule's first sentence lost a quote mark; p122 'ማስታውሻ', 'ተግብሮን', 'ሐሰን' unclear in OCR. p122 'ኢይልከፈኒ-የይብል ተሳቢ' lost its hyphen in OCR. [image check, Dec 25: image really prints ያረጋል (author slip), not an OCR error / image ሰላመ; corrected]",
+    "gt-sabiwoch-3: p122 ነባር verb list 'አልቦ፣አኮ፣ሐሰን' — is ሐሰን right, or a misprint/OCR for another ነባር verb?",
+    "gt-sabiwoch-4: p91 the ዘንድ and ትእዛዝ lines both use ይግበር; confirm the book means ዘንድ = ይግበር with 'ዘንድ' sense, distinct only by reading."
+  ],
+  "glossary": []
+}

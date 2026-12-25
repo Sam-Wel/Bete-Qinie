@@ -1,0 +1,17 @@
+{"corrections":[
+{"page":110,"old":"ግንጰሌ (ዘር)","new":"ግንጸሌ (ዘር)","why":"image shows ጸ, not ጰ"},
+{"page":113,"old":"አምጣነ አምላከ መጽአ ሰብእ”","new":"አምጣነ አምላክ መጽአ ሰብአ”","why":"image: ሳድስ ክ (ባለቤት) and ሰብአ"},
+{"page":113,"old":"አምላከ በሰማይ አምላከ በሰማይ አለ።","new":"አምላክ በሰማይ-አምላክ በሰማይ አለ።","why":"image shows አምላክ (ተገብሮ) twice with hyphen"},
+{"page":114,"old":"አምላከ ዘእማርያም ከማርያም የተገኘ አምላከ","new":"አምላክ ዘእማርያም=ከማርያም የተገኘ አምላክ","why":"image shows አምላክ and = separator"},
+{"page":114,"old":"እማርያም እምላኩ-","new":"እማርያም አምላክ-","why":"image shows አምላክ"},
+{"page":114,"old":"ባሕር አምላከ -በባሕር መካከል የቆመ አምላከ","new":"ባሕር አምላክ -በባሕር መካከል የቆመ አምላክ","why":"image shows አምላክ"}
+],
+"quotes_ok":21,"quotes_fixed_by_corrections":1,"quotes_wrong_other":[],
+"answers":[
+{"question":"gt-gebir-tegebro-2 (p113 'አምላከ በሰማይ')","finding":"image reads አምላክ በሰማይ-አምላክ በሰማይ አለ; the ባለቤት list at the top of p113 is in the image as two columns of የ… headings (still small); ስብሐት ለአብ-ለአብ ምስጋና ይገባል matches"},
+{"question":"maesarya p114 'አምላከ ዘእማርያም'","finding":"image shows አምላክ ዘእማርያም (ሳድስ ክ); quote should be አምላክ ዘእማርያም"}
+],
+"unreadable":[
+{"page":113,"what":"second sentence 'አምጣነ አምላከ መጽአ ብሎ ግን አምላከ የአስረጂ…' — ክ vs ከ not certain at this resolution (sense suggests ካዕብ አምላከ there); also the ባለቤት-kinds list and lines ገብርኤል…ማርያምሀ left uncorrected"},
+{"page":111,"what":"'ማኅደሩ(ገቢር-ማኅደሮ)' last letter and 'እነያለን' unclear; not changed"}
+]}

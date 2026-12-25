@@ -28,7 +28,7 @@ test("a quiz has 10 questions, about half of them labels", () => {
 
 test("every question has 4 distinct choices and its answer is one of them", () => {
   for (let seed = 1; seed <= 20; seed++) {
-    for (const q of Object.values(allQuestions(lesson, glossary, seeded(seed))).flat()) {
+    for (const q of Object.values(allQuestions(lesson, glossary, seeded(seed))).flat().filter((q) => q.kind !== "book")) {
       assert.equal(q.choices.length, 4, q.id);
       assert.equal(new Set(q.choices).size, 4, q.id);
       assert.ok(q.choices.includes(q.answer), q.id);
@@ -173,12 +173,16 @@ test("every lesson builds a valid quiz or is skipped cleanly", () => {
       const all = Object.values(allQuestions(les, glossary, seeded(seed))).flat();
       total = all.length;
       for (const q of all) {
+        if (q.kind === "book") {
+          assert.ok(q.choices.length >= 2 && q.choices.includes(q.answer), q.id);
+          continue;
+        }
         assert.equal(new Set(q.choices).size, 4, q.id);
         assert.ok(q.choices.includes(q.answer), q.id);
         assertDistinctShown(q);
       }
       const quiz = buildQuiz(les, glossary, { n: 10, rng: seeded(seed) });
-      assert.equal(quiz.length, Math.min(10, all.length), id);
+      assert.equal(quiz.length, Math.max(Math.min(10, all.length), all.filter((q) => q.kind === "book").length), id);
       assert.equal(new Set(quiz.map((q) => q.id)).size, quiz.length, id);
     }
     if (total >= MIN_QUESTIONS) withQuiz.push(`${id}:${Math.min(10, total)}/${total}`);
@@ -216,4 +220,21 @@ test("a mistake cleared on one device stays cleared when merged with an older co
   // missed again later: it comes back
   const again = applyAnswer(otherDevice, q, "b", { now: 400 });
   assert.equal(mergeProgress(p, again).mistakes.length, 1);
+});
+
+test("book questions: built from book_questions, stable ids, printed choice order, right answer", () => {
+  const bq = (id, answer) => ({ id, kind: "choice", n: "፩", page: 129, source: "goha-tsibah", q: "ጥያቄ", context: "", choices: ["ከብዙ", "ከአንድ", "ሐ", "ለ እና ሐ"], answer, en: "?" });
+  const l = { ...lesson, book_questions: [bq("gt3-mc-1", 3), bq("gt3-mc-2", 0)] };
+  for (let seed = 1; seed <= 5; seed++) {
+    const books = allQuestions(l, glossary, seeded(seed)).book;
+    assert.deepEqual(books.map((q) => q.id), [`${l.id}:gt3-mc-1:book`, `${l.id}:gt3-mc-2:book`]);
+    assert.deepEqual(books[0].choices, ["0", "1", "2", "3"]);
+    assert.equal(books[0].answer, "3");
+    assert.equal(books[0].display["3"], "መ/ ለ እና ሐ");
+    assert.equal(books[0].display["0"], "ሀ/ ከብዙ");
+    const quiz = buildQuiz(l, glossary, { n: 10, rng: seeded(seed) });
+    assert.equal(quiz.length, 10);
+    assert.equal(quiz.filter((q) => q.kind === "book").length, 2);
+    assert.equal(buildReview([{ lesson: l.id, id: books[1].id }], { [l.id]: l }, glossary, { rng: seeded(seed + 9) })[0].id, books[1].id);
+  }
 });

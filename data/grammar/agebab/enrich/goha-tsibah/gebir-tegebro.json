@@ -1,0 +1,270 @@
+{
+  "lesson": "gebir-tegebro",
+  "sections": [
+    {
+      "id": "gt-gt-verbs",
+      "after": "two-forms",
+      "title": "የአንቀጽ ገቢር ተገብሮ",
+      "name": {
+        "en": "Active and passive verbs, by what they pull",
+        "ti": "ገቢርን ተገብሮን ግሲ፣ ብዝስሕብዎ",
+        "am": "የግስ ገቢርና ተገብሮ፣ በሚስቡት"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 111,
+          "text": "ማንኛውም የሚስብ አንቀጽ ገቢር አንቀጽ ይባላል።"
+        },
+        {
+          "type": "book",
+          "page": 112,
+          "text": "ማንኛውም የማይስብ አንቀጽ ተገብሮ ይባላል።"
+        },
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ names verbs by what they do to the noun. A verb that pulls a noun into the ገቢር ending (it takes an object) is a ገቢር verb: በልዐ 'he ate', አበሰ 'he sinned', ፈጸመ 'he finished'. A verb that pulls nothing is a ተገብሮ verb: ሖረ 'he went', ነበረ 'he sat', ተንሥአ 'he rose', ኖመ 'he slept'. So ሖረ counts as ተገብሮ here although it has the plain ቀተለ shape.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ንግስታት ብቲ ኣብ ስም ዝገብሮ ይሰምዮም። ንስም ናብ መወዳእታ ገቢር ዝስሕብ (ተቐባሊ ዘለዎ) ግሲ ገቢር ግሲ እዩ፦ በልዐ 'በልዐ'፣ አበሰ 'በደለ'፣ ፈጸመ 'ወድአ'። ዋላ ሓደ ዘይስሕብ ግሲ ድማ ተገብሮ እዩ፦ ሖረ 'ከደ'፣ ነበረ 'ተቐመጠ'፣ ተንሥአ 'ተንስአ'፣ ኖመ 'ደቀሰ'። ስለዚ ሖረ ቅርጹ ከም ቀተለ እናሃለወ ኣብዚ ከም ተገብሮ ይቑጸር።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ግሶችን በስሙ ላይ በሚያደርጉት ይሰይማቸዋል። ስምን ወደ ገቢር መድረሻ የሚስብ (ተሳቢ ያለው) ግስ ገቢር ግስ ነው፦ በልዐ 'በላ'፣ አበሰ 'በደለ'፣ ፈጸመ 'ፈጸመ'። ምንም የማይስብ ግስ ደግሞ ተገብሮ ነው፦ ሖረ 'ሄደ'፣ ነበረ 'ተቀመጠ'፣ ተንሥአ 'ተነሣ'፣ ኖመ 'ተኛ'። ስለዚህ ሖረ ቅርጹ እንደ ቀተለ ሆኖ ሳለ እዚህ ተገብሮ ይባላል።"
+        },
+        {
+          "type": "examples",
+          "page": 111,
+          "items": [
+            {
+              "printed": "ኅብስተ በልዐ",
+              "page": 111,
+              "am": "እንጀራን በላ",
+              "en": "he ate bread: በልዐ pulls ኅብስት into ኅብስተ"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "question": true,
+          "en": "The views side by side: ፈለገ ግስ sorts verbs by form (ቀተለ, አቅተለ, አስተቃተለ take a ገቢር noun; ተቀትለ, ተቃተለ a ተገብሮ one). ጎሐ ጽባሕ ዘቅኔ sorts them by whether they pull a noun at all, so a plain-form verb like ሖረ is ተገብሮ for it.",
+          "ti": "ክልቲኦም ርእይቶታት ጎኒ ንጎኒ፦ ፈለገ ግስ ንግስታት ብቕርጾም ይፈልዮም (ቀተለ፣ አቅተለ፣ አስተቃተለ ስም ገቢር ይወስዱ፤ ተቀትለ፣ ተቃተለ ስም ተገብሮ)። ጎሐ ጽባሕ ዘቅኔ ግን ስም ይስሕቡ ዶ ኣይስሕቡን ብምርኣይ ይፈልዮም፤ ስለዚ ከም ሖረ ዝኣመሰለ ቀሊል ቅርጺ ዘለዎ ግሲ ኣብኡ ተገብሮ እዩ።",
+          "am": "ሁለቱ አመለካከቶች ጎን ለጎን፦ ፈለገ ግስ ግሶችን በቅርጻቸው ይለያል (ቀተለ፣ አቅተለ፣ አስተቃተለ ገቢር ስም ይወስዳሉ፤ ተቀትለ፣ ተቃተለ ተገብሮ ስም)። ጎሐ ጽባሕ ዘቅኔ ግን ስም ይስባሉ ወይስ አይስቡም በሚለው ይለያቸዋል፤ ስለዚህ እንደ ሖረ ያለ ቀላል ቅርጽ ያለው ግስ በእርሱ ዘንድ ተገብሮ ነው።"
+        }
+      ]
+    },
+    {
+      "id": "gt-gt-both",
+      "after": "exceptions",
+      "title": "ለገቢር ተገብሮ የሚችሉ",
+      "name": {
+        "en": "Endings that can serve both",
+        "ti": "ንክልቲኦም ዘገልግሉ መወዳእታታት",
+        "am": "ለሁለቱም የሚችሉ መድረሻዎች"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 109,
+          "text": "ለገቢር ተገብሮ የሚችሉ ፊደሎች ስድስት ናቸው። እነርሱም ካዕብ፣ሣልስ፣ራብዕ፣ ኃምስ፣ሳድስና ሳብዕ ናቸው፡፡"
+        },
+        {
+          "type": "text",
+          "en": "This book goes beyond the three-and-three split. Every ግዕዝ ending is ገቢር only, apart from a person's name like አብርሀ ወአጽብሐ and verbs. But a ነባር (a word not made from a verb) ending in any of the other six orders can stand unchanged in both, unless it is a person's name: ናርዱ 'nard' (ካዕብ), ልዕልና 'height' (ራብዕ), ትንሣኤ 'resurrection' (ኃምስ), መርሶ 'harbour' (ሳብዕ). For ራብዕ, ኃምስ and ሳብዕ the same holds for ዘር words (made from a verb), such as ትንሣኤ and አእምሮ.",
+          "ti": "እዚ መጽሓፍ ካብቲ 'ሰለስተን ሰለስተን' ዝብል ምፍልላይ ንላዕሊ ይኸይድ። ብግዕዝ ዝውድእ ኩሉ ገቢር ጥራይ እዩ፣ ብዘይካ ከም አብርሀ ወአጽብሐ ዝኣመሰሉ ኣስማት ሰባትን ግስታትን። ብኻልኦት ሽዱሽተ ደረጃታት ዝውድእ ነባር (ካብ ግሲ ዘይተመስረተ ቃል) ግን፣ ስም ሰብ እንተዘይኮይኑ፣ ከይተቐየረ ንክልቲኦም ይኽእል፦ ናርዱ (ካዕብ)፣ ልዕልና (ራብዕ)፣ ትንሣኤ (ኃምስ)፣ መርሶ (ሳብዕ)። ኣብ ራብዕ፣ ኃምስን ሳብዕን ንዘር ቃላት (ካብ ግሲ ዝተመስረቱ) እውን ከምኡ እዩ፣ ከም ትንሣኤን አእምሮን።",
+          "am": "ይህ መጽሐፍ ከ'ሦስትና ሦስት' ክፍፍሉ አልፎ ይሄዳል። በግዕዝ የሚጨርስ ሁሉ ገቢር ብቻ ነው፤ ከአብርሀ ወአጽብሐ ያሉ የሰው ስሞችና ከግሶች በቀር። በሌሎቹ ስድስት ቀለማት የሚጨርስ ነባር (ከግስ ያልወጣ ቃል) ግን የሰው ስም ካልሆነ ሳይለወጥ ለሁለቱም ይችላል፦ ናርዱ (ካዕብ)፣ ልዕልና (ራብዕ)፣ ትንሣኤ (ኃምስ)፣ መርሶ (ሳብዕ)። በራብዕ፣ በኃምስና በሳብዕ ለዘር ቃላትም (ከግስ ለወጡ) እንዲሁ ነው፤ እንደ ትንሣኤና አእምሮ።"
+        },
+        {
+          "type": "book",
+          "page": 109,
+          "text": "በግእዝ የደረሰ ሁሉ እንደ አብርሀ ወአጽብሐ ካለ የሰው ስምና ከአናቅጽ ውጭ ገቢር ሲሆን"
+        },
+        {
+          "type": "note",
+          "en": "ጎሐ ጽባሕ ዘቅኔ teaches the names rule too: a person's name in ራብዕ or ኃምስ cannot itself be ገቢር, so it takes ሀ, as in ሐና, ላባ, ርብቃ, ይሁዳ becoming ሐናሀ, ላባሀ, ርብቃሀ, ይሁዳሀ, and ወፈነወ ሙሴሀ ገብሮ ወአሮንሀ ኅሩዮ (p110). And a place name serves both unless it is ፍጹም ሳድስ (ኢየሩሳሌም, ከነዓን stay; ግብፅ becomes ግብፀ).",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ነዚ ሕጊ ኣስማት እውን ይምህሮ፦ ብራብዕ ወይ ብኃምስ ዝውድእ ስም ሰብ ባዕሉ ገቢር ክኸውን ስለ ዘይክእል ሀ ይውስኽ፦ ሐና፣ ላባ፣ ርብቃ፣ ይሁዳ ሐናሀ፣ ላባሀ፣ ርብቃሀ፣ ይሁዳሀ ይኾኑ፣ ከምኡ እውን ወፈነወ ሙሴሀ ገብሮ ወአሮንሀ ኅሩዮ (ገ110)። ስም ዓዲ ድማ ፍጹም ሳድስ እንተዘይኮይኑ ንክልቲኦም የገልግል (ኢየሩሳሌም፣ ከነዓን ከምዘለዉ፤ ግብፅ ግን ግብፀ ይኸውን)።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ይህን የስም ሕግም ያስተምራል፦ በራብዕ ወይም በኃምስ የሚጨርስ የሰው ስም ራሱ ገቢር መሆን ስለማይችል ሀ ይጨምራል፤ ሐና፣ ላባ፣ ርብቃ፣ ይሁዳ ሐናሀ፣ ላባሀ፣ ርብቃሀ፣ ይሁዳሀ ይሆናሉ፤ ወፈነወ ሙሴሀ ገብሮ ወአሮንሀ ኅሩዮ ይላልም (ገ110)። የአገር ስም ደግሞ ፍጹም ሳድስ ካልሆነ ለሁለቱም ያገለግላል (ኢየሩሳሌም፣ ከነዓን እንዳሉ ናቸው፤ ግብፅ ግን ግብፀ ይሆናል)።"
+        },
+        {
+          "type": "examples",
+          "page": 110,
+          "items": [
+            {
+              "printed": "ያዕቆብኒ ወለደ ይሁዳሀ ወአኃዊሁ",
+              "page": 110,
+              "en": "and Jacob begot Judah and his brothers: ይሁዳ takes ሀ to be the one begotten"
+            }
+          ]
+        },
+        {
+          "type": "book",
+          "page": 110,
+          "text": "ፍጹም ሳድስ ከሆነ ግን ገቢር ያናግራል እንጂ ለገቢር ተገብሮ አይችልም፡፡ ይህም ግብፅ፣ቅምር፣ምስር ያለውን ግብፀ፣ቅምረ፣ምስረ እያለ ነው።"
+        },
+        {
+          "type": "text",
+          "en": "With pronoun endings the book splits the ten persons. Six have a ተገብሮ ending with its own ገቢር partner; four never change.",
+          "ti": "ምስ መወዳእታታት ተውላጠ ስም፣ እቲ መጽሓፍ ነቶም ዓሰርተ መራሕያን ይመቕሎም። ሽዱሽተ ናይ ተገብሮ መወዳእታ ምስ ናይ ገቢር መጻምድቱ ኣለዎም፤ ኣርባዕተ ግን ፈጺሞም ኣይቕየሩን።",
+          "am": "ከተውላጠ ስም መድረሻዎች ጋር መጽሐፉ ዐሥሩን መራሕያን ይከፍላቸዋል። ስድስቱ የተገብሮ መድረሻ ከገቢር ጥንዱ ጋር አላቸው፤ አራቱ ግን ፈጽሞ አይለወጡም።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Person",
+              "ti": "መራሒ",
+              "am": "መራሒ"
+            },
+            "ተገብሮ",
+            "ገቢር"
+          ],
+          "rows": [
+            [
+              "ውእቱ",
+              "ማኅደሩ",
+              "ማኅደሮ"
+            ],
+            [
+              "አንተ",
+              "ማኅደርከ",
+              "ማኅደረከ"
+            ],
+            [
+              "አንትሙ",
+              "ማኅደርክሙ",
+              "ማኅደረከሙ"
+            ],
+            [
+              "አንቲ",
+              "ማኅደርኪ",
+              "ማኅደረኪ"
+            ],
+            [
+              "አንትን",
+              "ማኅደርከን",
+              "ማኅደረከን"
+            ],
+            [
+              "ንሕነ",
+              "ማኅደርነ",
+              "ማኅደረነ"
+            ],
+            [
+              "ውእቶሙ",
+              "ማኅደሮሙ",
+              "ማኅደሮሙ"
+            ],
+            [
+              "ይእቲ",
+              "ማኅደራ",
+              "ማኅደራ"
+            ],
+            [
+              "ውእቶን",
+              "ማኅደሮን",
+              "ማኅደሮን"
+            ],
+            [
+              "አነ",
+              "ማኅደርየ",
+              "ማኅደርየ"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "The last four rows agree with ፈለገ ግስ, which shows the same four persons (ቤትየ, ቤቶሙ, ቤታ, ቤቶን) unchanged. The book prints ማኅደርክሙ for the ተገብሮ but ማኅደረከሙ for the ገቢር; both are given as printed.",
+          "ti": "እተን ናይ መወዳእታ ኣርባዕተ መስመራት ምስ ፈለገ ግስ ይሰማምዓ፣ ንሱ እውን ነዞም ኣርባዕተ መራሕያን (ቤትየ፣ ቤቶሙ፣ ቤታ፣ ቤቶን) ከይተቐየሩ የርእዮም። እቲ መጽሓፍ ንተገብሮ ማኅደርክሙ፣ ንገቢር ግን ማኅደረከሙ ይጽሕፍ፤ ክልቲኦም ከምቲ ዝተሓተሙ ቀሪቦም።",
+          "am": "የመጨረሻዎቹ አራት ረድፎች ከፈለገ ግስ ጋር ይስማማሉ፤ እሱም እነዚህን አራት መራሕያን (ቤትየ፣ ቤቶሙ፣ ቤታ፣ ቤቶን) ሳይለወጡ ያሳያል። መጽሐፉ ለተገብሮ ማኅደርክሙ፣ ለገቢር ግን ማኅደረከሙ ይጽፋል፤ ሁለቱም እንደ ታተሙ ቀርበዋል።"
+        }
+      ]
+    },
+    {
+      "id": "gt-gt-uses",
+      "after": "fault",
+      "title": "የገቢርና የተገብሮ አገልግሎት",
+      "name": {
+        "en": "What each form does in a ቅኔ",
+        "ti": "ገቢርን ተገብሮን ኣብ ቅኔ እንታይ ይገብሩ",
+        "am": "ገቢርና ተገብሮ በቅኔ ውስጥ የሚሠሩት"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "Knowing the endings, the book turns to what they are for in a ቅኔ. A ገቢር noun can do four things: be the image (ምሳሌ) of another ገቢር noun, be its adjective (ቅጽል), bring out a hidden particle (አገባብ), and bring out a ቸልታ ('as, being'). The bare ገቢር ብእሴ after መጽአ can be read 'he came like a man' (ከመ), 'with a man' (ምስለ), 'for a man' (በእንተ), 'to a man' (ኀበ), or 'he came as a man'.",
+          "ti": "እቲ መጽሓፍ መወዳእታታት ምስ ፈለጥና፣ ኣብ ቅኔ እንታይ ከም ዝጠቕሙ ይምህር። ስም ገቢር ኣርባዕተ ነገራት ይገብር፦ ንኻልእ ስም ገቢር ምሳሌ ይኸውን፣ ቅጽሉ ይኸውን፣ ዝተሓብአ አገባብ የውጽእ፣ ቸልታ ('ኮይኑ') ድማ የውጽእ። ድሕሪ መጽአ ዘሎ ብእሴ ብዘይ አገባብ 'ከም ሰብ መጸ' (ከመ)፣ 'ምስ ሰብ መጸ' (ምስለ)፣ 'ስለ ሰብ መጸ' (በእንተ)፣ 'ናብ ሰብ መጸ' (ኀበ)፣ ወይ 'ሰብ ኮይኑ መጸ' ተባሂሉ ክንበብ ይኽእል።",
+          "am": "መጽሐፉ መድረሻዎቹን ካወቅን በኋላ በቅኔ ውስጥ ምን እንደሚጠቅሙ ያስተምራል። ገቢር ስም አራት ነገር ይሠራል፦ ለሌላ ገቢር ስም ምሳሌ ይሆናል፣ ቅጽሉ ይሆናል፣ የተሰወረ አገባብ ያወጣል፣ ቸልታም ('ሆኖ') ያወጣል። ከመጽአ በኋላ ያለው ብእሴ ያለ አገባብ 'እንደ ሰው መጣ' (ከመ)፣ 'ከሰው ጋር መጣ' (ምስለ)፣ 'ስለ ሰው መጣ' (በእንተ)፣ 'ወደ ሰው መጣ' (ኀበ)፣ ወይም 'ሰው ሆኖ መጣ' ተብሎ ሊነበብ ይችላል።"
+        },
+        {
+          "type": "examples",
+          "page": 112,
+          "items": [
+            {
+              "printed": "በልዐ አእምሮ ኅብስተ",
+              "page": 112,
+              "am": "ዕውቀት እንጀራን በላ።",
+              "en": "he ate knowledge, the bread: knowledge is likened to bread, and both stand in the ገቢር"
+            },
+            {
+              "printed": "አጥረየ ቀይሐ መልበሰ",
+              "page": 112,
+              "am": "ቀይ ልብስን ገዛ",
+              "en": "he bought a red garment: ቀይሕ takes the ገቢር ending of the noun it describes"
+            },
+            {
+              "printed": "መጽአ ብእሴ",
+              "page": 112,
+              "am": "ሰው ሆኖ ፣ሰው መስሎ መጣ።",
+              "en": "he came as a man, in a man's likeness (the ቸልታ reading)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "A ተገብሮ noun does the same first two in the ተገብሮ. It can also be the ባለቤት (subject), which a ገቢር noun never can, and it can carry a particle that points to a hidden verb the reader must supply (the book calls this መርምሮ ማሠር). ለ on a ተገብሮ noun implies ደለወ 'it is fitting'; በ implies ሀሎ 'is'. So also እም, መንገለ, ቅድመ, ድኅረ, ከመ, ኀበ, ምስለ, እስከ: in ማርያም … ምስለ ዮሴፍ ወሰሎሜ 'Mary … was with Joseph and Salome' ምስለ implies ሀሎ, and in አምላክ ዘእማርያም 'God who came from Mary' እም implies ተረከበ.",
+          "ti": "ስም ተገብሮ ነተን ቀዳሞት ክልተ ብተገብሮ ይገብረን። ብተወሳኺ ባለቤት ክኸውን ይኽእል፣ እዚ ድማ ስም ገቢር ፈጺሙ ኣይክእሎን፤ ከምኡ እውን ኣንባቢ ክመልኦ ዘለዎ ዝተሓብአ ግሲ ዘመልክት አገባብ ክጸውር ይኽእል (እቲ መጽሓፍ መርምሮ ማሠር ይብሎ)። ለ ኣብ ስም ተገብሮ ደለወ ('ይግባእ') ተመልክት፤ በ ድማ ሀሎ ('ኣሎ')። ከምኡ እውን እም፣ መንገለ፣ ቅድመ፣ ድኅረ፣ ከመ፣ ኀበ፣ ምስለ፣ እስከ፦ ኣብ ማርያም … ምስለ ዮሴፍ ወሰሎሜ 'ማርያም … ምስ ዮሴፍን ሰሎሜን ነበረት' ምስለ ንሀሎ ተመልክት፣ ኣብ አምላክ ዘእማርያም 'ካብ ማርያም ዝተረኽበ ኣምላኽ' ድማ እም ንተረከበ።",
+          "am": "ተገብሮ ስም የመጀመሪያዎቹን ሁለቱን በተገብሮ ይሠራቸዋል። በተጨማሪም ባለቤት ሊሆን ይችላል፤ ይህን ገቢር ስም ፈጽሞ አይችልም፤ አንባቢው ሊሞላው የሚገባ የተሰወረ ግስ የሚጠቁም አገባብም ሊሸከም ይችላል (መጽሐፉ መርምሮ ማሠር ይለዋል)። ለ በተገብሮ ስም ላይ ደለወን ('ይገባል') ትጠቁማለች፤ በ ደግሞ ሀሎን ('አለ')። እንዲሁም እም፣ መንገለ፣ ቅድመ፣ ድኅረ፣ ከመ፣ ኀበ፣ ምስለ፣ እስከ፦ በማርያም … ምስለ ዮሴፍ ወሰሎሜ 'ማርያም … ከዮሴፍና ከሰሎሜ ጋር ነበረች' ምስለ ሀሎን ትጠቁማለች፤ በአምላክ ዘእማርያም 'ከማርያም የተገኘ አምላክ' ደግሞ እም ተረከበን።"
+        },
+        {
+          "type": "examples",
+          "page": 112,
+          "items": [
+            {
+              "printed": "አእምሮ ኅብስት ተበልዐ",
+              "page": 112,
+              "am": "ዕውቀት እንጀራ ተበላ።",
+              "en": "knowledge, the bread, was eaten: the same likeness, now in the ተገብሮ"
+            },
+            {
+              "printed": "ቀይሕ መልበስ ተፈቅረ በኲሉ",
+              "page": 112,
+              "am": "ቀይ ልብስ በሁሉ ተወደደ።",
+              "en": "the red garment was loved by all: ቀይሕ stays ተገብሮ with its noun"
+            },
+            {
+              "printed": "ስብሐት ለአብ",
+              "page": 113,
+              "am": "ለአብ ምስጋና ይገባል።",
+              "en": "glory to the Father: ለ on a ተገብሮ noun implies ደለወ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "On the ባለቤት the book's own test: in ገብርኤል አብሠራ ለማርያም 'Gabriel announced to Mary' Mary can be a ባለቤት of the ቅኔ's hidden sense, but not if one says ማርያምሀ, because a ገቢር cannot be a ባለቤት. Likewise አምጣነ አምላክ መጽአ ሰብአ 'since God came as man' makes አምላክ a ባለቤት, while አምላከ cannot be one. The book ends: putting a ገቢር's work on a ተገብሮ, or a ተገብሮ's on a ገቢር, is the fault called ገቢር ተገብሮ in a ቅኔ.",
+          "ti": "ብዛዕባ ባለቤት እቲ መጽሓፍ ባዕሉ ዝህቦ መፈተኒ፦ ኣብ ገብርኤል አብሠራ ለማርያም 'ገብርኤል ንማርያም ኣበሰራ' ማርያም ባለቤት ክትከውን ትኽእል፣ ማርያምሀ እንተተባህለ ግን ኣይትኽእልን፣ ምኽንያቱ ገቢር ባለቤት ክኸውን ኣይክእልን። ከምኡ እውን ኣብ አምጣነ አምላክ መጽአ ሰብአ 'ኣምላኽ ሰብ ኮይኑ ስለ ዝመጸ' አምላክ ባለቤት እዩ፣ አምላከ ግን ክኸውን ኣይክእልን። እቲ መጽሓፍ ብከምዚ ይዛዝም፦ ግብሪ ገቢር ኣብ ተገብሮ፣ ወይ ግብሪ ተገብሮ ኣብ ገቢር ምግባር ኣብ ቅኔ 'ገቢር ተገብሮ' ዝበሃል ጌጋ እዩ።",
+          "am": "ስለ ባለቤት መጽሐፉ ራሱ የሚሰጠው መፈተኛ፦ በገብርኤል አብሠራ ለማርያም 'ገብርኤል ማርያምን አበሠራት' ማርያም ባለቤት ልትሆን ትችላለች፤ ማርያምሀ ቢባል ግን አትችልም፤ ምክንያቱም ገቢር ባለቤት መሆን አይችልም። እንዲሁም በአምጣነ አምላክ መጽአ ሰብአ 'አምላክ ሰው ሆኖ ስለ መጣ' አምላክ ባለቤት ነው፤ አምላከ ግን ሊሆን አይችልም። መጽሐፉ እንዲህ ይደመድማል፦ የገቢርን አገልግሎት ለተገብሮ፣ የተገብሮን አገልግሎት ለገቢር ማድረግ በቅኔ ውስጥ 'ገቢር ተገብሮ' የሚባለው ጥፋት ነው።"
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "Ask your teacher: the book lists many kinds of ባለቤት in a ቅኔ (of the አስረጅ, the ማድረጊያ, the ቅጽል, the አዘውታሪ and more). Which does each one mean, and how do you spot it?",
+          "ti": "ንመምህርካ ሕተቶ፦ እቲ መጽሓፍ ኣብ ቅኔ ብዙሓት ዓይነታት ባለቤት ይዝርዝር (ናይ አስረጅ፣ ናይ ማድረጊያ፣ ናይ ቅጽል፣ ናይ አዘውታሪ ወዘተ)። ነፍሲ ወከፍ እንታይ ማለት እዩ፣ ብኸመይከ ይልለ?",
+          "am": "መምህርህን ጠይቅ፦ መጽሐፉ በቅኔ ውስጥ ብዙ ዓይነት ባለቤቶችን ይዘረዝራል (የአስረጅ፣ የማድረጊያ፣ የቅጽል፣ የአዘውታሪ ወዘተ)። እያንዳንዱ ምን ማለት ነው፣ በምንስ ይታወቃል?"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-gebir-tegebro-1: Verb ገቢር/ተገብሮ: ጎሐ ጽባሕ (pp111–112) classes by transitivity (ሖረ, ነበረ = ተገብሮ), ፈለገ ግስ by form (ቀተለ vs ተቀትለ). Which should the app present first?",
+    "gt-gebir-tegebro-2: p113 OCR is badly garbled (the list of ባለቤት kinds, the አምጣነ አምላክ and ገብርኤል አብሠራ lines, and 'አምላክ በሰማይ' read as 'አምላከ በሰማይ'); nothing from it is quoted except ስብሐት ለአብ. The ባለቤት list is too blurry in the photo to read in full; please supply it. [image check, Dec 25: image reads አምላክ በሰማይ-አምላክ በሰማይ አለ; the ባለቤት list at the top of p113 is in the image as two columns of የ… headings (still small); ስብሐት ለአብ-ለአብ ምስጋና ይገባል matches]",
+    "gt-gebir-tegebro-3: p114 OCR misreads: closing line starts 'ሀ ውጭ የነቢሩን…' (image: ከዚህ ውጭ የገቢሩን አገልግሎት ለተገብሮ…); 'አምላከ ዘእማርያም' (image: አምላክ ዘእማርያም=…); not quoted. p110 Moses line has a stray 'ሰ´' in the OCR (image: ወፈነወ ሙሴሀ ገብሮ ወአሮንሀ ኅሩዮ); not quoted. p109 ካዕብ list cut ('መካ' for መካኑ); not quoted.",
+    "gt-gebir-tegebro-4: p111 row 'ንህነ-ማኅደርነ': photo is unclear whether ንሕነ or ንህነ is printed; the table gives ንሕነ unquoted. ማኅደርክሙ vs ማኅደረከሙ (ክ/ከ) also kept as printed in the OCR."
+  ],
+  "glossary": []
+}

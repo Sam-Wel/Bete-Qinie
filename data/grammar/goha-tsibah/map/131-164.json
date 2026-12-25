@@ -1,0 +1,267 @@
+[
+ {
+  "pages": [
+   131,
+   131
+  ],
+  "section": null,
+  "heading": null,
+  "kind": "qine",
+  "topic": "End of a quoted ቅኔ on St George (ጊዮርጊስ) with Amharic ትርጉም; source cited as መጽሐፈ ግስ ወሰዋስው; kind and poet not named on this page",
+  "lessons": [
+   "qine"
+  ],
+  "new_topic": false,
+  "adds": "An example ቅኔ with translation closing chapter 3 (start is on an earlier page)",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   132,
+   133
+  ],
+  "section": null,
+  "heading": "ምዕራፍ 4 ነገረ-ግስ",
+  "kind": "grammar",
+  "topic": "Chapter 4 intro: what ግስ is; built on 8 አርእስት, 5 አዕማድ, 10 ሠራዊት (persons) and 80 አቅማር; ዘማች vs ነባር ግስ; verbs with አመል (ሀ, አ, ወ, የ letters)",
+  "lessons": [
+   "arist",
+   "merahut",
+   "tsewatiw"
+  ],
+  "new_topic": false,
+  "adds": "Names the 8 heads and 5 stems, defines ዘማች/ነባር ግስ and lists the derived forms (ንዑስ አንቀጽ, ውስጠ ዘ, ሣልስ ቅጽል, ዘመድ ዘር, ባዕድ ዘር)",
+  "differs": "Uses 'ሠራዊት' for the ten persons (ውእቱ…ንሕነ), whereas the app's serawit lesson uses ሠራዊት for verbs that follow a head; same book later uses ሠራዊት in that second sense (4.6)",
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   133,
+   136
+  ],
+  "section": "4.1",
+  "heading": "የቀተለ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Full table of ቀተለ through all five stems (ቀተለ, ተቀትለ, አቅተለ, ተቃተለ, አስተቃተለ) with tenses and derived nouns/adjectives, Amharic gloss per form",
+  "lessons": [
+   "arist",
+   "merahut"
+  ],
+  "new_topic": false,
+  "adds": "A complete ቀተለ table per stem: ቀዳማይ, ካልኣይ, ዘንድ, ትእዛዝ, ንዑስ አንቀጽ, ሣልስ ቅጽል, ውስጠ ዘ, ባዕድ ቅጽል, መድበል, ዘመድ ዘር, ሳቢ ዘር, with plural/feminine",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   136,
+   139
+  ],
+  "section": "4.2",
+  "heading": "የነደ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Conjugation of two-letter doubled verbs like ነደ (ጠበ, ቈረ) that follow ቀተለ, all five stems, with footnotes on variant forms (ተነደደ, አነደደ, ተናደ, አስተናደ)",
+  "lessons": [
+   "arist",
+   "tsewatiw"
+  ],
+  "new_topic": true,
+  "adds": "Table plus a rule: in ተ/ጠ/ደ/ቀ/ፀ verbs the feminine ውስጠ ዘ, ባዕድ ቅጽል and መድበል swallow ተ by gemination (cf. musha-zerf)",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   139,
+   142
+  ],
+  "section": "4.3",
+  "heading": "የሤመ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Conjugation of two-letter verbs starting in ኀምስ like ሤመ (ዔለ, ዔመ): adds ይ in ካልኣይ, ዘንድ/ትእዛዝ in ሣልስ (ይሢም), all five stems",
+  "lessons": [
+   "arist",
+   "tsewatiw"
+  ],
+  "new_topic": true,
+  "adds": "Rules for hollow (middle-የ) verbs; footnotes say spoken forms are ተሠይመ, አሥየመ although ተሤመ/አሤመ also occur; adds ሢመት, ምሥያም, መሥየምት",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   142,
+   145
+  ],
+  "section": "4.4",
+  "heading": "የቆመ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Conjugation of two-letter verbs starting in ሳብዕ like ቆመ (ፆመ, ኖመ): adds ው in ካልኣይ (ይቀውም), ዘንድ/ትእዛዝ in ካዕብ (ይቁም), all five stems",
+  "lessons": [
+   "arist",
+   "tsewatiw"
+  ],
+  "new_topic": true,
+  "adds": "Rules for middle-ወ verbs; footnotes on ተቀውመ, አቀመ/አቍመ and that ባዕድ ቅጽል and መድበል are geminated like ቀደሰ",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   146,
+   149
+  ],
+  "section": "4.5",
+  "heading": "የገብረ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Conjugation of ገብረ (three letters, sixth-order unstressed middle): ካልኣይ like ቀተለ, ዘንድ/ትእዛዝ end in ግእዝ (ይግበር); all stems and derived nouns (ምግባር, ተግባር, ግብረት)",
+  "lessons": [
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Full ገብረ table incl. ምዕላድ ግብርናት and ባዕድ ከም forms; pp 148–149 only skimmed for headings",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   149,
+   150
+  ],
+  "section": "4.6",
+  "heading": "የቀተለ ቤት ሠራዊት አወራርድ",
+  "kind": "conjugation",
+  "topic": "Verbs that follow ቀተለ but with their own pattern (አመል), shown with ኅበተ 'to serve' and a footnote on ሰኰተ",
+  "lessons": [
+   "serawit",
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "A worked table for a ቀተለ-family ሠራዊት verb; example verb read as ኅበተ (OCR ኅቤተ), unsure",
+  "differs": null,
+  "ocr": "messy"
+ },
+ {
+  "pages": [
+   150,
+   153
+  ],
+  "section": "4.7",
+  "heading": "የቀደሰ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Full table of ቀደሰ (ቄድስ ካልኣይ) across the five stems, with footnotes on variants (ቀደሰ also via ሴሰየ/ቀተለ patterns, plurals in ኀምስ/ሳድስ, አቅደሰ)",
+  "lessons": [
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "ቀደሰ table with footnoted variants; pages only skimmed past the headings",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   153,
+   154
+  ],
+  "section": "4.8",
+  "heading": "የቀደሰ ሠርዌ አወራረድ",
+  "kind": "conjugation",
+  "topic": "A ቀደሰ-family ሠራዊት verb conjugated: አንገለገ 'to gather' (ያንጌልግ)",
+  "lessons": [
+   "serawit",
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Worked table for a four-letter አን- verb following ቀደሰ",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   154,
+   157
+  ],
+  "section": "4.9",
+  "heading": "የተንበለ አወራረድ",
+  "kind": "conjugation",
+  "topic": "Table of ተንበለ 'to beg' (ይተነብል) across the stems",
+  "lessons": [
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Full ተንበለ table; pages only skimmed past the headings",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   157,
+   158
+  ],
+  "section": "4.10",
+  "heading": "የተንበለ ሠራዊት አወራረድ",
+  "kind": "conjugation",
+  "topic": "A ተንበለ-family ሠራዊት verb conjugated (Amharic gloss ቀላወጠ; the Ge'ez headword is garbled in OCR)",
+  "lessons": [
+   "serawit",
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Worked table; headword unreadable (OCR 'ቀበያውበጠ'), unsure",
+  "differs": null,
+  "ocr": "messy"
+ },
+ {
+  "pages": [
+   158,
+   161
+  ],
+  "section": "4.11",
+  "heading": "የባረከ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Table of ባረከ (ይባርክ) across the stems; notes that a stem shares its forms with the ተደራጊ",
+  "lessons": [
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Full ባረከ table; pages only skimmed past the headings",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   161,
+   164
+  ],
+  "section": "4.12",
+  "heading": "የማሕረከ ቤት አወራረድ",
+  "kind": "conjugation",
+  "topic": "Table of ማሕረከ 'to capture' (ይማሐርክ) across the stems",
+  "lessons": [
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Full ማሕረከ table; pages only skimmed past the headings",
+  "differs": null,
+  "ocr": "some misreads"
+ },
+ {
+  "pages": [
+   164,
+   164
+  ],
+  "section": "4.13",
+  "heading": "የማሕረከ ሠራዊት አወራረድ",
+  "kind": "conjugation",
+  "topic": "A ማሕረከ-family ሠራዊት verb: አንቃዕደወ 'to look up' (ያንቃዕዱ), continues past p164",
+  "lessons": [
+   "serawit",
+   "arist"
+  ],
+  "new_topic": false,
+  "adds": "Start of the table; headword read as አንቃዕደወ from OCR 'በቃዕደው', fairly sure",
+  "differs": null,
+  "ocr": "messy"
+ }
+]

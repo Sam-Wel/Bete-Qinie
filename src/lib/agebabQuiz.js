@@ -4,7 +4,7 @@
 // where a choice key is shown as pick(display[key], lang) (a string, or {en, ti, am}).
 // Ids are stable ("maesarya:ex1.0.2:w3:label") so a missed question can be rebuilt later.
 
-const KINDS = ["label", "meaning", "term", "table"];
+const KINDS = ["label", "meaning", "term", "table", "book"];
 const CHOICES = 4;
 export const MIN_QUESTIONS = 4; // a lesson with fewer buildable questions gets no quiz
 
@@ -185,6 +185,19 @@ function tableQuestions(lesson, rng) {
   return out;
 }
 
+// the book's own exercise questions: choices keep the printed order (some say "ለ እና ሐ"), a choice key is its index
+const LETTERS = ["ሀ", "ለ", "ሐ", "መ", "ሠ", "ረ"];
+function bookQuestions(lesson) {
+  return (lesson.book_questions || []).map((it) => {
+    const choices = it.choices.map((_, i) => String(i));
+    return {
+      id: `${lesson.id}:${it.id}:book`, lesson: lesson.id, kind: "book",
+      n: it.n, page: it.page, source: it.source, context: it.context || "", q: it.q, hint: it.en || "",
+      choices, display: Object.fromEntries(choices.map((c, i) => [c, `${LETTERS[i] || i + 1}/ ${it.choices[i]}`])), answer: String(it.answer),
+    };
+  });
+}
+
 // every question the lesson can make, with fresh random choices
 export function allQuestions(lesson, glossary, rng = Math.random) {
   return {
@@ -192,22 +205,23 @@ export function allQuestions(lesson, glossary, rng = Math.random) {
     meaning: meaningQuestions(lesson, rng),
     term: termQuestions(lesson, glossary, rng),
     table: tableQuestions(lesson, rng),
+    book: bookQuestions(lesson),
   };
 }
 
 // n questions: about half "label", the rest mixed from the other kinds, in random order
 export function buildQuiz(lesson, glossary, { n = 10, rng = Math.random } = {}) {
   const pools = Object.fromEntries(Object.entries(allQuestions(lesson, glossary, rng)).map(([k, v]) => [k, shuffle(v, rng)]));
-  const picked = [];
+  const picked = pools.book.splice(0); // the book's own drill: all of it
   const take = (kind) => {
     const q = pools[kind].shift();
     if (q) picked.push(q);
     return !!q;
   };
-  for (let i = 0; i < Math.ceil(n / 2); i++) take("label");
-  const others = KINDS.slice(1);
+  for (let i = 0; i < Math.ceil(n / 2) && picked.length < n; i++) take("label");
+  const others = KINDS.slice(1).filter((k) => k !== "book");
   for (let i = 0; picked.length < n && others.some((k) => pools[k].length); i++) take(others[i % others.length]);
-  for (const k of KINDS) while (picked.length < n && take(k));
+  for (const k of KINDS.filter((k) => k !== "book")) while (picked.length < n && take(k));
   return shuffle(picked, rng);
 }
 

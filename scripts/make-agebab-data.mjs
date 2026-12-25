@@ -40,7 +40,7 @@ for (const f of fs.readdirSync(path.join(SRC, "pages")).filter((f) => /^\d{3}\.m
 // other books that enrich the lessons: data/grammar/<source>/pages/NNN.md (Vision text, as read).
 // A block or example with "source": "<id>" is checked against that book instead.
 const OTHER = {};
-for (const src of ["felege-gis"]) {
+for (const src of ["felege-gis", "goha-tsibah"]) {
   const dir = path.join(SRC, "..", src, "pages");
   OTHER[src] = {};
   if (!fs.existsSync(dir)) continue;
@@ -265,6 +265,32 @@ for (const meta of listed.filter((l) => l.ready && (!ONLY || l.id === ONLY))) {
     ...(lesson.source && { source: lesson.source }),
     printed: lesson.pages.map((p) => ({ page: p, lines: ((lesson.source ? OTHER[lesson.source]?.[p] : PAGES[p]) || "").trimEnd().split("\n").map(runs) })),
   });
+}
+
+// ---- the books' own exercise questions: data/grammar/<source>/exercises/*.json, choice and match items,
+// attached to their lesson as book_questions (open questions are left out for now)
+const EXERCISES = path.join(SRC, "..");
+for (const src of fs.readdirSync(EXERCISES).sort()) {
+  const dir = path.join(EXERCISES, src, "exercises");
+  if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) continue;
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+    const where = `${src}/exercises/${f}`;
+    const file = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+    for (const it of file.items || []) {
+      if (it.kind !== "choice" && it.kind !== "match") continue;
+      const at = `${where} ${it.id}`;
+      if (!listed.some((l) => l.id === it.lesson)) { problem(at, `unknown lesson ${it.lesson}`); continue; }
+      if (!Array.isArray(it.choices) || it.choices.length < 2) { problem(at, "no choices"); continue; }
+      if (!Number.isInteger(it.answer) || it.answer < 0 || it.answer >= it.choices.length) { problem(at, `answer ${it.answer} out of range`); continue; }
+      if (!it.q) { problem(at, "no question text"); continue; }
+      const lesson = lessons.find((l) => l.id === it.lesson);
+      if (!lesson) continue; // not built in this run
+      (lesson.book_questions ||= []).push({
+        id: it.id, kind: it.kind, n: it.n, page: it.page, source: file.source || src,
+        q: it.q, context: it.context || "", choices: it.choices, answer: it.answer, en: it.en || "",
+      });
+    }
+  }
 }
 
 // ---- the glossary

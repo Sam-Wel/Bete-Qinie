@@ -1,0 +1,134 @@
+{
+  "lesson": "habe-sobe",
+  "sections": [
+    {
+      "id": "gt-habe-wede",
+      "after": "habe",
+      "title": "ኀበ፣ መንገለ፣ ውስተ፣ ወእደ",
+      "name": {
+        "en": "ኀበ and its kin: መገስገሻ and ማንጸሪያ",
+        "ti": "ኀበን መሳርሕቱን፤ መገስገሻን ማንጸሪያን",
+        "am": "ኀበና ተጓዳኞቹ፤ መገስገሻና ማንጸሪያ"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 102,
+          "text": "ሙያቸውም መገስገሻ ነው።"
+        },
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ sets ኀበ beside two other particles that mean the same 'to, toward': መንገለ and ውስተ. All three are read ‘ወደ’, and the book names their role (ሙያ) መገስገሻ, 'the one that drives forward': the word that tells where the motion of the verb is heading.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ንኀበ ምስ ክልተ ተመሳሰልቲ ኣገባባት የቐምጦ፤ መንገለን ውስተን። ሰለስቲኦም ‘ወደ’ (ናብ) ተባሂሎም ይፍትሑ፣ እቲ መጽሓፍ ድማ ሙያኦም መገስገሻ ይብሎ፤ ምንቅስቓስ እቲ ግሲ ናበይ ከም ዘምርሕ ዘርኢ ቃል።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ኀበን ከሁለት ተመሳሳይ አገባቦች ጋር ያስቀምጠዋል፤ መንገለና ውስተ። ሦስቱም ‘ወደ’ ተብለው ይፈታሉ፤ መጽሐፉም ሙያቸውን መገስገሻ ይለዋል፤ የግሱ እንቅስቃሴ ወዴት እንደሚያመራ የሚያሳይ ቃል ነው።"
+        },
+        {
+          "type": "examples",
+          "page": 102,
+          "items": [
+            {
+              "printed": "ኀበ ሀገር ሖረ",
+              "page": 102,
+              "am": "ወደ ሀገር ሔደ",
+              "en": "He went to the town."
+            },
+            {
+              "printed": "መንገለ ሀገር ሖረ",
+              "page": 102,
+              "am": "ወደ ሀገር ሔደ",
+              "en": "He went toward the town."
+            }
+          ]
+        },
+        {
+          "type": "book",
+          "page": 102,
+          "text": "ዘንድ የሚሆኑ አገባባት ሦስት ናቸው።"
+        },
+        {
+          "type": "text",
+          "en": "Before a verb, three particles are read ‘ዘንድ’: ኀበ, መንገለ and ወእደ. Here the book calls their role ማንጸሪያ, 'the point of reference': the clause they open is the event the main verb is measured against. Its examples read 'since/once God commanded … Elijah made it rain', 'once God was crucified, Adam was saved', 'once Gabriel brought Mary the news, God was born'. The Amharic it gives joins both senses: ካዘዘው ዘንድ, ከተሰቀለ ዘንድ.\n\nA limit the book adds: read ‘ዘንድ’, they come only with the ቀዳማይ (perfect) verb. With the ነባር and ዘማች forms, past or future, the same particles are read ‘የ’ ('the place/time where'), and in that use they serve only for place and time.",
+          "ti": "ቅድሚ ግሲ፣ ሰለስተ ኣገባባት ‘ዘንድ’ ተባሂሎም ይፍትሑ፤ ኀበ፣ መንገለን ወእደን። ኣብዚ እቲ መጽሓፍ ሙያኦም ማንጸሪያ ይብሎ፤ እቲ ዝኸፍትዎ ሓረግ እቲ ዋና ግሲ ዝመዛዘነሉ ፍጻመ እዩ። ኣብነታቱ፤ 'ኣምላኽ ምስ ኣዘዞ ኤልያስ ዝናብ ኣዝነመ'፣ 'ኣምላኽ ምስ ተሰቕለ ኣዳም ደሓነ'፣ 'ገብርኤል ንማርያም ምስ ኣብሰራ ኣምላኽ ተወልደ'። እቲ ዝህቦ ኣምሓርኛ ክልቲኡ ትርጉም የጣምር፤ ካዘዘው ዘንድ፣ ከተሰቀለ ዘንድ።\n\nእቲ መጽሓፍ ዝውስኾ ደረት፤ ‘ዘንድ’ ኮይኖም ምስ ቀዳማይ ኣንቀጽ ጥራይ ይኣትዉ። ምስ ነባርን ዘማችን ኣንቀጽ፣ ሓላፍን ትንቢትን፣ ‘የ’ (እቲ ቦታ/ግዜ) ይኾኑ፣ ኣብዚ ኣጠቓቕማ ድማ ንቦታን ንግዜን ጥራይ የገልግሉ።",
+          "am": "ከግስ በፊት ሦስት አገባቦች ‘ዘንድ’ ተብለው ይፈታሉ፤ ኀበ፣ መንገለና ወእደ። እዚህ መጽሐፉ ሙያቸውን ማንጸሪያ ይለዋል፤ የሚከፍቱት ሐረግ ዋናው ግስ የሚመዘንበት ድርጊት ነው። ምሳሌዎቹ፤ 'አምላክ ካዘዘው ዘንድ ኤልያስ ዝናምን አዘነመ'፣ 'አምላክ ከተሰቀለ ዘንድ አዳም ዳነ'፣ 'ገብርኤል ማርያምን ካበሰራት ዘንድ አምላክ ተወለደ'። የሚሰጠው አማርኛ ሁለቱንም ትርጉም ያጣምራል፤ ካዘዘው ዘንድ፣ ከተሰቀለ ዘንድ።\n\nመጽሐፉ የሚጨምረው ገደብ፤ ‘ዘንድ’ ሲሆኑ በቀዳማይ አንቀጽ ብቻ ይገባሉ። በነባርና በዘማች አንቀጽ፣ በኃላፊና በትንቢት፣ ‘የ’ ይሆናሉ፤ በዚህ አገልግሎትም ለቦታና ለጊዜ ብቻ ይመጣሉ።"
+        },
+        {
+          "type": "examples",
+          "page": 103,
+          "items": [
+            {
+              "printed": "ናከብር መካነ ወእደ ተሰቅለ እግዚእነ",
+              "page": 103,
+              "am": "ጌታችን የተሰቀለበትን ቦታ እናከብራለን",
+              "en": "We honour the place where our Lord was crucified."
+            },
+            {
+              "printed": "ሖሩ ሐዋርያት ኀበ ኀበ ተሰቅለ እግዚኦሙ",
+              "page": 103,
+              "en": "The apostles went to the place where their Lord was crucified."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "The lesson (ቅኔ አገባብ) calls ኀበ before a verb a door-opener (ኣስፊ) read ‘ከ’ 'once' or ‘የ’ 'where'. ጎሐ ጽባሕ ዘቅኔ reads the same construction ‘ዘንድ’ and names its role ማንጸሪያ, keeping ‘የ’ for the ነባር/ዘማች forms. The readings meet in its Amharic (ካዘዘው ዘንድ); the role names differ. In the last example the book reads the doubled ኀበ ኀበ as 'to (the place) where', not the 'ever more' of the lesson's ኀበ ኀበ.",
+          "ti": "እቲ ትምህርቲ (ቅኔ ኣገባብ) ንኀበ ቅድሚ ግሲ ኣስፊ ይብሎ፣ ‘ከ’ ወይ ‘የ’ ተባሂሉ ይፍታሕ። ጎሐ ጽባሕ ዘቅኔ ነዚ ሓደ ኣቀማምጣ ‘ዘንድ’ ኢሉ ይፈትሖ፣ ሙያኡ ድማ ማንጸሪያ ይብሎ፣ ‘የ’ ን ንነባርን ዘማችን ይሓዞ። ፍቺኦም ኣብ ኣምሓርኛኡ (ካዘዘው ዘንድ) ይራኸብ፤ ኣስማት ሙያ ግን ይፈላለ። ኣብቲ ናይ መወዳእታ ኣብነት እቲ መጽሓፍ ንኀበ ኀበ 'ናብቲ … ዝ… ቦታ' ኢሉ ይፈትሖ እምበር ከምቲ ኣብ ትምህርቲ ዘሎ 'እናኸደ' ኣይኮነን።",
+          "am": "ትምህርቱ (ቅኔ አገባብ) ከግስ በፊት ያለውን ኀበ አስፊ ይለዋል፣ ‘ከ’ ወይም ‘የ’ ተብሎ ይፈታል። ጎሐ ጽባሕ ዘቅኔ ይህንኑ አገባብ ‘ዘንድ’ ብሎ ይፈታዋል፣ ሙያውን ማንጸሪያ ይለዋል፣ ‘የ’ን ደግሞ ለነባርና ለዘማች ያደርገዋል። ፍቺዎቹ በአማርኛው (ካዘዘው ዘንድ) ይገናኛሉ፤ የሙያ ስሞቹ ግን ይለያያሉ። በመጨረሻው ምሳሌ መጽሐፉ ኀበ ኀበን 'ወደ … በት ቦታ' ብሎ ይፈታዋል እንጂ እንደ ትምህርቱ 'እየ' አይደለም።",
+          "question": true
+        }
+      ]
+    },
+    {
+      "id": "gt-chelta",
+      "after": "geez",
+      "title": "ቸልታ",
+      "name": {
+        "en": "ቸልታ: a noun read 'as, being'",
+        "ti": "ቸልታ፤ 'ኮይኑ' ተባሂሉ ዝንበብ ስም",
+        "am": "ቸልታ፤ 'ሆኖ' ተብሎ የሚነበብ ስም"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 103,
+          "text": "ቸልታ ማለት የአንድን ነገር ሁነት የሚገልጽ ነው፡፡"
+        },
+        {
+          "type": "text",
+          "en": "When a bare ግዕዝ noun is read ‘ሁኖ’ 'being, as', ጎሐ ጽባሕ ዘቅኔ gives that role a name: ቸልታ, the word that tells the state in which the action happens, read with ‘ሆኖ’ or ‘ተደርጎ’. It likens it to the reading of a ቦዝ (gerund) verb: ሄደ → ሂዶ, ቆመ → ቁሞ.\n\nThe book's point is that ቸልታ is not tied to the ግዕዝ ending. It lists many carriers: እንዘ, ኢ … ወኢ, ወ, እም, ምስለ, በ, a ቦዝ verb, and nouns in the ግዕዝ, ራብዕ, ኃምስ and ሳብዕ orders: ለአዳም ቤዛ 'as a ransom for Adam' (ራብዕ), ብእሴ 'as a man' (ኃምስ), ፍቁሮ 'as His beloved' (ሳብዕ). In each, ask 'being what?' and the answer is the ቸልታ.",
+          "ti": "ብግዕዝ ዝውዳእ ስም ‘ሁኖ’ (ኮይኑ) ተባሂሉ ክንበብ ከሎ፣ ጎሐ ጽባሕ ዘቅኔ ነቲ ሙያ ስም ይህቦ፤ ቸልታ፣ እቲ ተግባር ብኣየናይ ኩነታት ከም ዝፍጸም ዘርኢ ቃል፣ ብ‘ሆኖ’ ወይ ‘ተደርጎ’ ዝፍታሕ። ምስ ፍቺ ቦዝ ኣንቀጽ የመሳስሎ፤ ሄደ → ሂዶ፣ ቆመ → ቁሞ።\n\nእቲ መጽሓፍ ዘጉልሖ፣ ቸልታ ብግዕዝ መወዳእታ ጥራይ ከም ዘይድረት እዩ። ብዙሓት ተሰከምቲ ይዝርዝር፤ እንዘ፣ ኢ … ወኢ፣ ወ፣ እም፣ ምስለ፣ በ፣ ቦዝ ኣንቀጽ፣ ከምኡ'ውን ብግዕዝ፣ ራብዕ፣ ኃምስን ሳብዕን ዝወድኡ ኣስማት፤ ለአዳም ቤዛ 'ንኣዳም ቤዛ ኮይኑ' (ራብዕ)፣ ብእሴ 'ሰብ ኮይኑ' (ኃምስ)፣ ፍቁሮ 'ፈታዊኡ ኮይኑ' (ሳብዕ)። ኣብ ነፍሲ ወከፉ 'እንታይ ኮይኑ?' ሕተት፤ እቲ መልሲ ቸልታ እዩ።",
+          "am": "በግዕዝ የሚጨርስ ስም ‘ሁኖ’ ተብሎ ሲነበብ፣ ጎሐ ጽባሕ ዘቅኔ ለዚያ ሙያ ስም ይሰጠዋል፤ ቸልታ፣ ድርጊቱ በምን ሁኔታ እንደሚፈጸም የሚገልጽ ቃል፣ በ‘ሆኖ’ ወይም በ‘ተደርጎ’ የሚፈታ። ከቦዝ አንቀጽ አፈታት ጋር ያመሳስለዋል፤ ሄደ → ሂዶ፣ ቆመ → ቁሞ።\n\nመጽሐፉ የሚያጎላው ቸልታ በግዕዝ መድረሻ ብቻ እንደማይወሰን ነው። ብዙ ተሸካሚዎችን ይዘረዝራል፤ እንዘ፣ ኢ … ወኢ፣ ወ፣ እም፣ ምስለ፣ በ፣ ቦዝ አንቀጽ፣ እንዲሁም በግዕዝ፣ በራብዕ፣ በኃምስና በሳብዕ የሚጨርሱ ስሞች፤ ለአዳም ቤዛ 'ለአዳም ቤዛ ሆኖ' (ራብዕ)፣ ብእሴ 'ሰው ሆኖ' (ኃምስ)፣ ፍቁሮ 'ወዳጁ ሆኖ' (ሳብዕ)። በእያንዳንዱ 'ምን ሆኖ?' ብለህ ጠይቅ፤ መልሱ ቸልታ ነው።"
+        },
+        {
+          "type": "examples",
+          "page": 103,
+          "items": [
+            {
+              "printed": "ተሰቅለ አምላክ ሰብአ",
+              "page": 103,
+              "en": "God was crucified as a man (ግዕዝ ሰብአ read ‘ሰው ሆኖ’)."
+            },
+            {
+              "printed": "እንዘ ይበልዕ ጸግበ",
+              "page": 103,
+              "am": "በልቶ ጠገበ",
+              "en": "Eating, he was filled (እንዘ as ቸልታ)."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "On p 104 the ሳብዕ line has the Amharic ‘… ወዳጁን ሆኖ ሞተ’ for a Ge'ez verb ተሰቅለ 'was crucified'; read it as 'was crucified as Adam's beloved'.",
+          "ti": "ኣብ ገጽ 104 ናይ ሳብዕ ኣብነት፣ ግእዙ ተሰቅለ ኮይኑ ከሎ፣ ኣምሓርኛኡ ‘… ሆኖ ሞተ’ ይብል፤ 'ንኣዳም ፈታዊኡ ኮይኑ ተሰቕለ' ኢልካ ኣንብቦ።",
+          "am": "በገጽ 104 የሳብዕ ምሳሌ፣ ግእዙ ተሰቅለ ሆኖ ሳለ፣ አማርኛው ‘… ሆኖ ሞተ’ ይላል፤ 'ለአዳም ወዳጁ ሆኖ ተሰቀለ' ብለህ አንብበው።",
+          "question": true
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-habe-sobe-1: p102–103 role names differ: lesson ኀበ+verb = ኣስፊ (‘ከ/የ’); ጎሐ ጽባሕ = ማንጸሪያ (‘ዘንድ’, ቀዳማይ only). Keep both?",
+    "gt-habe-sobe-2: OCR writes አምላከ where the image seems to show አምላክ (p102 ማንጸሪያ examples, p104 ራብዕ/ኃምስ lines, Amharic 'አምላከ ሰው ሆኖ'); not quoted. Also p102 'ኀበቆመ' (space?), 'እዘነመ' (=አዘነመ), 'ሰናከሬም' vs 'ሰናክሬም' — not quoted.",
+    "gt-habe-sobe-3: p104 ሳብዕ line: Ge'ez ተሰቅለ but Amharic ሞተ, and ወዳጁን (accusative) — book slip? [image check, Dec 25: p104 image indeed prints ተሰቅለ ... (አምላከ ለአዳም ወዳጁን ሆኖ ሞተ): author's slip, not OCR]"
+  ],
+  "glossary": []
+}

@@ -1,0 +1,318 @@
+{
+  "source": "goha-tsibah",
+  "chapter": 3,
+  "key_page": 217,
+  "items": [
+    {
+      "id": "gt3-mc-1",
+      "kind": "choice",
+      "n": "፩",
+      "page": 129,
+      "lesson": "ze-inte",
+      "q": "እንተ ዘርፍ የሚያያይዘውና ዘርፍ የሚደፋው",
+      "choices": [
+        "ከብዙ ወደ ብዙ",
+        "ከብዙ ወደ አንድ",
+        "ከአንድ ወደ አንድ",
+        "ለ እና ሐ"
+      ],
+      "answer": 3,
+      "en": "In which number relations does እንተ link and attach a ዘርፍ?"
+    },
+    {
+      "id": "gt3-mc-2",
+      "kind": "choice",
+      "n": "፪",
+      "page": 129,
+      "lesson": "le",
+      "q": "ከሚተሉት ውስጥ ለ መሆን የሚችለው የቱን ነው?",
+      "choices": [
+        "ተጠቃሽ",
+        "ምስጢር አቀባይ",
+        "መገስገሻ",
+        "ሁሉም"
+      ],
+      "answer": 3,
+      "en": "Which of these roles can ለ take?"
+    },
+    {
+      "id": "gt3-mc-3",
+      "kind": "choice",
+      "n": "፫",
+      "page": 129,
+      "lesson": "teradagn",
+      "q": "የንዑስ አገባብ አገልግሎት ያልሆነው የቱ ነው?",
+      "choices": [
+        "አንክሮን መግለጽ",
+        "ጥያቄን መግለጽ",
+        "ደስታና ኀዘንን መግለጽ",
+        "ግስ እንዳያሥር ማድረግ"
+      ],
+      "answer": 3,
+      "en": "Which is NOT a use of the minor particles (ንዑስ አገባብ)?"
+    },
+    {
+      "id": "gt3-mc-4",
+      "kind": "choice",
+      "n": "፬",
+      "page": 129,
+      "lesson": "maesarya",
+      "q": "“አምላከ ግብርከ ለዘርእዮ ወለዘለበዎ ዕፁብ (አምላከ ሥራህ አይቶ ላስተዋለው ድንቅ ነው።)” ባለው ዓ.ነገር ውስጥ የቅኔ ባለቤቱ ማን ነው?",
+      "choices": [
+        "አምላከ",
+        "ግብርከ",
+        "ዕፁብ",
+        "ዘ በቂ ሆኖ"
+      ],
+      "answer": 1,
+      "en": "In the quoted sentence, what is the subject (ቅኔ ባለቤት)?",
+      "doubt": "p129 prints አምላከ (ከ, like the ከ of ግብርከ) in both the Ge'ez and the bracketed Amharic; Vision often reads ክ as ከ in this book, so Samuel to confirm አምላከ vs አምላክ (also pp 89, 100–104, 107, 114)."
+    },
+    {
+      "id": "gt3-mc-5",
+      "kind": "choice",
+      "n": "፭",
+      "page": 129,
+      "lesson": "semi",
+      "q": "ከላይ ባለው ዓ.ነገር የ“አምላከ” እና “ዘ” ሙያ በቅደም ተከተል ምንድን ነው?",
+      "choices": [
+        "ባለቤት፣ቅጽል",
+        "ሰሚ ባለቤት፣ቅጽል",
+        "ሰሚ ባለቤት፣በቂ ሆኖ የአቀባይ ባለቤት",
+        "ባለቤት፣በቂ ሆኖ የአቀባይ ባለቤት"
+      ],
+      "answer": 2,
+      "en": "In that sentence, what are the roles of አምላከ and ዘ, in order?",
+      "context": "“አምላከ ግብርከ ለዘርእዮ ወለዘለበዎ ዕፁብ (አምላከ ሥራህ አይቶ ላስተዋለው ድንቅ ነው።)”"
+    },
+    {
+      "id": "gt3-mc-6",
+      "kind": "choice",
+      "n": "፮",
+      "page": 129,
+      "lesson": "le",
+      "q": "ከላይ ባለው ዓ.ነገር የሁለተኛው “ለ” ሙያ ምንድን ነው?",
+      "choices": [
+        "ታይቶ ጠፊ",
+        "አመልካች",
+        "መሳይ",
+        "ሁሉም"
+      ],
+      "answer": 3,
+      "en": "In that sentence, what is the role of the second ለ?",
+      "context": "“አምላከ ግብርከ ለዘርእዮ ወለዘለበዎ ዕፁብ (አምላከ ሥራህ አይቶ ላስተዋለው ድንቅ ነው።)”"
+    },
+    {
+      "id": "gt3-mc-7",
+      "kind": "choice",
+      "n": "፯",
+      "page": 129,
+      "lesson": "qitsil",
+      "q": "ከሚከትሉት ከብ ቅጽል የያዘው የቱ ነው?",
+      "choices": [
+        "ዘሐመ ወሞተ አምላከ",
+        "አምላከ ቅዱስ በቀራንዮ ዘተሰቅለ",
+        "ቅዱስ አምላክ በቀራንዮ ዘተሰቅለ",
+        "ጴጥሮስ ኃያል ሐራ ወንጌል"
+      ],
+      "answer": 2,
+      "en": "Which phrase contains a ከብ (surrounding) qualifier?"
+    },
+    {
+      "id": "gt3-mc-8",
+      "kind": "choice",
+      "n": "፰",
+      "page": 130,
+      "lesson": "musha-zerf",
+      "q": "ቅቱለ ዳዊት ጎልያድ (ዳዊት የገደለው ጎልያድ) ሲል ዳዊት ምን ዘርፍ ነው?",
+      "choices": [
+        "ሙሻ ዘርፍ",
+        "መከዳ ዘርፍ",
+        "መሰሪ ዘርፍ",
+        "ዘርፍ ከባለቤት"
+      ],
+      "answer": 3,
+      "en": "In ቅቱለ ዳዊት ጎልያድ, what kind of ዘርፍ is ዳዊት?"
+    },
+    {
+      "id": "gt3-mc-9",
+      "kind": "choice",
+      "n": "፱",
+      "page": 130,
+      "lesson": "ille-misle",
+      "q": "ከሚከተሉት ስሕተት የሆነው የቱ ነው?",
+      "choices": [
+        "ነቢያት እንተ ኦሪት",
+        "ነቢያት እለ ኦሪት",
+        "ነቢያት ዘኦሪት",
+        "ኦሪት እንተ ነቢያት"
+      ],
+      "answer": 0,
+      "en": "Which of these ዘርፍ phrases is wrong?"
+    },
+    {
+      "id": "gt3-mc-10",
+      "kind": "choice",
+      "n": "፲",
+      "page": 130,
+      "lesson": "ke-iye",
+      "q": "ከሚከተሉት ውስጥ “እንጂ” የማይሆነው አገባብ የቱ ነው?",
+      "choices": [
+        "ዳዕሙ",
+        "ኀበ",
+        "ወ",
+        "ባሕ"
+      ],
+      "answer": 1,
+      "en": "Which particle is NOT read as ‘እንጂ’ (but)?"
+    },
+    {
+      "id": "gt3-match-1",
+      "kind": "match",
+      "n": "፩",
+      "page": 130,
+      "lesson": "le",
+      "q": "ተጠቃሽ",
+      "choices": [
+        "ዘ፣እንተና እለ በተናበበው መካከል ሲገቡ",
+        "ለ “ን” ተብሎ ሲፈታ",
+        "ምስለ “ጋር” ተብሎ ሲፈታ",
+        "ሰይፈ ሜሎስ",
+        "ማንጸሪያ",
+        "ዳዊት አምላከ ንጉሥ ዘይሜሕር ኲሎ"
+      ],
+      "answer": 1,
+      "en": "Match: ተጠቃሽ (object marker)"
+    },
+    {
+      "id": "gt3-match-2",
+      "kind": "match",
+      "n": "፪",
+      "page": 130,
+      "lesson": "musha-zerf",
+      "q": "መተርጉም ዘርፍ",
+      "choices": [
+        "ዘ፣እንተና እለ በተናበበው መካከል ሲገቡ",
+        "ለ “ን” ተብሎ ሲፈታ",
+        "ምስለ “ጋር” ተብሎ ሲፈታ",
+        "ሰይፈ ሜሎስ",
+        "ማንጸሪያ",
+        "ዳዊት አምላከ ንጉሥ ዘይሜሕር ኲሎ"
+      ],
+      "answer": 3,
+      "en": "Match: the ‘explaining’ ዘርፍ"
+    },
+    {
+      "id": "gt3-match-3",
+      "kind": "match",
+      "n": "፫",
+      "page": 130,
+      "lesson": "ille-misle",
+      "q": "አፈቃቃሪ",
+      "choices": [
+        "ዘ፣እንተና እለ በተናበበው መካከል ሲገቡ",
+        "ለ “ን” ተብሎ ሲፈታ",
+        "ምስለ “ጋር” ተብሎ ሲፈታ",
+        "ሰይፈ ሜሎስ",
+        "ማንጸሪያ",
+        "ዳዊት አምላከ ንጉሥ ዘይሜሕር ኲሎ"
+      ],
+      "answer": 2,
+      "en": "Match: አፈቃቃሪ (‘with’)"
+    },
+    {
+      "id": "gt3-match-4",
+      "kind": "match",
+      "n": "፬",
+      "page": 130,
+      "lesson": "qitsil",
+      "q": "ጉንዳን ቅጽል",
+      "choices": [
+        "ዘ፣እንተና እለ በተናበበው መካከል ሲገቡ",
+        "ለ “ን” ተብሎ ሲፈታ",
+        "ምስለ “ጋር” ተብሎ ሲፈታ",
+        "ሰይፈ ሜሎስ",
+        "ማንጸሪያ",
+        "ዳዊት አምላከ ንጉሥ ዘይሜሕር ኲሎ"
+      ],
+      "answer": 5,
+      "en": "Match: the ‘ant’ (chained) qualifier"
+    },
+    {
+      "id": "gt3-match-5",
+      "kind": "match",
+      "n": "፭",
+      "page": 130,
+      "lesson": "ze-inte",
+      "q": "ዘርፍ ጠምዛዥ",
+      "choices": [
+        "ዘ፣እንተና እለ በተናበበው መካከል ሲገቡ",
+        "ለ “ን” ተብሎ ሲፈታ",
+        "ምስለ “ጋር” ተብሎ ሲፈታ",
+        "ሰይፈ ሜሎስ",
+        "ማንጸሪያ",
+        "ዳዊት አምላከ ንጉሥ ዘይሜሕር ኲሎ"
+      ],
+      "answer": 0,
+      "en": "Match: the ዘርፍ ‘twister’"
+    },
+    {
+      "id": "gt3-match-6",
+      "kind": "match",
+      "n": "፮",
+      "page": 130,
+      "lesson": "ke-iye",
+      "q": "ዳዕሙ እንጂ ተብሎ ሲፈታ",
+      "choices": [
+        "ዘ፣እንተና እለ በተናበበው መካከል ሲገቡ",
+        "ለ “ን” ተብሎ ሲፈታ",
+        "ምስለ “ጋር” ተብሎ ሲፈታ",
+        "ሰይፈ ሜሎስ",
+        "ማንጸሪያ",
+        "ዳዊት አምላከ ንጉሥ ዘይሜሕር ኲሎ"
+      ],
+      "answer": 4,
+      "en": "Match: ዳዕሙ read as ‘እንጂ’"
+    },
+    {
+      "id": "gt3-open-1",
+      "kind": "open",
+      "n": "፩",
+      "page": 130,
+      "lesson": "maesarya",
+      "q": "በቅኔ ውስጥ የቅኔ ባለቤቱን እንዴት ማወቅ እንችላለን?",
+      "answer_text": "የቅኔውን ማሠሪያ ይዘን ማን ወይም ምን ብለን ስንጠይቅ የምናገኘው መልስ የቅኔ ባለቤት ነው።",
+      "en": "How do we find the subject of a ቅኔ?"
+    },
+    {
+      "id": "gt3-open-2",
+      "kind": "open",
+      "n": "፪",
+      "page": 130,
+      "lesson": "gebir-tegebro",
+      "q": "የገቢርና የተገብሮ አገልግሎቶችን ለይተህ አስቀምጥ?",
+      "answer_text": "የገቢር አገልግሎት እና የተግብሮ አገልግሎት መልስ ገጽ 107 ተመለከት",
+      "en": "List the uses of ገቢር and ተገብሮ separately."
+    },
+    {
+      "id": "gt3-open-3",
+      "kind": "open",
+      "n": "፫",
+      "page": 130,
+      "lesson": "qitsil",
+      "q": "ውስጠዘና ግልጠዘ ቅጽል ልዩነቱ ምንድን ነው?",
+      "answer_text": "ግልጠዘ ዘን ይዞ የሚቀጸል ሲሆን ውስጠዘ ግን ዘን ሳይዝ መቀጸል በሚችሉ ዘሮች ለምሳሌ በውስጠዘ፣ሣልስ ቅጽልና ሌልችንም በመጠቀም የምንቀጽለው ነው።",
+      "en": "What is the difference between ውስጠዘ and ግልጠዘ qualifiers?"
+    },
+    {
+      "id": "gt3-open-4",
+      "kind": "open",
+      "n": "፬",
+      "page": 130,
+      "lesson": "maesarya",
+      "q": "የሚከተለውን ዋዜማ ቅኔ ሙያ ስጥ። ዋዜማ ዘሊቀ ሊቃውንት ያሬድ ሽፈራው: ባህለ ሀገረ ጴጥሮስ ወጳውሎስ አዝማደ ጊዮርጊስ በሄኖክ ወበመልከ ጼዴቅ ከንቱ፣ ጊዮርጊስ እስመ ተመርዐወ በሳብዕ ዓመቱ፣ ምርዕውና አዳም ወሔዋን ዘምስለ ሜሎስ መርዓቱ፣ ወዘዲበ አፍኒን ደከታም ዘአርባዕቱ ተቃጸባ ይትቃጸባ ቦቱ።",
+      "answer_text": "ባህል-የቅኔ ባለቤት፤ አዝማድ- የጳውሎስና የጴጥሮስ ቅጽል፤ ሀገር-የባህል ዘርፍ፤ ጊዮርጊስ-የአዝማድ ዘርፍ … (full parse on pp 217–218)",
+      "en": "Give the role (ሙያ) of each word in this ዋዜማ ቅኔ."
+    }
+  ]
+}

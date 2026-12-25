@@ -1,0 +1,160 @@
+{
+  "lesson": "maesarya",
+  "sections": [
+    {
+      "id": "gt-masarya-kunet",
+      "after": "fifteen",
+      "title": "የቅኔ ማሠሪያ",
+      "name": {
+        "en": "The binder in ጎሐ ጽባሕ ዘቅኔ",
+        "ti": "ማእሰርያ ብመጽሓፍ ጎሐ ጽባሕ ዘቅኔ",
+        "am": "ማሠሪያ በጎሐ ጽባሕ ዘቅኔ"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 88,
+          "text": "በቅኔ ውስጥ ሙያ የሌለው ቃል አይገባም።"
+        },
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ opens its chapter on ሙያ, the role each word plays, with the binder. It spells it ማሠሪያ and sorts it into four kinds: the ቀዳማይ (past) verb, the ካልኣይ (present-future) verb, the ትእዛዝ verb, and 'the one that binds by examining' (መርምሮ የሚያሥር), which is our መመርመሪያ ማእሰርያ.\n\nIt also gives the words a teacher says when he assigns the role: of the binder in አብርሃም ተወክፈ ነግደ 'Abraham received a guest' one says ተወክፈ ማሠሪያ ይስባል እንጂ አይሳብም, 'ተወክፈ is the binder: it draws the other words, it is not drawn by any'.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ነቲ ብዛዕባ ሙያ (ኣብ ቅኔ ነፍሲ ወከፍ ቃል ዘለዎ ግደ) ዝዛረብ ምዕራፉ ብማእሰርያ እዩ ዝጅምሮ። 'ማሠሪያ' ኢሉ ይጽሕፎ፣ ኣብ ኣርባዕተ ድማ ይመቕሎ፤ ቀዳማይ ግስ፣ ካልኣይ ግስ፣ ትእዛዝ ግስ፣ ከምኡ'ውን 'መርምሮ ዝኣስር'፣ ማለት ናትና መመርመሪያ ማእሰርያ።\n\nመምህር ሙያ ክህብ ከሎ ዝብሎ ቃል'ውን ይህብ፤ ኣብ 'አብርሃም ተወክፈ ነግደ' (ኣብርሃም ጋሻ ተቐበለ)፣ 'ተወክፈ ማሠሪያ ይስባል እንጂ አይሳብም' ይበሃል፤ ማለት ተወክፈ ንኻልኦት ቃላት ይስሕቦም እምበር ብኻልእ ኣይስሓብን።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ስለ ሙያ (በቅኔ ውስጥ እያንዳንዱ ቃል ስላለው ድርሻ) የሚያስተምረውን ምዕራፍ በማሠሪያ ይጀምራል። በአራት ይከፍለዋል፤ ቀዳማይ አንቀጽ፣ ካልኣይ አንቀጽ፣ ትእዛዝ አንቀጽ፣ እና 'መርምሮ የሚያሥር'፣ ይኸውም የእኛ መመርመሪያ ማእሰርያ።\n\nመምህሩ ሙያ ሲሰጥ የሚለውንም ቃል ይሰጣል፤ 'አብርሃም ተወክፈ ነግደ' (አብርሃም እንግዳን ተቀበለ) ሲባል 'ተወክፈ ማሠሪያ ይስባል እንጂ አይሳብም' ይባላል፤ ማለትም ተወክፈ ሌሎቹን ቃላት ይስባል እንጂ በሌላ አይሳብም።"
+        },
+        {
+          "type": "book",
+          "page": 89,
+          "text": "የቅኔ መቋጫው ወይም መፈጸሚያው ማሠሪያ ነው። ማሠሪያ የሌለው ቅኔ የለም።"
+        },
+        {
+          "type": "book",
+          "page": 90,
+          "text": "ስለዚህ የቅኔ ባለቤት የቅኔው መሠረት ሲሆን ማሰሪያው ደግሞ ጉልላት ነው።"
+        },
+        {
+          "type": "text",
+          "en": "The book's picture is worth keeping: the ባለቤት (subject) is the foundation of the ቅኔ, the binder is its dome. A house is not a house until it stands from foundation to dome, and a ቅኔ without a binder is unfinished. To find the subject, take the binder and ask ማን 'who?' (for things that hear, people) or ምን 'what?' (for things that do not): ማን ተቀበለ? → አብርሃም; ምን ወረደ? → ማየ አይኅ 'the flood waters'.",
+          "ti": "ናይቲ መጽሓፍ ምስሊ ክንዝክሮ ይግባእ፤ ባለቤት መሰረት ቅኔ እዩ፣ ማእሰርያ ድማ ጉልላቱ። ገዛ ካብ መሰረቱ ክሳብ ጉልላቱ እንተዘይተማሊኡ ገዛ ኣይበሃልን፤ ማእሰርያ ዘይብሉ ቅኔ'ውን ዘይተወድአ እዩ። ባለቤት ንምርካብ ማእሰርያ ሒዝካ 'መን?' (ንዝሰምዕ፣ ንሰብ) ወይ 'እንታይ?' (ንዘይሰምዕ) ሕተት፤ 'መን ተቐበለ?' → አብርሃም፤ 'እንታይ ወረደ?' → ማየ አይኅ (ማይ ኣይሂ)።",
+          "am": "የመጽሐፉ ምሳሌ ሊታወስ ይገባል፤ ባለቤቱ የቅኔው መሠረት ነው፣ ማሠሪያው ደግሞ ጉልላቱ። ቤት ከመሠረቱ እስከ ጉልላቱ ካልተሟላ ቤት አይባልም፤ ማሠሪያ የሌለው ቅኔም ያልተጨረሰ ጅምር ነው። ባለቤቱን ለማግኘት ማሠሪያውን ይዞ 'ማን?' (ለሚሰማ) ወይም 'ምን?' (ለማይሰማ) ብሎ መጠየቅ ነው፤ 'ማን ተቀበለ?' → አብርሃም፤ 'ምን ወረደ?' → ማየ አይኅ።"
+        },
+        {
+          "type": "examples",
+          "page": 89,
+          "items": [
+            {
+              "printed": "አብርሃም ይትዌከፍ ነግደ።",
+              "page": 89,
+              "en": "Abraham receives (will receive) a guest: ካልኣይ, ይትዌከፍ binds."
+            },
+            {
+              "printed": "አብርሃም ተወከፍ ነግደ።",
+              "page": 89,
+              "en": "Abraham, receive a guest! / May Abraham receive a guest: ትእዛዝ, ተወከፍ binds."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "ጎሐ ጽባሕ ዘቅኔ teaches this too: ለ binds by examining ደለወ 'it is due' (ስብሐት ለአብ 'praise is due to the Father'), and በ by examining ሀሎ 'it is' (አምላክ በሰማይ 'God is in heaven'), the same two particles as the lesson.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ'ውን ከምኡ ይምህር፤ ለ ንደለወ (ይግባእ) መርሚራ ትኣስር (ስብሐት ለአብ፣ ንኣብ ምስጋና ይግባእ)፣ በ ድማ ንሀሎ (ኣሎ) መርሚራ ትኣስር (አምላክ በሰማይ፣ ኣምላኽ ኣብ ሰማይ ኣሎ)።",
+          "am": "ጎሐ ጽባሕ ዘቅኔም ይህንኑ ያስተምራል፤ ለ ደለወን (ይገባል) መርምራ ታሥራለች (ስብሐት ለአብ፣ ለአብ ምስጋና ይገባል)፣ በ ደግሞ ሀሎን (አለ) መርምራ ታሥራለች (አምላክ በሰማይ፣ አምላክ በሰማይ አለ)።"
+        }
+      ]
+    },
+    {
+      "id": "gt-mermiro",
+      "after": "memermeriya",
+      "title": "መርምሮ ማሠር",
+      "name": {
+        "en": "Binding by examining: more binders",
+        "ti": "መርሚሩ ምእሳር፤ ተወሰኽቲ ማእሰርያታት",
+        "am": "መርምሮ ማሠር፤ ተጨማሪ ማሠሪያዎች"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ widens the መመርመሪያ. A word that is not one of the binders closes the sentence by 'examining', that is, by carrying a hidden binder that is not said: usually ውእቱ 'is', or ሀሎ 'is (there)'. The book calls such a word 'the examiner of ውእቱ' (የውእቱ መመርመሪያ). In ማርያም ድንግል 'Mary is a virgin', ድንግል examines ውእቱ.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ንመመርመሪያ የስፍሖ። ካብ ማእሰርያታት ዘይኮነ ቃል ንሓረግ 'መርሚሩ' ይዓጽዎ፣ ማለት ዘይተጠቕሰ ሕቡእ ማእሰርያ ሒዙ፤ መብዛሕትኡ ውእቱ (እዩ) ወይ ሀሎ (ኣሎ)። ከምዚ ዓይነት ቃል 'የውእቱ መመርመሪያ' ይብሎ። ኣብ 'ማርያም ድንግል' (ማርያም ድንግል እያ) ድንግል ንውእቱ መርሚሩ።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ መመርመሪያን ያሰፋዋል። ከማሠሪያዎቹ ያልሆነ ቃል ዓረፍተ ነገሩን 'መርምሮ' ይቋጨዋል፤ ማለትም ያልተጠራ የተሰወረ ማሠሪያ ይዞ፣ ብዙውን ጊዜ ውእቱ (ነው) ወይም ሀሎ (አለ)። እንዲህ ያለውን ቃል 'የውእቱ መመርመሪያ' ይለዋል። 'ማርያም ድንግል' (ማርያም ድንግል ናት) ሲል ድንግል ውእቱን መርምሯል።"
+        },
+        {
+          "type": "examples",
+          "page": 89,
+          "items": [
+            {
+              "printed": "አምላክ ዘወረደ እምነ ሰማይ ያድኅነነ",
+              "page": 89,
+              "en": "God, who came down from heaven, is to save us: the ዘንድ verb ያድኅነነ binds by examining ውእቱ."
+            },
+            {
+              "printed": "አምላክ ዘአዕረፈ ፈጺሞ ግብሮ",
+              "page": 89,
+              "en": "God, who rested, did so having finished his work: the ቦዝ verb ፈጺሞ examines ውእቱ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "The book adds that any 'passive-like' offshoot of the verb can examine ውእቱ this way: the ንዑስ አንቀጽ (verbal noun), the ቦዝ አንቀጽ, the ሳድስ ቅጽል, and words with added letters (ባዕድ ዘር, ዘመድ ዘር).\n\nIt goes further with the particles. Besides ለ and በ, eight more particles can rest on a word and examine a hidden verb: እም, መንገለ, ቅድመ, ድኅረ, ከመ, ኀበ, ምስለ, እስከ. Most examine ሀሎ, 'was, is there'. With እም the hidden verb can be ተረክበ 'was found', and with መንገለ or እስከ it can be ያበጽሕ 'leads to'.",
+          "ti": "እቲ መጽሓፍ ካብ ግስ ዝወጹ 'ተገብሮኣውያን' ዘርታት ኩሎም ከምዚ ንውእቱ ክምርምሩ ከም ዝኽእሉ ይውስኽ፤ ንዑስ አንቀጽ፣ ቦዝ አንቀጽ፣ ሳድስ ቅጽል፣ ባዕድ ዘርን ዘመድ ዘርን።\n\nብዛዕባ ኣገባባት'ውን ይቕጽል። ብዘይካ ለን በን፣ ሸሞንተ ኣገባባት ኣብ ቃል ዓሪፎም ሕቡእ ግስ ክምርምሩ ይኽእሉ፤ እም፣ መንገለ፣ ቅድመ፣ ድኅረ፣ ከመ፣ ኀበ፣ ምስለ፣ እስከ። መብዛሕትኦም ንሀሎ (ነበረ፣ ኣሎ) ይምርምሩ። እም ንተረክበ (ተረኽበ)፣ መንገለን እስከን ድማ ንያበጽሕ (የብጽሕ) ክምርምሩ ይኽእሉ።",
+          "am": "መጽሐፉ ከአንቀጽ የሚወጡ 'ተገብሮአዊ' ዘሮች ሁሉ እንዲህ ውእቱን መርምረው እንደሚያሥሩ ይጨምራል፤ ንዑስ አንቀጽ፣ ቦዝ አንቀጽ፣ ሳድስ ቅጽል፣ ባዕድ ዘርና ዘመድ ዘር።\n\nስለ አገባቦችም ይቀጥላል። ከለና ከበ በተጨማሪ ስምንት አገባቦች በቃል ላይ አርፈው የተሰወረ አንቀጽ ይመረምራሉ፤ እም፣ መንገለ፣ ቅድመ፣ ድኅረ፣ ከመ፣ ኀበ፣ ምስለ፣ እስከ። ብዙዎቹ ሀሎን (ነበረ፣ አለ) ይመረምራሉ። እም ተረክበን (ተገኘ)፣ መንገለና እስከ ደግሞ ያበጽሕን (ያደርሳል) ሊመረምሩ ይችላሉ።"
+        },
+        {
+          "type": "examples",
+          "page": 113,
+          "items": [
+            {
+              "printed": "ማርያም አመ ወረደት ግብፅ ምስለ ዮሴፍ ወሰሎሜ",
+              "page": 113,
+              "en": "When Mary went down to Egypt, she was with Joseph and Salome: ምስለ examines ሀሎ."
+            },
+            {
+              "printed": "ሄኖክ ወኤልያስ እስከ ይእዚ በገነት",
+              "page": 114,
+              "en": "Enoch and Elijah are in paradise to this day: እስከ examines ሀሎ."
+            },
+            {
+              "printed": "አምላክ ዘእማርያም",
+              "page": 114,
+              "en": "God who is (was found) from Mary: እም examines ተረክበ."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "This differs from the lesson and from ፈለገ ግስ. The lesson's book says any word can be a መመርመሪያ except a ቦዝ verb and ኣምጣነ, and ፈለገ ግስ says a ዘንድ verb can never be the binder. ጎሐ ጽባሕ ዘቅኔ (p89) lists ዘንድ and ቦዝ among the words that 'bind by examining', with ያድኅነነ and ፈጺሞ as examples. Perhaps the earlier books mean these forms cannot bind on their own, as a real verb does, while this one means they can close a sentence by carrying a hidden ውእቱ; the book does not say so.",
+          "ti": "እዚ ካብቲ ትምህርትን ካብ ፈለገ ግስን ይፈሊ። መጽሓፍ ናይቲ ትምህርቲ ብዘይካ ቦዝ ግስን ኣምጣነን ዝኾነ ቃል መመርመሪያ ክኸውን ይኽእል ይብል፤ ፈለገ ግስ ድማ ዘንድ ግስ ፈጺሙ ማእሰርያ ኣይከውንን ይብል። ጎሐ ጽባሕ ዘቅኔ (ገጽ ፹፱) ግን ዘንድን ቦዝን ኣብቶም 'መርሚሮም ዝኣስሩ' ይቖጽሮም፣ ያድኅነነን ፈጺሞን ከም ኣብነት ይህብ። ምናልባት እቶም ቀዳሞት መጻሕፍቲ ከም ሓቀኛ ግስ ብባዕሎም ኣይኣስሩን ማለቶም፣ እዚ ድማ ሕቡእ ውእቱ ሒዞም ንሓረግ ይዓጽውዎ ማለቱ ይኸውን፤ እቲ መጽሓፍ ግን ኣይገልጾን።",
+          "am": "ይህ ከትምህርቱና ከፈለገ ግስ ይለያል። የትምህርቱ መጽሐፍ ከቦዝ ግስና ከኣምጣነ በቀር ማንኛውም ቃል መመርመሪያ ይሆናል ይላል፤ ፈለገ ግስ ደግሞ ዘንድ አንቀጽ ፈጽሞ ማሠሪያ አይሆንም ይላል። ጎሐ ጽባሕ ዘቅኔ (ገጽ ፹፱) ግን ዘንድንና ቦዝን 'መርምረው ከሚያሥሩት' ይቆጥራቸዋል፤ ያድኅነነንና ፈጺሞን በምሳሌ ይሰጣል። ምናልባት የቀደሙት መጻሕፍት እንደ እውነተኛ አንቀጽ ራሳቸው አያሥሩም ማለታቸው፣ ይህኛው ደግሞ የተሰወረ ውእቱን ይዘው ዓረፍተ ነገሩን ይቋጩታል ማለቱ ይሆናል፤ መጽሐፉ ግን አይገልጽም።",
+          "question": true
+        },
+        {
+          "type": "note",
+          "en": "Ask your teacher: when a ዘንድ or ቦዝ verb closes a ቅኔ, does your ጉባኤ name it the binder (ማሠሪያ) or the examiner of ውእቱ, and is such a ቅኔ accepted?",
+          "ti": "ንመምህርካ ሕተቶ፤ ዘንድ ወይ ቦዝ ግስ ንቅኔ ምስ ዝዓጽዎ፣ ኣብ ጉባኤኹም ማእሰርያ ዲዩ ዝበሃል ወይስ የውእቱ መመርመሪያ፣ ከምዚ ዝበለ ቅኔኸ ተቐባልነት ኣለዎ ድዩ?",
+          "am": "መምህርህን ጠይቅ፤ ዘንድ ወይም ቦዝ አንቀጽ ቅኔን ሲቋጭ በጉባኤያችሁ ማሠሪያ ይባላል ወይስ የውእቱ መመርመሪያ፣ እንዲህ ያለውስ ቅኔ ይቀበላል?",
+          "ask": true
+        },
+        {
+          "type": "note",
+          "en": "A warning the book closes with (p114): giving a passive form the work of an active one, or an active form the work of a passive one, is the fault called ገቢር ተገብሮ in a ቅኔ. Know which verb binds and how before you build on it.",
+          "ti": "እቲ መጽሓፍ ብማጠንቀቕታ ይዛዘም (ገጽ ፻፲፬)፤ ንተገብሮ ስራሕ ገቢር፣ ንገቢር ድማ ስራሕ ተገብሮ ምሃብ ኣብ ቅኔ 'ገቢር ተገብሮ' ዝበሃል ጌጋ እዩ። ኣየናይ ግስ ብኸመይ ከም ዝኣስር ቅድሚ ምህናጽካ ፍለጥ።",
+          "am": "መጽሐፉ በማስጠንቀቂያ ይደመድማል (ገጽ ፻፲፬)፤ የገቢርን አገልግሎት ለተገብሮ፣ የተገብሮን ለገቢር መስጠት በቅኔ ውስጥ 'ገቢር ተገብሮ' የሚባለውን ጥፋት ያስከትላል። የትኛው አንቀጽ እንዴት እንደሚያሥር ከመሥራትህ በፊት ዕወቅ።"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-maesarya-1: p89 vs p90 spell the model sentence differently in OCR (ተወክፈ ነግደ vs ተወከፈ ነገደ); the image is too small to settle it, so I quoted neither from p90.",
+    "gt-maesarya-2: p89 ዘንድ (ያድኅነነ) and ቦዝ (ፈጺሞ) as binders 'by examining' vs lesson (no ቦዝ) and ፈለገ ግስ (no ዘንድ): same fact named two ways, or a real difference between schools?",
+    "gt-maesarya-3: p89/p113 OCR misreads not quoted: 'ኢሥሯል' (likely አሥሯል), 'ደለወን/ደለውን', 'እብርሃም' in the bracketed Amharic, 'በተገበር/በተገብር' (likely በተገብሮ); p113 top half (list of ሙያ names, ኣምጣነ line) is garbled OCR. [image check, Dec 25: ኢሥሯል is አሥሯል; ደለወን is as printed; እብርሃም is አብርሃም]",
+    "gt-maesarya-4: p114 'ሀ ውጭ የነቢሩን አገልግሎት ለተግብሮ' is garbled; I read it from the image as 'ከዚህ ውጭ የገቢሩን አገልግሎት ለተገብሮ…' and taught it in my own words."
+  ],
+  "glossary": [
+    {
+      "id": "maesarya",
+      "agrees": true,
+      "note": "ጎሐ ጽባሕ ዘቅኔ p88–89: ማሠሪያ closes the ቅኔ; four kinds: ቀዳማይ, ካልኣይ, ትእዛዝ, መርምሮ የሚያሥር."
+    }
+  ]
+}

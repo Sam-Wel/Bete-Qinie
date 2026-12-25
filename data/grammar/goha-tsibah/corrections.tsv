@@ -1,0 +1,53 @@
+page	old	new	why	task
+100	‹‹ለ› ዐሥራ	‹‹ለ›› ዐሥራ	image prints closing ›› on the heading	v100
+100	በርህ ሠረቀ	በርሀ ሠረቀ	image shows ሀ (1st order), not ህ	v100
+100	ለእመ ሀሎ	ለአመ ሀሎ	image prints ለአመ (author's spelling)	v100
+101	=ፍ |\nከ”	=ፍቺ\n“ከ”	OCR dropped ቺ and opening quote	v100
+101	____ ን=ሙያው ተሳቢ ነው : ሬል በል የ	“ን”=ሙያው ተሳቢ ነው።	image: “ን”=ሙያው ተሳቢ ነው። ; the rest is bleed-through noise	v100
+102	ኀበመንገለ፣ውስተ	ኀበ፡መንገለ፡ውስተ	image separates with ፡	v100
+102	እዘነመ።	አዘነመ።	image prints አዘነመ	v100
+105	ዘ ዘርፍ ኢያያዥ	ዘ ዘርፍ አያያዥ	image: አያያዥ	v105
+105	(ከብዙ ወደ አንድ\n	(ከብዙ ወደ አንድ)\n	closing bracket printed	v105
+106	ልገተ እርድእተ ቅኔ	ልገተ አርድእተ ቅኔ	image: አርድእተ	v105
+107	ንቡረ አምላከ ብሎ	ንቡረ አምላክ ብሎ	image: sadis ክ	v105
+107	ለአምላከ የተወደደ	ለአምላክ የተወደደ	image: ክ	v105
+107	ሐዋሬ አምላከ - ወደ አምላከ የሄደ	ሐዋሬ አምላክ - ወደ አምላክ የሄደ	image: ክ twice	v105
+109	ገባኤ፣ገባሬ - አ	ገባኤ፣ገባሬ	stray OCR noise	v105
+109	ወላዲቱ፣መካ\n	ወላዲቱ፣መካኑ\n	image: መካኑ	v105
+110	ግንጰሌ (ዘር)	ግንጸሌ (ዘር)	image shows ጸ, not ጰ	v110
+113	አምጣነ አምላከ መጽአ ሰብእ”	አምጣነ አምላክ መጽአ ሰብአ”	image: ሳድስ ክ (ባለቤት) and ሰብአ	v110
+113	አምላከ በሰማይ አምላከ በሰማይ አለ።	አምላክ በሰማይ-አምላክ በሰማይ አለ።	image shows አምላክ (ተገብሮ) twice with hyphen	v110
+114	አምላከ ዘእማርያም ከማርያም የተገኘ አምላከ	አምላክ ዘእማርያም=ከማርያም የተገኘ አምላክ	image shows አምላክ and = separator	v110
+114	እማርያም እምላኩ-	እማርያም አምላክ-	image shows አምላክ	v110
+114	ባሕር አምላከ -በባሕር መካከል የቆመ አምላከ	ባሕር አምላክ -በባሕር መካከል የቆመ አምላክ	image shows አምላክ	v110
+116	መስም ቅጽል፦ የሚቀጸለው መስም	፪. መስም ቅጽል፦ የሚቀጸለው መስም	image prints ፪. before መስም ቅጽል	v115
+116	፯. መንታ ቅጽል	፮. መንታ ቅጽል	image numbers መንታ ቅጽል ፮	v115
+117	ልዑል አምላከ ዘኢያስተርኢ	ልዑል አምላክ ዘኢያስተርኢ	image shows sadis ክ	v115
+117	የማይታይ አምላከ ታየ	የማይታይ አምላክ ታየ	image shows sadis ክ	v115
+118	እፎኑ(ትራስ)	እፎኑ(ኑ-ትራስ)	image has ኑ- inside bracket	v115
+118	የሚያመልከት	የሚያመለክት	image reads የሚያመለክት	v115
+119	ቤት ቤቱ፣ቤታ	ቤት=ቤቱ፣ቤታ	image has = sign	v115
+119	ስም ስሙ፣ስማ	ስም=ስሙ፣ስማ	image has = sign	v115
+119	ቤትክሙ (ከሙ)	ቤትክሙ (ክሙ)	bracket ending reads ክሙ	v115
+89	በየሚድ- አብርሃም	በቀዳማይ፦ አብርሃም	image heading is በቀዳማይ	v88
+89	(እብርሃም እንግዳን ይቀበላል)	(አብርሃም እንግዳን ይቀበላል)	image አብርሃም	v88
+89	ተበሎ ሙያ	ተብሎ ሙያ	image ተብሎ	v88
+89	ያድኅነነ።ውእቱን	ያድኅነነ=ውእቱን	image has = not ።	v88
+89	ኢሥሯል።	አሥሯል።	image አሥሯል	v88
+90	(እብርሃም እንግዳን ተቀበለ።)	(አብርሃም እንግዳን ተቀበለ።)	image አብርሃም	v88
+90	ይሀም፡-	ይህም፡-	image ይህም	v88
+91	ይግበር ሰላሙ	ይግበር ሰላመ	image ሰላመ	v88
+93	ደቂቅ አገባብ ናቸው::	ደቂቅ አገባብ ናቸው።	image has ። not ::	v93
+93	ወእንተ	በእንተ	image shows በእንተ	v93
+93	ሆን\n	ህየንተ\n	image shows ህየንተ	v93
+93	እርእያ	አርአያ	image shows አርአያ	v93
+93	እምሳለ፣ሕገ	አምሳለ፣ሕገ	image shows አምሳለ	v93
+93	2000	ዳዕሙ	image shows ዳዕሙ	v93
+93	ብሃል	ብሂል	image shows ብሂል	v93
+99	ሲያደረግ	ሲያደርግ	image shows ሲያደርግ	v93
+94	እርኣያ	አርአያ	image shows አርአያ	v93
+96	[አኮኑ	አኮኑ	stray bracket; image shows አኮኑ	v93
+96	እምጣነ	አምጣነ	image shows አምጣነ	v93
+96	[ እለ	እለ	stray bracket; image shows እለ	v93
+96	ጎበ	ኀበ	image shows ኀበ (ኀ not ጎ)	v93
+97	ሊወድቅ	ሲወድቅ	image shows ሲወድቅ	v93

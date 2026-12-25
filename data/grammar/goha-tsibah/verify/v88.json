@@ -1,0 +1,22 @@
+{"corrections":[
+{"page":89,"old":"በየሚድ- አብርሃም","new":"በቀዳማይ፦ አብርሃም","why":"image heading is በቀዳማይ"},
+{"page":89,"old":"(እብርሃም እንግዳን ይቀበላል)","new":"(አብርሃም እንግዳን ይቀበላል)","why":"image አብርሃም"},
+{"page":89,"old":"ተበሎ ሙያ","new":"ተብሎ ሙያ","why":"image ተብሎ"},
+{"page":89,"old":"ያድኅነነ።ውእቱን","new":"ያድኅነነ=ውእቱን","why":"image has = not ።"},
+{"page":89,"old":"ኢሥሯል።","new":"አሥሯል።","why":"image አሥሯል"},
+{"page":90,"old":"(እብርሃም እንግዳን ተቀበለ።)","new":"(አብርሃም እንግዳን ተቀበለ።)","why":"image አብርሃም"},
+{"page":90,"old":"ይሀም፡-","new":"ይህም፡-","why":"image ይህም"},
+{"page":91,"old":"ይግበር ሰላሙ","new":"ይግበር ሰላመ","why":"image ሰላመ"}
+],
+"quotes_ok":13,"quotes_fixed_by_corrections":0,"quotes_wrong_other":[],
+"answers":[
+{"question":"gt-sabiwoch-2 ያረጋል","finding":"image really prints ያረጋል (author slip), not an OCR error"},
+{"question":"gt-sabiwoch-2 ሰላሙ","finding":"image ሰላመ; corrected"},
+{"question":"gt-maesarya-3","finding":"ኢሥሯል is አሥሯል; ደለወን is as printed; እብርሃም is አብርሃም"},
+{"question":"gt-sabiwoch-1","finding":"image p91 lists 10 lines yet text says ስምንት; as printed"}
+],
+"unreadable":[
+{"page":89,"what":"final letter of አምላክ/አምላከ in 'አምላክ ዘወረደ', 'አምላክ ዘአዕረፈ', 'አምላከ በሰማይ' — ከ vs ክ not certain at this resolution; also ተወክፈ/ተወከፈ, ነግደ/ነገደ in line 1"},
+{"page":90,"what":"ተወከፈ/ተወክፈ and ነገደ/ነግደ in the ምሳሌ line not certain; አስገበተን unclear"},
+{"page":88,"what":"image not viewed; p88 quote counted as ok on OCR only"}
+]}

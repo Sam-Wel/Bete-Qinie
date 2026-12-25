@@ -16,6 +16,7 @@ export const AGEBAB = {
   "agebab.theBook": { en: "The book", ti: "እቲ መጽሓፍ", am: "መጽሐፉ" },
   "agebab.fromBook": { en: "From the book {book}", ti: "ካብ መጽሓፍ {book}", am: "ከመጽሐፉ {book}" },
   "agebab.src.felege-gis": { en: "ፈለገ ግስ", ti: "ፈለገ ግስ", am: "ፈለገ ግስ" },
+  "agebab.src.goha-tsibah": { en: "ጎሐ ጽባሕ ዘቅኔ", ti: "ጎሐ ጽባሕ ዘቅኔ", am: "ጎሐ ጽባሕ ዘቅኔ" },
   "agebab.showLabels": { en: "Labels", ti: "ምልክታት", am: "ምልክቶች" },
   "agebab.labelsHint": {
     en: "The small red words are the book's labels: each word's role. Turn them off to test yourself; tap a word to see its role.",
@@ -34,6 +35,7 @@ export const AGEBAB = {
   "agebab.quiz.reviewing": { en: "Reviewing mistakes", ti: "ጌጋታት ምድጋም", am: "ስህተቶችን መከለስ" },
   "agebab.quiz.askLabel": { en: "What label does the book give {w}?", ti: "እቲ መጽሓፍ ን{w} እንታይ ምልክት ሂቡ?", am: "መጽሐፉ ለ{w} ምን ምልክት ሰጥቶታል?" },
   "agebab.quiz.askMeaning": { en: "What does this sentence say?", ti: "እዚ ሓረግ እንታይ ይብል?", am: "ይህ ዓረፍተ ነገር ምን ይላል?" },
+  "agebab.quiz.bookSource": { en: "{src} · p. {page}", ti: "{src} · ገጽ {page}", am: "{src} · ገጽ {page}" },
   "agebab.quiz.askWhat": { en: "What does {w} mean?", ti: "{w} እንታይ ማለት እዩ?", am: "{w} ምን ማለት ነው?" },
   "agebab.quiz.right": { en: "Right!", ti: "ቅኑዕ!", am: "ትክክል!" },
   "agebab.quiz.wrong": { en: "Not quite", ti: "ኣይኮነን", am: "አይደለም" },

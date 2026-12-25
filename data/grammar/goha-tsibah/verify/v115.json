@@ -1,0 +1,21 @@
+{"corrections":[
+{"page":116,"old":"መስም ቅጽል፦ የሚቀጸለው መስም","new":"፪. መስም ቅጽል፦ የሚቀጸለው መስም","why":"image prints ፪. before መስም ቅጽል"},
+{"page":116,"old":"፯. መንታ ቅጽል","new":"፮. መንታ ቅጽል","why":"image numbers መንታ ቅጽል ፮"},
+{"page":117,"old":"ልዑል አምላከ ዘኢያስተርኢ","new":"ልዑል አምላክ ዘኢያስተርኢ","why":"image shows sadis ክ"},
+{"page":117,"old":"የማይታይ አምላከ ታየ","new":"የማይታይ አምላክ ታየ","why":"image shows sadis ክ"},
+{"page":118,"old":"እፎኑ(ትራስ)","new":"እፎኑ(ኑ-ትራስ)","why":"image has ኑ- inside bracket"},
+{"page":118,"old":"የሚያመልከት","new":"የሚያመለክት","why":"image reads የሚያመለክት"},
+{"page":119,"old":"ቤት ቤቱ፣ቤታ","new":"ቤት=ቤቱ፣ቤታ","why":"image has = sign"},
+{"page":119,"old":"ስም ስሙ፣ስማ","new":"ስም=ስሙ፣ስማ","why":"image has = sign"},
+{"page":119,"old":"ቤትክሙ (ከሙ)","new":"ቤትክሙ (ክሙ)","why":"bracket ending reads ክሙ"}
+],
+"quotes_ok":45,"quotes_fixed_by_corrections":0,"quotes_wrong_other":[],
+"answers":[
+{"question":"gt-qitsil-1","finding":"p116 numbers ፩, ፪ (መስም), ፫, ፬, ፭, ፮ (መንታ); p117 continues ፯ ክብ, ፰ ... ፲፪. Numbering is regular."},
+{"question":"gt-qitsil-3","finding":"p117 prints አምላክ ዘኢያስተርኢ (ክ, not ከ); p116 prints ከርስቶስ as OCR has it (author's spelling)."},
+{"question":"gt-qitsil-4","finding":"Image indeed reads ግልጠዘ ያለ “ዘ” ሲቀጸል እርጉዝ ቅጽል ይባላል። ይህም “ዘ” ተረሳ በመባል ይታወቃል — both names given as printed."},
+{"question":"gt-we-2","finding":"Image prints መልአከ (ከ) after አምጣነ; author's form, keep as printed."},
+{"question":"gt-zirzir-2","finding":"p119 prints ቤትክሙ (ክሙ), ቤትክን (ክን); definition line on p118 reads የሚያመለክት."},
+{"question":"gt-zirzir-3","finding":"Image does print ሁ-ዝረዝር (author's slip for ዝርዝር); ዚኣከ ኣ/አ not certain at this resolution."}
+],
+"unreadable":[{"page":119,"what":"whether ዚአሁ/ዚኣከ use ኣ or አ"},{"page":116,"what":"ኅሪተ አምላክ vs አምላከ in the መንታ example"}]}

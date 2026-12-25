@@ -1,0 +1,266 @@
+{
+  "lesson": "be-wiste",
+  "sections": [
+    {
+      "id": "gt-be-muya",
+      "after": "be",
+      "title": "በ ፣ ሙያ",
+      "name": {
+        "en": "በ: each reading and its role (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "በ፤ ነፍሲ ወከፍ ትርጉምን ሙያኡን (ጎሐ ጽባሕ ዘቅኔ)",
+        "am": "በ፤ እያንዳንዱ ፍቺና ሙያው (ጎሐ ጽባሕ ዘቅኔ)"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 101,
+          "text": "‹‹በ›› ዐሥራ ሁለት ነገር ይሆናል።"
+        },
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ lists the uses of በ in a fixed pattern: a Ge'ez line, its Amharic, then =ፍቺ (how በ is read) =ሙያው (the role it plays in the sentence). The lesson above taught the readings; this book adds the ሙያ name for each one, so you learn not only how to translate በ but what job it does. Learn the pairs together.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ኣጠቓቕማታት በ ብሓደ ስሩዕ መንገዲ የቕርቦ፤ መስመር ግእዝ፣ ኣምሓርኛኡ፣ ድሕሪኡ =ፍቺ (በ ብምንታይ ትፍታሕ) =ሙያው (ኣብቲ ሓሳብ እንታይ ስራሕ ትሰርሕ)። እቲ ላዕሊ ዘሎ ትምህርቲ ትርጉማት ኣፍሊጡካ ኣሎ፤ እዚ መጽሓፍ ንነፍሲ ወከፍ ትርጉም ስም ሙያኡ ይውስኸሉ፣ ስለዚ በ ከመይ ከም እትፍታሕ ጥራይ ዘይኮነስ እንታይ ከም እትሰርሕ'ውን ትፈልጥ። ክልቲኦም ብሓባር ተማሃሮም።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ የበን አገልግሎቶች በአንድ ዓይነት ስልት ያቀርባል፤ የግእዝ መስመር፣ አማርኛው፣ ከዚያ =ፍቺ (በ በምን እንደምትፈታ) =ሙያው (በዐረፍተ ነገሩ ውስጥ የምትሠራው ሥራ)። ከላይ ያለው ትምህርት ፍቺዎቹን አስተምሯል፤ ይህ መጽሐፍ ለእያንዳንዱ ፍቺ የሙያውን ስም ይጨምራል፤ ስለዚህ በን እንዴት እንደምትተረጒም ብቻ ሳይሆን ምን ሥራ እንደምትሠራም ታውቃለህ። ሁለቱን አብረህ ተማራቸው።"
+        },
+        {
+          "type": "table",
+          "columns": [
+            {
+              "en": "Reading (ፍቺ)",
+              "ti": "ፍቺ",
+              "am": "ፍቺ"
+            },
+            {
+              "en": "Role (ሙያ)",
+              "ti": "ሙያ",
+              "am": "ሙያ"
+            },
+            {
+              "en": "Example",
+              "ti": "ኣብነት",
+              "am": "ምሳሌ"
+            }
+          ],
+          "rows": [
+            [
+              "በቁም ቀሪ",
+              "ማድረጊያ",
+              "በመስቀል"
+            ],
+            [
+              "ያለፍቺ",
+              "አዳማቂ",
+              "በከመ ይቤ በወንጌል"
+            ],
+            [
+              "ከ",
+              "መነሻ",
+              "በደመናት"
+            ],
+            [
+              "ን",
+              "ተሳቢ",
+              "በአቊያጸ ብእሲ"
+            ],
+            [
+              "እንደ",
+              "አስፈች",
+              "በወልታ"
+            ],
+            [
+              "ወደ",
+              "መገስገሻ",
+              "በምድረ ጽድቅ"
+            ],
+            [
+              "ጊዜ",
+              "ማድረጊያ",
+              "በምንዳቤየ"
+            ],
+            [
+              "ጋር",
+              "አፈቃቃሪ",
+              "በአእላፍ"
+            ],
+            [
+              "ለብሶ",
+              "ቸልታ",
+              "ወበሐሜለት"
+            ],
+            [
+              "ዘንድ",
+              "አስፈች",
+              "በእግዚአብሔር"
+            ],
+            [
+              "ለ / ላ",
+              "ምስጢር አቀባይ",
+              "ገጸ በገጽ ፣ ሀገረ በሀገር"
+            ],
+            [
+              "አድሮ",
+              "ቦዝ",
+              "በነቢያት"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "page": 101,
+          "items": [
+            {
+              "lead": "አዳማቂ",
+              "printed": "በከመ ይቤ በወንጌል",
+              "page": 101,
+              "am": "በወንጌል እንዳለ",
+              "en": "As it says in the Gospel. (በ before ከመ is not translated at all: ያለፍቺ; it only adorns.)"
+            },
+            {
+              "lead": "ተሳቢ",
+              "printed": "ወኢይሠምር በአቊያጸ ብእሲ",
+              "page": 101,
+              "am": "የሰው ጉልበትን(ኃይልን) አይፈልግም",
+              "en": "He does not delight in a man's strength. (Read as -ን: the noun after በ is the object.)"
+            },
+            {
+              "lead": "መገስገሻ",
+              "printed": "ወመንፈስከ ቅዱስ ይምርሐኒ በምድረ ጽድቅ",
+              "page": 101,
+              "am": "ቅዱስ መንፈስህ ወደ ምድረ ጽድቅ ይምራኝ",
+              "en": "Let your Holy Spirit lead me into the land of righteousness. (Read ወደ: motion towards.)"
+            },
+            {
+              "lead": "ማድረጊያ",
+              "printed": "ተዘከረኒ እግዚኦ በምንዳቤየ",
+              "page": 101,
+              "am": "አቤቱ በችግሬ ጊዜ አስበኝ",
+              "en": "Remember me, O Lord, in my distress. (Read ጊዜ, yet the role is still ማድረጊያ.)"
+            },
+            {
+              "lead": "አፈቃቃሪ",
+              "printed": "እግዚአብሔር ይመጽእ በአእላፍ",
+              "page": 101,
+              "en": "God comes with myriads (of his angels). (Read ጋር: 'together with'.)"
+            },
+            {
+              "lead": "አስፈች",
+              "printed": "በእግዚአብሔር ትከብር ነፍስየ",
+              "page": 102,
+              "am": "ነፍሴ በእግዚአብሔር ዘንድ ትከብራለች",
+              "en": "My soul is honoured before God. (Read ዘንድ.)"
+            },
+            {
+              "lead": "ምስጢር አቀባይ",
+              "printed": "ኢይትናጸሩ ኪሩቤል ገጸ በገጽ",
+              "page": 102,
+              "am": "ኪሩቤል ፊት ለፊት አይተያዩም",
+              "en": "The cherubim do not look at each other face to face. (Read ለ: ገጸ በገጽ = 'face to face'.)"
+            },
+            {
+              "lead": "ምስጢር አቀባይ",
+              "printed": "ሀገረ በሀገር",
+              "page": 102,
+              "am": "ሀገር ላገር",
+              "en": "From land to land."
+            },
+            {
+              "lead": "ቦዝ",
+              "printed": "ዘነበበ በነቢያት",
+              "page": 102,
+              "am": "በነቢያት አድሮ የተናገረ",
+              "en": "He who spoke through the prophets (dwelling in them)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Three more uses whose lines are hard to read in the scan: ማድረጊያ with በ read as itself (በቁም ቀሪ): 'God was crucified on the cross' — በ simply stays በ. መነሻ, read ከ: 'Who among the clouds is equal to God?' (በደመናት = 'from/among the clouds'). አስፈች, read እንደ: 'Righteousness surrounds you like a shield' (በወልታ = 'like a shield'). And ቸልታ, read ለብሶ: a line about being clothed in goatskin and a turban — በ here means 'wearing'.",
+          "ti": "ኣብቲ ስካን ብንጹር ዘይንበቡ ሰለስተ ኣጠቓቕማታት ተወሰኽቲ ኣለው። ማድረጊያ፣ በ ከም ዘላ ትተርፍ (በቁም ቀሪ)፤ 'ኣምላኽ ኣብ መስቀል ተሰቕለ'። መነሻ፣ 'ካብ' ተባሂላ ትፍታሕ፤ 'ካብ ደመናት ንእግዚኣብሔር መን ይመዓራረዮ?'። ኣስፈች፣ 'ከም' ተባሂላ ትፍታሕ፤ 'ጽድቂ ከም ዋልታ ይኸበካ'። ቸልታ ድማ 'ተኸዲኑ' ተባሂላ ትፍታሕ፤ ቆርበት ጤለ ዝተኸድነ ዝብል መስመር።",
+          "am": "በቅኝቱ ውስጥ በግልጽ የማይነበቡ ተጨማሪ አገልግሎቶች አሉ። ማድረጊያ፣ በ በቁሟ ትቀራለች፤ 'አምላክ በመስቀል ተሰቀለ'። መነሻ፣ 'ከ' ተብላ ትፈታለች፤ 'ከደመናት እግዚአብሔርን ማን ይስተካከለዋል?'። አስፈች፣ 'እንደ' ተብላ ትፈታለች፤ 'ጽድቅ እንደ ጋሻ ይከብሃል'። ቸልታ ደግሞ 'ለብሶ' ተብላ ትፈታለች፤ የፍየል ቆዳ ስለ መልበስ የሚናገር መስመር።"
+        },
+        {
+          "type": "note",
+          "en": "The book says በ has twelve uses, but it prints thirteen lines: ማድረጊያ comes twice (in place, and read ጊዜ) and ምስጢር አቀባይ twice (ገጸ በገጽ and ሀገረ በሀገር). It also notes that reading በ as አድሮ 'brings in extra Amharic' (ትርፍ አማርኛ ማምጣት).",
+          "ti": "መጽሓፍ በ ዓሰርተው ክልተ ኣጠቓቕማ ኣለዋ ይብል፣ ግን ዓሰርተው ሰለስተ መስመራት የቕርብ፤ ማድረጊያ ክልተ ግዜ (ብቑማ፣ 'ጊዜ' ኮይና)፣ ምስጢር አቀባይ'ውን ክልተ ግዜ (ገጸ በገጽ፣ ሀገረ በሀገር)። ከምኡ'ውን በ 'ኣድሮ' ተባሂላ ክትፍታሕ ከላ 'ትርፍ ኣምሓርኛ ምምጻእ' እዩ ይብል።",
+          "am": "መጽሐፉ በ ዐሥራ ሁለት አገልግሎት አላት ይላል፤ ግን ዐሥራ ሦስት መስመሮች ያቀርባል፤ ማድረጊያ ሁለት ጊዜ (በቁሟ፣ 'ጊዜ' ሆና)፣ ምስጢር አቀባይም ሁለት ጊዜ (ገጸ በገጽ፣ ሀገረ በሀገር)። በ 'አድሮ' ተብላ ስትፈታ ደግሞ 'ትርፍ አማርኛ ማምጣት' ነው ይላል።"
+        },
+        {
+          "type": "note",
+          "en": "The two books name some uses differently. The lesson's book calls በ before ከመ ተራዳኝ ('helper', adding nothing of its own); ጎሐ ጽባሕ ዘቅኔ calls the same በከመ አዳማቂ ('adorner', read without meaning) — both agree it is not translated. The lesson's ማድረጃ is this book's ማድረጊያ. The lesson reads በ as ዘንድ without a role name; this book gives it the role አስፈች, the same role it gives the እንደ reading.",
+          "ti": "ክልቲኦም መጻሕፍቲ ንገለ ኣጠቓቕማታት ብዝተፈላለየ ስም ይጽውዕዎም። መጽሓፍ ናይቲ ትምህርቲ ንበ ቅድሚ ከመ ተራዳኝ ('ሓጋዚ') ይብላ፤ ጎሐ ጽባሕ ዘቅኔ ንሓደ በከመ አዳማቂ ('ዘስልጥን'፣ ብዘይ ፍቺ) ይብላ — ክልቲኦም ከም ዘይትትርጎም ይሰማምዑ። ማድረጃ ናይቲ ትምህርቲ ኣብዚ መጽሓፍ ማድረጊያ እዩ። ትምህርቲ በ 'ዘንድ' ኮይና ብዘይ ስም ሙያ የቕርባ፤ እዚ መጽሓፍ ግን አስፈች ይብላ፣ ልክዕ ከምቲ ንትርጉም 'እንደ' ዝሃቦ ሙያ።",
+          "am": "ሁለቱ መጻሕፍት አንዳንድ አገልግሎቶችን በተለያየ ስም ይጠሯቸዋል። የትምህርቱ መጽሐፍ ከከመ በፊት ያለችውን በ ተራዳኝ ('ረዳት') ይላታል፤ ጎሐ ጽባሕ ዘቅኔ ያችኑ በከመ አዳማቂ (ያለ ፍቺ የምታሳምር) ይላታል — ሁለቱም እንደማትተረጐም ይስማማሉ። የትምህርቱ ማድረጃ በዚህ መጽሐፍ ማድረጊያ ነው። ትምህርቱ በን 'ዘንድ' ሆና ያለ ሙያ ስም ያቀርባታል፤ ይህ መጽሐፍ ግን አስፈች ይላታል፤ ለ'እንደ' ፍቺ የሰጠውን ሙያ።"
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "Ask your teacher: why are both the ዘንድ reading and the እንደ reading of በ called አስፈች, and why is the ጊዜ reading called ማድረጊያ like በ that stays as it is?",
+          "ti": "ንመምህርካ ሕተቶ፤ ስለምንታይ እዩ ትርጉም 'ዘንድ'ን 'እንደ'ን ናይ በ ክልቲኦም አስፈች ዝበሃሉ፣ ትርጉም 'ጊዜ'ከ ስለምንታይ ከምታ ብቑማ እትተርፍ በ ማድረጊያ ዝበሃል?",
+          "am": "መምህርህን ጠይቅ፤ የበ 'ዘንድ' ፍቺና 'እንደ' ፍቺ ሁለቱም ለምን አስፈች ተባሉ? የ'ጊዜ' ፍቺስ በቁሟ እንደምትቀረው በ ለምን ማድረጊያ ተባለ?"
+        }
+      ]
+    },
+    {
+      "id": "gt-mengele",
+      "after": "mengele",
+      "title": "መንገለ ፣ ውስተ",
+      "name": {
+        "en": "መንገለ and ውስተ: 'towards' and 'since' (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "መንገለን ውስተን፤ 'ናብ'ን 'ካብ ... ጀሚሩ'ን (ጎሐ ጽባሕ ዘቅኔ)",
+        "am": "መንገለ እና ውስተ፤ 'ወደ' እና 'ካ... ዘንድ' (ጎሐ ጽባሕ ዘቅኔ)"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ groups ኀበ, መንገለ and ውስተ together: all three can be read ወደ, and their role is then መገስገሻ ('the one that moves forward'), the same role it gives በ read ወደ. 'He went to the town' can be said with ኀበ or with መንገለ.",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ንኀበ፣ መንገለን ውስተን ብሓንሳብ የቕርቦም፤ ሰለስቲኦም 'ወደ' ተባሂሎም ይፍትሑ፣ ሽዑ ሙያኦም መገስገሻ እዩ — ከምቲ ንበ 'ወደ' ኮይና ዝሃቦ ሙያ። 'ናብ ከተማ ከደ' ብኀበ ወይ ብመንገለ ክበሃል ይኽእል።",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ኀበ፣ መንገለ እና ውስተን በአንድ ላይ ያቀርባቸዋል፤ ሦስቱም 'ወደ' ተብለው ይፈታሉ፤ ያን ጊዜ ሙያቸው መገስገሻ ነው — በ 'ወደ' ስትሆን የሰጣትን ሙያ። 'ወደ ሀገር ሄደ' በኀበም በመንገለም ይባላል።"
+        },
+        {
+          "type": "examples",
+          "page": 102,
+          "items": [
+            {
+              "lead": "መገስገሻ",
+              "printed": "መንገለ ሀገር ሖረ",
+              "page": 102,
+              "am": "ወደ ሀገር ሔደ",
+              "en": "He went to the town."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "The book adds a use the lesson does not have: ኀበ, መንገለ and ወእደ can be read ዘንድ in the sense 'since / because (he had done)', with the role ማንጸሪያ. Its example for መንገለ: 'Since God was crucified, Adam was saved' (Amharic: አምላክ ከተሰቀለ ዘንድ አዳም ዳነ).",
+          "ti": "መጽሓፍ ኣብቲ ትምህርቲ ዘይብሉ ኣጠቓቕማ ይውስኽ፤ ኀበ፣ መንገለን ወእደን 'ዘንድ' ብትርጉም 'ካብ ... ስለ ዝኾነ' ይፍትሑ፣ ሙያኦም ማንጸሪያ እዩ። ናይ መንገለ ኣብነቱ፤ 'ኣምላኽ ስለ ዝተሰቕለ ኣዳም ደሓነ'።",
+          "am": "መጽሐፉ ትምህርቱ የሌለውን አገልግሎት ይጨምራል፤ ኀበ፣ መንገለ እና ወእደ 'ዘንድ' ሆነው 'ካ... በኋላ፣ ስለ ...' በሚል ትርጉም ይፈታሉ፤ ሙያቸው ማንጸሪያ ነው። የመንገለ ምሳሌው፤ 'አምላክ ከተሰቀለ ዘንድ አዳም ዳነ'።"
+        },
+        {
+          "type": "book",
+          "page": 102,
+          "text": "ማስታወሻ፦ ኀበ መንገለና ወእደ ዘንድ ሲሆኑ በቀዳማይ አንቀጽ ብቻ ይገባሉ።"
+        },
+        {
+          "type": "text",
+          "en": "So this ዘንድ reading comes only before the past (ቀዳማይ) verb. With other verb forms (ነባር, ዘማች, past and future) these particles are read የ… 'the place/time where…', and the book says they are used so only for place and time: 'we bow at the place where our Lord's feet stood'.",
+          "ti": "ስለዚ እዚ ትርጉም 'ዘንድ' ቅድሚ ቀዳማይ ግሲ ጥራይ ይመጽእ። ምስ ካልኦት ኣንቀጻት (ነባር፣ ዘማች፣ ሓላፍን ትንቢትን) 'የ…' ('እቲ ... ዝኾነሉ ቦታ/ግዜ') ይፍትሑ፣ ንቦታን ንግዜን ጥራይ ከኣ ይኣትዉ፤ 'እግሪ ጐይታና ዝቖመሉ ቦታ ንሰግድ'።",
+          "am": "ስለዚህ ይህ 'ዘንድ' ፍቺ ከቀዳማይ አንቀጽ በፊት ብቻ ይመጣል። ከሌሎች አንቀጾች (ነባር፣ ዘማች፣ ኃላፊና ትንቢት) ጋር 'የ…' ('...የሆነበት ቦታ/ጊዜ') ተብለው ይፈታሉ፤ ለቦታና ለጊዜ ብቻም ይገባሉ፤ 'የጌታችን እግር የቆመበት ቦታ ላይ እንሰግዳለን'።"
+        },
+        {
+          "type": "note",
+          "en": "The lesson reads መንገለ ‘ዘንድ’ as place: 'near, with' (Enoch was hidden with God). ጎሐ ጽባሕ ዘቅኔ gives ዘንድ for መንገለ only as 'since (he had done)', with a past verb. The two may be two different uses of the same reading.",
+          "ti": "ትምህርቲ ንመንገለ 'ዘንድ' ከም ቦታ ይፈትሖ፤ 'ጥቓ፣ ምስ' (ሄኖክ ኣብ ጥቓ እግዚኣብሔር ተሰወረ)። ጎሐ ጽባሕ ዘቅኔ ግን ንመንገለ 'ዘንድ' ምስ ቀዳማይ ግሲ 'ካብ ... ስለ ዝኾነ' ጥራይ ይህቦ። ክልተ ዝተፈላለየ ኣጠቓቕማ ናይ ሓደ ትርጉም ክኾኑ ይኽእሉ።",
+          "am": "ትምህርቱ የመንገለን 'ዘንድ' እንደ ቦታ ይፈታዋል፤ 'አጠገብ፣ ጋራ' (ሄኖክ በእግዚአብሔር ዘንድ ተሰወረ)። ጎሐ ጽባሕ ዘቅኔ ግን የመንገለን 'ዘንድ' ከቀዳማይ ግስ ጋራ 'ካ... በኋላ' ብቻ አድርጎ ይሰጣል። የአንድ ፍቺ ሁለት የተለያዩ አገልግሎቶች ሊሆኑ ይችላሉ።"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-be-wiste-1: pdf-050.png is too low-resolution to confirm lines letter by letter; I quoted only lines whose OCR reads cleanly. Please spot-check the quotes on pp 101–102.",
+    "gt-be-wiste-2: p101 OCR 'ተሰቅለ አምላከ በመስቀል' and p102 'አምላከ' (×4): probably አምላክ; not quoted. [image check, Dec 25: final letter ከ vs ክ on pp101-104 not reliably distinguishable; looks like ከ in most Ge'ez lines; left unchanged, see unreadable]",
+    "gt-be-wiste-3: p101 'ለእግዚአበሔር' (for ለእግዚአብሔር), 'የዐውደከ' (ያዐውደከ?), 'በዘብድወ ጠሊ', Amharic 'መላእከት' (መላእክት?): not quoted; please read from the book. [image check, Dec 25: የዐውደከ, በዘብድወ ጠሊ, መላእከት are as printed (author's spelling); ለእግዚአበሔር vs ለእግዚአብሔር unclear]",
+    "gt-be-wiste-4: p102 'ሰናከሬም' vs Amharic 'ሰናክሬም' in the ውስተ example, and 'ኀበመንገለ፣ውስተ' run together: not quoted. [image check, Dec 25: image prints ሰናከሬም in Ge'ez and ሰናክሬም in Amharic (author's); ኀበ፡መንገለ፡ውስተ separated by ፡ (corrected)]",
+    "gt-be-wiste-5: book says 12 uses of በ but lists 13 lines (ማድረጊያ and ምስጢር አቀባይ twice). Is one a subtype?",
+    "gt-be-wiste-6: lesson ተራዳኝ/ማድረጃ vs this book አዳማቂ/ማድረጊያ for በከመ and በቀዳሚ-type uses: same terms under different names?"
+  ],
+  "glossary": []
+}

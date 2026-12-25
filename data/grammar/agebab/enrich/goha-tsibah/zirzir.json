@@ -1,0 +1,161 @@
+{
+  "lesson": "zirzir",
+  "sections": [
+    {
+      "id": "gt-zirzir-two",
+      "after": "zirzir",
+      "title": "ዘመድ ዝርዝርና ባዕድ ዝርዝር",
+      "name": {
+        "en": "Joined and foreign endings (ጎሐ ጽባሕ ዘቅኔ)",
+        "ti": "ዘመድ ዝርዝርን ባዕድ ዝርዝርን (ጎሐ ጽባሕ ዘቅኔ)",
+        "am": "ዘመድ ዝርዝርና ባዕድ ዝርዝር (ጎሐ ጽባሕ ዘቅኔ)"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "en": "ጎሐ ጽባሕ ዘቅኔ defines ዝርዝር as an ending added to a word that points to its owner or to the doer of an action (his house, her house, your house). It splits it in two:",
+          "ti": "ጎሐ ጽባሕ ዘቅኔ ዝርዝር ማለት ኣብ ቃል ተወሲኹ ዋንኡ ወይ ገባሪ ተግባር ዘመልክት መወዳእታ እዩ ይብል (ገዛኡ፣ ገዛኣ፣ ገዛኻ)። ኣብ ክልተ ድማ ይመቕሎ፦",
+          "am": "ጎሐ ጽባሕ ዘቅኔ ዝርዝር ማለት በቃል ላይ ተጨምሮ ባለቤቱን ወይም ድርጊት ፈጻሚውን የሚያመለክት መድረሻ ነው ይላል (ቤቱ፣ ቤቷ፣ ቤትህ)። ለሁለትም ይከፍለዋል፦"
+        },
+        {
+          "type": "book",
+          "page": 118,
+          "text": "ይህም ባዕድ ዝርዝርና ዘመድ ዝርዝር በመባል በሁለት ይከፈላል።"
+        },
+        {
+          "type": "book",
+          "page": 118,
+          "text": "ዘመድ ዝርዝር ከዋና ቃሉ ላይ ባለቤት አመልካች ወይም ድርጊት ፈጻሚ አመልካች ባዕድ ፊደል ሳይጨምር በራሱ የሚዘረዝር ነው።"
+        },
+        {
+          "type": "text",
+          "en": "ዘመድ ('kin') ዝርዝር adds no new letter: the last letter of the word itself changes its vowel order. ቤት becomes ቤቱ 'his house' (ካዕብ) and ቤታ 'her house' (ራብዕ); likewise መርድእ → መርድኡ, መርድኣ; ስም → ስሙ, ስማ; ንባብ → ንባቡ, ንባባ. ባዕድ ('foreign') ዝርዝር adds a letter of its own after the word: ቤትከ, ቤትየ. The book's point: only ውእቱ and ይእቲ (his, her) take ዘመድ ዝርዝር; every other pronoun takes ባዕድ ዝርዝር.",
+          "ti": "ዘመድ ዝርዝር ሓድሽ ፊደል ኣይውስኽን፤ እታ ናይቲ ቃል ናይ መወዳእታ ፊደል ባዕላ ቅርጻ ትቕይር። ቤት ቤቱ (ካዕብ) ቤታ (ራብዕ) ይኸውን፤ ከምኡ'ውን መርድእ → መርድኡ፣ መርድኣ፤ ስም → ስሙ፣ ስማ፤ ንባብ → ንባቡ፣ ንባባ። ባዕድ ዝርዝር ግን ድሕሪ እቲ ቃል ናቱ ፊደል ይውስኽ፦ ቤትከ፣ ቤትየ። ቀንዲ ነጥቢ እቲ መጽሓፍ፦ ውእቱን ይእቲን ጥራይ ብዘመድ ይዝርዝሩ፣ ካልኦት መራሕያን ኩሎም ብባዕድ።",
+          "am": "ዘመድ ዝርዝር አዲስ ፊደል አይጨምርም፤ የቃሉ የመጨረሻ ፊደል ራሱ ቅርጹን ይለውጣል። ቤት ቤቱ (ካዕብ) ቤታ (ራብዕ) ይሆናል፤ እንዲሁም መርድእ → መርድኡ፣ መርድኣ፤ ስም → ስሙ፣ ስማ፤ ንባብ → ንባቡ፣ ንባባ። ባዕድ ዝርዝር ግን ከቃሉ በኋላ የራሱን ፊደል ይጨምራል፦ ቤትከ፣ ቤትየ። የመጽሐፉ ዋና ነጥብ፦ ውእቱና ይእቲ ብቻ በዘመድ ይዘረዝራሉ፤ ሌሎቹ መራሕያን ሁሉ በባዕድ።"
+        },
+        {
+          "type": "table",
+          "page": 119,
+          "columns": [
+            {
+              "en": "Pronoun",
+              "ti": "መራሒ",
+              "am": "መራሒ"
+            },
+            {
+              "en": "Form of ቤት",
+              "ti": "ቤት ብዝርዝር",
+              "am": "ቤት በዝርዝር"
+            },
+            {
+              "en": "Kind",
+              "ti": "ዓይነት",
+              "am": "ዓይነት"
+            }
+          ],
+          "rows": [
+            [
+              "ውእቱ",
+              "ቤቱ",
+              "ዘመድ"
+            ],
+            [
+              "ይእቲ",
+              "ቤታ",
+              "ዘመድ"
+            ],
+            [
+              "አንተ",
+              "ቤትከ",
+              "ባዕድ"
+            ],
+            [
+              "አንቲ",
+              "ቤትኪ",
+              "ባዕድ"
+            ],
+            [
+              "ውእቶሙ",
+              "ቤቶሙ",
+              "ባዕድ"
+            ],
+            [
+              "ውእቶን",
+              "ቤቶን",
+              "ባዕድ"
+            ],
+            [
+              "አንትሙ",
+              "ቤትክሙ",
+              "ባዕድ"
+            ],
+            [
+              "አንትን",
+              "ቤትክን",
+              "ባዕድ"
+            ],
+            [
+              "አነ",
+              "ቤትየ",
+              "ባዕድ"
+            ],
+            [
+              "ንሕነ",
+              "ቤትነ",
+              "ባዕድ"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "question": true,
+          "en": "This book's two kinds differ from the lesson's book. There, ብትን ዝርዝር is an ending hung loosely on a word (ጴጥሮስሀ) and ዘመድ ዝርዝር one that merges with it (ብእሲቶ, ብእሲሁ). Here the pair is ዘመድ against ባዕድ, and the test is whether a new letter is added at all: ቤቱ, ቤታ are ዘመድ, ቤትከ, ቤቶሙ are ባዕድ. By this book's test ብእሲሁ, with its added ሁ, would seem to be ባዕድ. The two views are set side by side here (question gt-zirzir-1).",
+          "ti": "ክልተ ዓይነታት ናይዚ መጽሓፍ ካብቲ ናይቲ ትምህርቲ መጽሓፍ ይፈልዩ። ኣብቲ፣ ብትን ዝርዝር ብልሕሉሕ ኣብ ቃል ዝሰፍር መወዳእታ እዩ (ጴጥሮስሀ)፣ ዘመድ ዝርዝር ድማ ምስቲ ቃል ዝሓብር (ብእሲቶ፣ ብእሲሁ)። ኣብዚ ግን ዘመድን ባዕድን እዮም፣ መፈተኒኡ ድማ ሓድሽ ፊደል ይውሰኽ ድዩ ኣይውሰኽን እዩ፦ ቤቱ፣ ቤታ ዘመድ፤ ቤትከ፣ ቤቶሙ ባዕድ። ብመፈተኒ ናይዚ መጽሓፍ፣ ብእሲሁ ሁ ስለ ዝተወሰኾ ባዕድ ዝኸውን ይመስል። ክልቲኡ ርእይቶ ጎኒ ንጎኒ ቐሪቡ ኣሎ (ሕቶ gt-zirzir-1)።",
+          "am": "የዚህ መጽሐፍ ሁለት ዓይነቶች ከትምህርቱ መጽሐፍ ይለያሉ። በዚያ፣ ብትን ዝርዝር በቃሉ ላይ ተለይቶ የሚቀመጥ መድረሻ ነው (ጴጥሮስሀ)፣ ዘመድ ዝርዝር ደግሞ ከቃሉ ጋር የሚዋሐድ (ብእሲቶ፣ ብእሲሁ)። እዚህ ግን ዘመድና ባዕድ ናቸው፣ መለኪያውም አዲስ ፊደል መጨመሩ ወይም አለመጨመሩ ነው፦ ቤቱ፣ ቤታ ዘመድ፤ ቤትከ፣ ቤቶሙ ባዕድ። በዚህ መጽሐፍ መለኪያ ብእሲሁ ሁ ስለተጨመረበት ባዕድ የሚሆን ይመስላል። ሁለቱም አመለካከቶች ጎን ለጎን ቀርበዋል (ጥያቄ gt-zirzir-1)።"
+        }
+      ]
+    },
+    {
+      "id": "gt-zirzir-orders",
+      "after": "gt-zirzir-two",
+      "title": "ዝርዝር የሚሆኑ ፊደላት",
+      "name": {
+        "en": "Which vowel orders can be endings",
+        "ti": "ዝርዝር ዝኾኑ ፊደላት",
+        "am": "ዝርዝር የሚሆኑ ፊደላት"
+      },
+      "blocks": [
+        {
+          "type": "book",
+          "page": 119,
+          "text": "ኃምስና ሳብዕ ግን ዝርዝር መሆን አይችሉም።"
+        },
+        {
+          "type": "text",
+          "en": "The book says an ending can be in the ግእዝ, ካዕብ, ሣልስ, ራብዕ or ሳድስ order (ቤትከ, ቤቱ, ቤትኪ, ቤታ, ቤትክን), but never in ኃምስ or ሳብዕ. The ራብዕ ending of ይእቲ shows both kinds: on ማኅደር and መልበስ it is ዘመድ (ማኅደራ, መልበሳ, the last letter just turns ራብዕ), while on አብ and አፍ it is ባዕድ (አቡሃ, አፉሃ, a new ሃ is added).",
+          "ti": "እቲ መጽሓፍ ዝርዝር ብግእዝ፣ ካዕብ፣ ሣልስ፣ ራብዕ ወይ ሳድስ ክኸውን ይኽእል (ቤትከ፣ ቤቱ፣ ቤትኪ፣ ቤታ፣ ቤትክን)፣ ብኃምስን ሳብዕን ግን ፈጺሙ ኣይከውንን ይብል። ናይ ይእቲ ራብዕ ዝርዝር ክልቲኡ ዓይነት የርኢ፦ ኣብ ማኅደርን መልበስን ዘመድ እዩ (ማኅደራ፣ መልበሳ፣ እታ ናይ መወዳእታ ፊደል ራብዕ ጥራይ ትኸውን)፣ ኣብ አብን አፍን ግን ባዕድ (አቡሃ፣ አፉሃ፣ ሓዳስ ሃ ትውሰኽ)።",
+          "am": "መጽሐፉ ዝርዝር በግእዝ፣ ካዕብ፣ ሣልስ፣ ራብዕ ወይም ሳድስ ሊሆን ይችላል (ቤትከ፣ ቤቱ፣ ቤትኪ፣ ቤታ፣ ቤትክን)፣ በኃምስና በሳብዕ ግን ፈጽሞ አይሆንም ይላል። የይእቲ ራብዕ ዝርዝር ሁለቱንም ዓይነት ያሳያል፦ በማኅደርና በመልበስ ዘመድ ነው (ማኅደራ፣ መልበሳ፣ የመጨረሻው ፊደል ራብዕ ብቻ ይሆናል)፣ በአብና በአፍ ግን ባዕድ (አቡሃ፣ አፉሃ፣ አዲስ ሃ ይጨመራል)።"
+        },
+        {
+          "type": "text",
+          "en": "Finally the book names the parts of a form like ዚአሁ 'his (own)': ዘ is the ዘርዛሪ, አ the አዘርዛሪ (the carrier the ending rests on), and ሁ the ዝርዝር itself; in ዚአከ 'yours' the ዝርዝር is ከ.",
+          "ti": "ኣብ መወዳእታ እቲ መጽሓፍ ክፋላት ናይ ከም ዚአሁ ('ናቱ') ዝበለ ቅርጺ ይሰምዮም፦ ዘ ዘርዛሪ፣ አ አዘርዛሪ (እቲ ዝርዝር ዝዓርፈሉ)፣ ሁ ድማ ባዕሉ ዝርዝር እዩ፤ ኣብ ዚአከ ('ናትካ') ዝርዝር ከ እዩ።",
+          "am": "በመጨረሻም መጽሐፉ እንደ ዚአሁ ('የእርሱ') ያለ ቅርጽ ክፍሎችን ይሰይማል፦ ዘ ዘርዛሪ፣ አ አዘርዛሪ (ዝርዝሩ የሚያርፍበት)፣ ሁ ደግሞ ራሱ ዝርዝር ነው፤ በዚአከ ('ያንተ') ዝርዝሩ ከ ነው።"
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "Ask your teacher: why can an ending never be in the ኃምስ or ሳብዕ order, when forms like ቤቶሙ and ብእሲቶ seem to carry a ሳብዕ letter?",
+          "ti": "ንመምህርካ ሕተቶ፦ ከም ቤቶሙን ብእሲቶን ዝበሉ ሳብዕ ዝሓዙ ዝመስሉ ቅርጽታት እናሃለዉ፣ ስለምንታይ ዝርዝር ብኃምስ ወይ ሳብዕ ክኸውን ዘይክእል?",
+          "am": "መምህርህን ጠይቅ፦ እንደ ቤቶሙና ብእሲቶ ያሉ ሳብዕ የያዙ የሚመስሉ ቅርጾች እያሉ፣ ዝርዝር በኃምስ ወይም በሳብዕ ለምን ሊሆን አይችልም?"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "gt-zirzir-1: the lesson's book pairs ብትን/ዘመድ ዝርዝር (ጴጥሮስሀ vs ብእሲቶ, ብእሲሁ); ጎሐ ጽባሕ pairs ዘመድ/ባዕድ (no added letter vs added letter, only ውእቱ/ይእቲ are ዘመድ). Is ባዕድ the same as ብትን, and is ብእሲሁ ዘመድ or ባዕድ?",
+    "gt-zirzir-2: p.118 OCR 'የሚያመልከት' (definition line) and p.119 example rows ('ቤት ቤቱ፣ቤታ', 'ቤትክሙ (ከሙ)', 'ቤትከሙ'?) are blurred in the photo; not quoted, forms given from the table instead. Please confirm the printed spelling of ቤትክሙ/ቤትክን and their bracketed endings. [image check, Dec 25: p119 prints ቤትክሙ (ክሙ), ቤትክን (ክን); definition line on p118 reads የሚያመለክት.]",
+    "gt-zirzir-3: p.119 'ዚአሁ - ሲል ... ሁ-ዝረዝር' prints ዝረዝር for ዝርዝር (slip?); OCR also has ኣ vs አ in ዚኣከ; not quoted. [image check, Dec 25: Image does print ሁ-ዝረዝር (author's slip for ዝርዝር); ዚኣከ ኣ/አ not certain at this resolution.]"
+  ],
+  "glossary": []
+}

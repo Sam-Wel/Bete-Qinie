@@ -1,0 +1,26 @@
+{"corrections":[
+{"page":100,"old":"‹‹ለ› ዐሥራ","new":"‹‹ለ›› ዐሥራ","why":"image prints closing ›› on the heading"},
+{"page":100,"old":"በርህ ሠረቀ","new":"በርሀ ሠረቀ","why":"image shows ሀ (1st order), not ህ"},
+{"page":100,"old":"ለእመ ሀሎ","new":"ለአመ ሀሎ","why":"image prints ለአመ (author's spelling)"},
+{"page":101,"old":"=ፍ |\nከ”","new":"=ፍቺ\n“ከ”","why":"OCR dropped ቺ and opening quote"},
+{"page":101,"old":"____ ን=ሙያው ተሳቢ ነው : ሬል በል የ","new":"“ን”=ሙያው ተሳቢ ነው።","why":"image: “ን”=ሙያው ተሳቢ ነው። ; the rest is bleed-through noise"},
+{"page":102,"old":"ኀበመንገለ፣ውስተ","new":"ኀበ፡መንገለ፡ውስተ","why":"image separates with ፡"},
+{"page":102,"old":"እዘነመ።","new":"አዘነመ።","why":"image prints አዘነመ"}
+],
+"quotes_ok":24,"quotes_fixed_by_corrections":0,"quotes_wrong_other":[],
+"answers":[
+{"question":"gt-le-2","finding":"image reads ለአመ ሀሎ ጳጳስ ይባርክ; corrected"},
+{"question":"gt-le-4","finding":"heading prints ‹‹ለ›› ; corrected"},
+{"question":"gt-le-1","finding":"ኀ vs ኅ in ኀበነ not distinguishable at this resolution"},
+{"question":"gt-be-wiste-2 / gt-habe-sobe-2 (አምላከ/አምላክ)","finding":"final letter ከ vs ክ on pp101-104 not reliably distinguishable; looks like ከ in most Ge'ez lines; left unchanged, see unreadable"},
+{"question":"gt-be-wiste-3","finding":"የዐውደከ, በዘብድወ ጠሊ, መላእከት are as printed (author's spelling); ለእግዚአበሔር vs ለእግዚአብሔር unclear"},
+{"question":"gt-be-wiste-4","finding":"image prints ሰናከሬም in Ge'ez and ሰናክሬም in Amharic (author's); ኀበ፡መንገለ፡ውስተ separated by ፡ (corrected)"},
+{"question":"gt-habe-sobe-3","finding":"p104 image indeed prints ተሰቅለ ... (አምላከ ለአዳም ወዳጁን ሆኖ ሞተ): author's slip, not OCR"},
+{"question":"p102 ኀበቆመ","finding":"image prints ኀበቆመ run together"}
+],
+"unreadable":[
+{"page":101,"what":"ከ vs ክ in አምላከ (line 5) and ቢ/ብ in ለእግዚአበሔር"},
+{"page":102,"what":"ኀ/ኅ in 'ኅበ፡ መንገለ' (line 12) and ከ/ክ in the four አምላከ"},
+{"page":103,"what":"ከ/ክ in 'ተሰቅለ አምላክ ሰብአ' (habe-sobe quote; image may show አምላከ) and other አምላከ"},
+{"page":104,"what":"line 22 'ወደ አን `የይዛል' obscured by a stamp"}
+]}
