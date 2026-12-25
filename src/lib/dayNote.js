@@ -1,11 +1,13 @@
 import { toVerseLines } from "../util/renderBlogContent.js";
+import { reviewPlan } from "./daily.js";
+import { statFromRow, withDue } from "./verbQuiz.js";
 
 // The day's note: one opt-in web push a day. Everything here is pure, so the app (the live
 // preview on /day-note) and the sender (api/day-note.mjs) build the very same text, and so the
 // rules ("never more than one a day") can be tested. Imports carry .js so plain Node loads it.
 
 export const NOTE_TIMES = ["06:00", "07:00", "08:00", "09:00"];
-export const DEFAULT_TIME = "07:00";
+export const DEFAULT_TIME = "06:00";
 // A note is only sent within this many minutes after its time: if the schedule was down all
 // morning, the day's note is skipped rather than arriving in the evening.
 export const LATE_MINUTES = 180;
@@ -74,6 +76,45 @@ export function pushEndpoint(endpoint) {
   }
 }
 
+// ---- the "pick up where you left off" line ----
+
+// Where a tap on the note may go: only these places (the sender puts one in the payload, the
+// service worker opens it). Anything else falls back to the home page.
+export function safeNoteUrl(url) {
+  const u = String(url ?? "");
+  return u === "/" || u === "/today" || /^\/agebab\?l=[a-z0-9_-]{1,40}$/i.test(u) ? u : "/";
+}
+
+// The next ready አገባብ lesson with no best score yet (the same rule as homeWeek.js nextLesson,
+// which cannot be loaded by plain Node). outline: src/data/agebab.json's outline.
+export function nextLessonOf(outline, best) {
+  const lessons = (outline || []).flatMap((g) => g.lessons || []).filter((l) => l.ready);
+  return lessons.find((l) => !best?.[l.id]) || null;
+}
+
+// How many verbs are due for review today, by the app's own rule (daily.js reviewPlan: the
+// number the ዛሬ page offers). rows: one person's word_progress rows.
+export function dueVerbsOf(rows, now = new Date()) {
+  const stats = {};
+  for (const r of rows || []) stats[r.word_id] = withDue(statFromRow(r));
+  return reviewPlan(stats, now.getTime()).left;
+}
+
+// What the second line says and where a tap goes. progress: null for a signed-out device, else
+// { dueVerbs: number | null, lesson: { id, n, title, name? } | null } from the account's data.
+// Due verbs first, then the next አገባብ lesson, else a general nudge.
+export function pickProgress(progress, lang = "en") {
+  const l = ["ti", "am"].includes(lang) ? lang : "en";
+  const due = progress?.dueVerbs;
+  if (due > 0) return { line: pick(PROGRESS.due, l)(due), url: "/today" };
+  const lesson = progress?.lesson;
+  if (lesson?.id) {
+    const title = clean(lesson.name?.[l]) || clean(lesson.title);
+    return { line: pick(PROGRESS.lesson, l)(lesson.n, title), url: safeNoteUrl(`/agebab?l=${lesson.id}`) };
+  }
+  return { line: pick(PROGRESS.generic, l), url: "/" };
+}
+
 const clean = (t) => (t || "").replace(/\s+/g, " ").trim();
 
 // The word of the day as a note says it, from lexicon_word_of_day's rows (or a lexicon word, same
@@ -119,6 +160,20 @@ const TEXT = {
     am: (title, lines) => `ከአባቶች፣ ${title}: ${lines.join(" ")}`,
   },
 };
+// ትግርኛ/አማርኛ lines are drafts: written for meaning, awaiting Samuel's corrections.
+const PROGRESS = {
+  due: {
+    en: (n) => (n === 1 ? "1 verb to review." : `${n} verbs to review.`),
+    ti: (n) => `${n} ግሲ ንምድጋም ይጽበየካ ኣሎ።`,
+    am: (n) => `${n} ግሦች ለመከለስ ይጠብቁዎታል።`,
+  },
+  lesson: {
+    en: (n, title) => `Next in አገባብ: lesson ${n}, ${title}.`,
+    ti: (n, title) => `ቀጻሊ ኣብ አገባብ: ${n}ይ ትምህርቲ፣ ${title}።`,
+    am: (n, title) => `ቀጣዩ በአገባብ: ትምህርት ${n}፣ ${title}።`,
+  },
+  generic: { en: "Your ግሲ study is waiting.", ti: "ጽንዓት ግሲኻ ይጽበየካ ኣሎ።", am: "የግስ ጥናትዎ ይጠብቅዎታል።" },
+};
 const pick = (table, lang) => table[lang] || table.en;
 
 export function joinNames(names, lang) {
@@ -129,8 +184,9 @@ export function joinNames(names, lang) {
 
 // { title, body } for one note, or null when the user's choices leave nothing to say (then nothing
 // is sent). word: from wordOfRow. saints: { commemorated, feasts }. father: from fatherOf.
-// show: { word, saints, fathers }.
-export function buildNote({ lang = "en", word = null, saints = null, father = null, show = {} } = {}) {
+// show: { word, saints, fathers }. progress: see pickProgress; its line is the second line and
+// its url where a tap goes. Never sent alone: with nothing else to say the result is null.
+export function buildNote({ lang = "en", word = null, saints = null, father = null, show = {}, progress = null } = {}) {
   const l = ["ti", "am"].includes(lang) ? lang : "en";
   const body = [];
   let title = pick(TEXT.title, l);
@@ -145,5 +201,6 @@ export function buildNote({ lang = "en", word = null, saints = null, father = nu
   }
   if (show.fathers && father?.lines?.length) body.push(pick(TEXT.father, l)(father.title, father.lines));
   if (!body.length) return null;
-  return { title, body: body.join(" ") };
+  const next = pickProgress(progress, l);
+  return { title, body: `${body.join(" ")}\n${next.line}`, url: next.url };
 }

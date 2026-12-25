@@ -15,7 +15,7 @@ import {
   reviewSummary,
   startOfDay,
   wordsInScope,
-} from "./verbQuiz";
+} from "./verbQuiz.js";
 
 export const DAILY_SIZES = [5, 10, 20];
 export const DEFAULT_DAILY = 20;

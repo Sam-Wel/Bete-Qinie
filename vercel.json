@@ -20,6 +20,6 @@
     }
   ],
   "functions": {
-    "api/day-note.mjs": { "includeFiles": "src/data/calendar.json", "maxDuration": 30 }
+    "api/day-note.mjs": { "includeFiles": "src/data/{calendar,agebab}.json", "maxDuration": 30 }
   }
 }

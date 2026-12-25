@@ -21,10 +21,13 @@ self.addEventListener("push", (event) => {
   );
 });
 
-// Tapping the note opens the home page: an open window is focused, else one is opened.
+// Tapping the note opens the place in its url (home by default): an open window is focused, else one is opened.
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const target = new URL((event.notification.data && event.notification.data.url) || "/", self.location.origin).href;
+  // Same-origin paths only (the sender sends "/", "/today" or "/agebab?l=<lesson>"); anything else opens "/".
+  const want = String((event.notification.data && event.notification.data.url) || "/");
+  const url = new URL(want.startsWith("/") && !want.startsWith("//") ? want : "/", self.location.origin);
+  const target = (url.origin === self.location.origin ? url : new URL("/", self.location.origin)).href;
   event.waitUntil(
     self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((windows) => {
       for (const w of windows) {
