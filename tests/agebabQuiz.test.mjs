@@ -187,7 +187,7 @@ test("every lesson builds a valid quiz or is skipped cleanly", () => {
     }
     if (total >= MIN_QUESTIONS) withQuiz.push(`${id}:${Math.min(10, total)}/${total}`);
   }
-  assert.equal(lessonIds.length, 34);
+  assert.equal(lessonIds.length, 36);
   console.log(`# ${withQuiz.length} of ${lessonIds.length} lessons get a quiz (quiz size/available): ${withQuiz.join(" ")}`);
   assert.ok(withQuiz.length > 0);
 });

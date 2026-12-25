@@ -192,7 +192,7 @@ function bookQuestions(lesson) {
     const choices = it.choices.map((_, i) => String(i));
     return {
       id: `${lesson.id}:${it.id}:book`, lesson: lesson.id, kind: "book",
-      n: it.n, page: it.page, source: it.source, context: it.context || "", q: it.q, hint: it.en || "",
+      n: it.n, match: it.kind === "match", page: it.page, source: it.source, context: it.context || "", q: it.q, hint: it.en || "",
       choices, display: Object.fromEntries(choices.map((c, i) => [c, `${LETTERS[i] || i + 1}/ ${it.choices[i]}`])), answer: String(it.answer),
     };
   });

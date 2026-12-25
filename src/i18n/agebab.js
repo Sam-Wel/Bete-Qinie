@@ -35,6 +35,7 @@ export const AGEBAB = {
   "agebab.quiz.reviewing": { en: "Reviewing mistakes", ti: "ጌጋታት ምድጋም", am: "ስህተቶችን መከለስ" },
   "agebab.quiz.askLabel": { en: "What label does the book give {w}?", ti: "እቲ መጽሓፍ ን{w} እንታይ ምልክት ሂቡ?", am: "መጽሐፉ ለ{w} ምን ምልክት ሰጥቶታል?" },
   "agebab.quiz.askMeaning": { en: "What does this sentence say?", ti: "እዚ ሓረግ እንታይ ይብል?", am: "ይህ ዓረፍተ ነገር ምን ይላል?" },
+  "agebab.quiz.bookMatch": { en: "Match: which one goes with it?", ti: "ኣዛምድ፦ ምስዚ ዝሰማማዕ ኣየናይ እዩ?", am: "አዛምድ፦ ከዚህ ጋር የሚሄደው የቱ ነው?" },
   "agebab.quiz.bookSource": { en: "{src} · p. {page}", ti: "{src} · ገጽ {page}", am: "{src} · ገጽ {page}" },
   "agebab.quiz.askWhat": { en: "What does {w} mean?", ti: "{w} እንታይ ማለት እዩ?", am: "{w} ምን ማለት ነው?" },
   "agebab.quiz.right": { en: "Right!", ti: "ቅኑዕ!", am: "ትክክል!" },

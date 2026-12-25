@@ -36,6 +36,7 @@ export function QuestionPrompt({ q, renderExample, reveal }) {
   if (q.kind === "book") {
     return (
       <>
+        {q.match ? <Text style={styles.count}>{t("agebab.quiz.bookMatch")}</Text> : null}
         {q.context ? <Text style={styles.context}>{q.context}</Text> : null}
         <Text style={styles.ask}>{q.q}</Text>
         <Text style={styles.source}>{t("agebab.quiz.bookSource", { src: t(`agebab.src.${q.source}`), page: q.page })}</Text>
@@ -158,7 +159,7 @@ const styles = StyleSheet.create({
   barFill: { height: 4, backgroundColor: colors.primary },
   ask: { fontFamily: fontFamily.ethiopicBold, fontSize: 19, lineHeight: 30, color: colors.rubric },
   context: { ...typography.bodyEthiopic, fontSize: 15, lineHeight: 24, color: colors.textSecondary },
-  source: { ...typography.caption, color: colors.textSecondary },
+  source: { ...typography.caption, fontFamily: fontFamily.ethiopicRegular, color: colors.textSecondary },
   choices: { gap: spacing.sm },
   choice: { flexDirection: "row", alignItems: "center", gap: spacing.sm, paddingVertical: 12, paddingHorizontal: spacing.md, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
   choiceHover: { backgroundColor: colors.surfaceMuted, borderColor: colors.primary },

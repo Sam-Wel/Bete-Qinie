@@ -1,0 +1,1094 @@
+{
+ "id": "nibabat",
+ "title": "፬ቱ ንባባት",
+ "source": "goha-tsibah",
+ "name": {
+  "en": "The four readings and counting ቀለም",
+  "ti": "ኣርባዕተ ንባባትን ቍጽሪ ቀለምን",
+  "am": "አራቱ ንባባትና የቀለም አቆጣጠር"
+ },
+ "pages": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "summary": {
+  "en": "Before a ቅኔ can be set in its ዜማ ልክ, you must know how each word ends in the voice (its reading: ተነሽ, ወዳቂ, ተጣይ or ሰያፍ) and how many ቀለም it has. From ጎሐ ጽባሕ ዘቅኔ, chapter ፪.",
+  "ti": "ቅኔ ኣብ ዜማ ልኩ ቅድሚ ምእታዉ፣ ነፍሲ ወከፍ ቃል ብድምጺ ብኸመይ ከም ዝውድእ (ንባቡ፡ ተነሽ፣ ወዳቂ፣ ተጣይ ወይ ሰያፍ) ክንደይ ቀለም ከም ዘለዎን ክትፈልጥ ኣለካ። ካብ ጎሐ ጽባሕ ዘቅኔ፣ ምዕራፍ ፪።",
+  "am": "ቅኔ በዜማ ልኩ ከመቀመሩ በፊት እያንዳንዱ ቃል በድምፅ እንዴት እንደሚደርስ (ንባቡ፡ ተነሽ፣ ወዳቂ፣ ተጣይ ወይም ሰያፍ) እና ስንት ቀለም እንዳለው ማወቅ አለብዎት። ከጎሐ ጽባሕ ዘቅኔ፣ ምዕራፍ ፪።"
+ },
+ "sections": [
+  {
+   "id": "intro",
+   "title": "ነገረ-ዜማ ልክ",
+   "name": {
+    "en": "Why readings matter",
+    "ti": "ንባባት ስለምንታይ የድልዩ",
+    "am": "ንባባት ለምን ያስፈልጋሉ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "Chapter ፪ of ጎሐ ጽባሕ ዘቅኔ is about ዜማ ልክ, the measure (meter) a ቅኔ is set in. The author pictures the poet hunting for a ሰም that hides the ወርቅ well. But a good ሰምና ወርቅ is not yet a ቅኔ: the poet must then fit it into its ዜማ ልክ, lengthening what is short, shortening what is long, swapping word for word and matching reading with reading.",
+     "ti": "ምዕራፍ ፪ ናይ ጎሐ ጽባሕ ዘቅኔ ብዛዕባ ዜማ ልክ እዩ፤ ማለት ቅኔ ዝቐርጸሉ መዐቀኒ። ደራሲ ንባለቅኔ ንወርቂ ብጽቡቕ ዝኽውል ሰም ክደሊ ይስእሎ። ጽቡቕ ሰምና ወርቅ ግን ገና ቅኔ ኣይኮነን፤ ባለቅኔ ብድሕሪኡ ኣብቲ ዜማ ልክ ከእትዎ ኣለዎ፡ ዝሓጸረ የንውሕ፣ ዝነውሐ የሕጽር፣ ቃል ብቓል ይቕይር፣ ንባብ ምስ ንባብ የሰማምዕ።",
+     "am": "የጎሐ ጽባሕ ዘቅኔ ምዕራፍ ፪ ስለ ዜማ ልክ ነው፤ ቅኔ የሚቀመርበት ልክ። ደራሲው ባለቅኔውን ወርቁን በደንብ የሚደብቅ ሰም ሲፈልግ ይስለዋል። ጥሩ ሰምና ወርቅ ግን ገና ቅኔ አይደለም፤ ባለቅኔው ከዚያ በኋላ በዜማ ልኩ ማስገባት አለበት፡ ያጠረውን ያስረዝማል፣ የረዘመውን ያሳጥራል፣ ቃልን በቃል ይቀይራል፣ ንባብን ከንባብ ያስማማል።"
+    },
+    {
+     "type": "book",
+     "page": 31,
+     "text": "አንድ ባለቅኔ መልካም ቅኔ ተቀኘ የሚባለው ቅኔው መልካም ሰምና ወርቅ ከያዘ"
+    },
+    {
+     "type": "text",
+     "en": "So a good ቅኔ needs three things together: a good ሰምና ወርቅ, the right ዜማ ልክ, and words that each have their proper ሙያ (role). Before the meters themselves, the book teaches two things every poet must know first: the four readings (ንባባት) of a word, and how to count ቀለም (syllables). This lesson covers both.",
+     "ti": "ስለዚ ጽቡቕ ቅኔ ሰለስተ ነገራት ብሓባር የድልዮ፡ ጽቡቕ ሰምና ወርቅ፣ ቅኑዕ ዜማ ልክ፣ ነፍሲ ወከፍ ቃል ድማ ናቱ ቅኑዕ ሙያ። ቅድሚ መዐቀኒታት ባዕሎም፣ እቲ መጽሓፍ ክልተ ቀዳምነት ዘለዎም ነገራት ይምህር፡ ኣርባዕተ ንባባት ናይ ቃል፣ ከምኡ'ውን ቀለም ብኸመይ ከም ዝቝጸር። እዚ ትምህርቲ ክልቲኦም ይሽፍን።",
+     "am": "ስለዚህ መልካም ቅኔ ሦስት ነገሮችን በአንድነት ይሻል፡ መልካም ሰምና ወርቅ፣ ትክክለኛ ዜማ ልክ፣ እያንዳንዱ ቃል ደግሞ የራሱ ትክክለኛ ሙያ። ከልኮቹ በፊት መጽሐፉ አስቀድሞ መታወቅ ያለባቸውን ሁለት ነገሮች ያስተምራል፡ የቃል አራቱ ንባባትና የቀለም አቆጣጠር። ይህ ትምህርት ሁለቱንም ይዟል።"
+    }
+   ]
+  },
+  {
+   "id": "glance",
+   "title": "፬ቱ ንባባት",
+   "name": {
+    "en": "The four readings at a glance",
+    "ti": "ኣርባዕተ ንባባት ብሓጺሩ",
+    "am": "አራቱ ንባባት በአጭሩ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 31,
+     "text": "በግእዝ ቋንቋ የንባብ ዓይነቶች አራት ናቸው። እነርሱም ተነሽ፣ተጣይ፣ወዳቂና ሰያፍ ናቸው።"
+    },
+    {
+     "type": "text",
+     "en": "A word's reading (ንባብ) is how its last syllable is voiced: raised high or let fall softly. The reading is decided mostly by the vowel order (ግእዝ, ካዕብ, ሣልስ …) of the word's last letter, and then by what kind of word it is: a verb form (አንቀጽ), a noun (ነባር or ዘር), a number, a possessive.",
+     "ti": "ንባብ ናይ ቃል እቲ መወዳእታ ፊደሉ ብኸመይ ከም ዝድመጽ እዩ፡ ልዕል ኢሉ ወይስ ልሙጽ ኢሉ ዝወድቕ። ንባብ ብዝበዝሐ ብመደብ ፊደል (ግእዝ፣ ካዕብ፣ ሣልስ …) ናይቲ መወዳእታ ፊደል ይውሰን፣ ቀጺሉ ድማ ብዓይነት ቃል፡ ኣንቀጽ ግሲ፣ ስም (ነባር ወይ ዘር)፣ ቍጽሪ፣ ዝርዝር ንብረት።",
+     "am": "የቃል ንባብ የመጨረሻ ፊደሉ እንዴት እንደሚነገር ነው፡ ከፍ ብሎ ወይስ ለስለስ ብሎ የሚወድቅ። ንባቡ በአብዛኛው የሚወሰነው በመጨረሻው ፊደል መደብ (ግእዝ፣ ካዕብ፣ ሣልስ …) ነው፤ ቀጥሎም በቃሉ ዓይነት፡ አንቀጽ፣ ስም (ነባር ወይም ዘር)፣ ቍጥር፣ የንብረት ዝርዝር።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Reading",
+       "ti": "ንባብ",
+       "am": "ንባብ"
+      },
+      {
+       "en": "Voice",
+       "ti": "ድምጺ",
+       "am": "ድምፅ"
+      },
+      {
+       "en": "Last letter in",
+       "ti": "መወዳእታ ፊደል",
+       "am": "መድረሻ ፊደል"
+      },
+      {
+       "en": "Example",
+       "ti": "ኣብነት",
+       "am": "ምሳሌ"
+      }
+     ],
+     "rows": [
+      [
+       "ተነሽ",
+       {
+        "en": "high",
+        "ti": "ልዑል",
+        "am": "ከፍ ያለ"
+       },
+       {
+        "en": "ግእዝ, ካዕብ, ሣልስ, ራብዕ, ሳብዕ (5 orders)",
+        "ti": "ግእዝ፣ ካዕብ፣ ሣልስ፣ ራብዕ፣ ሳብዕ (፭ መደባት)",
+        "am": "ግእዝ፣ ካዕብ፣ ሣልስ፣ ራብዕ፣ ሳብዕ (፭ መደቦች)"
+       },
+       "መጽሐፍከ"
+      ],
+      [
+       "ወዳቂ",
+       {
+        "en": "low and soft",
+        "ti": "ትሑትን ልሙጽን",
+        "am": "ዝቅና ለስለስ ያለ"
+       },
+       {
+        "en": "all 7 orders",
+        "ti": "ኣብ ኵሎም ፯ መደባት",
+        "am": "በ፯ቱም መደቦች"
+       },
+       "ሙሴ"
+      ],
+      [
+       "ተጣይ",
+       {
+        "en": "low and soft, but read differently from ወዳቂ",
+        "ti": "ትሑትን ልሙጽን፣ ኣነባብባኡ ግን ካብ ወዳቂ ይፈላለ",
+        "am": "ዝቅና ለስለስ ያለ፣ አነባቡ ግን ከወዳቂ ይለያል"
+       },
+       {
+        "en": "ሳድስ only",
+        "ti": "ሳድስ ጥራይ",
+        "am": "ሳድስ ብቻ"
+       },
+       "ማርያም"
+      ],
+      [
+       "ሰያፍ",
+       {
+        "en": "high",
+        "ti": "ልዑል",
+        "am": "ከፍ ያለ"
+       },
+       {
+        "en": "ሳድስ only",
+        "ti": "ሳድስ ጥራይ",
+        "am": "ሳድስ ብቻ"
+       },
+       "ያዕቆብ"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "en": "Two pairs help you remember: ተነሽ and ሰያፍ are high; ወዳቂ and ተጣይ are low. And ተጣይ and ሰያፍ share the ሳድስ ending, so for a word ending in ሳድስ the question is always: ተጣይ or ሰያፍ?",
+     "ti": "ክልተ ጽምዲ ንምዝካር ይሕግዙ፡ ተነሽን ሰያፍን ልዑላት እዮም፣ ወዳቂን ተጣይን ትሑታት። ተጣይን ሰያፍን ድማ ብሳድስ ይውድኡ፤ ስለዚ ቃል ብሳድስ እንተ ተወዲኡ፣ ሕቶኡ ኵሉ ግዜ 'ተጣይ ድዩ ሰያፍ?' እዩ።",
+     "am": "ለማስታወስ ሁለት ጥንዶች ይረዳሉ፡ ተነሽና ሰያፍ ከፍ ያሉ ናቸው፣ ወዳቂና ተጣይ ዝቅ ያሉ። ተጣይና ሰያፍ ደግሞ በሳድስ ይደርሳሉ፤ ስለዚህ ቃል በሳድስ ከደረሰ ጥያቄው ሁልጊዜ 'ተጣይ ነው ወይስ ሰያፍ?' ነው።"
+    },
+    {
+     "type": "note",
+     "en": "The app's meter tool (መዐቀኒ) uses the same four names, but spells the fourth ስያፍ and lists them in the order ወዳቂ, ተጣይ, ተነሽ, ስያፍ. The book spells it ሰያፍ and names them ተነሽ, ተጣይ, ወዳቂ, ሰያፍ. They are the same four readings.",
+     "ti": "መዐቀኒ ናይዚ ኣፕ ነዞም ኣርባዕተ ስማት ይጥቀም፣ ነቲ ራብዓይ ግን 'ስያፍ' ኢሉ ይጽሕፎ፣ ብተርታ ወዳቂ፣ ተጣይ፣ ተነሽ፣ ስያፍ ድማ የቐምጦም። እቲ መጽሓፍ 'ሰያፍ' ይጽሕፍ፣ ብተርታ ተነሽ፣ ተጣይ፣ ወዳቂ፣ ሰያፍ ይጠቕሶም። ሓደ ኣርባዕተ ንባባት እዮም።",
+     "am": "የመተግበሪያው መዐቀኒ እነዚህኑ አራት ስሞች ይጠቀማል፤ አራተኛውን ግን 'ስያፍ' ብሎ ይጽፈዋል፣ በቅደም ተከተልም ወዳቂ፣ ተጣይ፣ ተነሽ፣ ስያፍ ያደርጋቸዋል። መጽሐፉ 'ሰያፍ' ብሎ ይጽፋል፤ ተነሽ፣ ተጣይ፣ ወዳቂ፣ ሰያፍ ብሎም ይዘረዝራቸዋል። አራቱም ያው ንባባት ናቸው።"
+    }
+   ]
+  },
+  {
+   "id": "tenesh",
+   "title": "ተነሽ",
+   "name": {
+    "en": "ተነሽ: the raised reading",
+    "ti": "ተነሽ፡ ልዑል ንባብ",
+    "am": "ተነሽ፡ ከፍ ያለ ንባብ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 31,
+     "text": "ከፍ ባለ ድምፅ የምናነበው ንባብ ነው።"
+    },
+    {
+     "type": "text",
+     "en": "ተነሽ is read with a raised voice. Its word may end in five orders: ግእዝ, ካዕብ, ሣልስ, ራብዕ and ሳብዕ (never ኃምስ or ሳድስ). The book goes order by order; the main rules are these.",
+     "ti": "ተነሽ ብልዑል ድምጺ ይንበብ። ቃሉ ብሓሙሽተ መደባት ክውድእ ይኽእል፡ ግእዝ፣ ካዕብ፣ ሣልስ፣ ራብዕን ሳብዕን (ብኃምስ ወይ ሳድስ ፈጺሙ ኣይኮነን)። እቲ መጽሓፍ መደብ ብመደብ ይኸይድ፤ ቀንዲ ሕግታቱ እዚኣቶም እዮም።",
+     "am": "ተነሽ ከፍ ባለ ድምፅ ይነበባል። ቃሉ በአምስት መደቦች ሊደርስ ይችላል፡ ግእዝ፣ ካዕብ፣ ሣልስ፣ ራብዕና ሳብዕ (በኃምስ ወይም በሳድስ ፈጽሞ አይደለም)። መጽሐፉ መደብ በመደብ ይሄዳል፤ ዋና ዋና ሕጎቹ እነዚህ ናቸው።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Ends in",
+       "ti": "ዝውድእ ብ",
+       "am": "የሚደርሰው በ"
+      },
+      {
+       "en": "Which words are ተነሽ",
+       "ti": "ኣየኖት ቃላት ተነሽ እዮም",
+       "am": "የትኞቹ ቃላት ተነሽ ናቸው"
+      },
+      {
+       "en": "Examples",
+       "ti": "ኣብነታት",
+       "am": "ምሳሌዎች"
+      }
+     ],
+     "rows": [
+      [
+       "ግእዝ",
+       {
+        "en": "Verb forms ending in ግእዝ (except ይቤ); a noun in its ገቢር form, when ሳድስ turns into ግእዝ; the possessives of አንተ, አነ, ንሕነ",
+        "ti": "ብግእዝ ዝውድኡ ኣንቀጻት (ብዘይ ይቤ)፣ ስም ኣብ ገቢር ሳድስ ናብ ግእዝ ክቕየር ከሎ፣ ዝርዝር ንብረት ናይ አንተ፣ አነ፣ ንሕነ",
+        "am": "በግእዝ የሚደርሱ አንቀጾች (ከይቤ ውጭ)፣ ስም በገቢር ሳድሱ ግእዝ ሲሆን፣ የአንተ፣ የአነና የንሕነ የንብረት ዝርዝር"
+       },
+       "አእመረ · ሰማየ · ግብርከ ግብርየ ግብርነ"
+      ],
+      [
+       "ካዕብ",
+       {
+        "en": "Verb forms ending in ካዕብ (e.g. with ውእቶሙ, አንትሙ); ወ-verbs (ጐርድ) like ይሄሉ; the possessives of ውእቶሙ, አንትሙ",
+        "ti": "ብካዕብ ዝውድኡ ኣንቀጻት (ከም ውእቶሙ፣ አንትሙ)፣ ናይ ወ ግሳት ከም ይሄሉ፣ ዝርዝር ንብረት ውእቶሙ፣ አንትሙ",
+        "am": "በካዕብ የሚደርሱ አንቀጾች (እንደ ውእቶሙ፣ አንትሙ)፣ የወ ግሶች እንደ ይሄሉ፣ የውእቶሙና የአንትሙ የንብረት ዝርዝር"
+       },
+       "አእመሩ · ይሄሉ · ግብሮሙ"
+      ],
+      [
+       "ሣልስ",
+       {
+        "en": "Verb forms ending in ሣልስ (with አንቲ, or 'me'); የ-verbs like ይቀኒ; the possessive of አንቲ",
+        "ti": "ብሣልስ ዝውድኡ ኣንቀጻት (ምስ አንቲ ወይ 'ንዓይ')፣ ናይ የ ግሳት ከም ይቀኒ፣ ዝርዝር ንብረት አንቲ",
+        "am": "በሣልስ የሚደርሱ አንቀጾች (ከአንቲ ወይም 'እኔን' ጋር)፣ የየ ግሶች እንደ ይቀኒ፣ የአንቲ የንብረት ዝርዝር"
+       },
+       "አእመርከኒ · ይቀኒ · ግብርኪ"
+      ],
+      [
+       "ራብዕ",
+       {
+        "en": "Only verb forms (mostly 'her' with ውእቶሙ, አንትሙ …); no other word",
+        "ti": "ኣንቀጻት ጥራይ (ብዝበዝሐ 'ንሳ' ምስ ውእቶሙ፣ አንትሙ …)፤ ካልእ ቃል የለን",
+        "am": "አንቀጾች ብቻ (በአብዛኛው 'እሷን' ከውእቶሙ፣ አንትሙ … ጋር)፤ ሌላ ቃል የለም"
+       },
+       "አእመርዋ"
+      ],
+      [
+       "ሳብዕ",
+       {
+        "en": "Only verb forms ('him': e.g. the ዘንድ and ትእዛዝ forms); ወ-verbs that begin in ተ like ይትፌኖ",
+        "ti": "ኣንቀጻት ጥራይ ('ንሱ'፤ ከም ዘንድን ትእዛዝን)፣ ብተ ዝጅምሩ ናይ ወ ግሳት ከም ይትፌኖ",
+        "am": "አንቀጾች ብቻ ('እሱን'፤ እንደ ዘንድና ትእዛዝ)፣ በተ የሚነሡ የወ ግሶች እንደ ይትፌኖ"
+       },
+       "ያእምሮ · ይትፌኖ"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "page": 39,
+     "quote": [
+      0,
+      2,
+      3
+     ],
+     "columns": [
+      {
+       "en": "Person",
+       "ti": "መራሒ",
+       "am": "መራሒ"
+      },
+      {
+       "en": "Ending",
+       "ti": "መወዳእታ",
+       "am": "የንብረት ዝርዝር መድረሻ"
+      },
+      {
+       "en": "Reading",
+       "ti": "ንባብ",
+       "am": "ንባብ"
+      },
+      {
+       "en": "'his/your … book'",
+       "ti": "'መጽሓፉ …'",
+       "am": "'መጽሐፉ …'"
+      }
+     ],
+     "rows": [
+      [
+       "ውእቱ",
+       {
+        "en": "ካዕብ",
+        "ti": "ካዕብ",
+        "am": "ካዕብ"
+       },
+       "ወዳቂ",
+       "መጽሐፉ"
+      ],
+      [
+       "አንተ",
+       {
+        "en": "ግእዝ (ከ)",
+        "ti": "ግእዝ (ከ)",
+        "am": "ግእዝ (ከ)"
+       },
+       "ተነሽ",
+       "መጽሐፍከ"
+      ],
+      [
+       "ውእቶሙ",
+       {
+        "en": "ካዕብ (ሙ)",
+        "ti": "ካዕብ (ሙ)",
+        "am": "ካዕብ (ሙ)"
+       },
+       "ተነሽ",
+       "መጽሐፎሙ"
+      ],
+      [
+       "አንትሙ",
+       {
+        "en": "ካዕብ (ክሙ)",
+        "ti": "ካዕብ (ክሙ)",
+        "am": "ካዕብ (ክሙ)"
+       },
+       "ተነሽ",
+       "መጽሐፍክሙ"
+      ],
+      [
+       "ይእቲ",
+       {
+        "en": "ራብዕ",
+        "ti": "ራብዕ",
+        "am": "ራብዕ"
+       },
+       "ወዳቂ",
+       "መጽሐፋ"
+      ],
+      [
+       "አንቲ",
+       {
+        "en": "ሣልስ (ኪ)",
+        "ti": "ሣልስ (ኪ)",
+        "am": "ሣልስ (ኪ)"
+       },
+       "ተነሽ",
+       "መጽሐፍኪ"
+      ],
+      [
+       "ውእቶን",
+       {
+        "en": "ሳድስ (ን)",
+        "ti": "ሳድስ (ን)",
+        "am": "ሳድስ (ን)"
+       },
+       "ተጣይ",
+       "መጽሐፎን"
+      ],
+      [
+       "አንትን",
+       {
+        "en": "ሳድስ (ክን)",
+        "ti": "ሳድስ (ክን)",
+        "am": "ሳድስ (ክን)"
+       },
+       "ተጣይ",
+       "መጽሐፍክን"
+      ],
+      [
+       "አነ",
+       {
+        "en": "ግእዝ (የ)",
+        "ti": "ግእዝ (የ)",
+        "am": "ግእዝ (የ)"
+       },
+       "ተነሽ",
+       "መጽሐፍየ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The book's table of the ten persons with መጽሐፍ ('book') is the quickest way to learn the possessives: only 'his' (መጽሐፉ) and 'her' (መጽሐፋ) fall (ወዳቂ); 'their (f.)' and 'your (f. pl.)' are ተጣይ; all the rest are ተነሽ. The ንሕነ row (መጽሐፍነ, ተነሽ) is left out here because its name is printed ንህነ.",
+     "ti": "እቲ ሰንጠረዥ ናይ ዓሰርተ መራሕያን ምስ 'መጽሐፍ' ዝሓጸረ መንገዲ ንምምሃር ዝርዝር ንብረት እዩ፡ 'መጽሐፉ'ን 'መጽሐፋ'ን ጥራይ ወዳቂ እዮም፤ ናይ ውእቶንን አንትንን ተጣይ፤ እቶም ዝተረፉ ኵሎም ተነሽ። መስመር ንሕነ (መጽሐፍነ፣ ተነሽ) ኣብ መጽሓፍ 'ንህነ' ተባሂሉ ስለ ዝተጻሕፈ ኣብዚ ኣይተጠቕሰን።",
+     "am": "መጽሐፉ 'መጽሐፍ'ን በዐሥሩ መራሕያን ያሳየበት ሰንጠረዥ የንብረት ዝርዝርን ለመማር አጭሩ መንገድ ነው፡ 'መጽሐፉ'ና 'መጽሐፋ' ብቻ ወዳቂ ናቸው፤ የውእቶንና የአንትን ተጣይ፤ የቀሩት ሁሉ ተነሽ። የንሕነ ረድፍ (መጽሐፍነ፣ ተነሽ) በመጽሐፉ 'ንህነ' ተብሎ ስለተጻፈ እዚህ አልገባም።"
+    },
+    {
+     "type": "text",
+     "en": "Why are numbers an exception? In the ገቢር form a ሳድስ ending normally becomes ግእዝ (ቤት → ቤተ) and a ካዕብ ending becomes ሳብዕ (ማኅደሩ → ማኅደሮ). The numbers one to ten break this law: አሐዱ should become አሐዶ, but it becomes አሐደ. So their ገቢር is not ተነሽ but ወዳቂ. ምዕት and እልፍ keep the law (ምዕተ, እልፈ) and so are ተነሽ.",
+     "ti": "ቍጽሪታት ስለምንታይ ፍሉያት? ኣብ ገቢር ብልሙድ ሳድስ ናብ ግእዝ ይቕየር (ቤት → ቤተ)፣ ካዕብ ድማ ናብ ሳብዕ (ማኅደሩ → ማኅደሮ)። ካብ ሓደ ክሳብ ዓሰርተ ዘለዉ ቍጽሪታት ነዚ ሕጊ ይጥሕሱ፡ አሐዱ 'አሐዶ' ክኸውን ነይሩዎ፣ ግን 'አሐደ' ይኸውን። ስለዚ ገቢሮም ተነሽ ዘይኮነስ ወዳቂ እዩ። ምዕትን እልፍን ነቲ ሕጊ ይሕልዉ (ምዕተ፣ እልፈ)፣ ስለዚ ተነሽ እዮም።",
+     "am": "ቍጥሮች ለምን የተለዩ ሆኑ? በገቢር በተለምዶ ሳድስን ግእዝ ይወርሰዋል (ቤት → ቤተ)፣ ካዕብን ደግሞ ሳብዕ (ማኅደሩ → ማኅደሮ)። ከአንድ እስከ አሥር ያሉ ቍጥሮች ይህን ሕግ ያፈርሳሉ፡ አሐዱ 'አሐዶ' መሆን ሲገባው 'አሐደ' ይሆናል። ስለዚህ ገቢራቸው ተነሽ ሳይሆን ወዳቂ ነው። ምዕትና እልፍ ሕጉን ይጠብቃሉ (ምዕተ፣ እልፈ)፤ ስለዚህ ተነሽ ናቸው።"
+    },
+    {
+     "type": "book",
+     "page": 33,
+     "text": "ኢያሱሰ፣ እመንቱሰ፣ መኑመ፣ እፎኑመ እያለ ነው።"
+    },
+    {
+     "type": "note",
+     "en": "These words are ተነሽ only because of the particle at the end; see the section on ሰ and መ below.",
+     "ti": "እዞም ቃላት ተነሽ ዝኾኑ ብሰንኪ እቲ ኣብ መወዳእታ ዘሎ ተወሳኺ እዩ፤ ኣብ ታሕቲ ክፍሊ 'ሰ ን መ ን' ርአ።",
+     "am": "እነዚህ ቃላት ተነሽ የሆኑት በመጨረሻ ባለው ትራስ ምክንያት ነው፤ ከታች 'ሰ እና መ' የሚለውን ክፍል ይመልከቱ።"
+    },
+    {
+     "type": "note",
+     "en": "Under ሳብዕ the book says the ወ-verb is ተነሽ 'when it ends (ጐርድ) in ሳድስ', but its examples (ይትፌኖ, ይሴፎ, ይትበሐቶ) end in ሳብዕ. ሳብዕ is probably meant.",
+     "ti": "ኣብ ትሕቲ ሳብዕ እቲ መጽሓፍ ናይ ወ ግሲ 'ብሳድስ ክጐርድ ከሎ' ተነሽ ይብል፣ ኣብነታቱ ግን (ይትፌኖ፣ ይሴፎ፣ ይትበሐቶ) ብሳብዕ ይውድኡ። ሳብዕ ተደልዩ ይኸውን።",
+     "am": "በሳብዕ ሥር መጽሐፉ የወ ግስ 'በሳድስ ሲጎርድ' ተነሽ ነው ይላል፤ ምሳሌዎቹ ግን (ይትፌኖ፣ ይሴፎ፣ ይትበሐቶ) በሳብዕ ይደርሳሉ። ሳብዕ ማለቱ ሳይሆን አይቀርም።",
+     "question": true
+    }
+   ]
+  },
+  {
+   "id": "wedaqi",
+   "title": "ወዳቂ",
+   "name": {
+    "en": "ወዳቂ: the falling reading",
+    "ti": "ወዳቂ፡ ዝወድቕ ንባብ",
+    "am": "ወዳቂ፡ የሚወድቅ ንባብ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 39,
+     "text": "ወዳቂ ለስለስ ባለና ዝቅ ባለ ድምፅ የሚነበብ የንባብ ዓይነት ነው።"
+    },
+    {
+     "type": "text",
+     "en": "ወዳቂ is read low and soft, and it is the only reading found in all seven orders. Most nouns are ወዳቂ: any noun ending in ካዕብ, ሣልስ, ራብዕ, ኃምስ or ሳብዕ falls. Every word ending in ኃምስ is ወዳቂ.",
+     "ti": "ወዳቂ ብትሑትን ልሙጽን ድምጺ ይንበብ፣ ኣብ ኵሎም ሸውዓተ መደባት ዝርከብ በይኑ ንባብ ድማ እዩ። መብዛሕትኦም ስማት ወዳቂ እዮም፡ ብካዕብ፣ ሣልስ፣ ራብዕ፣ ኃምስ ወይ ሳብዕ ዝውድእ ስም ይወድቕ። ብኃምስ ዝውድእ ቃል ኵሉ ወዳቂ እዩ።",
+     "am": "ወዳቂ ዝቅና ለስለስ ባለ ድምፅ ይነበባል፤ በሰባቱም መደቦች የሚገኝ ብቸኛው ንባብም ነው። አብዛኞቹ ስሞች ወዳቂ ናቸው፡ በካዕብ፣ በሣልስ፣ በራብዕ፣ በኃምስ ወይም በሳብዕ የሚደርስ ስም ይወድቃል። በኃምስ የሚደርስ ቃል ሁሉ ወዳቂ ነው።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Ends in",
+       "ti": "ዝውድእ ብ",
+       "am": "የሚደርሰው በ"
+      },
+      {
+       "en": "Which words are ወዳቂ",
+       "ti": "ኣየኖት ቃላት ወዳቂ እዮም",
+       "am": "የትኞቹ ቃላት ወዳቂ ናቸው"
+      },
+      {
+       "en": "Examples",
+       "ti": "ኣብነታት",
+       "am": "ምሳሌዎች"
+      }
+     ],
+     "rows": [
+      [
+       "ግእዝ",
+       {
+        "en": "The ገቢር of the numbers 1–10; words like እስፍንተ, እሎንተ; never a verb form",
+        "ti": "ገቢር ናይ ቍጽሪታት ፩–፲፤ ከም እስፍንተ፣ እሎንተ ዝኣመሰሉ፤ ኣንቀጽ ፈጺሙ",
+        "am": "የ፩–፲ ቍጥሮች ገቢር፤ እንደ እስፍንተ፣ እሎንተ ያሉ፤ አንቀጽ ፈጽሞ"
+       },
+       "አሐደ · ክልኤተ"
+      ],
+      [
+       "ካዕብ",
+       {
+        "en": "The numbers themselves; 'his' (ውእቱ possessive); nouns",
+        "ti": "ቍጽሪታት ባዕሎም፤ ናይ ውእቱ ዝርዝር ንብረት፤ ስማት",
+        "am": "ቍጥሮቹ ራሳቸው፤ የውእቱ የንብረት ዝርዝር፤ ስሞች"
+       },
+       "አሐዱ · መጽሐፉ · ናርዱ"
+      ],
+      [
+       "ሣልስ",
+       {
+        "en": "Nouns, and every ሣልስ adjective",
+        "ti": "ስማት፣ ኵሉ ቅጽል ሣልስ",
+        "am": "ስሞች፣ ሣልስ ቅጽል ሁሉ"
+       },
+       "ገባኢ · ቀዳሲ"
+      ],
+      [
+       "ራብዕ",
+       {
+        "en": "Some verb forms ('her'); every noun",
+        "ti": "ገለ ኣንቀጻት ('ንሳ')፤ ኵሉ ስም",
+        "am": "አንዳንድ አንቀጾች ('እሷን')፤ ስም ሁሉ"
+       },
+       "አእመራ · ሐና"
+      ],
+      [
+       "ኃምስ",
+       {
+        "en": "Every word",
+        "ti": "ኵሉ ቃል",
+        "am": "ቃል ሁሉ"
+       },
+       "ሙሴ · ስባሔ"
+      ],
+      [
+       "ሳድስ",
+       {
+        "en": "Only the word ዝ",
+        "ti": "ቃል 'ዝ' ጥራይ",
+        "am": "'ዝ' የሚለው ቃል ብቻ"
+       },
+       "ከመዝ"
+      ],
+      [
+       "ሳብዕ",
+       {
+        "en": "Some verb forms ('him'); every noun",
+        "ti": "ገለ ኣንቀጻት ('ንሱ')፤ ኵሉ ስም",
+        "am": "አንዳንድ አንቀጾች ('እሱን')፤ ስም ሁሉ"
+       },
+       "አእመሮ · እፎ · መሰንቆ"
+      ]
+     ]
+    },
+    {
+     "type": "book",
+     "page": 41,
+     "text": "መድረሻው ኅምስ የሆነ ቃል ሁሉ ንባቡ ወዳቂ ነው።"
+    },
+    {
+     "type": "note",
+     "en": "Compare: አእመረ 'he knew' is ተነሽ, but አእመሮ 'he knew him' is ወዳቂ, while ያእምሮ 'that he may know him' is ተነሽ again. In verbs the reading depends on the exact form, so the book lists the forms one by one; learn the patterns as you meet them.",
+     "ti": "ኣወዳድር፡ አእመረ ተነሽ እዩ፣ አእመሮ ግን ወዳቂ፣ ያእምሮ ድማ ከም ብሓድሽ ተነሽ። ኣብ ግሳት ንባብ ብቕርጺ ኣንቀጽ ይውሰን፣ ስለዚ እቲ መጽሓፍ ቅርጽታት ሓደ ብሓደ ይዝርዝሮም፤ ክትረኽቦም ከሎኻ ኣገባቦም ተማሃር።",
+     "am": "አወዳድሩ፡ አእመረ ተነሽ ነው፣ አእመሮ ግን ወዳቂ፣ ያእምሮ ደግሞ እንደገና ተነሽ። በግስ ንባቡ በአንቀጹ መልክ ይወሰናል፤ ስለዚህ መጽሐፉ መልኮቹን አንድ በአንድ ይዘረዝራል፤ ሲያጋጥሙዎት ሥርዓታቸውን ይማሩ።"
+    },
+    {
+     "type": "note",
+     "en": "The book also writes 'ሣልስ ቅጽል ሁሉ … ወዳቂ ንባብ ያለው የለም' (p 41) under the ወዳቂ heading, with ቀዳሲ, ናዛዚ as examples. Read literally it says ሣልስ adjectives are not ወዳቂ; the table above follows the heading. Which is meant?",
+     "ti": "እቲ መጽሓፍ ኣብ ትሕቲ ወዳቂ 'ሣልስ ቅጽል ሁሉ … ወዳቂ ንባብ ያለው የለም' (ገጽ 41) ይብል፣ ቀዳሲ፣ ናዛዚ ከም ኣብነት። ብፊደሉ እንተ ተነቢቡ ሣልስ ቅጽል ወዳቂ ኣይኮነን ማለት እዩ። ኣየናይ እዩ ተደልዩ?",
+     "am": "መጽሐፉ በወዳቂ ርእስ ሥር 'ሣልስ ቅጽል ሁሉ … ወዳቂ ንባብ ያለው የለም' (ገጽ 41) ይላል፣ ቀዳሲ፣ ናዛዚን በምሳሌነት። በቀጥታ ከተነበበ ሣልስ ቅጽል ወዳቂ አይደለም ማለት ነው። የትኛው ነው የታሰበው?",
+     "question": true
+    }
+   ]
+  },
+  {
+   "id": "tetay",
+   "title": "ተጣይ",
+   "name": {
+    "en": "ተጣይ: low, on ሳድስ",
+    "ti": "ተጣይ፡ ትሑት፣ ብሳድስ",
+    "am": "ተጣይ፡ ዝቅ ያለ፣ በሳድስ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 42,
+     "text": "ይህ ንባብ ልክ እንደ ወዳቂ ዝቅ ባለና ለስለስ ባለ ድምፅ የሚነበብ ሲሆን አነባቡ ግን ከወዳቂ ይለያል። ተጣይ ንባብ በአንድ በሳድስ ብቻ ይነገራል።"
+    },
+    {
+     "type": "text",
+     "en": "ተጣይ is low like ወዳቂ, but its word ends in ሳድስ, and it is voiced differently. In verbs, ተጣይ is mainly the forms with the feminine plural ending ን or ክን (አንትን, ውእቶን): አእመርክን 'you (f. pl.) knew', አእመሮን 'he knew them (f.)'. In nouns, most names and words ending in ሳድስ and read low are ተጣይ.",
+     "ti": "ተጣይ ከም ወዳቂ ትሑት እዩ፣ ቃሉ ግን ብሳድስ ይውድእ፣ ኣደማምጻኡ'ውን ይፈላለ። ኣብ ግሳት ተጣይ ብዝበዝሐ እቶም ብን ወይ ክን (አንትን፣ ውእቶን) ዝውድኡ ቅርጽታት እዮም፡ አእመርክን፣ አእመሮን። ኣብ ስማት ብሳድስ ዝውድኡን ትሑት ዝንበቡን ተጣይ እዮም።",
+     "am": "ተጣይ እንደ ወዳቂ ዝቅ ያለ ነው፤ ቃሉ ግን በሳድስ ይደርሳል፣ አነባቡም ይለያል። በግስ ተጣይ በአብዛኛው በን ወይም በክን (አንትን፣ ውእቶን) የሚደርሱ መልኮች ናቸው፡ አእመርክን፣ አእመሮን። በስም በሳድስ የሚደርሱና ዝቅ ብለው የሚነበቡ ተጣይ ናቸው።"
+    },
+    {
+     "type": "examples",
+     "page": 43,
+     "items": [
+      {
+       "printed": "ማርያም",
+       "page": 43,
+       "en": "Mary: a name ending in ሳድስ, read low."
+      },
+      {
+       "printed": "ሱራፌል",
+       "page": 43,
+       "en": "Seraphim: ሳድስ after ኃምስ, so ተጣይ."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ወዳቂ and ተጣይ are both 'low and soft'; the book says only that they are read differently. How the voice differs is something you learn by ear.",
+     "ti": "ወዳቂን ተጣይን ክልቲኦም 'ትሑትን ልሙጽን' እዮም፤ እቲ መጽሓፍ ኣነባብባኦም ከም ዝፈላለ ጥራይ ይብል። ፍልልዩ ብእዝኒ እዩ ዝምሃር።",
+     "am": "ወዳቂና ተጣይ ሁለቱም 'ዝቅና ለስለስ' ናቸው፤ መጽሐፉ አነባባቸው እንደሚለያይ ብቻ ይናገራል። ልዩነቱ በጆሮ ይማራል።"
+    },
+    {
+     "type": "note",
+     "en": "Ask your teacher: read ሙሴ (ወዳቂ) and ማርያም (ተጣይ) aloud for you, so you hear how a ተጣይ falls differently from a ወዳቂ.",
+     "ti": "መምህርካ ሕተት፡ ሙሴ (ወዳቂ) ን ማርያም (ተጣይ) ን ብድምጺ ኣንቢቡ ይሰምዓካ፣ ተጣይ ካብ ወዳቂ ብኸመይ ብኻልእ ከም ዝወድቕ ክትሰምዕ።",
+     "am": "መምህርዎን ይጠይቁ፡ ሙሴ (ወዳቂ) እና ማርያም (ተጣይ) ጮክ ብለው ያንብቡልዎ፤ ተጣይ ከወዳቂ በምን እንደሚለይ ይሰሙ ዘንድ።",
+     "ask": true
+    }
+   ]
+  },
+  {
+   "id": "siyaf",
+   "title": "ሰያፍ",
+   "name": {
+    "en": "ሰያፍ: high, on ሳድስ",
+    "ti": "ሰያፍ፡ ልዑል፣ ብሳድስ",
+    "am": "ሰያፍ፡ ከፍ ያለ፣ በሳድስ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 43,
+     "text": "ሰያፍም እንደ ተጣይ በሳድስ ይነገራል፡፡ ይህም ከፍ ባለ ድምጽ የሚነበብ ነው።"
+    },
+    {
+     "type": "text",
+     "en": "ሰያፍ ends in ሳድስ like ተጣይ, but is read high, like ተነሽ. In verbs it is above all the imperfect, ዘንድ and imperative forms that end in ሳድስ: የአምር 'he knows', ያእምር 'that he may know', አእምር 'know!'. The same holds with the 'them (f.)' ending: ያእምሮን 'that he may know them (f.)'.",
+     "ti": "ሰያፍ ከም ተጣይ ብሳድስ ይውድእ፣ ግን ከም ተነሽ ብልዑል ይንበብ። ኣብ ግሳት ብፍላይ ካልኣይ (ዘይፍጹም)፣ ዘንድን ትእዛዝን ብሳድስ ዝውድኡ እዮም፡ የአምር፣ ያእምር፣ አእምር። ምስ መወዳእታ 'ንኣተን'ውን ከምኡ፡ ያእምሮን።",
+     "am": "ሰያፍ እንደ ተጣይ በሳድስ ይደርሳል፤ ግን እንደ ተነሽ ከፍ ብሎ ይነበባል። በግስ በተለይ ካልኣይ፣ ዘንድና ትእዛዝ በሳድስ ሲደርሱ ነው፡ የአምር፣ ያእምር፣ አእምር። 'እነርሱን (ሴ.)' ከሚል መድረሻ ጋርም እንዲሁ፡ ያእምሮን።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Form",
+       "ti": "ቅርጺ",
+       "am": "መልክ"
+      },
+      {
+       "en": "Reading",
+       "ti": "ንባብ",
+       "am": "ንባብ"
+      },
+      {
+       "en": "Why",
+       "ti": "ስለምንታይ",
+       "am": "ለምን"
+      }
+     ],
+     "rows": [
+      [
+       "አእመርክን",
+       "ተጣይ",
+       {
+        "en": "past, ending ክን",
+        "ti": "ሓላፊ፣ ብክን ዝውድእ",
+        "am": "ኀላፊ፣ በክን የሚደርስ"
+       }
+      ],
+      [
+       "አእመሮን",
+       "ተጣይ",
+       {
+        "en": "past, 'him … them (f.)'",
+        "ti": "ሓላፊ፣ 'ንሳተን'",
+        "am": "ኀላፊ፣ 'እነርሱን (ሴ.)'"
+       }
+      ],
+      [
+       "የአምር",
+       "ሰያፍ",
+       {
+        "en": "imperfect (ካልኣይ)",
+        "ti": "ካልኣይ",
+        "am": "ካልኣይ"
+       }
+      ],
+      [
+       "አእምር",
+       "ሰያፍ",
+       {
+        "en": "imperative (ትእዛዝ)",
+        "ti": "ትእዛዝ",
+        "am": "ትእዛዝ"
+       }
+      ],
+      [
+       "ያእምሮን",
+       "ሰያፍ",
+       {
+        "en": "ዘንድ, 'them (f.)'",
+        "ti": "ዘንድ፣ 'ንሳተን'",
+        "am": "ዘንድ፣ 'እነርሱን (ሴ.)'"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "A rule of thumb from the book's lists: a ሳድስ-final verb in the past (ቀዳማይ) tends to be ተጣይ; in the imperfect, ዘንድ or imperative it tends to be ሰያፍ.",
+     "ti": "ካብ ዝርዝራት መጽሓፍ ዝውሰድ ሓፈሻዊ ልምዲ፡ ብሳድስ ዝውድእ ግሲ ኣብ ቀዳማይ ተጣይ ይኸውን፤ ኣብ ካልኣይ፣ ዘንድ ወይ ትእዛዝ ሰያፍ ይኸውን።",
+     "am": "ከመጽሐፉ ዝርዝሮች የሚወጣ አጠቃላይ ልማድ፡ በሳድስ የሚደርስ ግስ በቀዳማይ ተጣይ ይሆናል፤ በካልኣይ፣ በዘንድ ወይም በትእዛዝ ሰያፍ ይሆናል።"
+    }
+   ]
+  },
+  {
+   "id": "names",
+   "title": "የስም ተጣይ እና ሰያፍ",
+   "name": {
+    "en": "Names ending in ሳድስ: ተጣይ or ሰያፍ?",
+    "ti": "ብሳድስ ዝውድኡ ስማት፡ ተጣይ ድዮም ሰያፍ?",
+    "am": "በሳድስ የሚደርሱ ስሞች፡ ተጣይ ወይስ ሰያፍ?"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "Both ተጣይ and ሰያፍ end in ሳድስ, so how do you tell them apart in a name? The book admits that names are read differently in different places, so no rule is fixed, but for most names it gives tests based on the vowel orders of the letters, counted from the end or from the start.",
+     "ti": "ተጣይን ሰያፍን ክልቲኦም ብሳድስ ስለ ዝውድኡ፣ ኣብ ስም ብኸመይ ይፍለዩ? እቲ መጽሓፍ ስማት ኣብ ዝተፈላለየ ቦታ ብዝተፈላለየ ከም ዝንበቡ ይቕበል፣ ስለዚ ሕጊ ጽኑዕ ኣይኮነን፤ ንመብዛሕትኦም ግን ብመደባት ፊደላት፣ ካብ መወዳእታ ወይ ካብ መጀመርታ ተቘጺሮም፣ መፈተኒ ይህብ።",
+     "am": "ተጣይና ሰያፍ ሁለቱም በሳድስ ስለሚደርሱ በስም እንዴት ይለያሉ? መጽሐፉ ስሞች በተለያየ አካባቢ በተለያየ እንደሚነበቡ ያምናል፤ ስለዚህ ሕጉ ቋሚ አይደለም። ለአብዛኞቹ ግን በፊደላቱ መደብ፣ ከመጨረሻ ወይም ከመነሻ ተቈጥሮ፣ መለያ ይሰጣል።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Pattern",
+       "ti": "ኣገባብ",
+       "am": "ሥርዓት"
+      },
+      {
+       "en": "Reading",
+       "ti": "ንባብ",
+       "am": "ንባብ"
+      },
+      {
+       "en": "Examples",
+       "ti": "ኣብነታት",
+       "am": "ምሳሌዎች"
+      }
+     ],
+     "rows": [
+      [
+       {
+        "en": "all ሳድስ, or two ሳድስ together at the end",
+        "ti": "ኵሉ ሳድስ፣ ወይ ኣብ መወዳእታ ክልተ ሳድስ ተኸታቲሎም",
+        "am": "ፍጹም ሳድስ፣ ወይም በመጨረሻ ሁለት ሳድስ ተከታትሎ"
+       },
+       "ተጣይ",
+       "ግብፅ · ሔሮድስ · እስክንድር"
+      ],
+      [
+       {
+        "en": "… ሣልስ, ራብዕ, ሳብዕ, ሳድስ at the end",
+        "ti": "… ሣልስ፣ ራብዕ፣ ሳብዕ፣ ሳድስ ኣብ መወዳእታ",
+        "am": "… ሣልስ፣ ራብዕ፣ ሳብዕ፣ ሳድስ በመጨረሻ"
+       },
+       "ተጣይ",
+       "ሊባኖስ · ጲላጦስ"
+      ],
+      [
+       {
+        "en": "… ራብዕ, ኃምስ, ሳድስ at the end",
+        "ti": "… ራብዕ፣ ኃምስ፣ ሳድስ",
+        "am": "… ራብዕ፣ ኃምስ፣ ሳድስ"
+       },
+       "ተጣይ",
+       "ሚካኤል · ሩፋኤል"
+      ],
+      [
+       {
+        "en": "ሣልስ just before the final ሳድስ",
+        "ti": "ቅድሚ መወዳእታ ሳድስ ሣልስ",
+        "am": "ከመጨረሻው ሳድስ በፊት ሣልስ"
+       },
+       "ተጣይ",
+       "ናብሊስ"
+      ],
+      [
+       {
+        "en": "only two letters",
+        "ti": "ክልተ ፊደል ጥራይ",
+        "am": "ሁለት ቀለም ብቻ"
+       },
+       "ተጣይ",
+       "ሴም · ዳን"
+      ],
+      [
+       {
+        "en": "3–4 letters, starting in ግእዝ, then ራብዕ, ኃምስ or ሳብዕ",
+        "ti": "፫–፬ ፊደላት፣ ብግእዝ ዝጅምር፣ ቀጺሉ ራብዕ፣ ኃምስ ወይ ሳብዕ",
+        "am": "፫–፬ ፊደል፣ በግእዝ ተነሥቶ፣ ቀጥሎ ራብዕ፣ ኃምስ ወይም ሳብዕ"
+       },
+       "ሰያፍ",
+       "ረዓብ · አቤል · ሰሎሞን"
+      ],
+      [
+       {
+        "en": "… ካዕብ, ኃምስ, ሳድስ at the end",
+        "ti": "… ካዕብ፣ ኃምስ፣ ሳድስ",
+        "am": "… ካዕብ፣ ኃምስ፣ ሳድስ"
+       },
+       "ሰያፍ",
+       "ኪሩቤል · አማኑኤል"
+      ],
+      [
+       {
+        "en": "ሳብዕ just before the final ሳድስ",
+        "ti": "ቅድሚ መወዳእታ ሳድስ ሳብዕ",
+        "am": "ከመጨረሻው ሳድስ በፊት ሳብዕ"
+       },
+       "ሰያፍ",
+       "ማርቆስ · ያዕቆብ"
+      ],
+      [
+       {
+        "en": "second letter ራብዕ, ኃምስ, ሳድስ or ሳብዕ (after a first letter in ኃምስ, ሣልስ, ሳድስ or ሳብዕ)",
+        "ti": "ካልኣይ ፊደል ራብዕ፣ ኃምስ፣ ሳድስ ወይ ሳብዕ",
+        "am": "ከመነሻው ቀጥሎ ያለው ራብዕ፣ ኃምስ፣ ሳድስ ወይም ሳብዕ"
+       },
+       "ሰያፍ",
+       "ኔባል · ቂርቆስ · ግዮን · ቶማስ"
+      ],
+      [
+       {
+        "en": "a name not ending in ሳድስ",
+        "ti": "ብሳድስ ዘይውድእ ስም",
+        "am": "በሳድስ የማይደርስ ስም"
+       },
+       "ወዳቂ",
+       "ሐና · ዘምሪ"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The book itself names exceptions: ዮሐንስ and ኢያውብር have two ሳድስ at the end but are ሰያፍ; ኢያቢስ breaks the ሣልስ rule; and አዳም, ማርያም break the ሰያፍ rule for ኃምስ. It also notes that some readers make ኪሩቤል-type names ሰያፍ only when they are names of people.",
+     "ti": "እቲ መጽሓፍ ባዕሉ ዝጠቐሶም ፍሉያት፡ ዮሐንስን ኢያውብርን ኣብ መወዳእታ ክልተ ሳድስ እናሃለዎም ሰያፍ እዮም፤ ኢያቢስ ንሕጊ ሣልስ ይጥሕስ፤ አዳምን ማርያምን ድማ ነቲ ሕጊ ሰያፍ ይጥሕሱ። ገሊኦም ድማ ስም ሰብ እንተ ኾይኑ ጥራይ ይሰየፍ ከም ዝብሉ ይጠቅስ።",
+     "am": "መጽሐፉ ራሱ የጠቀሳቸው ልዩዎች፡ ዮሐንስና ኢያውብር በመጨረሻ ሁለት ሳድስ እያላቸው ሰያፍ ናቸው፤ ኢያቢስ የሣልስን ሕግ ያፈርሳል፤ አዳምና ማርያም ደግሞ የሰያፍን ሕግ ያፈርሳሉ። አንዳንዶች የሰው ስም ከሆነ ብቻ ይሰየፋል እንደሚሉም ይጠቅሳል።"
+    },
+    {
+     "type": "book",
+     "page": 46,
+     "text": "ምሳሌ -ቈስጠንጢኖስ ---ሣልስ - ሳብዕ - ሳድስ"
+    },
+    {
+     "type": "note",
+     "en": "The book shows the pattern by naming the order of each of the last letters: in ቈስጠንጢኖስ the last three are ጢ (ሣልስ), ኖ (ሳብዕ), ስ (ሳድስ), so it is ሰያፍ. Try it yourself on any name: write the order under each letter, then compare with the table.",
+     "ti": "እቲ መጽሓፍ ኣገባቡ ብመደብ ናይ መወዳእታ ፊደላት የርኢ፡ ኣብ ቈስጠንጢኖስ እቶም መወዳእታ ሰለስተ ጢ (ሣልስ)፣ ኖ (ሳብዕ)፣ ስ (ሳድስ) እዮም፣ ስለዚ ሰያፍ። ባዕልኻ ኣብ ዝኾነ ስም ፈትን፡ ኣብ ትሕቲ ነፍሲ ወከፍ ፊደል መደቡ ጽሓፍ፣ ምስቲ ሰንጠረዥ ድማ ኣወዳድር።",
+     "am": "መጽሐፉ ሥርዓቱን በመጨረሻዎቹ ፊደላት መደብ ያሳያል፡ በቈስጠንጢኖስ የመጨረሻዎቹ ሦስቱ ጢ (ሣልስ)፣ ኖ (ሳብዕ)፣ ስ (ሳድስ) ናቸው፤ ስለዚህ ሰያፍ ነው። ራስዎ በማንኛውም ስም ይሞክሩ፡ ከእያንዳንዱ ፊደል በታች መደቡን ይጻፉ፣ ከሰንጠረዡ ጋር ያወዳድሩ።"
+    },
+    {
+     "type": "note",
+     "en": "Ask your teacher: how names such as ዮሐንስ or አዳም are read in your own school, since the book says the reading of names differs from place to place.",
+     "ti": "መምህርካ ሕተት፡ ከም ዮሐንስ ወይ አዳም ዝኣመሰሉ ስማት ኣብ ቤት ትምህርትኻ ብኸመይ ይንበቡ፤ እቲ መጽሓፍ ንባብ ስማት ካብ ቦታ ናብ ቦታ ከም ዝፈላለ ይብል።",
+     "am": "መምህርዎን ይጠይቁ፡ እንደ ዮሐንስ ወይም አዳም ያሉ ስሞች በእርስዎ ጉባኤ ቤት እንዴት እንደሚነበቡ፤ መጽሐፉ የስሞች ንባብ ከቦታ ቦታ ይለያያል ይላልና።",
+     "ask": true
+    }
+   ]
+  },
+  {
+   "id": "tiras",
+   "title": "ሰ እና መ",
+   "name": {
+    "en": "How ሰ and መ change a reading",
+    "ti": "ሰ ን መ ን ንንባብ ብኸመይ ይቕይሩ",
+    "am": "ሰ እና መ ንባብን እንዴት ይለውጣሉ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 47,
+     "text": "ከወዳቂ ላይ ትራስ ከሆነች ደግሞ ንባቡን ተነሽ ታደርገዋለች።"
+    },
+    {
+     "type": "text",
+     "en": "The particles ሰ and መ, added at the end of a word as a 'pillow' (ትራስ), change its reading. ሰ turns a ተነሽ, ሰያፍ or ተጣይ word into ወዳቂ, and turns a ወዳቂ word into ተነሽ. መ turns a ወዳቂ word into ተነሽ. So in a ቅኔ, always judge the reading with the particle on.",
+     "ti": "ሰ ን መ ን ኣብ መወዳእታ ቃል ከም 'ትራስ' ክውሰኹ ከለዉ ንንባቡ ይቕይሩ። ሰ ንተነሽ፣ ሰያፍ ወይ ተጣይ ወዳቂ ይገብሮ፣ ንወዳቂ ድማ ተነሽ። መ ንወዳቂ ተነሽ ይገብሮ። ስለዚ ኣብ ቅኔ ንባብ ምስቲ ትራስ ኢኻ ትፈልጦ።",
+     "am": "ሰ እና መ በቃል መጨረሻ 'ትራስ' ሆነው ሲገቡ ንባቡን ይለውጣሉ። ሰ ተነሽን፣ ሰያፍን ወይም ተጣይን ወዳቂ ታደርጋለች፤ ወዳቂን ደግሞ ተነሽ። መ ወዳቂን ተነሽ ታደርጋለች። ስለዚህ በቅኔ ንባቡን የሚለዩት ከትራሱ ጋር ነው።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Word",
+       "ti": "ቃል",
+       "am": "ቃል"
+      },
+      {
+       "en": "Alone",
+       "ti": "በይኑ",
+       "am": "ብቻውን"
+      },
+      {
+       "en": "With ሰ",
+       "ti": "ምስ ሰ",
+       "am": "ከሰ ጋር"
+      }
+     ],
+     "rows": [
+      [
+       "ኢያሱ → ኢያሱሰ",
+       "ወዳቂ",
+       "ተነሽ"
+      ],
+      [
+       "ማርያም → ማርያምሰ",
+       "ተጣይ",
+       "ወዳቂ"
+      ],
+      [
+       "ኪሩቤል → ኪሩቤልሰ",
+       "ሰያፍ",
+       "ወዳቂ"
+      ],
+      [
+       "ዘፈጠረ → ዘፈጠረሰ",
+       "ተነሽ",
+       "ወዳቂ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qelem",
+   "title": "የቀለም አቆጣጠር",
+   "name": {
+    "en": "Counting ቀለም",
+    "ti": "ቀለም ምቝጻር",
+    "am": "የቀለም አቆጣጠር"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 47,
+     "text": "በዜማ ልክ ምጣኔ ውስጥ የሚቆጠሩና የማይቆጠሩ ቀለማት አሉ። ቀለም ማለት በዚህ አገባብ ፊደል ማለት ነው።"
+    },
+    {
+     "type": "text",
+     "en": "Every ዜማ ልክ asks for a set number of ቀለም in each line, so you must count them exactly. Here ቀለም means a letter as it is sounded. Every letter that is not ሳድስ counts. A ሳድስ letter is the tricky one: sometimes it counts, sometimes it does not. The book gives five rules.",
+     "ti": "ነፍሲ ወከፍ ዜማ ልክ ኣብ ነፍሲ ወከፍ መስመር ዝተወሰነ ቍጽሪ ቀለም ይደሊ፣ ስለዚ ብልክዕ ክትቈጽሮም ኣለካ። ኣብዚ ቀለም ማለት ፊደል ከም ዝድመጽ እዩ። ሳድስ ዘይኮነ ፊደል ኵሉ ይቝጸር። ሳድስ እዩ ዘጸግም፡ ሓንሳብ ይቝጸር፣ ሓንሳብ ኣይቝጸርን። እቲ መጽሓፍ ሓሙሽተ ሕግታት ይህብ።",
+     "am": "እያንዳንዱ ዜማ ልክ በእያንዳንዱ ስንኝ የተወሰነ የቀለም ቍጥር ይፈልጋል፤ ስለዚህ በትክክል መቍጠር አለብዎት። እዚህ ቀለም ማለት እንደሚነበበው ፊደል ነው። ከሳድስ ውጭ ያለ ፊደል ሁሉ ይቈጠራል። አስቸጋሪው ሳድስ ነው፡ አንዳንዴ ይቈጠራል፣ አንዳንዴ አይቈጠርም። መጽሐፉ አምስት ሕጎችን ይሰጣል።"
+    },
+    {
+     "type": "book",
+     "page": 47,
+     "text": "፩. ማንኛውም ከሳድስ ውጭ የሆነ ፊደል እንደ አንድ ቀለም ይቆጠራል።"
+    },
+    {
+     "type": "book",
+     "page": 48,
+     "text": "ሳድስ ፊደል ከቃሉ መጀመሪያ ወይም መጨረሻ ከመጣ እንደ አንድ ቀለም"
+    },
+    {
+     "type": "book",
+     "page": 48,
+     "text": "ሁለት ሳድስ ፊደል ተከታትሎ ከመጣ እንደ አንድ ቀለም ይቆጠራል።"
+    },
+    {
+     "type": "book",
+     "page": 48,
+     "text": "ሳድስ ቀለም ጠብቆ (ረገጥ ተደርጎ) ከተነበበ እንደ አንድ ቀለም ይቆጠራል።"
+    },
+    {
+     "type": "book",
+     "page": 48,
+     "text": "ሳድስ ቀለም በመካከል ተገኝቶ ካልጠበቀ እንደ ቀለም አይቆጠርም፡፡"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Rule",
+       "ti": "ሕጊ",
+       "am": "ሕግ"
+      },
+      {
+       "en": "Word",
+       "ti": "ቃል",
+       "am": "ቃል"
+      },
+      {
+       "en": "Count",
+       "ti": "ቍጽሪ",
+       "am": "ቍጥር"
+      },
+      {
+       "en": "How",
+       "ti": "ብኸመይ",
+       "am": "እንዴት"
+      }
+     ],
+     "rows": [
+      [
+       "፩",
+       "ነበረ",
+       "3",
+       {
+        "en": "ነ · በ · ረ: no ሳድስ",
+        "ti": "ነ · በ · ረ፤ ሳድስ የለን",
+        "am": "ነ · በ · ረ፤ ሳድስ የለም"
+       }
+      ],
+      [
+       "፩",
+       "ቡራኬ",
+       "3",
+       {
+        "en": "ቡ · ራ · ኬ",
+        "ti": "ቡ · ራ · ኬ",
+        "am": "ቡ · ራ · ኬ"
+       }
+      ],
+      [
+       "፪",
+       "ቅዳሴ",
+       "3",
+       {
+        "en": "ቅ is ሳድስ but first, so it counts: ቅ · ዳ · ሴ",
+        "ti": "ቅ ሳድስ እዩ፣ መጀመርታ ስለ ዝኾነ ግን ይቝጸር",
+        "am": "ቅ ሳድስ ነው፤ መጀመሪያ ስለሆነ ግን ይቈጠራል"
+       }
+      ],
+      [
+       "፪",
+       "ፋኑኤል",
+       "4",
+       {
+        "en": "ል is ሳድስ but last, so it counts",
+        "ti": "ል ሳድስ እዩ፣ መወዳእታ ስለ ዝኾነ ይቝጸር",
+        "am": "ል ሳድስ ነው፤ መጨረሻ ስለሆነ ይቈጠራል"
+       }
+      ],
+      [
+       "፫",
+       "ሥምርት",
+       "3",
+       {
+        "en": "ምር, two ሳድስ together, count as one: ሥ · ምር · ት",
+        "ti": "ምር፣ ክልተ ሳድስ ተኸታቲሎም፣ ከም ሓደ",
+        "am": "ምር፣ ሁለት ሳድስ ተከታትለው፣ እንደ አንድ"
+       }
+      ],
+      [
+       "፬",
+       "ማርያም",
+       "4",
+       {
+        "en": "ር is read doubled (ጠብቆ), so it counts: ማ · ር · ያ · ም",
+        "ti": "ር ጠቢቑ ስለ ዝንበብ ይቝጸር",
+        "am": "ር ጠብቆ ስለሚነበብ ይቈጠራል"
+       }
+      ],
+      [
+       "፭",
+       "መልበስ",
+       "3",
+       {
+        "en": "ል is in the middle and not doubled, so it is not counted: መል · በ · ስ",
+        "ti": "ል ኣብ ማእከል እዩ፣ ኣይጠብቕን፣ ስለዚ ኣይቝጸርን",
+        "am": "ል መካከል ነው፣ አይጠብቅም፤ ስለዚህ አይቈጠርም"
+       }
+      ],
+      [
+       "፭",
+       "አዝማድ",
+       "3",
+       {
+        "en": "ዝ not doubled: አዝ · ማ · ድ",
+        "ti": "ዝ ኣይጠብቕን",
+        "am": "ዝ አይጠብቅም"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ምእመናን can be 4 or 5 ቀለም: if the እ is sounded on its own it is 5; if it is swallowed into the ም it is 4. A poet may use either, so choose by the line's meter.",
+     "ti": "ምእመናን ፬ ወይ ፭ ቀለም ክኸውን ይኽእል፡ እ በይኑ እንተ ተነቢቡ ፭፤ ምስ ም ተጠቕሊሉ እንተ ተነቢቡ ፬። ባለቅኔ ክልቲኡ ክጥቀም ይኽእል፣ ስለዚ ብመዐቀኒ መስመርካ ምረጽ።",
+     "am": "ምእመናን ፬ ወይም ፭ ቀለም ሊሆን ይችላል፡ እ ተቈጥሮ ከተነበበ ፭፤ ጠቅሎ ከተነበበ ግን ፬ ብቻ። ባለቅኔ ሁለቱንም ሊጠቀም ይችላል፤ ስለዚህ በስንኙ ልክ ይምረጡ።"
+    },
+    {
+     "type": "text",
+     "en": "A worked count. To count a whole line, count each word and add. Take the two book words ቅዳሴ ማርያም (an illustration, not a line from the book): ቅዳሴ is ቅ·ዳ·ሴ = 3 (rule ፪); ማርያም is ማ·ር·ያ·ም = 4 (rules ፩, ፬, ፪). Together 3 + 4 = 7 ቀለም. Then look at the last word: ማርያም ends in ሳድስ and is ተጣይ, so this line would be a ተጣይ line of 7 ቀለም. That is exactly what a ዜማ ልክ asks of you: the right count and the right reading at the end.",
+     "ti": "ኣብነት ቍጽሪ። ምሉእ መስመር ንምቝጻር ነፍሲ ወከፍ ቃል ቍጸር ኣኪብካ ድማ ደምር። ክልተ ቃላት ካብ መጽሓፍ ንውሰድ፡ ቅዳሴ ማርያም (ንምርዳእ ዝተዋህበ እምበር ካብ መጽሓፍ ዝተወስደ መስመር ኣይኮነን)። ቅዳሴ ቅ·ዳ·ሴ = ፫ (ሕጊ ፪)፤ ማርያም ማ·ር·ያ·ም = ፬ (ሕጊ ፩፣ ፬፣ ፪)። ብድምር ፯ ቀለም። ቀጺልካ ናብ መወዳእታ ቃል ርአ፡ ማርያም ብሳድስ ይውድእ ተጣይ ድማ እዩ፤ ስለዚ እዚ መስመር ተጣይ ናይ ፯ ቀለም ይኸውን። ዜማ ልክ ዝደልየካ እዚ እዩ፡ ቅኑዕ ቍጽሪን ኣብ መወዳእታ ቅኑዕ ንባብን።",
+     "am": "የቍጥር ምሳሌ። ሙሉ ስንኝ ለመቍጠር እያንዳንዱን ቃል ቈጥረው ይደምሩ። ሁለት የመጽሐፉን ቃላት እንውሰድ፡ ቅዳሴ ማርያም (ለማስረጃ የቀረበ እንጂ ከመጽሐፉ የተወሰደ ስንኝ አይደለም)። ቅዳሴ ቅ·ዳ·ሴ = ፫ (ሕግ ፪)፤ ማርያም ማ·ር·ያ·ም = ፬ (ሕግ ፩፣ ፬፣ ፪)። በድምሩ ፯ ቀለም። ቀጥሎ የመጨረሻውን ቃል ይመልከቱ፡ ማርያም በሳድስ ይደርሳል፣ ተጣይም ነው፤ ስለዚህ ይህ ስንኝ ባለ ፯ ቀለም ተጣይ ይሆናል። ዜማ ልክ የሚፈልገው ይህንኑ ነው፡ ትክክለኛ ቍጥርና በመጨረሻ ትክክለኛ ንባብ።"
+    },
+    {
+     "type": "note",
+     "en": "In the app's meter tool, a line is described the same way: its reading (ወዳቂ, ተጣይ, ተነሽ, ስያፍ) and its count of ቀለም.",
+     "ti": "ኣብ መዐቀኒ ናይዚ ኣፕ መስመር ብተመሳሳሊ ይግለጽ፡ ንባቡ (ወዳቂ፣ ተጣይ፣ ተነሽ፣ ስያፍ) ን ቍጽሪ ቀለሙን።",
+     "am": "በመተግበሪያው መዐቀኒም ስንኝ በዚሁ ይገለጻል፡ በንባቡ (ወዳቂ፣ ተጣይ፣ ተነሽ፣ ስያፍ) እና በቀለሙ ቍጥር።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "gt-nibabat-1: p31 heading and intro print ፬ቱ ንባባት (image); Vision reads ፪ቱ, so those lines are not quoted.",
+  "gt-nibabat-2: app meter tool spells ስያፍ, book ሰያፍ; which spelling should the app use?",
+  "gt-nibabat-3: p38 'የወ ግስ በሳድስ ሲጎርድ' but examples end in ሳብዕ (ይትፌኖ); ሳብዕ meant?",
+  "gt-nibabat-4: p41 'ሣልስ ቅጽል ሁሉ … ወዳቂ ንባብ ያለው የለም' under ወዳቂ: are ሣልስ adjectives ወዳቂ or not?",
+  "gt-nibabat-5: p48 the example is ማትያስ in the image (Vision: ማትሪያስ); p46 lists ማትያስ under ሰያፍ yet with pattern ሳድስ-ራብዕ-ሳብዕ; not used.",
+  "gt-nibabat-6: p47 last line (“መ”ም … ኢያሱመ፣ገሊላመ፣እፎኑመ) is misread by Vision; taught in own words only.",
+  "gt-nibabat-7: ቅዳሴ ማርያም worked count is my illustration, not a printed line; would Samuel prefer a real ቅኔ line counted?"
+ ]
+}

@@ -32,6 +32,7 @@
         { "id": "letters", "title": "የግሥ መነሻና መድረሻ፣ ኣብዥ፣ መሳግር", "pages": [12] },
         { "id": "tsiyaf", "title": "የሰዋስው ጸያፍ", "pages": [12, 13] },
         { "id": "sem-werq", "title": "ሰምና ወርቅ", "pages": [13, 14] },
+        { "id": "muya", "title": "ሙያ አሰጣጥ", "pages": [117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128], "source": "goha-tsibah" },
         { "id": "semi", "title": "ሰሚዎች", "pages": [14] }
       ]
     },
@@ -80,6 +81,11 @@
       "id": "akhaz", "pages": [653, 659], "source": "felege-gis",
       "name": { "en": "Numbers (from ፈለገ ግስ)", "ti": "ቍጽሪ (ካብ ፈለገ ግስ)", "am": "ቍጥር (ከፈለገ ግስ)" },
       "lessons": [{ "id": "akhaz", "title": "ነገረ አኃዝ", "pages": [653, 654, 655, 656, 657, 658, 659], "source": "felege-gis" }]
+    },
+    {
+      "id": "zema-lik", "pages": [30, 48], "source": "goha-tsibah",
+      "name": { "en": "Meter (from ጎሐ ጽባሕ ዘቅኔ)", "ti": "ዜማ ልክ (ካብ ጎሐ ጽባሕ ዘቅኔ)", "am": "ዜማ ልክ (ከጎሐ ጽባሕ ዘቅኔ)" },
+      "lessons": [{ "id": "nibabat", "title": "፬ቱ ንባባት", "pages": [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48], "source": "goha-tsibah" }]
     }
   ]
 }

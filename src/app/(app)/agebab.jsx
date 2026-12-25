@@ -196,6 +196,10 @@ function Table({ block }) {
   );
 }
 
+// the Labels switch only where some example carries the book's raised labels
+const hasLabels = (lesson) =>
+  (lesson.sections || []).some((s) => s.blocks.some((b) => b.type === "examples" && b.items.some((it) => (it.words || []).some((w) => w.label))));
+
 // one of the book's examples: its words with their labels over them, the book's Amharic, the English
 function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
   const t = useT();
@@ -427,14 +431,14 @@ function LessonView({ meta, onOpen, onBack, progress }) {
             <Text style={styles.kicker}>{t("agebab.inShort")}</Text>
             <Text style={styles.body}>{pick(lesson.data.summary, lang)}</Text>
           </Card>
-          <View style={styles.labelsBar}>
+          {hasLabels(lesson.data) ? <View style={styles.labelsBar}>
             <Pressable onPress={() => setLabels((v) => !v)} accessibilityRole="switch" accessibilityState={{ checked: labels }}
               style={({ hovered }) => [styles.pill, labels && styles.pillOn, hovered && styles.rowHover]}>
               <Icon name={labels ? "checkmark" : "eye"} size={16} color={colors.primaryDark} />
               <Text style={styles.pillText}>{t("agebab.showLabels")}</Text>
             </Pressable>
             <Text style={[styles.gloss, styles.flex]}>{t("agebab.labelsHint")}</Text>
-          </View>
+          </View> : null}
           {lesson.data.sections.map((s) => (
             <Card key={s.id} style={styles.card}>
               <View style={styles.sectionHead}>
