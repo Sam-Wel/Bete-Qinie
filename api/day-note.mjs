@@ -25,8 +25,10 @@ const same = (a, b) => {
 
 // Everything outside (database, push service, clock) is passed in, so the picking can be run
 // against a fake list: see runDayNote's callers below and scripts/day-note-dry-run.mjs.
-export async function runDayNote({ rows, now = new Date(), wordFor, fatherFor, progressFor = async () => new Map(), send, mark, remove }) {
-  const out = { due: 0, sent: 0, gone: 0, failed: 0, skipped: 0 };
+// deadline: a Date.now() value after which no more rows are claimed (they stay due for the next
+// run, LATE_MINUTES allowing), so the 30 s limit never kills a run between claiming and sending.
+export async function runDayNote({ rows, now = new Date(), wordFor, fatherFor, progressFor = async () => new Map(), send, mark, remove, deadline = Infinity }) {
+  const out = { due: 0, sent: 0, gone: 0, failed: 0, skipped: 0, left: 0 };
   const due = dueRows(rows, now);
   out.due = due.length;
   // user_id -> { dueVerbs, lesson } for the signed-in people due now; signed-out rows get none.
@@ -39,7 +41,11 @@ export async function runDayNote({ rows, now = new Date(), wordFor, fatherFor, p
   }
   const words = new Map();
   let father;
-  for (const row of due) {
+  for (const [i, row] of due.entries()) {
+    if (Date.now() >= deadline) {
+      out.left = due.length - i; // not claimed: the next run sends them
+      break;
+    }
     const local = localParts(now, row.tz);
     const [y, m, d] = local.day.split("-").map(Number);
     const saints = zikirFor(CALENDAR, new Date(y, m - 1, d, 12), 2);
@@ -103,6 +109,10 @@ export async function progressFor(db, userIds, now = new Date()) {
     const byUser = new Map(ids.map((id) => [id, []]));
     let failed = false;
     for (let from = 0; !failed; from += 1000) {
+      if (Date.now() - started >= BUDGET_MS) {
+        failed = true; // out of time: these people get the general line
+        break;
+      }
       const cols = withStudy ? `${WORD_COLS},study` : WORD_COLS;
       let { data, error } = await db.from("word_progress").select(cols).in("user_id", ids).order("user_id").order("word_id").range(from, from + 999);
       if (error && withStudy) {
@@ -147,7 +157,7 @@ function live() {
     send: async (row, payload) => {
       if (!pushEndpoint(row.endpoint)) return "gone"; // not a browser push service: never fetched, row removed
       try {
-        await webpush.sendNotification({ endpoint: row.endpoint, keys: { p256dh: row.p256dh, auth: row.auth } }, payload, { TTL: 6 * 3600, urgency: "normal" });
+        await webpush.sendNotification({ endpoint: row.endpoint, keys: { p256dh: row.p256dh, auth: row.auth } }, payload, { TTL: 6 * 3600, urgency: "normal", timeout: 5000 });
         return "ok";
       } catch (err) {
         return err?.statusCode === 404 || err?.statusCode === 410 ? "gone" : "failed";
@@ -172,6 +182,7 @@ export default async function handler(req, res) {
     return res.status(401).json({ error: "unauthorized" });
   }
   if (req.method !== "POST" && req.method !== "GET") return res.status(405).json({ error: "method" });
+  const deadline = Date.now() + 22000; // of the 30 s maxDuration: room for the last claim + send (5 s timeout)
   try {
     const l = live();
     // Pages of 1000 (the most one answer holds), in a fixed order so no row is skipped.
@@ -182,7 +193,7 @@ export default async function handler(req, res) {
       rows.push(...data);
       if (data.length < 1000) break;
     }
-    const out = await runDayNote({ rows, ...l });
+    const out = await runDayNote({ rows, ...l, deadline });
     return res.status(200).json(out);
   } catch (err) {
     return res.status(500).json({ error: String(err?.message || err) });
