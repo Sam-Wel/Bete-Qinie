@@ -3,7 +3,8 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useGameLanguage } from "../hooks/useGameLanguage";
 import { colors, fontFamily, radii, spacing } from "../theme";
 import { Icon } from "./ui/Icon";
-import { useT } from "../hooks/useAppLanguage";
+import { useAppLanguage, useT } from "../hooks/useAppLanguage";
+import { creditLabel } from "../lib/lexicon";
 
 const LANGS = ["ti", "am", "en"];
 const LANG_NAMES = { ti: "ትግርኛ", am: "አማርኛ", en: "English" };
@@ -21,6 +22,13 @@ function translationOf(x, lang) {
   const text = (l) => (l === "en" ? x.translation?.en : x.bible?.[l]?.text);
   for (const l of [lang, ...LANGS.filter((y) => y !== lang)]) if (text(l)) return { text: text(l), lang: l };
   return null;
+}
+
+// The book (and page) a gloss comes from, small and muted.
+function Credit({ list }) {
+  const { lang } = useAppLanguage();
+  const labels = [...new Set((list || []).map((c) => creditLabel(c, lang)).filter(Boolean))];
+  return labels.length ? <Text style={styles.credit}>{`  ${labels.join(" · ")}`}</Text> : null;
 }
 
 // A small language name before a line that is not in the chosen language.
@@ -110,6 +118,7 @@ export function Meanings({ items, open: firstOpen = 0 }) {
                 {it.app ? <Text style={styles.appTag}>{`${t("lex.fromApp")}  `}</Text> : null}
                 <LangTag lang={g.lang} chosen={lang} />
                 {g.text}
+                <Credit list={it.credit?.[g.lang]} />
                 {it.draft ? <Text style={styles.draftTag}>{`  ${t("lex.draft")}`}</Text> : null}
               </Text>
               {opens ? (
@@ -124,7 +133,10 @@ export function Meanings({ items, open: firstOpen = 0 }) {
                 {others.map((l) => (
                   <View key={l} style={styles.otherRow}>
                     <Text style={styles.otherLang}>{LANG_NAMES[l]}</Text>
-                    <Text style={[styles.otherText, l === "en" && styles.latin]}>{it.gloss[l]}</Text>
+                    <Text style={[styles.otherText, l === "en" && styles.latin]}>
+                      {it.gloss[l]}
+                      <Credit list={it.credit?.[l]} />
+                    </Text>
                   </View>
                 ))}
                 {it.examples.map((x, k) => (
@@ -163,6 +175,7 @@ const styles = StyleSheet.create({
   gloss: { flex: 1, fontFamily: fontFamily.ethiopicRegular, fontSize: 18, lineHeight: 27, color: colors.textPrimary },
   glossLatin: { fontFamily: fontFamily.latinRegular, fontSize: 17 },
   appTag: { fontFamily: fontFamily.ethiopicBold, fontSize: 11, color: colors.success },
+  credit: { fontFamily: fontFamily.ethiopicRegular, fontSize: 11, color: colors.textMuted },
   draftTag: { fontFamily: fontFamily.ethiopicRegular, fontSize: 12, color: colors.textMuted },
   langTag: { fontFamily: fontFamily.ethiopicBold, fontSize: 11, color: colors.accentDark },
   count: { flexDirection: "row", alignItems: "center", gap: 2 },

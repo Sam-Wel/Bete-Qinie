@@ -97,6 +97,47 @@ const meaningKey = (text) =>
     .replace(/[\s()[\]፣፤,;:.!?\-–—]/g, "");
 const glossText = (list, lang) =>
   [...new Set((list || []).map((g) => clean(typeof g === "string" ? g : g?.text)).filter(Boolean))].join(lang === "en" ? ", " : "፣ ");
+// The short names the word card credits a book's gloss to (the About page lists them in full).
+export const BOOK_NAMES = {
+  "book-1": "መጽሐፈ ግስ ወሰዋስው",
+  "book-2": "ፈለገ ግስ",
+  "book-3": "ማር ይስሐቅ",
+  "book-4": "ኪዳነ ወልድ",
+  "book-5": "ምእላደ ቃላት",
+};
+// "ኪዳነ ወልድ · ገ. 123" (ገ. in Tigrinya and Amharic, p. in English); null for an unknown book.
+export function creditLabel(credit, lang = "ti") {
+  const name = BOOK_NAMES[credit?.book];
+  if (!name) return null;
+  const page = credit.page != null && credit.page !== "" ? `${lang === "en" ? "p." : "ገ."} ${credit.page}` : "";
+  return page ? `${name} · ${page}` : name;
+}
+// The books a list of glosses comes from: [{ book, page? }], each once, in order.
+export function creditsOf(list) {
+  const seen = new Set();
+  const out = [];
+  for (const g of list || []) {
+    if (!g || typeof g !== "object" || g.src !== "book" || !BOOK_NAMES[g.book]) continue;
+    const key = `${g.book}|${g.page ?? ""}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({ book: g.book, ...(g.page != null ? { page: g.page } : {}) });
+  }
+  return out;
+}
+// The rows of a search that the first list doesn't already show (by headword, sound-alike
+// letters as one), each headword once.
+export function newSearchRows(rows, shownHeadwords = []) {
+  const seen = new Set(shownHeadwords.map((h) => foldGeez(h)));
+  const out = [];
+  for (const r of rows || []) {
+    const key = foldGeez(r?.headword);
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    out.push(r);
+  }
+  return out;
+}
 // A sense is a draft (Claude's meaning, not yet checked) when it or any of its glosses says so.
 export const isDraft = (sense) =>
   Boolean(sense?.draft) || MEANING_LANGS.some((l) => (sense?.gloss?.[l] || []).some((g) => g && typeof g === "object" && g.draft));
@@ -122,6 +163,7 @@ export function meaningItems(senses = [], app = {}) {
     .map((s, i) => ({
       n: s.n ?? i + 1,
       gloss: Object.fromEntries(MEANING_LANGS.map((l) => [l, glossText(s.gloss?.[l], l)])),
+      credit: Object.fromEntries(MEANING_LANGS.map((l) => [l, creditsOf(s.gloss?.[l])])),
       examples: s.examples || [],
       app: false,
       ...(isDraft(s) ? { draft: true } : {}),

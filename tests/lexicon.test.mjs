@@ -26,6 +26,9 @@ import {
   isDailyLimit,
   wordKind,
   isDraft,
+  creditLabel,
+  creditsOf,
+  newSearchRows,
 } from "../src/lib/lexicon.js";
 
 // A slice of the real data-v0.3.0 release (all 8 heads, words the verbs fixture
@@ -275,4 +278,25 @@ test("meaningItems marks draft meanings, leaves verbs unchanged", () => {
   assert.equal(a.draft, true);
   assert.ok(!("draft" in b));
   assert.equal(isDraft({ gloss: { en: [{ text: "x", draft: true }] } }), true);
+});
+
+test("a book gloss is credited to its book and page", () => {
+  assert.equal(creditLabel({ book: "book-4", page: 123 }, "am"), "ኪዳነ ወልድ · ገ. 123");
+  assert.equal(creditLabel({ book: "book-5", page: 9 }, "en"), "ምእላደ ቃላት · p. 9");
+  assert.equal(creditLabel({ book: "book-4" }, "ti"), "ኪዳነ ወልድ");
+  assert.equal(creditLabel({ book: "nope" }, "ti"), null);
+  const list = [
+    { text: "a", src: "book", book: "book-4", page: 1 },
+    { text: "b", src: "book", book: "book-4", page: 1 },
+    { text: "c", src: "claude", draft: true },
+  ];
+  assert.deepEqual(creditsOf(list), [{ book: "book-4", page: 1 }]);
+  const [item] = meaningItems([{ n: 1, gloss: { am: list } }]);
+  assert.deepEqual(item.credit.am, [{ book: "book-4", page: 1 }]);
+  assert.deepEqual(item.credit.ti, []);
+});
+
+test("search rows already shown, sound-alike spellings too, are left out", () => {
+  const rows = [{ headword: "ሐበነ" }, { headword: "ቀደሰ" }, { headword: "ቀደሰ" }];
+  assert.deepEqual(newSearchRows(rows, ["ኀበነ"]), [{ headword: "ቀደሰ" }]);
 });

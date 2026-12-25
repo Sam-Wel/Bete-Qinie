@@ -14,6 +14,8 @@ export const DICTIONARY = {
     ti: many(() => "1 ናይ ግዕዝ ቃል", (n) => `${n} ናይ ግዕዝ ቃላት`),
     am: many(() => "1 የግዕዝ ቃል", (n) => `${n} የግዕዝ ቃላት`),
   },
+  "dict.fromBooks": { en: "From the dictionaries", ti: "ካብ መዝገበ ቃላት", am: "ከመዝገበ ቃላት" },
+  "lex.family": { en: "Root family", ti: "ቤተሰብ ሱር", am: "የሥር ቤተሰብ" },
   "dict.noResults": { en: "No results found.", ti: "ዝተረኽበ የለን።", am: "ምንም አልተገኘም።" },
   "dict.wordOfDay": { en: "WORD OF THE DAY", ti: "ናይ ሎሚ ቃል", am: "የዕለቱ ቃል" },
   "dict.todayStudy": { en: "ዮም: today's study", ti: "ዮም፦ ናይ ሎሚ ትምህርቲ", am: "ዮም፤ የዛሬ ትምህርት" },

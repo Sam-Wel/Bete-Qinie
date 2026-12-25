@@ -1,14 +1,14 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { useLexiconWord } from "../hooks/useLexicon";
+import { lexiconFamily, useLexiconWord } from "../hooks/useLexicon";
 import { formParts, headMarks, meaningItems, wordKind } from "../lib/lexicon";
 import { useGameLanguage } from "../hooks/useGameLanguage";
 import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { Icon } from "./ui/Icon";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
 import { CanonArch } from "./manuscript/CanonArch";
-import { useT } from "../hooks/useAppLanguage";
+import { useAppLanguage, useT } from "../hooks/useAppLanguage";
 import { Meanings } from "./Meanings";
 
 // The head chips under a word's headword. One lexicon word: its head(s), as printed. Several words
@@ -153,6 +153,44 @@ function LexiconWord({ word, look, formsOpen = false }) {
   );
 }
 
+// A verb's root family: the words of the same root (lexicon_family), headword and first meaning
+// in the app's language; a tap opens the word. Nothing when there are none.
+function RootFamily({ word }) {
+  const t = useT();
+  const { lang } = useAppLanguage();
+  const router = useRouter();
+  const [rows, setRows] = useState([]);
+  useEffect(() => {
+    let cancelled = false;
+    setRows([]);
+    lexiconFamily(word.id).then((found) => {
+      if (!cancelled) setRows(found.filter((r) => !r.self));
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [word.id]);
+  if (!rows.length) return null;
+  return (
+    <View style={styles.family}>
+      <Text style={styles.bookAlsoLabel}>{t("lex.family")}</Text>
+      {rows.map((r) => (
+        <Pressable
+          key={r.id}
+          onPress={() => router.navigate({ pathname: "/dictionary", params: { q: r.headword } })}
+          accessibilityRole="link"
+          style={({ hovered }) => [styles.familyRow, hovered && styles.hover]}
+        >
+          <Text style={styles.familyHead}>{r.headword}</Text>
+          <Text style={[styles.familyGloss, !r.gloss[lang] && !r.gloss.ti && !r.gloss.am && styles.latin]} numberOfLines={2}>
+            {r.gloss[lang] || r.gloss.ti || r.gloss.am || r.gloss.en}
+          </Text>
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+
 // What the books (መጽሐፈ ግስ ወሰዋስው and the others on the About page) say about a Ge'ez
 // word: its ርባታ and its examples. WordCard looks the word up itself, shows the head chips
 // under the headword and passes `lex` and the word picked; on its own (the admin page)
@@ -188,6 +226,7 @@ export function LexiconSection({ word, look, formsOpen, lex, selected }) {
       {lex ? null : <WordKind word={entry} />}
       {lex ? null : <Meanings key={`m-${entry.id}`} items={meaningItems(entry.senses)} />}
       <LexiconWord key={entry.id} word={entry} look={look} formsOpen={formsOpen} />
+      {(entry.heads || []).length ? <RootFamily key={`f-${entry.id}`} word={entry} /> : null}
     </View>
   );
 }
@@ -229,6 +268,10 @@ const styles = StyleSheet.create({
   segmentTextOn: { color: colors.textPrimary },
   hint: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, color: colors.textMuted, flexShrink: 1, marginLeft: 4 },
   latin: { fontFamily: fontFamily.latinRegular },
+  family: { gap: 2, borderTopWidth: 1, borderTopColor: colors.border, paddingTop: spacing.md },
+  familyRow: { flexDirection: "row", alignItems: "baseline", gap: spacing.md, paddingVertical: 5, borderRadius: radii.sm },
+  familyHead: { fontFamily: fontFamily.ethiopicBold, fontSize: 17, lineHeight: 25, color: colors.textPrimary },
+  familyGloss: { flex: 1, fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 21, color: colors.textSecondary },
   parts: { gap: spacing.md },
   part: { gap: 6 },
   bookAlso: { gap: spacing.sm, borderTopWidth: 1, borderTopColor: colors.border, paddingTop: spacing.md },

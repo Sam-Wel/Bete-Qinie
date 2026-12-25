@@ -167,6 +167,52 @@ export async function findLexiconWord(spelling) {
   return found;
 }
 
+// Before supabase/lexicon_search.sql is run PostgREST answers PGRST202 (Postgres 42883): the
+// callers below then answer [] and the app carries on. Any other error also gives [].
+const searchMemory = new Map(); // query → rows
+const familyMemory = new Map(); // lex id → rows
+
+// Words of the books found by spelling or by meaning (lexicon_search): rows with a `match` of
+// 'spelling' or 'meaning', as lexicon_word's rows plus match. [] when none, on any error, or
+// before that file is run.
+export async function searchLexicon(q) {
+  const key = (q || "").trim();
+  if (key.length < 1) return [];
+  if (searchMemory.has(key)) return searchMemory.get(key);
+  try {
+    const { data, error } = await supabase.rpc("lexicon_search", { p_q: key, p_limit: 30 });
+    if (error) return [];
+    const rows = (data || []).map((r) => ({ ...wordFromRow(r), match: r.match }));
+    searchMemory.set(key, rows);
+    return rows;
+  } catch {
+    return [];
+  }
+}
+
+// The words of a verb's root (lexicon_family): [{ id, headword, pos, gloss: { ti, am, en }, self }],
+// the verb itself first. [] when none, on any error, or before that file is run.
+export async function lexiconFamily(id) {
+  const key = (id || "").trim();
+  if (!key) return [];
+  if (familyMemory.has(key)) return familyMemory.get(key);
+  try {
+    const { data, error } = await supabase.rpc("lexicon_family", { p_lex_id: key });
+    if (error) return [];
+    const rows = (data || []).map((r) => ({
+      id: r.lex_id,
+      headword: r.headword,
+      pos: r.pos || null,
+      gloss: { ti: r.gloss_ti || "", am: r.gloss_am || "", en: r.gloss_en || "" },
+      self: Boolean(r.is_self),
+    }));
+    familyMemory.set(key, rows);
+    return rows;
+  } catch {
+    return [];
+  }
+}
+
 // The user's local date, YYYY-MM-DD.
 function localDay(d = new Date()) {
   const pad = (n) => String(n).padStart(2, "0");

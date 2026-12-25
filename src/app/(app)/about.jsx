@@ -34,6 +34,7 @@ const BOOKS = [
   { title: "ፈለገ ግስ", by: "መምህር ዮናስ ሓጎስ", use: "wordsGrammar" },
   { title: "መጽሐፈ ግስ ወሰዋስው (ዘማር ይስሐቅ)", by: "ማር ይስሐቅ ተክለማርያም", use: "words" },
   { title: "መጽሐፈ ሰዋስው ወግስ ወመዝገበ ቃላት ሐዲስ", by: "አለቃ ኪዳነ ወልድ ክፍሌ", use: "words" },
+  { title: "ምእላደ ቃላት ዘጥንታዊ ግእዝ", use: "words" },
   { title: "ቅኔ አገባብ ና ተገብሮ ና ገቢር", by: "የኔታ ዕዝራ (ቀሲስ ገብረሕይወት ተወፊዮ)", use: "grammar" },
   { title: "ጎሐ ጽባሕ ዘቅኔ", by: "መምህር መርሐ ጽድቅ እሸቴ", use: "grammar" },
   { title: "የወር ታሪክ", use: "calendar" },

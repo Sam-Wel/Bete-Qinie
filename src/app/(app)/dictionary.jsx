@@ -10,10 +10,10 @@ import { LANGUAGE_ORDER, WordCard, languageName } from "../../components/WordCar
 import { ResultList } from "../../components/ResultList";
 import { AnnouncementBanner } from "../../components/AnnouncementBanner";
 import { useVerbBank } from "../../hooks/useVerbBank";
-import { useLexiconWordOfDay } from "../../hooks/useLexicon";
-import { glossesOf } from "../../lib/lexicon";
+import { searchLexicon, useLexiconWordOfDay } from "../../hooks/useLexicon";
+import { glossesOf, newSearchRows } from "../../lib/lexicon";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
-import { useT } from "../../hooks/useAppLanguage";
+import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 
 const ETHIOPIC = /[ሀ-፿]/;
 const ORDER = LANGUAGE_ORDER;
@@ -51,6 +51,43 @@ function LanguageChips({ languages, value, onChange }) {
   );
 }
 
+const LEXICON_DEBOUNCE_MS = 300;
+
+// The words of the books the typed text matches (lexicon_search), a group under the app's own
+// results. Debounced like the suggestions; [] while nothing is typed.
+function useLexiconHits(query) {
+  const [rows, setRows] = useState([]);
+  useEffect(() => {
+    const text = query.trim();
+    if (!text) {
+      setRows([]);
+      return undefined;
+    }
+    let cancelled = false;
+    const timer = setTimeout(() => {
+      searchLexicon(text).then((found) => {
+        if (!cancelled) setRows(found);
+      });
+    }, LEXICON_DEBOUNCE_MS);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [query]);
+  return rows;
+}
+
+// A lexicon word's first meaning, in the app's language when it has one.
+function firstGloss(word, lang) {
+  for (const l of [lang, "ti", "am", "en"]) {
+    for (const s of word.senses || []) {
+      const g = (s.gloss?.[l] || []).find((x) => x?.text);
+      if (g) return g.text;
+    }
+  }
+  return "";
+}
+
 // መዝገበ ቃላት: search a word in any language and see it in the others.
 export default function Dictionary() {
   const t = useT();
@@ -75,6 +112,12 @@ export default function Dictionary() {
   const toLearn = badges.today - badges.due;
   const [searched, setSearched] = useState(null);
   const [movedTo, setMovedTo] = useState(null); // the language a search was found in, when not the chip's
+  const { lang: appLang } = useAppLanguage();
+  const lexRows = useLexiconHits(query);
+  const lexShown = useMemo(
+    () => newSearchRows(lexRows, results.map((e) => e.geez).filter(Boolean)),
+    [lexRows, results]
+  );
   const current = languages.find((l) => l.language_code === selectedLanguage);
 
   // One verb a day, the same for everyone that day: a word from the book with a Bible passage
@@ -214,7 +257,24 @@ export default function Dictionary() {
         />
       ))}
 
-      {!loading && !results.length && searched && query.trim() === searched ? (
+      {lexShown.length > 0 && !loading ? (
+        <View style={styles.lexGroup}>
+          <Text style={styles.dayWordLabel}>{t("dict.fromBooks")}</Text>
+          {lexShown.map((row, i) => (
+            <Pressable
+              key={row.id}
+              onPress={() => runSearch(row.headword, "gz")}
+              accessibilityRole="link"
+              style={({ hovered }) => [styles.lexRow, i > 0 && styles.suggestionLine, hovered && styles.chipHover]}
+            >
+              <Text style={styles.lexHead}>{row.headword}</Text>
+              <Text style={styles.lexGloss} numberOfLines={2}>{firstGloss(row, appLang)}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+
+      {!loading && !results.length && searched && query.trim() === searched && !lexShown.length ? (
         <EmptyState message={t("dict.noResults")} icon="search-outline" />
       ) : null}
 
@@ -260,6 +320,10 @@ const card = {
 
 const styles = StyleSheet.create({
   dayWord: { gap: spacing.xs },
+  lexGroup: { ...card, gap: spacing.xs, padding: spacing.md },
+  lexRow: { flexDirection: "row", alignItems: "baseline", gap: spacing.md, paddingVertical: spacing.sm + 2, paddingHorizontal: spacing.xs },
+  lexHead: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, lineHeight: 26, color: colors.textPrimary },
+  lexGloss: { flex: 1, fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 22, color: colors.textSecondary },
   dayWordLabel: { fontFamily: fontFamily.latinSemiBold, fontSize: 11, letterSpacing: 1, color: colors.rubric },
   page: { gap: spacing.lg },
   searchCard: { ...card, gap: spacing.md + 2 },
