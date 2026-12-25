@@ -109,11 +109,14 @@ export function useDayNote() {
     if (!userId) {
       setBusy(true);
       setError(null);
+      // With permission already granted, the subscription may be a signed-in account's ('conflict'):
+      // never remove that one. (Checked without awaiting, so the permission prompt keeps the tap.)
+      const had = permission() === "granted";
       const res = await subscribe();
       setPerm(permission());
       if (res.error) setError(res.error);
       else if (!(await saveAnon(res.sub, settings.send_at))) {
-        await res.sub.unsubscribe().catch(() => {});
+        if (!had) await res.sub.unsubscribe().catch(() => {});
         setError("save");
       }
       setBusy(false);
