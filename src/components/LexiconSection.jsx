@@ -99,7 +99,14 @@ export function WordKind({ word }) {
   const line = kind.roots.length
     ? t("lex.rootLine", { pos, root: kind.roots.map((r) => r.headword).join("፣ ") })
     : pos;
-  return <Text style={styles.kind}>{line}</Text>;
+  // Words with no ርባታ panel show the "being checked" note here instead.
+  const checking = (word.openQuestions || []).length && !(word.forms || []).length && !word.bookForms?.length;
+  return (
+    <>
+      <Text style={styles.kind}>{line}</Text>
+      {checking ? <Text style={styles.note}>{t("lex.checking")}</Text> : null}
+    </>
+  );
 }
 
 // The first forms of a word's ርባታ, for the closed button (ይቄድስ · ይቀድስ · ቀዲሶ).

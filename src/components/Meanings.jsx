@@ -119,7 +119,7 @@ export function Meanings({ items, open: firstOpen = 0 }) {
                 <LangTag lang={g.lang} chosen={lang} />
                 {g.text}
                 <Credit list={it.credit?.[g.lang]} />
-                {it.draft ? <Text style={styles.draftTag}>{`  ${t("lex.draft")}`}</Text> : null}
+                {(it.draftLang ? it.draftLang[g.lang] : it.draft) ? <Text style={styles.draftTag}>{`  ${t("lex.draft")}`}</Text> : null}
               </Text>
               {opens ? (
                 <View style={styles.count}>
@@ -136,6 +136,7 @@ export function Meanings({ items, open: firstOpen = 0 }) {
                     <Text style={[styles.otherText, l === "en" && styles.latin]}>
                       {it.gloss[l]}
                       <Credit list={it.credit?.[l]} />
+                      {it.draftLang?.[l] ? <Text style={styles.draftTag}>{`  ${t("lex.draft")}`}</Text> : null}
                     </Text>
                   </View>
                 ))}

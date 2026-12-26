@@ -158,6 +158,12 @@ export function wordKind(word) {
   return { pos, roots, draft: senses.some(isDraft) };
 }
 
+function langDraft(sense, l) {
+  const list = (sense?.gloss?.[l] || []).filter((g) => g && typeof g === "object" && g.text);
+  if (!list.length) return false;
+  return list.every((g) => g.draft) || (Boolean(sense?.draft) && !list.some((g) => g.src === "book" || g.src === "user"));
+}
+
 export function meaningItems(senses = [], app = {}) {
   const items = (senses || [])
     .map((s, i) => ({
@@ -167,6 +173,8 @@ export function meaningItems(senses = [], app = {}) {
       examples: s.examples || [],
       app: false,
       ...(isDraft(s) ? { draft: true } : {}),
+      // Per language: true when every gloss shown in that language is Claude's draft (book meanings never say "draft").
+      draftLang: Object.fromEntries(MEANING_LANGS.map((l) => [l, langDraft(s, l)])),
     }))
     .filter((it) => MEANING_LANGS.some((l) => it.gloss[l]) || it.examples.length);
   const known = new Set();

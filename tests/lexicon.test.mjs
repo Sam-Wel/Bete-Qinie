@@ -300,3 +300,10 @@ test("search rows already shown, sound-alike spellings too, are left out", () =>
   const rows = [{ headword: "ሐበነ" }, { headword: "ቀደሰ" }, { headword: "ቀደሰ" }];
   assert.deepEqual(newSearchRows(rows, ["ኀበነ"]), [{ headword: "ቀደሰ" }]);
 });
+
+test("meaningItems: draft tag per language, never on a book gloss", () => {
+  const [it] = meaningItems([{ n: 1, draft: true, gloss: { am: [{ text: "መአብስ", src: "book", book: "book-4" }], ti: [{ text: "ናብ ሓጢኣት", src: "claude", draft: true }], en: [{ text: "one who causes sin", src: "claude", draft: true }] } }]);
+  assert.equal(it.draftLang.am, false);
+  assert.equal(it.draftLang.ti, true);
+  assert.equal(it.draftLang.en, true);
+});
