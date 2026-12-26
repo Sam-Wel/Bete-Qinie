@@ -8,6 +8,16 @@
 -- lexicon_search(q, limit): spelling hits first (the exact spelling, then spellings that begin
 -- with it, shorter headwords first), then meaning hits (a gloss, or one ";,፤፡፣"-separated piece
 -- of it, equal to q, then a gloss that contains q). `match` is 'spelling' or 'meaning'.
+-- lexicon_skeleton(text): the sound-alike fold, then every letter in its first order (ገበረ = ገብረ = ገቡሩ,
+-- ተኣምር = ተአምር). A last spelling match in lexicon_search when the exact spelling finds nothing.
+create or replace function public.lexicon_skeleton(p text)
+returns text
+language sql
+immutable strict parallel safe
+as $$
+  select translate(public.lexicon_fold(p), 'ሁሂሃሄህሆሇሉሊላሌልሎሏሑሒሓሔሕሖሗሙሚማሜምሞሟሡሢሣሤሥሦሧሩሪራሬርሮሯሱሲሳሴስሶሷሹሺሻሼሽሾሿቁቂቃቄቅቆቇቊቋቌቍቑቒቓቔቕቖቚቛቜቝቡቢባቤብቦቧቩቪቫቬቭቮቯቱቲታቴትቶቷቹቺቻቼችቾቿኁኂኃኄኅኆኇኊኋኌኍኑኒናኔንኖኗኙኚኛኜኝኞኟኡኢኣኤእኦኧኩኪካኬክኮኯኲኳኴኵኹኺኻኼኽኾዂዃዄዅዉዊዋዌውዎዏዑዒዓዔዕዖዙዚዛዜዝዞዟዡዢዣዤዥዦዧዩዪያዬይዮዯዱዲዳዴድዶዷዹዺዻዼዽዾዿጁጂጃጄጅጆጇጉጊጋጌግጎጏጒጓጔጕጙጚጛጜጝጞጟጡጢጣጤጥጦጧጩጪጫጬጭጮጯጱጲጳጴጵጶጷጹጺጻጼጽጾጿፁፂፃፄፅፆፇፉፊፋፌፍፎፏፑፒፓፔፕፖፗፙፚ', 'ሀሀሀሀሀሀሀለለለለለለለሐሐሐሐሐሐሐመመመመመመመሠሠሠሠሠሠሠረረረረረረረሰሰሰሰሰሰሰሸሸሸሸሸሸሸቀቀቀቀቀቀቀቈቈቈቈቐቐቐቐቐቐቘቘቘቘበበበበበበበቨቨቨቨቨቨቨተተተተተተተቸቸቸቸቸቸቸኀኀኀኀኀኀኀኈኈኈኈነነነነነነነኘኘኘኘኘኘኘአአአአአአአከከከከከከከኰኰኰኰኸኸኸኸኸኸዀዀዀዀወወወወወወወዐዐዐዐዐዐዘዘዘዘዘዘዘዠዠዠዠዠዠዠየየየየየየየደደደደደደደዸዸዸዸዸዸዸጀጀጀጀጀጀጀገገገገገገገጐጐጐጐጘጘጘጘጘጘጘጠጠጠጠጠጠጠጨጨጨጨጨጨጨጰጰጰጰጰጰጰጸጸጸጸጸጸጸፀፀፀፀፀፀፀፈፈፈፈፈፈፈፐፐፐፐፐፐፐፘፘ')
+$$;
+
 create or replace function public.lexicon_search(p_q text, p_limit int default 30)
 returns table (lex_id text, headword text, spellings text[], heads jsonb, senses jsonb, "match" text)
 language plpgsql
@@ -19,6 +29,7 @@ as $$
 declare
   q text := nullif(btrim(p_q), '');
   f text;
+  sk text;
   lo text;
   n int := least(greatest(coalesce(p_limit, 30), 1), 100);
 begin
@@ -27,6 +38,7 @@ begin
   end if;
   -- Free: no lexicon_spend, so search and family never use up the daily limit.
   f := public.lexicon_fold(q);
+  sk := public.lexicon_skeleton(q);
   lo := lower(q);
   return query
   with cur as (
@@ -36,10 +48,22 @@ begin
   ),
   spell as (
     select c.lex_id,
-           min(case when public.lexicon_fold(s.x) = f then 0 else 1 end) as rk
+           min(case when public.lexicon_fold(s.x) = f then 0 else 1 end) as rk, 0 as near
     from cur c
     cross join lateral unnest(array_append(c.spellings, c.headword)) as s(x)
     where left(public.lexicon_fold(s.x), char_length(f)) = f
+    group by c.lex_id
+  ),
+  skel as (
+    -- near: how far the spelling is from the typed one (length gap, then letters that differ), so ገብረ comes
+    -- before ገባር for ገበረ.
+    select c.lex_id, 2 as rk,
+           min(abs(char_length(s.x) - char_length(q)) * 100
+               + (select count(*) from generate_series(1, least(char_length(s.x), char_length(q))) i
+                  where substr(public.lexicon_fold(s.x), i, 1) <> substr(f, i, 1)))::int as near
+    from cur c
+    cross join lateral unnest(array_append(c.spellings, c.headword)) as s(x)
+    where char_length(q) >= 3 and public.lexicon_skeleton(s.x) = sk
     group by c.lex_id
   ),
   gl as (
@@ -56,24 +80,26 @@ begin
            min(case
                  when gl.t = lo
                    or exists (select 1 from regexp_split_to_table(gl.t, '\s*[;,፤፡፣]\s*') p where p = lo)
-                 then 2 else 3 end) as rk
+                 then 3 else 4 end) as rk, 0 as near
     from gl
     where position(lo in gl.t) > 0
     group by gl.lex_id
   ),
   hit as (
-    select lex_id, rk from spell
+    select lex_id, rk, near from spell
     union all
-    select lex_id, rk from mean
+    select lex_id, rk, near from skel
+    union all
+    select lex_id, rk, near from mean
   ),
   best as (
-    select hit.lex_id, min(hit.rk) as rk from hit group by hit.lex_id
+    select distinct on (hit.lex_id) hit.lex_id, hit.rk, hit.near from hit order by hit.lex_id, hit.rk, hit.near
   )
   select c.lex_id, c.headword, c.spellings, c.heads, c.senses,
-         case when b.rk < 2 then 'spelling' else 'meaning' end
+         case when b.rk < 3 then 'spelling' else 'meaning' end
   from best b
   join cur c on c.lex_id = b.lex_id
-  order by b.rk, char_length(c.headword), c.lex_id
+  order by b.rk, b.near, char_length(c.headword), c.lex_id
   limit n;
 end;
 $$;
