@@ -11,7 +11,7 @@ import { ResultList } from "../../components/ResultList";
 import { AnnouncementBanner } from "../../components/AnnouncementBanner";
 import { useVerbBank } from "../../hooks/useVerbBank";
 import { searchLexicon, useLexiconWordOfDay } from "../../hooks/useLexicon";
-import { glossesOf, newSearchRows } from "../../lib/lexicon";
+import { firstGloss, glossesOf, newSearchRows } from "../../lib/lexicon";
 import { colors, fontFamily, radii, shadows, spacing, typography } from "../../theme";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 
@@ -78,15 +78,6 @@ function useLexiconHits(query) {
 }
 
 // A lexicon word's first meaning, in the app's language when it has one.
-function firstGloss(word, lang) {
-  for (const l of [lang, "ti", "am", "en"]) {
-    for (const s of word.senses || []) {
-      const g = (s.gloss?.[l] || []).find((x) => x?.text);
-      if (g) return g.text;
-    }
-  }
-  return "";
-}
 
 // መዝገበ ቃላት: search a word in any language and see it in the others.
 export default function Dictionary() {

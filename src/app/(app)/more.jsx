@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { router } from "expo-router";
 import { DueBadge } from "../../components/DrawerContent";
@@ -10,7 +10,9 @@ import { NAV_GROUPS, labItems } from "../../lib/navigation";
 import { useLab } from "../../hooks/useLab";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 import { LanguageSwitch } from "../../components/nav/LanguageSwitch";
-import { useT } from "../../hooks/useAppLanguage";
+import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
+import { searchLexicon } from "../../hooks/useLexicon";
+import { firstGloss } from "../../lib/lexicon";
 
 function Row({ icon, title, english, badge, last, onPress, latin }) {
   return (
@@ -29,7 +31,18 @@ export default function More() {
   const t = useT();
   const badges = useBadges();
   const [query, setQuery] = useState("");
-  const search = () => query.trim() && router.navigate({ pathname: "/dictionary", params: { q: query.trim() } });
+  const { lang: appLang } = useAppLanguage();
+  const [suggestions, setSuggestions] = useState([]);
+  const open = (q) => q && router.navigate({ pathname: "/dictionary", params: { q, t: String(Date.now()) } });
+  const search = () => open(query.trim());
+  // Suggestions while typing: the dictionaries' words by spelling or meaning (same lookup as the dictionary page).
+  useEffect(() => {
+    const q = query.trim();
+    if (!q) return setSuggestions([]);
+    let live = true;
+    const timer = setTimeout(() => searchLexicon(q).then((rows) => live && setSuggestions((rows || []).slice(0, 6))), 250);
+    return () => { live = false; clearTimeout(timer); };
+  }, [query]);
 
   return (
     <ScreenContainer scroll contentContainerStyle={styles.page}>
@@ -46,6 +59,21 @@ export default function More() {
           style={styles.searchInput}
         />
       </View>
+      {suggestions.length && query.trim() ? (
+        <View style={styles.list}>
+          {suggestions.map((row, i) => (
+            <Pressable
+              key={row.id}
+              onPress={() => open(row.headword)}
+              accessibilityRole="link"
+              style={({ hovered }) => [styles.suggestion, i > 0 && styles.suggestionLine, hovered && { opacity: 0.85 }]}
+            >
+              <Text style={styles.suggestionHead}>{row.headword}</Text>
+              <Text style={styles.suggestionGloss} numberOfLines={1}>{firstGloss(row, appLang)}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
 
       {NAV_GROUPS.map((group) => (
         <View key={group.labelKey} style={styles.group}>
@@ -105,6 +133,10 @@ const styles = StyleSheet.create({
   page: { gap: spacing.lg },
   group: { gap: 6 },
   searchBox: { flexDirection: "row", alignItems: "center", gap: spacing.sm + 2, height: 50, paddingHorizontal: spacing.md + 2, borderRadius: radii.lg, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
+  suggestion: { flexDirection: "row", alignItems: "baseline", gap: spacing.sm + 2, paddingVertical: spacing.sm + 2, paddingHorizontal: spacing.md + 2 },
+  suggestionLine: { borderTopWidth: 1, borderTopColor: colors.border },
+  suggestionHead: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, color: colors.textPrimary },
+  suggestionGloss: { flex: 1, minWidth: 0, fontFamily: fontFamily.ethiopicRegular, fontSize: 14, color: colors.textSecondary },
   searchInput: { flex: 1, minWidth: 0, height: "100%", fontFamily: fontFamily.ethiopicRegular, fontSize: 16, color: colors.textPrimary, outlineStyle: "none" },
   groupLabel: { fontFamily: fontFamily.latinSemiBold, fontSize: 12, letterSpacing: 1, color: colors.textSecondary, paddingLeft: 4 },
   list: {

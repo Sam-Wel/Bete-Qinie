@@ -91,7 +91,7 @@ function HomePage() {
           {blocks.map((key) => {
             const View_ = BLOCK_VIEWS[key];
             return (
-              <View key={key} style={wide ? styles.cellWide : null}>
+              <View key={key} nativeID={key === "ideas" ? "home-ideas" : undefined} style={wide ? styles.cellWide : null}>
                 <View_ d={d} wide={wide} />
               </View>
             );

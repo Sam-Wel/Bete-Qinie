@@ -127,6 +127,17 @@ export function creditsOf(list) {
 }
 // The rows of a search that the first list doesn't already show (by headword, sound-alike
 // letters as one), each headword once.
+// A word's first meaning, in the app language when it has one.
+export function firstGloss(word, lang) {
+  for (const l of [lang, "ti", "am", "en"]) {
+    for (const s of word?.senses || []) {
+      const g = (s.gloss?.[l] || []).find((x) => x?.text);
+      if (g) return g.text;
+    }
+  }
+  return "";
+}
+
 export function newSearchRows(rows, shownHeadwords = []) {
   const seen = new Set(shownHeadwords.map((h) => foldGeez(h)));
   const out = [];
