@@ -24,6 +24,12 @@ function Row({ icon, title, english, badge, last, onPress, latin }) {
   );
 }
 
+// Up to 4 words found by spelling, then up to 3 by meaning (a Tigrinya/Amharic/English word typed).
+const pickSuggestions = (rows = []) => [
+  ...rows.filter((r) => r.match !== "meaning").slice(0, 4),
+  ...rows.filter((r) => r.match === "meaning").slice(0, 3),
+];
+
 // Phones: every section of the app in its group, plus account and appearance.
 export default function More() {
   const lab = useLab();
@@ -40,7 +46,7 @@ export default function More() {
     const q = query.trim();
     if (!q) return setSuggestions([]);
     let live = true;
-    const timer = setTimeout(() => searchLexicon(q).then((rows) => live && setSuggestions((rows || []).slice(0, 6))), 250);
+    const timer = setTimeout(() => searchLexicon(q).then((rows) => live && setSuggestions(pickSuggestions(rows))), 250);
     return () => { live = false; clearTimeout(timer); };
   }, [query]);
 
