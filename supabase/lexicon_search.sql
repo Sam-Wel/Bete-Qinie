@@ -25,9 +25,7 @@ begin
   if q is null then
     return;
   end if;
-  if auth.uid() is not null then
-    perform public.lexicon_spend(1);
-  end if;
+  -- Free: no lexicon_spend, so search and family never use up the daily limit.
   f := public.lexicon_fold(q);
   lo := lower(q);
   return query
@@ -97,9 +95,7 @@ begin
   if id is null then
     return;
   end if;
-  if auth.uid() is not null then
-    perform public.lexicon_spend(1);
-  end if;
+  -- Free: no lexicon_spend, so search and family never use up the daily limit.
   return query
   select w.lex_id, w.headword,
          w.senses #>> '{0,pos}',

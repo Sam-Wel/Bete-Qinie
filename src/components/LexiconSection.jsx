@@ -177,7 +177,7 @@ function RootFamily({ word }) {
       {rows.map((r) => (
         <Pressable
           key={r.id}
-          onPress={() => router.navigate({ pathname: "/dictionary", params: { q: r.headword } })}
+          onPress={() => router.navigate({ pathname: "/dictionary", params: { q: r.headword, t: String(Date.now()) } })}
           accessibilityRole="link"
           style={({ hovered }) => [styles.familyRow, hovered && styles.hover]}
         >
