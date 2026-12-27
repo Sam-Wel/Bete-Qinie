@@ -1,0 +1,392 @@
+{
+ "lesson": "le",
+ "sections": [
+  {
+   "id": "qq-le-mister",
+   "after": "le-noun",
+   "title": "ምስጢር አቀባይ",
+   "name": {
+    "en": "ለ that hands something on: ምስጢር አቀባይ",
+    "ti": "ለ ነገር ዘብጽሕ፡ ምስጢር አቀባይ",
+    "am": "ነገርን የምታደርስ ለ፡ ምስጢር አቀባይ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ gives the lesson's ኣቀባይ its full ሙያ name, ምስጢር አቀባይ. In the parse, ለ's ፍቹ is በቁም ቀሪ: it stays as it is and is read ለ in Amharic too. The book's reason for the name: this ለ shows a thing reaching someone. It falls only on nouns, so it is always a ደቂቅ አገባብ. The noun is labelled 'owner of the ምስጢር አቀባይ' (የምስጢር አቀባይ ባለቤት).",
+     "ti": "ቅኔ ቍንቍኔ ነቲ ኣብ ትምህርቲ ዘሎ ኣቀባይ ምሉእ ስም ሙያኡ ትህቦ፡ ምስጢር አቀባይ። ኣብ ምፍታሕ፣ ፍቹ ናይ ለ በቁም ቀሪ እዩ፤ ከምዘላቶ ትተርፍ፣ ብኣምሓርኛ'ውን ለ ኢላ ትንበብ። ስለምንታይ እዚ ስም ከም ዝተዋህባ፡ ነገር ናብ ሓደ ከም ዝበጽሐ ስለ እተርኢ። ኣብ ስም ጥራይ ስለ እትወድቕ ኩሉ ግዜ ደቂቅ ኣገባብ እያ። እቲ ስም 'የምስጢር አቀባይ ባለቤት' ይበሃል።",
+     "am": "ቅኔ ቍንቍኔ በትምህርቱ ያለውን ኣቀባይ ሙሉ የሙያ ስሙን ይሰጠዋል፤ ምስጢር አቀባይ። ሲፈታ የለ ፍቹ በቁም ቀሪ ነው፤ እንዳለች ትቀራለች፣ በአማርኛም ለ ተብላ ትነበባለች። ስያሜው የተሰጠው አንድ ነገር ለአንድ ሰው መድረሱን ስለምታሳይ ነው። በስም ላይ ብቻ ስለምትወድቅ ሁልጊዜ ደቂቅ አገባብ ናት። ስሙ 'የምስጢር አቀባይ ባለቤት' ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 95,
+     "items": [
+      {
+       "printed": "አብርሃም ወሀበ ወርቀ ለነዳይ",
+       "page": 95,
+       "am": "አብርሃም ለችግረኛ ወርቅን ሰጠ፡፡",
+       "en": "Abraham gave gold to the poor man. Parse: ወርቅ: object (ተሳቢ) of ወሀበ · ለ: ፍቹ በቁም ቀሪ, ሙያው ምስጢር አቀባይ · ነዳይ: owner of the ምስጢር አቀባይ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 141,
+     "items": [
+      {
+       "printed": "ለዳዊት መሰንቆ ወለኤልያስ ሠረገላ ቀርበ",
+       "page": 141,
+       "am": "ለዳዊት መሰንቆ ለኤልያስም ሠረገላ ቀረበ።",
+       "en": "A harp was brought to David, and a chariot to Elijah. Parse: both ለ: በቁም ቀሪ, ምስጢር አቀባይ · ወ: ፍቹ ም, ሙያው ሰላማ: it joins the two ለ-phrases so the particles do not clash."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The book also shows that a noun can carry this ለ without writing it (ውስጠ ታዋቂ): a proper name takes -ሀ, so ሙሴሀ is read ለሙሴ 'for Moses', and the noun is then parsed 'the one the ምስጢር አቀባይ came out of' (ምስጢር አቀባይ የወጣበት). Common nouns do it by changing the last vowel, as object words do (ሳድስ to ግእዝ).",
+     "ti": "እቲ መጽሓፍ ስም ነዛ ለ ከይጸሓፋ ክሕዛ ከም ዝኽእል'ውን የርኢ (ውስጠ ታዋቂ)፡ ስም ተጸውዖ -ሀ ይውስኽ፣ ሙሴሀ 'ንሙሴ' ተባሂሉ ይንበብ፤ እቲ ስም ድማ 'ምስጢር አቀባይ የወጣበት' ተባሂሉ ይፍታሕ። ካልኦት ስማት ከም ተሳቢ ቃላት ናይ መወዳእታ ፊደሎም ብምቕያር (ካብ ሳድስ ናብ ግእዝ) ይገብርዎ።",
+     "am": "መጽሐፉ ስም ይህችን ለ ሳይጻፍ በውስጡ ሊይዛት እንደሚችል ያሳያል (ውስጠ ታዋቂ)፤ የተጸውዖ ስም -ሀ ይጨምራል፣ ሙሴሀ 'ለሙሴ' ተብሎ ይነበባል፤ ስሙም 'ምስጢር አቀባይ የወጣበት' ተብሎ ይፈታል። ሌሎች ስሞች እንደ ተሳቢ ቃላት የመድረሻ ፊደላቸውን በመለወጥ (ከሳድስ ወደ ግእዝ) ያደርጉታል።"
+    }
+   ]
+  },
+  {
+   "id": "qq-le-object",
+   "after": "qq-le-mister",
+   "title": "ተጠቃሽ ፣ ተሳቢ",
+   "name": {
+    "en": "ለ read -ን: ተጠቃሽ or ተሳቢ?",
+    "ti": "ለ ብ -ን ክትንበብ፡ ተጠቃሽ ድዩ ተሳቢ?",
+    "am": "በ -ን የምትነበብ ለ፡ ተጠቃሽ ወይስ ተሳቢ?"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 142,
+     "text": "“ለ” ተጠቃሽ የሚሆነው በመሠርይ እርባታ ሲሆን ተሳቢ የሚሆነው ግን በየዋህ እርባታ ነው፡፡"
+    },
+    {
+     "type": "text",
+     "en": "When ለ is read -ን and marks the object, this book decides the name by the verb's form. If the verb already carries an object suffix (መሠርይ: አብሠራ 'he told her', አእመራ 'he knew her'), ለ is ተጠቃሽ, and the parse adds whose ተጠቃሽ it is: 'ተጠቃሽነቱ አብሠራ ላለው'. If the verb has no suffix (የዋሕ: ሰብሑ 'praise!'), ለ is ተሳቢ. The book adds that ለ is ተሳቢ only with verbs meaning 'praise': ሰብሐ, ዘመረ, አእኰተ, ቀደሰ, ባረከ, ወደሰ and the like.",
+     "ti": "ለ ብ -ን ተንቢባ ንተጠቃሲ ክተርኢ ከላ፣ እዚ መጽሓፍ ስማ ብቕርጺ እቲ ግሲ ይውስኖ። እቲ ግሲ ድሮ ቅጥያ ተጠቃሲ እንተሒዙ (መሠርይ፡ አብሠራ፣ አእመራ)፣ ለ ተጠቃሽ እያ፣ ኣብ ምፍታሕ ድማ ናይ መን ተጠቃሽ ምዃና ይውሰኽ፡ 'ተጠቃሽነቱ አብሠራ ላለው'። ቅጥያ እንተዘይብሉ (የዋሕ፡ ሰብሑ)፣ ለ ተሳቢ እያ። ብተወሳኺ ለ ተሳቢ እትኸውን ምስ 'ኣመስገነ' ዝብል ትርጉም ዘለዎም ግስታት ጥራይ እዩ ይብል፡ ሰብሐ፣ ዘመረ፣ አእኰተ፣ ቀደሰ፣ ባረከ፣ ወደሰን ከምኡ ዝኣመሰሉን።",
+     "am": "ለ በ -ን ተነብባ ተጠቃሹን ስታመለክት፣ ይህ መጽሐፍ ስሟን በግሱ መልክ ይወስናል። ግሱ የተጠቃሽ ቅጥያ ቀድሞ ከያዘ (መሠርይ፡ አብሠራ፣ አእመራ)፣ ለ ተጠቃሽ ናት፤ ሲፈታም የማን ተጠቃሽ እንደሆነች ይጨመራል፤ 'ተጠቃሽነቱ አብሠራ ላለው'። ቅጥያ ከሌለው (የዋሕ፡ ሰብሑ) ለ ተሳቢ ናት። ደግሞም ለ ተሳቢ የምትሆነው 'አመሰገነ' የሚል ትርጉም ባላቸው ግሦች ብቻ ነው ይላል፤ ሰብሐ፣ ዘመረ፣ አእኰተ፣ ቀደሰ፣ ባረከ፣ ወደሰ እና የመሳሰሉት።"
+    },
+    {
+     "type": "examples",
+     "page": 126,
+     "items": [
+      {
+       "printed": "ገብርኤል አብሠራ ለማርያም",
+       "page": 126,
+       "am": "ገብርኤል ማርያምን አበሠራት፡፡",
+       "en": "Gabriel brought Mary the good news. Parse: ለ: ፍቹ ን, ሙያው ተጠቃሽ (for አብሠራ) · ማርያም: owner of the ተጠቃሽ."
+      },
+      {
+       "printed": "አዳም አእመራ ለሄዋን",
+       "page": 126,
+       "am": "አዳም ሄዋንን ዐወቃት፡፡",
+       "en": "Adam knew Eve. Parse: ለ: ፍቹ ን, ሙያው ተጠቃሽ (for አእመራ) · ሄዋን: owner of the ተጠቃሽ."
+      },
+      {
+       "printed": "ሰብሑ ለስመ እግዚአብሔር",
+       "page": 128,
+       "am": "የእግዚአብሔርን ስም አመስግኑ።",
+       "en": "Praise the name of God. Parse: ሰብሑ has no suffix · ለ: ፍቹ ን, ሙያው ተሳቢ · ስም: owner of the ተሳቢ · እግዚአብሔር: ዘርፍ of ስም."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "With a pronoun the same ለ takes the person endings, and the verb repeats the person. The parse is the same: ለ is the አገባብ, its ፍቹ ን, its ሙያ ተጠቃሽ, and the ending is ዝርዝር. Note that ሊ- and ል- (ሊተ, ልየ) are parsed as ለ.",
+     "ti": "ምስ ተውላጠ ስም እዛ ለ ናይ ሰብ መወዳእታታት ትሕዝ፣ እቲ ግሲ'ውን ነቲ ሰብ ይደግሞ። ምፍታሕ ሓደ እዩ፡ ለ ኣገባብ፣ ፍቹ ን፣ ሙያ ተጠቃሽ፣ እቲ መወዳእታ ድማ ዝርዝር። ሊ- ን ል- ን (ሊተ፣ ልየ) ከም ለ ከም ዝፍትሑ ኣስተውዕል።",
+     "am": "ከተውላጠ ስም ጋራ ይህቺው ለ የሰው መድረሻዎችን ትይዛለች፤ ግሱም ሰውየውን ይደግማል። አፈታቱ አንድ ነው፤ ለ አገባብ፣ ፍቹ ን፣ ሙያው ተጠቃሽ፣ መድረሻው ዝርዝር። ሊ- እና ል- (ሊተ፣ ልየ) እንደ ለ እንደሚፈቱ አስተውል።"
+    },
+    {
+     "type": "examples",
+     "page": 127,
+     "items": [
+      {
+       "printed": "ቀደመኒ ሊተ /ልየ",
+       "page": 127,
+       "am": "እኔን ቀደመኝ፡፡",
+       "en": "He went ahead of me. Parse: ለ: ፍቹ ን, ተጠቃሽ (for ቀደመኒ) · ተ/የ: ዝርዝር."
+      },
+      {
+       "printed": "ቀደሞ ሎቱ",
+       "page": 127,
+       "am": "እሱን ቀደመው፡፡",
+       "en": "He went ahead of him."
+      },
+      {
+       "printed": "ቀደማ ላቲ",
+       "page": 127,
+       "am": "እሷን ቀደማት።",
+       "en": "He went ahead of her."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Views side by side. ጎሐ ጽባሕ ዘቅኔ ties ተሳቢ to the verbs ሰብሐ and ዘመረ; ቅኔ ቍንቍኔ ties it to the verb's form (የዋሕ, no suffix) and lists more praise verbs. The lesson's ሰብሕዎ ለእግዚአብሔር, labelled ተጠቃሽ, fits this book's rule: ሰብሕዎ carries the suffix -ዎ, so it is መሠርይ.",
+     "ti": "ጎን ንጎን። ጎሐ ጽባሕ ዘቅኔ ተሳቢ ምስ ሰብሐን ዘመረን ይኣስሮ፤ ቅኔ ቍንቍኔ ግን ምስ ቅርጺ እቲ ግሲ (የዋሕ፣ ቅጥያ ዘይብሉ) ይኣስሮ፣ ብዙሓት ናይ ምስጋና ግስታት'ውን ይዝርዝር። እቲ ኣብ ትምህርቲ ዘሎ ሰብሕዎ ለእግዚአብሔር ተጠቃሽ ተባሂሉ ዘሎ ምስ ሕጊ እዚ መጽሓፍ ይሰማማዕ፤ ሰብሕዎ ቅጥያ -ዎ ስለ ዘለዎ መሠርይ እዩ።",
+     "am": "ጎን ለጎን። ጎሐ ጽባሕ ዘቅኔ ተሳቢን ከሰብሐና ከዘመረ ጋራ ያያይዘዋል፤ ቅኔ ቍንቍኔ ግን ከግሱ መልክ (የዋሕ፣ ቅጥያ የሌለው) ጋራ ያያይዘዋል፣ ተጨማሪ የምስጋና ግሦችንም ይዘረዝራል። በትምህርቱ ያለው ሰብሕዎ ለእግዚአብሔር ተጠቃሽ መባሉ ከዚህ መጽሐፍ ሕግ ጋራ ይስማማል፤ ሰብሕዎ ቅጥያ -ዎ ስላለው መሠርይ ነው።"
+    }
+   ]
+  },
+  {
+   "id": "qq-le-delay",
+   "after": "qq-le-object",
+   "title": "ደላይ",
+   "name": {
+    "en": "ለ as ደላይ: 'like', turning the verb's reading",
+    "ti": "ለ ደላይ፡ 'ከም'፣ ንምንባብ ግሲ ትቕይር",
+    "am": "ለ ደላይ፡ 'እንደ'፣ የግሱን ንባብ የምትለውጥ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "A use the lesson lacks. Only ለ can be ደላይ; its ፍቹ is እንደ. The verb has an object suffix (መሠርይ: አእመሮ 'knew him'), yet the noun after ለ is not that object: the real object comes after it, marked as an object word (ማርያምሀ). So the verb is read as if it had no suffix (የዋሕ: አእመረ 'knew'), and the ለ-noun becomes the comparison: 'like Joseph'. That change of reading is why it is called ደላይ. The other noun is parsed as the verb's ተሳቢ.",
+     "ti": "ኣብ ትምህርቲ ዘየለ ኣጠቓቕማ። ደላይ ክትከውን እትኽእል ለ ጥራይ እያ፤ ፍቹ እንደ። እቲ ግሲ ቅጥያ ተጠቃሲ ኣለዎ (መሠርይ፡ አእመሮ 'ፈለጦ')፣ ግን ድሕሪ ለ ዘሎ ስም እቲ ተጠቃሲ ኣይኮነን፤ እቲ ሓቀኛ ተሳቢ ደሓር ይመጽእ (ማርያምሀ)። ስለዚ እቲ ግሲ ከም ቅጥያ ዘይብሉ ይንበብ (የዋሕ፡ አእመረ 'ፈለጠ')፣ እቲ ስም ድሕሪ ለ ድማ መመሳሰሊ ይኸውን፡ 'ከም ዮሴፍ'። ንምንባብ እቲ ግሲ ስለ እትቕይር ደላይ ተባሂላ። እቲ ካልእ ስም ተሳቢ ናይቲ ግሲ ይበሃል።",
+     "am": "በትምህርቱ የሌለ አገልግሎት። ደላይ መሆን የምትችል ለ ብቻ ናት፤ ፍቹ እንደ። ግሱ የተጠቃሽ ቅጥያ አለው (መሠርይ፡ አእመሮ 'ዐወቀው')፤ ነገር ግን ከለ በኋላ ያለው ስም ያ ተጠቃሽ አይደለም፤ እውነተኛው ተሳቢ በኋላ ይመጣል (ማርያምሀ)። ስለዚህ ግሱ ቅጥያ እንደሌለው ይነበባል (የዋሕ፡ አእመረ 'ዐወቀ')፣ ከለ በኋላ ያለው ስምም ማነጻጸሪያ ይሆናል፤ 'እንደ ዮሴፍ'። የግሱን ንባብ ስለምትለውጥ ደላይ ተባለች። ሌላው ስም የግሱ ተሳቢ ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 129,
+     "items": [
+      {
+       "printed": "አእመሮ ለዮሴፍ ማርያምሀ",
+       "page": 129,
+       "am": "እንደ ዮሴፍ ማርያምን ዐወቀ፡፡",
+       "en": "Like Joseph, he knew Mary. Parse: ለ: ፍቹ እንደ, ሙያው ደላይ · ዮሴፍ: owner of the ደላይ · ማርያም: ተሳቢ of አእመሮ."
+      },
+      {
+       "printed": "ገብርኤል ዜነዎ ለማርያም ዘካርያስሀ",
+       "page": 130,
+       "am": "ገብርኤል እንደ ማርያም ዘካርያስን ተናገረ።",
+       "en": "Gabriel spoke to Zechariah as to Mary. Parse: ዜነዎ 'told him' is read ዜነወ 'told' · ለ: እንደ, ደላይ · ማርያም: owner of the ደላይ · ዘካርያስ: ተሳቢ of ዜነዎ."
+      },
+      {
+       "printed": "ጳውሎስ ሰበኮ ለኦሪት ወንጌለ",
+       "page": 130,
+       "am": "ጳውሎስ እንደ ኦሪት ወንጌልን ሰበከ፡፡",
+       "en": "Paul preached the Gospel as he did the Law. Parse: ለ: እንደ, ደላይ · ኦሪት: owner of the ደላይ · ወንጌል: ተሳቢ of ሰበኮ (read ሰበከ)."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The lesson's እንደ (ጽድቅ ትኵነኒ ለጸሪቀ ትክቶ) also compares, but there the verb has no object suffix to undo. ደላይ is the case where ለ's comparison changes how the verb itself is read.",
+     "ti": "ኣብ ትምህርቲ ዘሎ እንደ (ጽድቅ ትኵነኒ ለጸሪቀ ትክቶ) እውን የመሳስል፣ ግን እቲ ግሲ ዝቕየር ቅጥያ ተጠቃሲ የብሉን። ደላይ እቲ ናይ ለ መመሳሰሊ ንኣነባብባ እቲ ግሲ ባዕሉ ዝቕይረሉ እዩ።",
+     "am": "በትምህርቱ ያለው እንደ (ጽድቅ ትኵነኒ ለጸሪቀ ትክቶ) ደግሞ ያመሳስላል፤ ነገር ግን ግሱ የሚለወጥ የተጠቃሽ ቅጥያ የለውም። ደላይ የለ ማመሳሰል የግሱን አነባበብ ራሱ የሚለውጥበት ነው።"
+    },
+    {
+     "type": "note",
+     "en": "Ask your teacher: in a line like አእመሮ ለዮሴፍ ማርያምሀ, how do you tell ለ ደላይ ('like Joseph') from ለ ተጠቃሽ ('he knew Joseph')?",
+     "ti": "መምህርካ ሕተት፡ ከም አእመሮ ለዮሴፍ ማርያምሀ ኣብ ዝበለ መስመር፣ ለ ደላይ ('ከም ዮሴፍ') ካብ ለ ተጠቃሽ ('ንዮሴፍ ፈለጦ') ብኸመይ ትፈልዮ?",
+     "am": "መምህርህን ጠይቅ፡ እንደ አእመሮ ለዮሴፍ ማርያምሀ ባለ ስንኝ፣ ለ ደላይን ('እንደ ዮሴፍ') ከለ ተጠቃሽ ('ዮሴፍን ዐወቀው') በምን ትለያለህ?",
+     "ask": true
+    }
+   ]
+  },
+  {
+   "id": "qq-le-more",
+   "title": "አቀብሎ ሸሺ ፣ አዳማቂ ፣ አዘውታሪ",
+   "name": {
+    "en": "ለ unread, and ለለ 'each': the book's names, with its full table",
+    "ti": "ዘይትንበብ ለ፣ ለለ 'ነፍሲ ወከፍ'፡ ስማት እቲ መጽሓፍን ምሉእ ሰንጠረዡን",
+    "am": "የማትነበብ ለ፣ ለለ 'በየ'፡ የመጽሐፉ ስያሜዎችና ሙሉ ሰንጠረዡ"
+   },
+   "blocks": [
+    {
+     "type": "book",
+     "page": 104,
+     "text": "አቀብሎ ሸሺ ማለት በንባብ ተገኝቶ በትርጉም የሚታጣ ማለት ነው፡፡"
+    },
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ teaches this too: ለ before a command verb is not read (the book spells it አቀብሎ ሸሺ). It falls only on command forms. When ለ falls on another particle and is not read, it is አዳማቂ (the lesson's ኣዳማጭ); the parse names the particle it serves: 'ለ፡ ኀበን አዳማቂ'.",
+     "ti": "ቅኔ ቍንቍኔ እዚ'ውን ትምህር፡ ለ ቅድሚ ትእዛዝ ኣይትንበብን (እቲ መጽሓፍ አቀብሎ ሸሺ ኢሉ ይጽሕፎ)። ኣብ ትእዛዝ ጥራይ እያ እትወድቕ። ለ ኣብ ካልእ ኣገባብ ወዲቓ ዘይትንበብ እንተኾይና አዳማቂ እያ (ኣብ ትምህርቲ ኣዳማጭ)፤ ኣብ ምፍታሕ ነታ እተገልግላ ኣገባብ ይጠቅስ፡ 'ለ፡ ኀበን አዳማቂ'።",
+     "am": "ቅኔ ቍንቍኔ ይህንንም ያስተምራል፤ ለ ከትእዛዝ በፊት አትነበብም (መጽሐፉ አቀብሎ ሸሺ ብሎ ይጽፈዋል)። በትእዛዝ ላይ ብቻ ትወድቃለች። ለ በሌላ አገባብ ላይ ወድቃ ካልተነበበች አዳማቂ ናት (በትምህርቱ ኣዳማጭ)፤ ሲፈታ የምታገለግለውን አገባብ ይጠቅሳል፤ 'ለ፡ ኀበን አዳማቂ'።"
+    },
+    {
+     "type": "examples",
+     "page": 104,
+     "items": [
+      {
+       "printed": "ለይሑር",
+       "page": 104,
+       "am": "ይሒድ",
+       "en": "Let him go. ለ: አቀብሎ ሸሺ · ይሑር: the main verb."
+      },
+      {
+       "printed": "ለትምጽኢ",
+       "page": 104,
+       "am": "ነይ/ምጪ",
+       "en": "Come (said to a woman). ለ: አቀብሎ ሸሺ."
+      },
+      {
+       "printed": "ለኀበ ሰማያት",
+       "page": 105,
+       "am": "ወደ ሰማዮች",
+       "en": "To the heavens. ለ: አዳማቂ of ኀበ · ኀበ: ፍቹ ወደ, ሙያው መገስገሻ · ሰማያት: owners of the መገስገሻ."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "The lesson's ለለ 'each time' gets the ሙያ name አዘውታሪ, 'the one that shows repeating'. Its ፍቹ is በየ or እየ. በበ is the same: it differs from ለለ only in sound, so either can stand in the parse.",
+     "ti": "እቲ ኣብ ትምህርቲ ዘሎ ለለ 'ነፍሲ ወከፍ ግዜ' ሙያ ስሙ አዘውታሪ እዩ፣ 'ድግግም ዘርኢ'። ፍቹ በየ ወይ እየ። በበ'ውን ሓደ እዩ፤ ካብ ለለ ብድምጺ ጥራይ ይፈላለ፣ ስለዚ ኣብ ምፍታሕ ዝኾነ ክኣቱ ይኽእል።",
+     "am": "በትምህርቱ ያለው ለለ 'በየጊዜው' የሙያ ስሙ አዘውታሪ ነው፤ 'መደጋገምን የሚያሳይ'። ፍቹ በየ ወይም እየ። በበም አንድ ነው፤ ከለለ የሚለየው በንባብ ብቻ ነው፤ ስለዚህ ሲፈታ አንዱ በሌላው ቦታ ሊገባ ይችላል።"
+    },
+    {
+     "type": "examples",
+     "page": 139,
+     "items": [
+      {
+       "printed": "ለለ ጽባሁ",
+       "page": 139,
+       "am": "በየጠዋቱ/እየጠዋቱ",
+       "en": "Every morning. ለለ: ፍቹ በየ/እየ, ሙያው አዘውታሪ · ጽባሕ: owner of the አዘውታሪ."
+      },
+      {
+       "printed": "ለለሰዓቱ",
+       "page": 140,
+       "am": "በየሰዓቱ።",
+       "en": "Every hour."
+      },
+      {
+       "printed": "በበዕለቱ",
+       "page": 140,
+       "am": "በየቀኑ።",
+       "en": "Every day (with በበ)."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "pages": [
+      142
+     ],
+     "quote": [
+      1
+     ],
+     "columns": [
+      {
+       "en": "Reading (ፍቺው)",
+       "ti": "ፍቺ",
+       "am": "ፍቺው"
+      },
+      {
+       "en": "ሙያው",
+       "ti": "ሙያ",
+       "am": "ሙያው"
+      },
+      {
+       "en": "In the lesson",
+       "ti": "ኣብ ትምህርቲ",
+       "am": "በትምህርቱ"
+      }
+     ],
+     "rows": [
+      [
+       "በቁም ቀሪ",
+       "ምስጢር አቀባይ",
+       {
+        "en": "ኣቀባይ",
+        "ti": "ኣቀባይ",
+        "am": "ኣቀባይ"
+       }
+      ],
+      [
+       "ን",
+       "ተጠቃሽ",
+       {
+        "en": "ተጠቃሽ",
+        "ti": "ተጠቃሽ",
+        "am": "ተጠቃሽ"
+       }
+      ],
+      [
+       "ን",
+       "ተሳቢ",
+       {
+        "en": "not named",
+        "ti": "ኣይተሰምየን",
+        "am": "አልተሰየመም"
+       }
+      ],
+      [
+       "ከ",
+       "መነሻ",
+       {
+        "en": "ከ",
+        "ti": "ከ",
+        "am": "ከ"
+       }
+      ],
+      [
+       {
+        "en": "not read",
+        "ti": "ኣይትንበብን",
+        "am": "አትነበብም"
+       },
+       "አዳማቂ",
+       {
+        "en": "ኣዳማጭ",
+        "ti": "ኣዳማጭ",
+        "am": "ኣዳማጭ"
+       }
+      ],
+      [
+       "ጊዜ",
+       "ማንጸሪያ",
+       {
+        "en": "not in the lesson",
+        "ti": "ኣብ ትምህርቲ የለን",
+        "am": "በትምህርቱ የለም"
+       }
+      ],
+      [
+       "ጋር",
+       "አፈቃቃሪ",
+       {
+        "en": "ጋራ",
+        "ti": "ጋራ",
+        "am": "ጋራ"
+       }
+      ],
+      [
+       "ወደ",
+       "መገስገሻ",
+       {
+        "en": "ወደ (label መንገሽገሻ)",
+        "ti": "ወደ (ምልክት መንገሽገሻ)",
+        "am": "ወደ (ምልክቱ መንገሽገሻ)"
+       }
+      ],
+      [
+       "በ",
+       "ማድረጊያ",
+       {
+        "en": "በ",
+        "ti": "በ",
+        "am": "በ"
+       }
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The book's summary table of ለ (p. 142) lists ten uses; the table above leaves out the አቀብሎ ሸሺ row, taught above. It has no ደፊ, ዘርፍ ኣያጅ or ይደልዎ rows, though elsewhere the book treats ለ as ዘርፍ አያያዥ and ዘርፍ ደፊ, and teaches ደላይ (above) and አዘውታሪ (ለለ). Views side by side: ጎሐ ጽባሕ ዘቅኔ calls ለ read ጊዜ (ለምንዳቤነ) ማድረጊያ; this table calls ለ read ጊዜ ማንጸሪያ.",
+     "ti": "ሰንጠረዥ ለ ናይቲ መጽሓፍ (ገጽ 142) ዓሰርተ ኣጠቓቕማታት ይዝርዝር፤ ኣብዚ ሰንጠረዥ መስመር አቀብሎ ሸሺ ኣይተጸሓፈን፣ ኣብ ላዕሊ ተመሃሪ ኣሎ። ደፊ፣ ዘርፍ ኣያጅ ወይ ይደልዎ የብሉን፣ ዋላ'ኳ እቲ መጽሓፍ ኣብ ካልእ ቦታ ለ ከም ዘርፍ አያያዥን ዘርፍ ደፊን እንተ ገለጻ፣ ደላይን (ላዕሊ) አዘውታሪን (ለለ) እውን እንተ መሃረ። ጎን ንጎን፡ ጎሐ ጽባሕ ዘቅኔ ለ 'ጊዜ' ተባሂላ እትንበብ (ለምንዳቤነ) ማድረጊያ ይብላ፤ እዚ ሰንጠረዥ ግን ማንጸሪያ ይብላ።",
+     "am": "የመጽሐፉ የለ ሰንጠረዥ (ገጽ 142) ዐሥር አገልግሎቶችን ይዘረዝራል፤ በዚህ ሰንጠረዥ የአቀብሎ ሸሺ መስመር አልተጻፈም፣ ከላይ ተምረነዋል። ደፊ፣ ዘርፍ ኣያጅ ወይም ይደልዎ የለውም፤ መጽሐፉ በሌላ ቦታ ለን እንደ ዘርፍ አያያዥና ዘርፍ ደፊ ቢያቀርባትም፣ ደላይንና (ከላይ) አዘውታሪን (ለለ) ቢያስተምርም። ጎን ለጎን፡ ጎሐ ጽባሕ ዘቅኔ 'ጊዜ' ተብላ የምትነበብ ለን (ለምንዳቤነ) ማድረጊያ ይላታል፤ ይህ ሰንጠረዥ ግን ማንጸሪያ ይላታል።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "qq-le-1: p.142 table: the ፍቺው column sits one row off from the ሙያው column in the print; I paired በቁም ቀሪ–ምስጢር አቀባይ … በ–ማድረጊያ. Please confirm, especially ጊዜ–ማንጸሪያ (ጎሐ ጽባሕ ዘቅኔ has ማድረጊያ 'ጊዜ').",
+  "qq-le-2: OCR misreads not quoted: p.129 praise-verb list (OCR 'ስብሐን … ኣእኮተን', image ሰብሐን … አእኰተን); p.127 note (OCR 'ለ ወይም ል', image ሊ ወይም ል); p.128 'ተጢቃሽ'; p.139 ለለ ጌሠሙ (OCR ጌሰሙ) and ለለ ዘመኑ (OCR ሰለ ዘመነ); p.140 ለለዓመቱ / ለለዕለቱ translations (OCR drops እየ- and slashes).",
+  "qq-le-3: p.95 first example: OCR 'አምላክ ተስቅለ ለስብእ'; the image looks the same (ተስቅለ, ለስብእ, misprints for ተሰቅለ ለሰብእ?). Left out.",
+  "qq-le-4: p.77 ውስጠ ታዋቂ: OCR has both ሙሴህ and ሙሴሀ; I taught ሙሴሀ (as the book's rule on p.79 says -ሀ) without quoting."
+ ]
+}

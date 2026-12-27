@@ -1,0 +1,237 @@
+{
+ "lesson": "qitsil",
+ "sections": [
+  {
+   "id": "qq-qitsil-roles",
+   "after": "wusta-ze",
+   "title": "ሙያ ሣልስ ሳድስ ወባዕድ ቅጽል",
+   "name": {
+    "en": "What a describer can do in a ቅኔ line",
+    "ti": "ቅጽል ኣብ ቅኔ እንታይ ሙያ ይሕዝ",
+    "am": "ቅጽል በቅኔ ውስጥ የሚይዘው ሙያ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ counts nine kinds of noun describer: ሣልስ, ሳድስ (ውስጠ-ዘ), ባዕድ (also called መስም, the form with a prefixed መ: መዘምር, መሠውር, መቅትል), መድበል, numbers, pointing words, and the describers made of ንኡስ, ዐቢይ and ደቂቅ አገባብ. Its main lesson is that a describer does not always stay a describer. The same word can be the ቅጽል of a noun, the subject (ባለቤት), the object (ተሳቢ), a ዘርፍ, or it can 'bring out' a hidden አገባብ (አገባብ ሲያወጣ). The ending shows which: as object, a ሣልስ form turns its last letter to the 5th order (ቀታሊ → ቀታሌ), a ሳድስ form to the 1st order (ቅቱል → ቅቱለ).",
+     "ti": "ቅኔ ቍንቍኔ ትሽዓተ ዓይነት ቅጽል ስም ትቖጽር፤ ሣልስ፣ ሳድስ (ውስጠ-ዘ)፣ ባዕድ (መስም'ውን ይበሃል፣ ብመ ዝጅምር፡ መዘምር፣ መሠውር፣ መቅትል)፣ መድበል፣ ኣኃዝ፣ ኣመልካች፣ ከምኡ'ውን ካብ ንኡስ፣ ዐቢይን ደቂቅን ኣገባብ ዝመጹ። እቲ ቀንዲ ትምህርታ፡ ቅጽል ኩሉ ግዜ ቅጽል ኮይኑ ኣይተርፍን። ሓደ ቃል ቅጽል ስም፣ ባለቤት፣ ተሳቢ፣ ዘርፍ ክኸውን ይኽእል፣ ወይ ድማ ዝተሓብአ ኣገባብ 'የውጽእ'። መወዳእታኡ እዩ ዝነግረካ፤ ተሳቢ ምስ ኮነ ሣልስ ናብ ኃምስ ይቕየር (ቀታሊ → ቀታሌ)፣ ሳድስ ድማ ናብ ግእዝ (ቅቱል → ቅቱለ)።",
+     "am": "ቅኔ ቍንቍኔ ዘጠኝ ዓይነት የስም ቅጽል ትቆጥራለች፤ ሣልስ፣ ሳድስ (ውስጠ-ዘ)፣ ባዕድ (መስም ተብሎም ይጠራል፣ በመ የሚጀምር፡ መዘምር፣ መሠውር፣ መቅትል)፣ መድበል፣ አኃዝ፣ አመልካች፣ እንዲሁም ከንኡስ፣ ከዐቢይና ከደቂቅ አገባብ የሚወጡት። ዋናው ትምህርቷ፡ ቅጽል ሁልጊዜ ቅጽል ሆኖ አይቀርም። አንድ ቃል የስም ቅጽል፣ ባለቤት፣ ተሳቢ፣ ዘርፍ ሊሆን ይችላል፤ ወይም የተሰወረ አገባብ 'ያወጣል'። ይህን መድረሻው ያሳያል፤ ተሳቢ ሲሆን ሣልሱ ወደ ኃምስ ይለወጣል (ቀታሊ → ቀታሌ)፣ ሳድሱ ደግሞ ወደ ግእዝ (ቅቱል → ቅቱለ)።"
+    },
+    {
+     "type": "book",
+     "page": 148,
+     "text": "የሳድስ ቅጽል መድረሻ ሳድስ ሲሆን ተሳቢ በሚሆንበት ሰዓት የመድረሻ ፊደሉን ከሳድስ ወደ ግእዝ ይለውጣል፡፡"
+    },
+    {
+     "type": "examples",
+     "page": 147,
+     "items": [
+      {
+       "printed": "ጸልአት ነፍስየ ቀታሌ",
+       "page": 147,
+       "am": "ነፍሴ ገዳይን ጠላች፡፡",
+       "en": "My soul hated the killer. Parse: ነፍስ: subject of ጸልአት · የ: ዝርዝር · ቀታሊ: object (ተሳቢ) of ጸልአት, so its ሊ turns to ሌ."
+      },
+      {
+       "printed": "መድኃኒት ተረክበ ሐማሜ",
+       "page": 147,
+       "am": "መድኃኒት ለበሽታ ተገኘ፡፡",
+       "en": "A cure was found for the sick one. Parse: ሐማሚ: ምስጢር አቀባይ የወጣበት. The ሚ turned to ሜ and so brought out a hidden ለ ('for') without writing it."
+      },
+      {
+       "printed": "ተዐውቀ ሕማመ ሐማሚ",
+       "page": 147,
+       "am": "የበሽተኛው ሕመም ታወቀ፡፡",
+       "en": "The sick man's illness became known. Parse: ሕማም: ተሳቢ of ተዐውቀ (as the book labels it) · ሐማሚ: ዘርፍ of ሕማም ('of the sick one')."
+      },
+      {
+       "printed": "ሶምሶን ረከበ ቅቱለ",
+       "page": 148,
+       "am": "ሶምሶን የተገደለውን አገኘ፡፡",
+       "en": "Samson found the slain one. Parse: ሶምሶን: subject of ረከበ · ቅቱል: object (ተሳቢ) of ረከበ, its ሳድስ ending turned to ግእዝ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 150,
+     "items": [
+      {
+       "printed": "ጥበብ ተረክበ መሠውረ",
+       "page": 150,
+       "am": "ጥበብ ተደብቆ ተገኘ፡፡",
+       "en": "Wisdom was found, having been hidden. Parse: ጥበብ: subject of ተረክበ · መሠውር: ቸልታ የወጣበት, because መሠውረ is read like the gerund ተሠዊሮ 'having been hidden'."
+      },
+      {
+       "printed": "ካህናት ዐቀቡ ሕዝበ ኖሎተ",
+       "page": 153,
+       "am": "ካህናት እንደ እረኛ ሕዝብን ጠበቁ፡፡",
+       "en": "The priests guarded the people like shepherds. Parse: ሕዝብ: object of ዐቀቡ · ኖሎት: ማንጸሪያ የወጣበት, the object ending brings out 'like' (እንደ)."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Three new role names come from this: ምስጢር አቀባይ የወጣበት (a hidden ለ 'for, to'), ማንጸሪያ የወጣበት (a hidden 'as, like') and ቸልታ የወጣበት (read as a gerund 'having been …'). In each case nothing is written: the changed ending carries the አገባብ inside (ውስጠ ታዋቂነት).",
+     "ti": "ካብዚ ሰለስተ ሓደስቲ ስማት ሙያ ይወጹ፤ ምስጢር አቀባይ የወጣበት (ዝተሓብአ ለ 'ን…')፣ ማንጸሪያ የወጣበት (ዝተሓብአ 'ከም')፣ ቸልታ የወጣበት (ከም ቦዝ ኣንቀጽ 'ተ… ኢሉ' ዝንበብ)። ኣብ ኩሉ ዋላ ሓንቲ ኣይትጽሓፍን፤ እቲ ዝተቐየረ መወዳእታ ነቲ ኣገባብ ብውሽጡ ይሓዞ (ውስጠ ታዋቂነት)።",
+     "am": "ከዚህ ሦስት አዲስ የሙያ ስሞች ይወጣሉ፤ ምስጢር አቀባይ የወጣበት (የተሰወረ ለ 'ለ…')፣ ማንጸሪያ የወጣበት (የተሰወረ 'እንደ')፣ ቸልታ የወጣበት (እንደ ቦዝ አንቀጽ 'ተ…ቶ' የሚነበብ)። በሁሉም ምንም አይጻፍም፤ የተለወጠው መድረሻ አገባቡን በውስጡ ይይዛል (ውስጠ ታዋቂነት)።"
+    }
+   ]
+  },
+  {
+   "id": "qq-qitsil-medbel",
+   "after": "wegen",
+   "title": "መድበል ቅጽል",
+   "name": {
+    "en": "The plural doer-word: መድበል ቅጽል",
+    "ti": "ብዙሕ ገበርቲ ዝገልጽ፡ መድበል ቅጽል",
+    "am": "ብዙ አድራጊዎችን የሚገልጽ፡ መድበል ቅጽል"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "A kind the lesson does not name. From a verb you make a plural 'doers' word by turning its last letter from ግእዝ to ሳድስ and adding ት: ቀደሰ → ቀደስት 'those who praise', ቀተለ → ቀተልት 'killers', ዐቀበ → ዐቀብት 'guards', ኖለወ → ኖሎት 'shepherds'. It describes many, of either gender, and plays all the roles above.",
+     "ti": "እዚ ትምህርቲ ዘይጠቕሶ ዓይነት እዩ። ካብ ግስ ብዙሓት ገበርቲ ዝገልጽ ቃል ንምውጻእ፡ ናይ መወዳእታ ፊደሉ ካብ ግእዝ ናብ ሳድስ ቀይርካ ት ትውስኽ፤ ቀደሰ → ቀደስት 'ዘመስግኑ'፣ ቀተለ → ቀተልት 'ቀተልቲ'፣ ዐቀበ → ዐቀብት 'ሓለውቲ'፣ ኖለወ → ኖሎት 'ጓሶት'። ንብዙሓት፣ ተባዕታይ ይኹን ኣንስታይ፣ ይገልጽ፣ ነቶም ላዕሊ ዝተጠቕሱ ሙያታት ኩሎም ይሕዝ።",
+     "am": "ትምህርቱ ያልጠቀሰው ዓይነት ነው። ከግስ ብዙ አድራጊዎችን የሚገልጽ ቃል ለማውጣት የመጨረሻውን ፊደል ከግእዝ ወደ ሳድስ ለውጠህ ት ትጨምራለህ፤ ቀደሰ → ቀደስት 'አመስጋኞች'፣ ቀተለ → ቀተልት 'ገዳዮች'፣ ዐቀበ → ዐቀብት 'ጠባቂዎች'፣ ኖለወ → ኖሎት 'እረኞች'። ለብዙ፣ ወንድም ሴትም ቢሆን፣ ይቀጸላል፤ ከላይ ያሉትን ሙያዎች ሁሉ ይይዛል።"
+    },
+    {
+     "type": "book",
+     "page": 151,
+     "text": "መድበል ቅጽል ጾታ ሳይለይ ለብዙ ቁጥር ብቻ ቅጽል እየሆነ ያገለግላል፡፡"
+    },
+    {
+     "type": "examples",
+     "page": 152,
+     "items": [
+      {
+       "printed": "ርእይዎ ኖሎት ለክርስቶስ",
+       "page": 152,
+       "am": "እረኞች ክርስቶስን አዩት፡፡",
+       "en": "The shepherds saw Christ. Parse: ኖሎት: subject of ርእይዎ · ለ: ፍቹ ን, ሙያው ተጠቃሽ (pointing back to the ዎ of ርእይዎ) · ክርስቶስ: owner of the ተጠቃሽ."
+      },
+      {
+       "printed": "ሀገር ተኀሥሥ ጠበብተ",
+       "page": 152,
+       "am": "ሀገር ጥበበኞችን ትፈልጋለች፡፡",
+       "en": "The land seeks wise men. Parse: ጠበብት: object of ተኀሥሥ."
+      },
+      {
+       "printed": "ካህናት ተምህሩ ትምህርተ ኖሎት",
+       "page": 152,
+       "am": "ካህናት የእረኞችን ትምህርት ተማሩ፡፡",
+       "en": "The priests learned the shepherds' teaching. Parse: ኖሎት: ዘርፍ of ትምህርት."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ቅኔ ቍንቍኔ prints the doer-plural with ሀ, ኀ and ሠ kept apart (ሐዘንት, ተኀሥሥ, ጠበብት); copy them so. Its table also gives two-way forms such as ኖሎት/ኖለውት and ባረክ/ባረክት.",
+     "ti": "ቅኔ ቍንቍኔ ሐ፣ ኀን ሠን ፈልያ ትጽሕፍ (ሐዘንት፣ ተኀሥሥ፣ ጠበብት)፤ ከምኡ ቅዳሕ። ኣብ ሰንጠረዣ ከም ኖሎት/ኖለውት፣ ባረክ/ባረክት ዝኣመሰሉ ክልተ ቅርጺ ዘለዎም'ውን ኣለዉ።",
+     "am": "ቅኔ ቍንቍኔ ሐ፣ ኀና ሠን ለይታ ትጽፋለች (ሐዘንት፣ ተኀሥሥ፣ ጠበብት)፤ እንደዚያው ገልብጥ። በሰንጠረዧ እንደ ኖሎት/ኖለውት፣ ባረክ/ባረክት ያሉ ሁለት መልክ ያላቸውም አሉ።"
+    }
+   ]
+  },
+  {
+   "id": "qq-qitsil-agebab",
+   "after": "chebeta",
+   "title": "ቅጽል ዘአገባብ",
+   "name": {
+    "en": "Question words and ዘ in the parse",
+    "ti": "ናይ ሕቶ ቃላትን ዘን ኣብ ምፍታሕ",
+    "am": "የጥያቄ ቃላትና ዘ በሙያ አፈታት"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ treats ምንት, አይ, መኑ, እለመኑ, ኦ, ሕዳጥ and ውሁድ as describers that can also be subject, object or ዘርፍ, or bring out a hidden ለ: ምንተ ነበብከ is read 'why (for what) did you speak?'. And when it parses ዘ, it gives ፍቹ የ and ሙያው ቅጽል, naming the noun it describes; the verb after ዘ is not the main verb, because ዘ 'guards it so that it does not bind' (እንዳያስር ዘ ይጠብቀዋል).",
+     "ti": "ቅኔ ቍንቍኔ ምንት፣ አይ፣ መኑ፣ እለመኑ፣ ኦ፣ ሕዳጥን ውሁድን ከም ቅጽል ትርእዮም፤ ግን ባለቤት፣ ተሳቢ ወይ ዘርፍ ክኾኑ፣ ወይ ዝተሓብአ ለ ከውጽኡ ይኽእሉ፤ 'ምንተ ነበብከ' 'ስለምንታይ ተዛረብካ' ተባሂሉ ይንበብ። ዘ ምስ እትፈትሕ ድማ ፍቹ 'የ'፣ ሙያው ቅጽል ትብል፣ ነቲ ዝገልጾ ስም ትጠቅስ፤ ድሕሪ ዘ ዘሎ ግስ ማሰሪያ ኣይኮነን፣ 'እንዳያስር ዘ ይጠብቀዋል'።",
+     "am": "ቅኔ ቍንቍኔ ምንት፣ አይ፣ መኑ፣ እለመኑ፣ ኦ፣ ሕዳጥና ውሁድን እንደ ቅጽል ታያቸዋለች፤ ነገር ግን ባለቤት፣ ተሳቢ ወይም ዘርፍ ሊሆኑ፣ ወይም የተሰወረ ለ ሊያወጡ ይችላሉ፤ 'ምንተ ነበብከ' 'ለምን ተናገርክ' ተብሎ ይነበባል። ዘን ስትፈታም ፍቹ 'የ'፣ ሙያው ቅጽል ትላለች፣ የሚገልጸውንም ስም ትጠራለች፤ ከዘ በኋላ ያለው ግስ ማሰሪያ አይደለም፣ 'እንዳያስር ዘ ይጠብቀዋል'።"
+    },
+    {
+     "type": "examples",
+     "page": 158,
+     "items": [
+      {
+       "printed": "ጥበበ መኑ ተዐውቀ",
+       "page": 158,
+       "am": "የማን ጥበብ ታወቀ?",
+       "en": "Whose wisdom became known? Parse: ጥበብ: subject of ተዐውቀ · መኑ: ዘርፍ of ጥበብ."
+      },
+      {
+       "printed": "በነቢያት ዘተነግረ ትንቢት ተፈጸመ",
+       "page": 159,
+       "am": "በነቢያት የተነገረው ትንቢት ተፈጸመ።",
+       "en": "The prophecy spoken by the prophets was fulfilled. Parse: በ: ፍቹ በቁም ቀሪ, ሙያው ማድረጊያ · ነቢያት: owner of the ማድረጊያ · ዘ: ፍቹ የ, ሙያው ቅጽል (for ትንቢት) · ተነግረ: kept from binding by ዘ · ተፈጸመ: ማሰሪያ አንቀጽ."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The lesson groups አይ, መኑ and ዝንቱ as ጨበጣ or ደቂቅ ቅጽል. ቅኔ ቍንቍኔ splits them: pointing words (ዝ, ዝንቱ, እሉ, ዝኩ …) are አመልካች ቅጽል, and question words with ኦ, ሕዳጥ, ውሁድ are 'the describer of ንኡስ አገባብ'. The books sort them differently; the words and their use agree.",
+     "ti": "እቲ ትምህርቲ አይ፣ መኑን ዝንቱን ብሓደ ጨበጣ ወይ ደቂቅ ቅጽል ይብሎም። ቅኔ ቍንቍኔ ትፈላልዮም፤ ኣመልከትቲ ቃላት (ዝ፣ ዝንቱ፣ እሉ፣ ዝኩ …) አመልካች ቅጽል፣ ናይ ሕቶ ቃላት ምስ ኦ፣ ሕዳጥ፣ ውሁድ ድማ 'የንኡስ አገባብ ቅጽል'። መጻሕፍቲ ብዝተፈለየ ይምድብዎም፤ ቃላቱን ኣጠቓቕማኦምን ግን ሓደ እዩ።",
+     "am": "ትምህርቱ አይ፣ መኑና ዝንቱን በአንድ ጨበጣ ወይም ደቂቅ ቅጽል ይላቸዋል። ቅኔ ቍንቍኔ ትለያቸዋለች፤ አመልካች ቃላት (ዝ፣ ዝንቱ፣ እሉ፣ ዝኩ …) አመልካች ቅጽል፣ የጥያቄ ቃላት ከኦ፣ ሕዳጥ፣ ውሁድ ጋር ደግሞ 'የንኡስ አገባብ ቅጽል'። መጻሕፍቱ በተለያየ መንገድ ይመድቧቸዋል፤ ቃላቱና አገልግሎታቸው ግን አንድ ነው።"
+    }
+   ]
+  },
+  {
+   "id": "qq-qitsil-order",
+   "title": "ሥርዐተ ቅጽል በቅኔ",
+   "name": {
+    "en": "How describers are arranged: ጉንዳን, መከዳ, ማኅፀን, መተርጉም",
+    "ti": "ቅጽላት ብኸመይ ይስርዑ፡ ጉንዳን፣ መከዳ፣ ማኅፀን፣ መተርጉም",
+    "am": "ቅጽሎች እንዴት ይደረደራሉ፡ ጉንዳን፣ መከዳ፣ ማኅፀን፣ መተርጉም"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ names four patterns by where the describers stand. ጉንዳን ቅጽል 'ant describer': a ውስጠ-ዘ then a ግልጠ-ዘ follow one another on one noun, in line like ants. መከዳ ቅጽል 'cushion describer': the noun sits between two describers, as a pillow is at the head and a cushion at the feet. ማኅፀን ቅጽል 'womb describer': a describer sits between the ሰም and the ወርቅ of a ሰምና ወርቅ pair and serves both. መተርጉም ቅጽል: a person with two names, one joined to the other.",
+     "ti": "ቅኔ ቍንቍኔ ቅጽላት ብዘለውሉ ቦታ ኣርባዕተ ስርዓት ትሰምዮም። ጉንዳን ቅጽል፡ ውስጠ-ዘ ቀዲሙ ግልጠ-ዘ ይስዕቦ፣ ኣብ ሓደ ስም፣ ከም ጻጽዒ ተሰሪዑ። መከዳ ቅጽል፡ ስም ኣብ መንጎ ክልተ ቅጽላት ይኸውን፣ ከምቲ ሰብ ተርኡስ ንርእሱ መከዳ ንእግሩ ዝገብር። ማኅፀን ቅጽል፡ ቅጽል ኣብ መንጎ ሰምን ወርቅን ኮይኑ ንክልቲኦም ይገልጽ። መተርጉም ቅጽል፡ ክልተ ስም ዘለዎ ሰብ፣ ሓደ ስሙ ኣብቲ ካልእ ይቅጸል።",
+     "am": "ቅኔ ቍንቍኔ ቅጽሎች ባሉበት ቦታ አራት ሥርዐቶችን ትሰይማለች። ጉንዳን ቅጽል፡ ውስጠ-ዘ ቀድሞ ግልጠ-ዘ ይከተለዋል፣ በአንድ ስም ላይ፣ እንደ ጉንዳን ተሰልፎ። መከዳ ቅጽል፡ ስሙ በሁለት ቅጽሎች መካከል ይሆናል፣ ሰው ለራሱ ትራስ ለእግሩ መከዳ እንደሚያደርግ። ማኅፀን ቅጽል፡ ቅጽሉ በሰምና በወርቅ መካከል ሆኖ ሁለቱንም ይገልጻል። መተርጉም ቅጽል፡ ሁለት ስም ያለው ሰው፣ አንዱ ስሙ ለሌላው ይቀጸላል።"
+    },
+    {
+     "type": "examples",
+     "page": 160,
+     "items": [
+      {
+       "printed": "አብርሃም ክቡር ዘተለዐለ ተኄረወ",
+       "page": 160,
+       "am": "ከፍከፍ ያለ የከበረ አብርሃም ቸር ሆነ፡፡",
+       "en": "ጉንዳን: Abraham, honoured and exalted, became generous. Parse: ክቡር: ቅጽል of አብርሃም (ውስጠ-ዘ) · ዘ: ፍቹ የ, ሙያው ቅጽል for አብርሃም · ተለዐለ: kept from binding by ዘ · ተኄረወ: main verb."
+      },
+      {
+       "printed": "ዳዊት ነቢይ አምላክ ፳ኤል ነግሠ በመንበረ መስቀል፡፡",
+       "page": 161,
+       "am": "ነቢይ የሚሆን የ፳ኤል አምላክ ዳዊት በመስቀል ዙፋን ነገሠ።",
+       "en": "ማኅፀን: David the prophet, God of Israel, reigned on the throne of the Cross. Parse: ዳዊት = ሰም, አምላክ = ወርቅ, together the subject of ነግሠ · ነቢይ: ቅጽል of both ዳዊት and አምላክ · ፳ኤል: ዘርፍ of አምላክ · በ: ማድረጊያ · መንበር = ሰም, መስቀል = ወርቅ."
+      },
+      {
+       "printed": "ስምዖን ጴጥሮስ",
+       "page": 77,
+       "am": "ጴጥሮስ የተባለ ስምዖን",
+       "en": "መተርጉም: Simon called Peter. ጴጥሮስ is the ቅጽል of ስምዖን."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The same line ስምዖን ጴጥሮስ is read differently. ጎሐ ጽባሕ ዘቅኔ joins ጴጥሮስ to ስምዖን as a title (ተቀብዖ ስም) that has ዘ inside it. ቅኔ ቍንቍኔ calls it መተርጉም ቅጽል: two names of one person, one describing the other. Also, ጎሐ ጽባሕ allows one ግልጠዘ and one ውስጠዘ on a noun without ወ (ክብ ቅጽል); ቅኔ ቍንቍኔ names the same pairing ጉንዳን when they stand together, or መከዳ when the noun stands between them.",
+     "ti": "ሓንቲ መስመር 'ስምዖን ጴጥሮስ' ብዝተፈለየ ትንበብ። ጎሐ ጽባሕ ዘቅኔ ጴጥሮስ ከም ስም ተቀብዖ ውስጠዘ ዘለዎ ኣብ ስምዖን ይቅጸል ትብል። ቅኔ ቍንቍኔ ድማ መተርጉም ቅጽል ትብሎ፤ ክልተ ስም ሓደ ሰብ፣ ሓደ ነቲ ካልእ ዝገልጽ። ጎሐ ጽባሕ ሓደ ግልጠዘን ሓደ ውስጠዘን ብዘይ ወ ኣብ ሓደ ስም ክቅጸሉ የፍቅድ (ክብ ቅጽል)፤ ቅኔ ቍንቍኔ ነዚ ምትእኽኻብ ተኸታቲሎም እንተ መጺኦም ጉንዳን፣ ስም ኣብ መንጎኦም እንተ ኮይኑ መከዳ ትብሎ።",
+     "am": "አንድ መስመር 'ስምዖን ጴጥሮስ' በተለያየ መንገድ ይነበባል። ጎሐ ጽባሕ ዘቅኔ ጴጥሮስ ውስጠዘነት ያለው የተቀብዖ ስም ሆኖ ለስምዖን ይቀጸላል ትላለች። ቅኔ ቍንቍኔ ደግሞ መተርጉም ቅጽል ትለዋለች፤ የአንድ ሰው ሁለት ስሞች፣ አንዱ ሌላውን የሚገልጽ። ጎሐ ጽባሕ አንድ ግልጠዘና አንድ ውስጠዘ ያለ ወ በአንድ ስም ላይ እንዲቀጸሉ ትፈቅዳለች (ክብ ቅጽል)፤ ቅኔ ቍንቍኔ ይህንኑ ጥምረት ተከታትለው ሲመጡ ጉንዳን፣ ስሙ በመካከላቸው ሲሆን መከዳ ትለዋለች።"
+    },
+    {
+     "type": "note",
+     "en": "Ask your teacher: in a ማኅፀን line like ዳዊት ነቢይ አምላክ ፳ኤል, how do you show that ነቢይ belongs to both the ሰም and the ወርቅ, and which describers may not stand there?",
+     "ti": "መምህርካ ሕተት፡ ኣብ ከም 'ዳዊት ነቢይ አምላክ ፳ኤል' ዝኣመሰለ ማኅፀን ቅጽል፣ ነቢይ ናይ ሰምን ወርቅን ክልቲኡ ምዃኑ ብኸመይ ይፍለጥ፣ ኣብኡ ክቕመጡ ዘይክእሉ ቅጽላትከ ኣየኖም እዮም?",
+     "am": "መምህርህን ጠይቅ፡ እንደ 'ዳዊት ነቢይ አምላክ ፳ኤል' ባለ ማኅፀን ቅጽል፣ ነቢይ የሰሙም የወርቁም መሆኑ እንዴት ይታወቃል፣ እዚያ መቆም የማይችሉት ቅጽሎችስ የትኞቹ ናቸው?",
+     "ask": true
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "qq-qitsil-1: p.148 'ዳዊተ ነግሠ ኅሩየ' (ማንጸሪያ example) and p.150 'አቤል ተርፈ መትትለ' (OCR/print; table has መቅትል) not quoted: is the first word ዳዊት and the last word መቅትለ?",
+  "qq-qitsil-2: p.158 'ኦ! ክርስቶስ መነ/መኑ ተሰቀልከ' unclear in image (መነ vs መኑ); not quoted.",
+  "qq-qitsil-3: p.147 parses ሕማም in ተዐውቀ ሕማመ ሐማሚ as ተሳቢ of ተዐውቀ (passive verb; ባለቤት expected) and p.152 ትምህርት as ባለቤት of ተምህሩ (ተሳቢ expected); kept as the book's labels in en? Confirm.",
+  "qq-qitsil-4: ተቀብዖ ስም (ጎሐ ጽባሕ) vs መተርጉም ቅጽል (ቅኔ ቍንቍኔ) for ስምዖን ጴጥሮስ; and ክብ vs ጉንዳን/መከዳ — which names should the app lead with?"
+ ]
+}

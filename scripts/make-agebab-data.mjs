@@ -40,7 +40,7 @@ for (const f of fs.readdirSync(path.join(SRC, "pages")).filter((f) => /^\d{3}\.m
 // other books that enrich the lessons: data/grammar/<source>/pages/NNN.md (Vision text, as read).
 // A block or example with "source": "<id>" is checked against that book instead.
 const OTHER = {};
-for (const src of ["felege-gis", "goha-tsibah"]) {
+for (const src of ["felege-gis", "goha-tsibah", "qine-qunqune"]) {
   const dir = path.join(SRC, "..", src, "pages");
   OTHER[src] = {};
   if (!fs.existsSync(dir)) continue;

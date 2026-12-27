@@ -1,0 +1,331 @@
+{
+ "lesson": "baed-zer",
+ "sections": [
+  {
+   "id": "qq-deqiq-irbata",
+   "after": "amel-qelem",
+   "title": "ደቂቅ እርባታ",
+   "name": {
+    "en": "The nine small derived forms (ደቂቅ እርባታ) in a ቅኔ",
+    "ti": "ትሽዓተ ደቂቅ እርባታ ኣብ ቅኔ",
+    "am": "ዘጠኙ ደቂቅ እርባታዎች በቅኔ ውስጥ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ gathers the noun-building of this lesson under one name, ደቂቅ እርባታ ('the small derivations'), and counts nine kinds. Beside ባዕድ ዘር, ምእላድ and ሳቢ ዘር it names ዘር (also ዘመድ ዘር), ባዕድ ከምእላድ, ጥሬ ዘር, ባዕድ ጥሬ, ጥሬ ምእላድ and ጉልት. Its interest is not how the word is built but what it does in a ቅኔ line.",
+     "ti": "ቅኔ ቍንቍኔ ነቲ ኣብዚ ትምህርቲ ዘሎ ኣሰራርሓ ስማት ብሓደ ስም 'ደቂቅ እርባታ' ትጽውዖ፣ ትሽዓተ ዓይነት ድማ ትቖጽር። ብዘይካ ባዕድ ዘር፣ ምእላድን ሳቢ ዘርን፣ ዘር (ዘመድ ዘር'ውን)፣ ባዕድ ከምእላድ፣ ጥሬ ዘር፣ ባዕድ ጥሬ፣ ጥሬ ምእላድን ጉልትን ትጠቅስ። ዝያዳ ዘገድሳ እቲ ቃል ከመይ ከም ዝተሰርሐ ዘይኮነስ፣ ኣብ ቅኔ እንታይ ስራሕ ከም ዝሰርሕ እዩ።",
+     "am": "ቅኔ ቍንቍኔ የዚህን ትምህርት ስም አሠራር 'ደቂቅ እርባታ' በሚል አንድ ስም ይጠራዋል፤ ዘጠኝ ዓይነትም ይቈጥራል። ከባዕድ ዘር፣ ከምእላድና ከሳቢ ዘር በተጨማሪ ዘር (ዘመድ ዘርም)፣ ባዕድ ከምእላድ፣ ጥሬ ዘር፣ ባዕድ ጥሬ፣ ጥሬ ምእላድና ጉልትን ይጠቅሳል። ዋናው ትኩረቱ ቃሉ እንዴት እንደተሠራ ሳይሆን በቅኔ ውስጥ ምን ሥራ እንደሚሠራ ነው።"
+    },
+    {
+     "type": "table",
+     "columns": [
+      {
+       "en": "Kind",
+       "ti": "ዓይነት",
+       "am": "ዓይነት"
+      },
+      {
+       "en": "How it is built (in the book's terms, our words)",
+       "ti": "ኣሰራርሓ",
+       "am": "አሠራር"
+      },
+      {
+       "en": "Book's words",
+       "ti": "ቃላት ናይቲ መጽሓፍ",
+       "am": "የመጽሐፉ ቃላት"
+      }
+     ],
+     "rows": [
+      [
+       "ዘር",
+       {
+        "en": "nothing added before or after",
+        "ti": "ኣብ ቅድሚኡ ይኹን ድሕሪኡ ዝተወሰኸ የለን",
+        "am": "ከፊቱም ከኋላውም የተጨመረ የለም"
+       },
+       "ፍቅር ፣ ግብር"
+      ],
+      [
+       "ባዕድ ዘር",
+       {
+        "en": "an added letter (any order of መ, ተ, አ) in front",
+        "ti": "ኣብ ቅድሚኡ ባዕድ ፊደል (ዝኾነ ቃና ናይ መ፣ ተ፣ አ)",
+        "am": "ከፊቱ ባዕድ ፊደል (ማንኛውም ቀለም የመ፣ የተ፣ የአ)"
+       },
+       "መቅደስ"
+      ],
+      [
+       "ምእላድ",
+       {
+        "en": "an added letter at the end",
+        "ti": "ኣብ መወዳእታ ባዕድ ፊደል",
+        "am": "በመጨረሻው ባዕድ ፊደል"
+       },
+       "ሀብት ፣ በረከት"
+      ],
+      [
+       "ባዕድ ከምእላድ",
+       {
+        "en": "added letters at both ends",
+        "ti": "ኣብ ክልቲኡ ጫፍ",
+        "am": "በሁለቱም ጫፍ"
+       },
+       "መሥገርት ፣ መክሊት"
+      ],
+      [
+       "ሳቢ ዘር",
+       {
+        "en": "next-to-last letter in ግዕዝ, ending ት",
+        "ti": "ቅድሚ መወዳእታ ግዕዝ፣ ብት ዝውዳእ",
+        "am": "ከመጨረሻው በፊት ያለው ግዕዝ፣ በት የሚጨርስ"
+       },
+       "እምረት ፣ ንብረት"
+      ],
+      [
+       "ጥሬ ዘር",
+       {
+        "en": "last letter in ኃምስ, ራብዕ or ሳብዕ",
+        "ti": "መወዳእታ ፊደል ብኃምስ፣ ራብዕ ወይ ሳብዕ",
+        "am": "የመጨረሻው ፊደል በኃምስ፣ በራብዕ ወይም በሳብዕ"
+       },
+       "ቅዳሴ ፣ መከራ ፣ ከበሮ"
+      ],
+      [
+       "ባዕድ ጥሬ",
+       {
+        "en": "a ጥሬ ዘር with an added front letter",
+        "ti": "ጥሬ ዘር ምስ ኣብ ቅድሚኡ ዝተወሰኸ ፊደል",
+        "am": "ከፊቱ ፊደል የተጨመረበት ጥሬ ዘር"
+       },
+       "መሰንቆ"
+      ],
+      [
+       "ጥሬ ምእላድ",
+       {
+        "en": "ending letters added, last one ኃምስ, ራብዕ or ሳብዕ",
+        "ti": "ኣብ መወዳእታ ዝውሰኹ፣ እታ ናይ መወዳእታ ብኃምስ፣ ራብዕ ወይ ሳብዕ",
+        "am": "በመጨረሻ የሚጨመሩ፣ የመጨረሻዋ በኃምስ፣ በራብዕ ወይም በሳብዕ"
+       },
+       "ቅድስና ፣ ድንግልና"
+      ],
+      [
+       "ጉልት",
+       {
+        "en": "named only; not explained on these pages",
+        "ti": "ስሙ ጥራይ ተጠቒሱ",
+        "am": "ስሙ ብቻ ተጠቅሷል"
+       },
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "book",
+     "page": 163,
+     "text": "እነዚህ ደቂቅ እርባታዎች በቅኔ ውስጥ የቅኔ ባለቤት፣ የአገባብ ባለቤት፣ ተሳቢ እና ዘርፍ እየሆኑ እና አገባብ እያወጡ ያገለግላሉ፡፡"
+    },
+    {
+     "type": "text",
+     "en": "So each kind is drilled in five roles: the subject of the line (የቅኔ ባለቤት), the object (ተሳቢ), the possessor in a construct pair (ዘርፍ), the noun a particle governs (የአገባብ ባለቤት), and 'bringing out an አገባብ' (አገባብ ሲያወጣ). The last is the new idea: the noun stands in the object form (ending in ግዕዝ, e.g. መቅደሰ) with no particle written, yet the sense needs one. The parse then says which hidden particle it 'brings out': ማድረጊያ /በ/ or (ምስጢር) አቀባይ /ለ/.",
+     "ti": "ስለዚ ነፍሲ ወከፍ ዓይነት ብሓሙሽተ ሙያ ይለማመድ፦ ባለቤት ቅኔ፣ ተሳቢ፣ ዘርፍ፣ ባለቤት ኣገባብ፣ ከምኡ'ውን 'ኣገባብ ምውጻእ'። እቲ ሓድሽ ሓሳብ እቲ ናይ መወዳእታ እዩ፦ እቲ ስም ብመልክዕ ተሳቢ (ብግዕዝ ዝውዳእ፣ ንኣብነት መቅደሰ) ይመጽእ፣ ኣገባብ ኣይተጻሕፈን፣ ትርጉሙ ግን ኣገባብ የድልዮ። ሽዑ እቲ ምፍታሕ ኣየናይ ዝተሓብአ ኣገባብ ከም ዘውጽእ ይነግር፦ ማድረጊያ /በ/ ወይ (ምስጢር) አቀባይ /ለ/።",
+     "am": "ስለዚህ እያንዳንዱ ዓይነት በአምስት ሙያ ይለመዳል፤ የቅኔ ባለቤት፣ ተሳቢ፣ ዘርፍ፣ የአገባብ ባለቤት እና 'አገባብ ማውጣት'። አዲሱ ሐሳብ የመጨረሻው ነው፤ ስሙ በተሳቢ መልክ (በግዕዝ የሚጨርስ፣ ለምሳሌ መቅደሰ) ይመጣል፣ አገባብ አልተጻፈም፣ ትርጉሙ ግን አገባብ ይፈልጋል። ያን ጊዜ ፍቺው የትኛውን የተሰወረ አገባብ እንደሚያወጣ ይናገራል፤ ማድረጊያ /በ/ ወይም (ምስጢር) አቀባይ /ለ/።"
+    },
+    {
+     "type": "note",
+     "en": "The lesson's own book lists four ምእላድ letters (መ, ተ, ነ, አ) and says ሳቢ ዘር comes only from the ቀተለ and ጥሕረ families. ቅኔ ቍንቍኔ defines ምእላድ just as 'an added letter at the end', and defines ሳቢ ዘር by shape (next-to-last in ግዕዝ, ending ት), listing words such as ሢመት and ቁመት. The two descriptions fit together; ቅኔ ቍንቍኔ simply gives the shape a learner can spot.",
+     "ti": "እቲ ናይ ትምህርቲ መጽሓፍ ኣርባዕተ ፊደላት ምእላድ (መ፣ ተ፣ ነ፣ አ) ይዝርዝር፣ ሳቢ ዘር ድማ ካብ ስድራ ቀተለን ጥሕረን ጥራይ ይወጽእ ይብል። ቅኔ ቍንቍኔ ግን ምእላድ 'ኣብ መወዳእታ ዝውሰኽ ፊደል' ጥራይ ትብሎ፣ ሳቢ ዘር ድማ ብቕርጹ (ቅድሚ መወዳእታ ግዕዝ፣ ብት ዝውዳእ) ትገልጾ፣ ከም ሢመትን ቁመትን ዝኣመሰሉ ቃላት ድማ ትህብ። ክልቲኡ ይሰማማዕ፤ ቅኔ ቍንቍኔ እቲ ተማሃራይ ብቐሊሉ ዘለልዮ ቅርጺ ትህብ።",
+     "am": "የትምህርቱ መጽሐፍ አራት የምእላድ ፊደላትን (መ፣ ተ፣ ነ፣ አ) ይዘረዝራል፤ ሳቢ ዘርም ከቀተለና ከጥሕረ ቤተሰብ ብቻ ይወጣል ይላል። ቅኔ ቍንቍኔ ግን ምእላድን 'በመጨረሻ የሚጨመር ፊደል' ብቻ ይለዋል፤ ሳቢ ዘርንም በቅርጹ (ከመጨረሻው በፊት ግዕዝ፣ በት የሚጨርስ) ይገልጸዋል፤ እንደ ሢመትና ቁመት ያሉ ቃላትንም ይሰጣል። ሁለቱ ይስማማሉ፤ ቅኔ ቍንቍኔ ተማሪው በቀላሉ የሚለየውን ቅርጽ ይሰጣል።"
+    },
+    {
+     "type": "examples",
+     "page": 164,
+     "items": [
+      {
+       "printed": "ኦ! ብእሲት ትግኂ ግብረ",
+       "page": 164,
+       "am": "ሴት ሆይ ለሥራ ትጊ፡፡",
+       "en": "Woman, be diligent for work. Parse: ኦ: ቅጽል of ብእሲት · ብእሲት: subject · ትግኂ: ማሰሪያ አንቀጽ · ግብር (a plain ዘር) in the form ግብረ: 'brings out' a hidden ምስጢር አቀባይ (ለ), hence 'for work'."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qq-baed-meilad-muya",
+   "after": "qq-deqiq-irbata",
+   "title": "ባዕድ ዘር ና ምእላድ በቅኔ",
+   "name": {
+    "en": "ባዕድ ዘር, ምእላድ and ባዕድ ከምእላድ at work in a line",
+    "ti": "ባዕድ ዘር፣ ምእላድን ባዕድ ከምእላድን ኣብ ቅኔ",
+    "am": "ባዕድ ዘር፣ ምእላድና ባዕድ ከምእላድ በቅኔ ውስጥ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The book's sentences use one word for each kind, so you can watch the same word change role: መቅደስ (ባዕድ ዘር), ሀብት (ምእላድ) and መሥገርት 'snare' (ባዕድ ከምእላድ: መ in front, ት at the end). Watch two particles: በ, whose ፍቹ is በቁም ቀሪ (read as በ) and whose ሙያ is ማድረጊያ; and ውስተ, ፍቹ ውስጥ, also ማድረጊያ. The noun after either is 'the owner of the ማድረጊያ'.",
+     "ti": "እቲ መጽሓፍ ንነፍሲ ወከፍ ዓይነት ሓደ ቃል ይጥቀም፣ ስለዚ ሓደ ቃል ሙያኡ ክቕይር ትርኢ፦ መቅደስ (ባዕድ ዘር)፣ ሀብት (ምእላድ)፣ መሥገርት 'መፈንጠራ' (ባዕድ ከምእላድ፦ ኣብ ቅድሚኡ መ፣ ኣብ መወዳእታ ት)። ክልተ ኣገባብ ተኸታተል፦ በ (ፍቹ በቁም ቀሪ፣ ሙያኡ ማድረጊያ)፣ ውስተ (ፍቹ ውስጥ፣ ንሱ'ውን ማድረጊያ)። ድሕሪኦም ዝመጽእ ስም 'ባለቤት ማድረጊያ' ይበሃል።",
+     "am": "መጽሐፉ ለእያንዳንዱ ዓይነት አንድ ቃል ይጠቀማል፤ ስለዚህ አንድ ቃል ሙያውን ሲቀይር ታያለህ፤ መቅደስ (ባዕድ ዘር)፣ ሀብት (ምእላድ)፣ መሥገርት 'ወጥመድ' (ባዕድ ከምእላድ፤ ከፊቱ መ፣ በመጨረሻው ት)። ሁለት አገባቦችን ተከታተል፤ በ (ፍቹ በቁም ቀሪ፣ ሙያው ማድረጊያ) እና ውስተ (ፍቹ ውስጥ፣ እርሱም ማድረጊያ)። ከእነርሱ በኋላ የሚመጣው ስም 'የማድረጊያ ባለቤት' ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 165,
+     "items": [
+      {
+       "printed": "ካህነ መቅደስ ባረከ",
+       "page": 165,
+       "am": "የመቅደሱ ካህን ባረከ፡፡",
+       "en": "The priest of the sanctuary blessed. Parse: ካህን: subject · መቅደስ: ዘርፍ of ካህን (ካህን takes ግዕዝ, ካህነ, as the head of the pair) · ባረከ: ማሰሪያ አንቀጽ."
+      },
+      {
+       "printed": "ካህን ኀደረ መቅደሰ",
+       "page": 165,
+       "am": "ካህን በመቅደስ አደረ፡፡",
+       "en": "The priest spent the night in the sanctuary. Parse: ካህን: subject · ኀደረ: ማሰሪያ አንቀጽ · መቅደሰ: brings out a hidden ማድረጊያ (በ), hence 'in the sanctuary'."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 166,
+     "items": [
+      {
+       "printed": "መምህር ነበረ ውስተ መቅደስ",
+       "page": 166,
+       "am": "መምህር መቅደስ ውስጥ ተቀመጠ፡፡",
+       "en": "The teacher sat in the sanctuary. Parse: መምህር: subject · ነበረ: ማሰሪያ አንቀጽ · ውስተ: ፍቹ ውስጥ, ሙያው ማድረጊያ · መቅደስ: owner of the ማድረጊያ (of ውስተ)."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 167,
+     "items": [
+      {
+       "printed": "ተምህረ ሀብተ",
+       "page": 167,
+       "am": "ለሀብት ተማረ፡፡",
+       "en": "He studied for wealth. Parse: ተምህረ: ማሰሪያ አንቀጽ · ሀብተ: brings out a hidden አቀባይ (ለ). Compare ካህን ኀደረ መቅደሰ: the same object form hides በ there and ለ here; the verb's sense decides."
+      },
+      {
+       "printed": "በመሥገርት ተእኅዘ",
+       "page": 167,
+       "am": "በወጥመድ ተያዘ።",
+       "en": "He was caught in a snare. Parse: በ: ፍቹ በቁም ቀሪ, ሙያው ማድረጊያ · መሥገርት: owner of the ማድረጊያ (of በ) · ተእኅዘ: ማሰሪያ አንቀጽ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 168,
+     "items": [
+      {
+       "printed": "ተበትከ ሀብለ መሥገርት",
+       "page": 168,
+       "am": "የወጥመድ ሀብል /ገመድ/ ተቆረጠ፡",
+       "en": "The cord of the snare was cut. Parse: ተበትከ: ማሰሪያ አንቀጽ · ሀብል: subject (of ተበትከ) · መሥገርት: ዘርፍ of ሀብል."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Ask your teacher: in ተምህረ ሀብተ and ካህን ኀደረ መቅደሰ nothing is written but the ግዕዝ ending, yet one is read with ለ and the other with በ. How does the ቅኔ school decide which particle a bare object form 'brings out'?",
+     "ti": "ንመምህርካ ሕተቶ፦ ኣብ 'ተምህረ ሀብተ'ን 'ካህን ኀደረ መቅደሰ'ን ብዘይካ እቲ ግዕዝ መወዳእታ ዝተጻሕፈ የለን፣ ሓደ ግን ብለ፣ እቲ ካልእ ድማ ብበ ይንበብ። ኣብ ቤት ቅኔ ሓደ ጥራዩ ዘሎ ተሳቢ ኣየናይ ኣገባብ ከም ዘውጽእ ብኸመይ ይፍለጥ?",
+     "am": "መምህርህን ጠይቅ፦ በ'ተምህረ ሀብተ'ና በ'ካህን ኀደረ መቅደሰ' ከግዕዙ መጨረሻ በቀር የተጻፈ የለም፤ አንዱ ግን በለ፣ ሌላው በበ ይነበባል። በቅኔ ቤት ብቻውን ያለ ተሳቢ የትኛውን አገባብ እንደሚያወጣ እንዴት ይታወቃል?",
+     "ask": true
+    }
+   ]
+  },
+  {
+   "id": "qq-sabi-tire-muya",
+   "after": "qq-baed-meilad-muya",
+   "title": "ሳቢ ዘር ና ጥሬ በቅኔ",
+   "name": {
+    "en": "ሳቢ ዘር and the ጥሬ forms at work in a line",
+    "ti": "ሳቢ ዘርን ጥሬታትን ኣብ ቅኔ",
+    "am": "ሳቢ ዘርና ጥሬዎች በቅኔ ውስጥ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The three ጥሬ kinds are new to this lesson. A ጥሬ ዘር ends in ኃምስ (ቅዳሴ, ውዳሴ, ዝማሬ), ራብዕ (ፍስሓ, መከራ) or ሳብዕ (ከበሮ). Put መ in front and you get a ባዕድ ጥሬ: from ሰንቀወ 'he struck (the strings)' comes መሰንቆ 'lyre'. Add ending letters and turn the last one to ራብዕ and you get a ጥሬ ምእላድ: ቅድስና, ድንግልና, ትሕትና. Here ለ shows two readings: ፍቹ በቁም ቀሪ with ሙያ ምስጢር አቀባይ ('for, to'), and ፍቹ ን with ሙያ ተጠቃሽ, where ለ just marks the object of the verb.",
+     "ti": "እተን ሰለስተ ዓይነት ጥሬ ኣብዚ ትምህርቲ ሓደስቲ እየን። ጥሬ ዘር ብኃምስ (ቅዳሴ፣ ውዳሴ፣ ዝማሬ)፣ ብራብዕ (ፍስሓ፣ መከራ) ወይ ብሳብዕ (ከበሮ) ይውዳእ። ኣብ ቅድሚኡ መ እንተ ወሲኽካ ባዕድ ጥሬ ይኸውን፦ ካብ ሰንቀወ 'ሃረመ (ኣውታር)' መሰንቆ ይወጽእ። ኣብ መወዳእታ ፊደላት ወሲኽካ ነታ ናይ መወዳእታ ናብ ራብዕ እንተ ቀየርካያ ጥሬ ምእላድ ይኸውን፦ ቅድስና፣ ድንግልና፣ ትሕትና። ኣብዚ ለ ክልተ ንባብ ተርኢ፦ ፍቹ በቁም ቀሪ፣ ሙያ ምስጢር አቀባይ ('ን…፣ ናብ')፤ ፍቹ ን፣ ሙያ ተጠቃሽ፣ ሽዑ ለ ነቲ ተሳቢ ግሲ ጥራይ ተመልክት።",
+     "am": "ሦስቱ የጥሬ ዓይነቶች ለዚህ ትምህርት አዲሶች ናቸው። ጥሬ ዘር በኃምስ (ቅዳሴ፣ ውዳሴ፣ ዝማሬ)፣ በራብዕ (ፍስሓ፣ መከራ) ወይም በሳብዕ (ከበሮ) ይጨርሳል። ከፊቱ መ ብትጨምር ባዕድ ጥሬ ይሆናል፤ ከሰንቀወ 'መታ (ክሩን)' መሰንቆ ይወጣል። በመጨረሻው ፊደላትን ጨምረህ የመጨረሻዋን ራብዕ ብታደርጋት ጥሬ ምእላድ ይሆናል፤ ቅድስና፣ ድንግልና፣ ትሕትና። እዚህ ለ ሁለት ፍቺ ታሳያለች፤ ፍቹ በቁም ቀሪ፣ ሙያው ምስጢር አቀባይ ('ለ…')፤ እና ፍቹ ን፣ ሙያው ተጠቃሽ፣ ያን ጊዜ ለ የግሱን ተሳቢ ብቻ ታመለክታለች።"
+    },
+    {
+     "type": "examples",
+     "page": 169,
+     "items": [
+      {
+       "printed": "ለእምረት ተፈጥረ",
+       "page": 169,
+       "am": "ለዕውቀት ተፈጠረ።",
+       "en": "He was created for knowledge. Parse: ለ: ፍቹ በቁም ቀሪ, ሙያው ምስጢር አቀባይ · እምረት (ሳቢ ዘር): owner of the አቀባይ (of ለ) · ተፈጥረ: ማሰሪያ አንቀጽ."
+      },
+      {
+       "printed": "ተኀጥአ ብእሴ እምረት",
+       "page": 169,
+       "am": "የዕውቀት ሰው ታጣ፡፡",
+       "en": "A man of knowledge was not to be found. Parse: ተኀጥአ: ማሰሪያ አንቀጽ · ብእሲ: subject (of ተኀጥአ), as head of the pair it takes ብእሴ · እምረት: ዘርፍ of ብእሲ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 170,
+     "items": [
+      {
+       "printed": "መላእክት ተንሥኡ ለቅዳሴ",
+       "page": 170,
+       "am": "መላእክት ለቅዳሴ ተነሡ፡፡",
+       "en": "The angels rose for the ቅዳሴ. Parse: መላእክት: subject (of ተንሥኡ) · ለ: ፍቹ በቁም ቀሪ, ሙያው ምሥጢር አቀባይ · ቅዳሴ (ጥሬ ዘር): owner of the ምሥጢር አቀባይ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 171,
+     "items": [
+      {
+       "printed": "መላእክት ተንሥኡ ቅዳሴ",
+       "page": 171,
+       "am": "መላእክት ለቅዳሴ ተነሡ፡፡",
+       "en": "The same sense with no ለ written: ቅዳሴ brings out a hidden አቀባይ (ለ). Set beside the line above, it shows that 'bringing out an አገባብ' means the particle is understood, not lost. Since ቅዳሴ ends in ኃምስ, the object form looks the same as the plain form."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 173,
+     "items": [
+      {
+       "printed": "ቅዱሳን ይትሜነይዋ ለቅድስና",
+       "page": 173,
+       "am": "ቅዱሳን ቅድስናን ይመኟታል።",
+       "en": "The saints long for holiness. Parse: ቅዱሳን: subject · ይትሜነይዋ: ማሰሪያ አንቀጽ · ለ: ፍቹ ን, ሙያው ተጠቃሽ (pointing to ይትሜነይዋ) · ቅድስና (ጥሬ ምእላድ): owner of the ተጠቃሽ (ለ). The Amharic has -ን, not ለ."
+      },
+      {
+       "printed": "መነኰሳት ይሄልዉ ቅድስና",
+       "page": 173,
+       "am": "መነኰሳት በቅድስና ይኖራሉ፡፡",
+       "en": "Monks live in holiness. Parse: መነኰሳት: subject · ይሄልዉ: ማሰሪያ አንቀጽ · ቅድስና: brings out a hidden ማድረጊያ (በ)."
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "en": "The book's ባዕድ ጥሬ examples (p. 171–172) build lines on ስንቃዊ 'lyre-player' and መሰንቆ, e.g. ስንቃዊ ተዐውቀ መሰንቆ 'the player became known by the lyre', where መሰንቆ brings out a hidden ማድረጊያ (በ). They are not quoted here because the scanned text does not match the page.",
+     "ti": "ናይቲ መጽሓፍ ኣብነታት ባዕድ ጥሬ (ገጽ 171–172) ኣብ ስንቃዊ 'ሃራሚ መሰንቆ'ን መሰንቆን እዮም ዝተሃንጹ፣ ንኣብነት 'ስንቃዊ ተዐውቀ መሰንቆ' (እቲ ሃራሚ ብመሰንቆ ተፈልጠ)፣ ኣብኡ መሰንቆ ዝተሓብአ ማድረጊያ (በ) የውጽእ። እቲ ዝተቓንየ ጽሑፍ ምስቲ ገጽ ስለ ዘይሰማማዕ ኣብዚ ኣይተጠቕሱን።",
+     "am": "የመጽሐፉ የባዕድ ጥሬ ምሳሌዎች (ገጽ 171–172) በስንቃዊ 'መሰንቆ መቺ'ና በመሰንቆ ላይ የተሠሩ ናቸው፤ ለምሳሌ 'ስንቃዊ ተዐውቀ መሰንቆ' (መቺው በመሰንቆ ታወቀ)፣ በዚያ መሰንቆ የተሰወረ ማድረጊያ (በ) ያወጣል። የተቃኘው ጽሑፍ ከገጹ ጋር ስለማይስማማ እዚህ አልተጠቀሱም።"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "qq-baed-zer-1: p171–172 ባዕድ ጥሬ examples: the image reads ስንቃዊ, the OCR has ሰንቃዊ in places (p171 ለ, p172 ሠ, parse lines); the book itself mixes ሰንቃዊ/ስንቃዊ. Not quoted; which spelling is intended?",
+  "qq-baed-zer-2: p172 parse of ሰንቃዊ ተዐውቀ በመሰንቆ gives ሰንቀወ as the ማሰሪያ አንቀጽ though the verb is ተዐውቀ; looks like a slip.",
+  "qq-baed-zer-3: p173 first ጥሬ ምእላድ example (ቅድስና መሠረት ውእቱ ለኵሉ ሰብእ): OCR puts its Amharic on a separate line and spells ሰብእ/ለኩሉ differently from the image; not quoted.",
+  "qq-baed-zer-4: ጉልት is listed as the 9th ደቂቅ እርባታ on p163 but not explained in pp163–174; is it treated elsewhere?",
+  "qq-baed-zer-5: ቅኔ ቍንቍኔ's ሳቢ ዘር list includes ሢመት, ቁመት; does this fit the lesson book's 'only ቀተለ and ጥሕረ (and their ሠራዊት)'?"
+ ]
+}

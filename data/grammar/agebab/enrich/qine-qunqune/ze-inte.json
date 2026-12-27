@@ -1,0 +1,236 @@
+{
+ "lesson": "ze-inte",
+ "sections": [
+  {
+   "id": "qq-ze-qitsil",
+   "after": "ze-qitsil",
+   "title": "ዘ፣ እንተ፣ እለ፣ ኀበ ቅጽል",
+   "name": {
+    "en": "Four relatives that describe: how ቅኔ ቍንቍኔ parses them",
+    "ti": "ኣርባዕተ ዝገልጹ ኣገባባት፡ ቅኔ ቍንቍኔ ከመይ ይፈትሖም",
+    "am": "የሚገልጹ አራት አገባባት፡ ቅኔ ቍንቍኔ እንዴት ይፈታቸዋል"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ puts ዘ, እንተ, እለ and ኀበ in one group: each is read የ (ፍቹ) and its role is ቅጽል (ሙያው). Its parse always adds two things. First, whose ቅጽል it is: 'its ቅጽል-ness is for the word X' (ቅጽልነቱ X ላለው). Second, the verb right after the relative is 'kept from binding' by it (እንዳያስር ዘ ይጠብቀዋል): that verb belongs to the describing clause, so it is not the main verb (ማሰሪያ አንቀጽ) of the line. To find the main verb, skip the verb the relative holds.",
+     "ti": "ቅኔ ቍንቍኔ ንዘ፣ እንተ፣ እለን ኀበን ኣብ ሓደ ጉጅለ የእትዎም፤ ነፍሲ ወከፎም የ ተባሂሉ ይንበብ (ፍቹ)፣ ሙያኡ ድማ ቅጽል እዩ። ኣብ ምፍታሕ ክልተ ነገር ኩሉ ግዜ ይውስኽ። ቀዳማይ፡ ናይ መን ቅጽል ምዃኑ (ቅጽልነቱ X ላለው)። ካልኣይ፡ እቲ ብቐጥታ ድሕሪኡ ዘሎ ግሲ ከይኣስር ይሕሎ (እንዳያስር ዘ ይጠብቀዋል)፤ እቲ ግሲ ናይቲ ዝገልጽ ሓረግ ስለ ዝኾነ ማሰሪያ አንቀጽ ናይቲ መስመር ኣይኮነን። ነቲ ቀንዲ ግሲ ንምርካብ፣ እቲ ኣገባብ ሒዝዎ ዘሎ ግሲ ሕለፎ።",
+     "am": "ቅኔ ቍንቍኔ ዘ፣ እንተ፣ እለና ኀበን በአንድ ወገን ያስቀምጣቸዋል፤ እያንዳንዳቸው የ ተብለው ይፈታሉ (ፍቹ)፣ ሙያቸውም ቅጽል ነው። ሲፈታ ሁልጊዜ ሁለት ነገር ይጨምራል። አንደኛ፡ የማን ቅጽል እንደሆነ (ቅጽልነቱ X ላለው)። ሁለተኛ፡ ከኋላው ያለውን ግስ እንዳያስር ይጠብቀዋል (እንዳያስር ዘ ይጠብቀዋል)፤ ያ ግስ የገላጩ ሐረግ ስለሆነ የመስመሩ ማሰሪያ አንቀጽ አይደለም። ዋናውን ግስ ለማግኘት አገባቡ የያዘውን ግስ እለፈው።"
+    },
+    {
+     "type": "examples",
+     "page": 110,
+     "items": [
+      {
+       "printed": "አዳም ዘተፈጥረ እምድር ወደቀ",
+       "page": 110,
+       "en": "Adam, who was created from the earth, fell. Parse: ዘ: ፍቹ የ, ሙያው ቅጽል (for አዳም) · ተፈጥረ: kept by ዘ from binding · ወድቀ: the main verb (ማሰሪያ አንቀጽ).",
+       "am": "ከምድር የተፈጠረ አዳም ወደቀ፡፡"
+      },
+      {
+       "printed": "ነግሠ ሰሎሞን እንተ ከብረ",
+       "page": 110,
+       "en": "Solomon, who was honoured, reigned. Parse: እንተ: ፍቹ የ, ሙያው ቅጽል (for ሰሎሞን) · ከብረ: kept by እንተ · ነግሠ: main verb. Note that እንተ here describes a man.",
+       "am": "የከበረ ሰሎሞን ነገሠ፡፡"
+      },
+      {
+       "printed": "እለ ቀደሙነ ነቢያት ተነበዩ ትንቢተ",
+       "page": 110,
+       "en": "The prophets who were before us prophesied. Parse: እለ: ፍቹ የ, ሙያው ቅጽል (for ነቢያት) · ቀደሙነ: kept by እለ · ተነበዩ: main verb. Here the relative stands first, before its noun.",
+       "am": "ከእኛ በፊት የነበሩ ነቢያት ትንቢትን ተናገሩ።"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 159,
+     "items": [
+      {
+       "printed": "በነቢያት ዘተነግረ ትንቢት ተፈጸመ",
+       "page": 159,
+       "en": "The prophecy spoken by the prophets was fulfilled. Parse: በ: ፍቹ በቁም ቀሪ, ሙያው ማድረጊያ · ነቢያት: owner of the ማድረጊያ · ዘ: ፍቹ የ, ሙያው ቅጽል (for ትንቢት) · ተነግረ: kept by ዘ · ተፈጸመ: main verb.",
+       "am": "በነቢያት የተነገረው ትንቢት ተፈጸመ።"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "ቅኔ ቍንቍኔ (p111) also sorts the four by number and kind: ዘ describes both one and many; እንተ only one; እለ only many; ኀበ (with መንገለ) only a place, as in ውስተ መካን ኀበ ቆመ 'the place where (the Lord's foot) stood'. The lesson (p30) instead calls እንተ the feminine of ዘ that stands where ዘ stands. The two views meet in the examples: in ነግሠ ሰሎሞን እንተ ከብረ, እንተ describes a man, so this book's rule is about number, not gender.",
+     "ti": "ቅኔ ቍንቍኔ (ገጽ 111) ነዞም ኣርባዕተ ብቑጽሪ ይፈላልዮም፡ ዘ ንሓደን ንብዙሓትን ይገልጽ፤ እንተ ንሓደ ጥራይ፤ እለ ንብዙሓት ጥራይ፤ ኀበ (ምስ መንገለ) ንቦታ ጥራይ፣ ከም ውስተ መካን ኀበ ቆመ 'እቲ (እግሪ ጐይታ) ዝቖመሉ ቦታ'። እቲ ትምህርቲ (ገጽ 30) ግን እንተ ኣንስታይ ዘ እዩ፣ ኣብ ቦታ ዘ ይኣቱ ይብል። ክልቲኦም ኣብ ኣብነታት ይራኸቡ፡ ኣብ ነግሠ ሰሎሞን እንተ ከብረ እንተ ንሰብኣይ ይገልጽ፤ ስለዚ ሕጊ ናይዚ መጽሓፍ ብዛዕባ ቑጽሪ እዩ እምበር ጾታ ኣይኮነን።",
+     "am": "ቅኔ ቍንቍኔ (ገጽ 111) አራቱን በቁጥር ይለያቸዋል፡ ዘ ለአንዱም ለብዙውም ይቀጸላል፤ እንተ ለአንድ ብቻ፤ እለ ለብዙ ብቻ፤ ኀበ (ከመንገለ ጋራ) ለቦታ ብቻ፣ እንደ ውስተ መካን ኀበ ቆመ 'የ(ጌታ እግር) የቆመበት ቦታ'። ትምህርቱ (ገጽ 30) ግን እንተን የዘ አንስታይ፣ በዘ ቦታ የሚገባ ይለዋል። ሁለቱ በምሳሌዎቹ ይገናኛሉ፡ በነግሠ ሰሎሞን እንተ ከብረ እንተ ወንድን ይገልጻል፤ ስለዚህ የዚህ መጽሐፍ ሕግ ስለ ቁጥር እንጂ ስለ ጾታ አይደለም።"
+    },
+    {
+     "type": "note",
+     "en": "Ask your teacher: is እንተ only for one person or thing, of either gender, as ቅኔ ቍንቍኔ teaches, or is it the feminine of ዘ?",
+     "ti": "ንመምህርካ ሕተቶ፡ እንተ ከምቲ ቅኔ ቍንቍኔ ዝምህሮ ንሓደ ጥራይ (ተባዕታይ ይኹን ኣንስታይ) ድዩ፣ ወይስ ኣንስታይ ዘ?",
+     "am": "መምህርህን ጠይቅ፡ እንተ ቅኔ ቍንቍኔ እንደሚያስተምረው ለአንድ ብቻ (ወንድም ሴትም) ነው ወይስ የዘ አንስታይ?",
+     "ask": true
+    }
+   ]
+  },
+  {
+   "id": "qq-zerf",
+   "after": "ze-order",
+   "title": "ዘርፍ አያያዥ ና ዘርፍ ደፊ",
+   "name": {
+    "en": "Joining owner and owned: in the middle or in front",
+    "ti": "ዋናን ንብረትን ምትእስሳር፡ ኣብ ማእከል ወይ ኣብ ቅድሚት",
+    "am": "ባለቤትንና ንብረትን ማያያዝ፡ በመካከል ወይም በፊት"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "The lesson's ዘርፍ ኣያጅ and ደፊ appear here as ዘርፍ አያያዥ and ዘርፍ ደፊ, and the book gives them to four words: ዘ, እንተ, እለ and ለ, all read የ. The only difference is the place. Between the two nouns (አምላክ ዘሰማይ) it is ዘርፍ አያያዥ, 'the joiner'; at the head of the phrase (ዘሰማይ አምላክ) it is ዘርፍ ደፊ, 'the pusher', because it pushes the owned noun after the owner. Either way the parse says the phrase equals the bound pair (አምላከ ሰማይ), and the second noun is the ዘርፍ of the first.",
+     "ti": "እቲ ኣብ ትምህርቲ ዘሎ ዘርፍ ኣያጅን ደፊን ኣብዚ ዘርፍ አያያዥን ዘርፍ ደፊን ተባሂሎም ይመጹ፤ መጽሓፍ ድማ ንኣርባዕተ ቃላት ይህቦም፡ ዘ፣ እንተ፣ እለ፣ ለ፤ ኩሎም የ ተባሂሎም ይንበቡ። ፍልልዮም ቦታ ጥራይ እዩ። ኣብ መንጎ ክልተ ስማት (አምላክ ዘሰማይ) ዘርፍ አያያዥ፤ ኣብ መጀመርታ ሓረግ (ዘሰማይ አምላክ) ዘርፍ ደፊ፣ ነቲ ንብረት ድሕሪ ዋንኡ ስለ ዝደፍኦ። ብኽልቲኡ እቲ ሓረግ ምስ አምላከ ሰማይ ሓደ እዩ፤ እቲ ካልኣይ ስም ዘርፍ ናይቲ ቀዳማይ እዩ።",
+     "am": "በትምህርቱ ያለው ዘርፍ ኣያጅና ደፊ እዚህ ዘርፍ አያያዥና ዘርፍ ደፊ ተብለው ይመጣሉ፤ መጽሐፉ ለአራት ቃላት ይሰጣቸዋል፡ ዘ፣ እንተ፣ እለ፣ ለ፤ ሁሉም የ ተብለው ይፈታሉ። ልዩነታቸው ቦታ ብቻ ነው። በሁለት ስሞች መካከል (አምላክ ዘሰማይ) ዘርፍ አያያዥ፤ በሐረጉ መጀመሪያ (ዘሰማይ አምላክ) ዘርፍ ደፊ፣ ንብረቱን ከባለቤቱ ኋላ ስለሚገፋው። በሁለቱም ሐረጉ ከአምላከ ሰማይ ጋራ አንድ ነው፤ ሁለተኛው ስም የመጀመሪያው ዘርፍ ነው።"
+    },
+    {
+     "type": "book",
+     "page": 136,
+     "text": "እነዚህ አገባባት በመጀመሪያ ወይም በመነሻ እየሆኑ ቃልን ከቃል ስለሚያያይዙ ዘርፍ ደፊ ይባላሉ፡፡"
+    },
+    {
+     "type": "examples",
+     "page": 134,
+     "items": [
+      {
+       "printed": "አምላክ ዘሰማይ ተሰቅለ",
+       "page": 134,
+       "en": "The God of heaven was crucified. Parse: ዘ: ፍቹ የ, ሙያው ዘርፍ አያያዥ (= አምላከ ሰማይ) · ሰማይ: ዘርፍ of አምላክ · ተሰቅለ: main verb.",
+       "am": "የሰማይ አምላክ ተሰቀለ፡፡"
+      },
+      {
+       "printed": "ጥበብ እንተ ሰሎሞን ተከሥተ",
+       "page": 134,
+       "en": "Solomon's wisdom was revealed. Parse: እንተ: ፍቹ የ, ሙያው ዘርፍ አያያዥ (= ጥበበ ሰሎሞን) · ሰሎሞን: ዘርፍ of ጥበብ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 136,
+     "items": [
+      {
+       "printed": "ዘሰማይ አምላክ ተሰቅለ",
+       "page": 136,
+       "en": "The same line with ዘ in front. Parse: ዘ: ፍቹ የ, ሙያው ዘርፍ ደፊ (= አምላከ ሰማይ) · ሰማይ: ዘርፍ of አምላክ · አምላክ: subject of ተሰቅለ.",
+       "am": "የሰማይ አምላክ ተሰቀለ፡፡"
+      },
+      {
+       "printed": "እንተ ሰሎሞን ጥበብ ተከሥተ",
+       "page": 136,
+       "en": "Solomon's wisdom was revealed. Parse: እንተ: ፍቹ የ, ሙያው ዘርፍ ደፊ (= ጥበበ ሰሎሞን)."
+      },
+      {
+       "printed": "እለ ክርስቶስ ሐዋርያት ሰበኩ ወንጌለ",
+       "page": 136,
+       "en": "Christ's apostles preached the Gospel. Parse: እለ: ፍቹ የ, ሙያው ዘርፍ ደፊ (= ሐዋርያተ ክርስቶስ) · ክርስቶስ: ዘርፍ of ሐዋርያት · ወንጌል: object of ሰበኩ. እለ goes with a plural owned noun.",
+       "am": "የክርስቶስ ሐዋርያት ወንጌልን ሰበኩ፡፡"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qq-beqi-werash",
+   "after": "ze-noun",
+   "title": "በቂ ፣ ወራሽ ፣ በር ከፋች",
+   "name": {
+    "en": "The relative that stands alone: በቂ, ወራሽ, and እንተ as በር ከፋች",
+    "ti": "በይኑ ዝቖውም ኣገባብ፡ በቂ፣ ወራሽን እንተ ከም በር ከፋችን",
+    "am": "ብቻውን የሚቆም አገባብ፡ በቂ፣ ወራሽና እንተ እንደ በር ከፋች"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "Two more names in ቅኔ ቍንቍኔ for a relative with no noun beside it. በቂ ('enough'): the relative itself brings a hidden noun (ውስጠ ታዋቂ), 'a man who', 'the one who', and fills a slot in the line: subject or object. It still keeps its verb from binding. ወራሽ ('heir'): the relative takes the place of a head noun in a bound pair and inherits its meaning; ዘዳዊት stands for ወልደ ዳዊት 'David's son', እንተ ሥላሴ for ምሥጢረ ሥላሴ. The book says ዘ, እንተ and እለ inherit only before a noun, and keeps its number rule: ዘ one or many, እንተ one, እለ many.",
+     "ti": "ቅኔ ቍንቍኔ ንኣገባብ ብዘይ ስም ጐኒ ክልተ ካልእ ስማት ይህቦ። በቂ፡ እቲ ኣገባብ ባዕሉ ዝተሓብአ ስም የምጽእ (ውስጠ ታዋቂ)፣ 'ሰብ ዝ-'፣ 'እቲ ዝ-'፣ ኣብቲ መስመር ድማ ቦታ ባለቤት ወይ ተሳቢ ይሕዝ። ሕጂ'ውን ነቲ ግሲኡ ከይኣስር ይሕሎ። ወራሽ፡ እቲ ኣገባብ ኣብ ተናባቢ ቦታ ናይቲ ቀንዲ ስም ወሪሱ ትርጉሙ ይወስድ፤ ዘዳዊት ኣብ ክንዲ ወልደ ዳዊት፣ እንተ ሥላሴ ኣብ ክንዲ ምሥጢረ ሥላሴ። መጽሓፍ ዘ፣ እንተ፣ እለ ምስ ስም ጥራይ ይወርሱ ይብል፣ ሕጊ ቑጽሪ'ውን ይሕሉ፡ ዘ ንሓደን ብዙሓትን፣ እንተ ንሓደ፣ እለ ንብዙሓት።",
+     "am": "ቅኔ ቍንቍኔ ከጎኑ ስም ለሌለው አገባብ ሁለት ሌሎች ስሞች ይሰጣል። በቂ፡ አገባቡ ራሱ የተሰወረ ስም ያመጣል (ውስጠ ታዋቂ)፣ 'የሚ- ሰው'፣ 'የ-ው'፣ በመስመሩም የባለቤትን ወይም የተሳቢን ቦታ ይይዛል። አሁንም ግሱን እንዳያስር ይጠብቀዋል። ወራሽ፡ አገባቡ በተናባቢ ውስጥ የዋናውን ስም ቦታ ወርሶ ትርጉሙን ይወስዳል፤ ዘዳዊት በወልደ ዳዊት ፋንታ፣ እንተ ሥላሴ በምሥጢረ ሥላሴ ፋንታ። መጽሐፉ ዘ፣ እንተ፣ እለ የሚወርሱት ከስም ጋራ ብቻ ነው ይላል፤ የቁጥሩንም ሕግ ይጠብቃል፡ ዘ ለአንድም ለብዙም፣ እንተ ለአንድ፣ እለ ለብዙ።"
+    },
+    {
+     "type": "examples",
+     "page": 131,
+     "items": [
+      {
+       "printed": "መሰለ ዮሴፍ ዘያውዕያ ለግብፅ",
+       "page": 131,
+       "en": "Joseph looked like a man who would burn Egypt. Parse: ዘ: ፍቹ የ, ሙያው በቂ; as በቂ it is the object of መሰለ and brings 'a man' unwritten · ያውዕያ: kept by ዘ · ለ: ፍቹ ን, ሙያው ተጠቃሽ (for ያውዕያ) · ግብፅ: owner of the ተጠቃሽ.",
+       "am": "ዮሴፍ ግብፅን የሚያቃጥላት ሰው መሰለ፡፡"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 132,
+     "items": [
+      {
+       "printed": "እንተ ሰበክዎ ነቢያት እማርያም ተወልደ",
+       "page": 132,
+       "en": "He whom the prophets preached (Christ) was born of Mary. Parse: እንተ: በቂ, subject of ተወልደ; it brings 'Christ' unwritten · ሰበክዎ: kept by እንተ · እም: ፍቹ ከ, ሙያው መነሻ · ማርያም: owner of the መነሻ."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 133,
+     "items": [
+      {
+       "printed": "መንግሥቶ ወረሰ ዘዳዊት",
+       "page": 133,
+       "en": "David's son inherited his kingdom. Parse: ዘ: ወራሽ, subject of ወረሰ · ዳዊት: ዘርፍ of ዘ (= ወልደ ዳዊት).",
+       "am": "የዳዊት ልጅ መንግሥቱን ወረሰ።"
+      },
+      {
+       "printed": "ዘሚካኤል ተዐውቀ",
+       "page": 133,
+       "en": "Michael's son became known. Parse: ዘ: ወራሽ, subject of ተዐውቀ; what it inherited is ወልደ · ሚካኤል: ዘርፍ of ዘ.",
+       "am": "የሚካኤል ልጅ ታወቀ፡፡"
+      },
+      {
+       "printed": "እንተ ሥላሴ ኅቡእ ውእቱ",
+       "page": 133,
+       "en": "The mystery of the Trinity is hidden. Parse: እንተ: ወራሽ, subject of ውእቱ; it inherited ምሥጢር (= ምሥጢረ ሥላሴ) · ሥላሴ: ዘርፍ of እንተ · ኅቡእ: object of ውእቱ.",
+       "am": "የሥላሴ ምስጢር ረቂቅ /ሥውር ነው፡፡"
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "page": 134,
+     "items": [
+      {
+       "printed": "እለ ነቢያት ተነበዩ ትንቢተ ነቢያት",
+       "page": 134,
+       "en": "The sons of the prophets spoke the prophets' prophecy. Parse: እለ: ወራሽ, subject of ተነበዩ; it inherited ውሉድ 'sons' · the first ነቢያት: ዘርፍ of እለ · ትንቢት: object · the second ነቢያት: ዘርፍ of ትንቢት.",
+       "am": "የነቢያት ልጆች የነቢያትን ትንቢት ተናገሩ፡፡"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "The lesson's ስም ተወራሽ (ዘፈረስ 'horseman', ዘከርሥ 'glutton') is close to this book's ወራሽ, but the lesson reads the inherited noun loosely, 'the one of', while ቅኔ ቍንቍኔ names the very word inherited (ወልደ, ምሥጢር, ውሉድ). The lesson's በር ከፋች is ዘ after እም; this book's first example of በር ከፋች is እንተ: in ከመ እንተ መብረቅ 'like lightning' (p108), ከመ is the ማንጸሪያ read እንደ, and እንተ stands between it and the noun without being read, opening the way for ከመ.",
+     "ti": "ስም ተወራሽ ናይ ትምህርቲ (ዘፈረስ 'ፈረሰኛ'፣ ዘከርሥ 'ሆዳም') ምስ ወራሽ ናይዚ መጽሓፍ ይቀራረብ፤ ግን እቲ ትምህርቲ ነቲ ዝተወርሰ ስም ብሓፈሻ 'ናይ-' ኢሉ ይንበቦ፣ ቅኔ ቍንቍኔ ግን ነቲ ዝተወርሰ ቃል ብስሙ ይጠቕሶ (ወልደ፣ ምሥጢር፣ ውሉድ)። በር ከፋች ናይ ትምህርቲ ድሕሪ እም ዘሎ ዘ እዩ፤ ናይዚ መጽሓፍ ቀዳማይ ኣብነት ግን እንተ እዩ፡ ኣብ ከመ እንተ መብረቅ 'ከም በርቂ' (ገጽ 108) ከመ እንደ ተባሂሉ ዝንበብ ማንጸሪያ እዩ፤ እንተ ድማ ከይተተርጐመ ኣብ መንጎኡን ኣብ መንጎ ስምን ይቖውም፣ ንከመ መገዲ ይኸፍት።",
+     "am": "የትምህርቱ ስም ተወራሽ (ዘፈረስ 'ፈረሰኛ'፣ ዘከርሥ 'ሆዳም') ከዚህ መጽሐፍ ወራሽ ጋራ ይቀራረባል፤ ትምህርቱ ግን የተወረሰውን ስም በጥቅሉ 'የ-' ብሎ ይፈታዋል፣ ቅኔ ቍንቍኔ ግን የተወረሰውን ቃል በስሙ ይጠራዋል (ወልደ፣ ምሥጢር፣ ውሉድ)። የትምህርቱ በር ከፋች ከእም በኋላ ያለ ዘ ነው፤ የዚህ መጽሐፍ የመጀመሪያው ምሳሌ ግን እንተ ነው፡ በከመ እንተ መብረቅ 'እንደ መብረቅ' (ገጽ 108) ከመ እንደ ተብሎ የሚፈታ ማንጸሪያ ነው፤ እንተ ሳይተረጐም በእርሱና በስሙ መካከል ይቆማል፣ ለከመ መንገድ ይጠርጋል።"
+    },
+    {
+     "type": "examples",
+     "page": 108,
+     "items": [
+      {
+       "printed": "ከመ እንተ መብረቅ",
+       "page": 108,
+       "en": "Like lightning. Parse: ከመ: ፍቹ እንደ, ሙያው ማንጸሪያ · እንተ: በር ከፋች (left unread) · መብረቅ: owner of the ማንጸሪያ.",
+       "am": "እንደ መብረቅ"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "qq-ze-inte-1: p111 note on number (ዘ sg+pl, እንተ sg only, እለ pl only, ኀበ/መንገለ place only) is OCR-garbled (ዝግ, ሉብዙ); taught in my own words, not quoted. It differs from the lesson (p30: እንተ = feminine of ዘ). Which view should the app lead with?",
+  "qq-ze-inte-2: ወራሽ (p133-134) vs the lesson's ስም ተወራሽ (p30): same role under two names, or different? I set them side by side.",
+  "qq-ze-inte-3: p132 ex.2 (OCR ሖኩነ እለ ወለድዎሙ እሕዛብ) left out: the first word and እሕዛብ/አሕዛብ are unclear in the scan; p132 ex.3 Amharic is split by a 'ሙያ፡' line, so I gave the printed line without am.",
+  "qq-ze-inte-4: p134/136 Amharic of the ጥበብ እንተ ሰሎሞን lines left out: OCR የስሎሞን and a single ፡ could not be confirmed at scan resolution."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "lesson": "inze-kama",
+ "sections": [
+  {
+   "id": "qq-isme-muya",
+   "after": "isme",
+   "title": "እስመ፡ አስረጂ ወማሰሪያ አጋዥ",
+   "name": {
+    "en": "እስመ in ቅኔ ቍንቍኔ: አስረጂ and ማሰሪያ አጋዥ",
+    "ti": "እስመ ኣብ ቅኔ ቍንቍኔ፡ አስረጂን ማሰሪያ አጋዥን",
+    "am": "እስመ በቅኔ ቍንቍኔ፡ አስረጂና ማሰሪያ አጋዥ"
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "en": "ቅኔ ቍንቍኔ names the ሙያ of the reason-giving እስመ: it is an አስረጂ, the word that brings proof, and the book says for which verb it gives the proof. It counts እስመ among the great (ዐበይት) አገባባት: it falls on the verb after it and keeps it from closing the sentence, so that verb cannot be the ማሰሪያ. The noun inside its clause is called 'owner of the አስረጂ' (የአስረጂ ባለቤት).",
+     "ti": "ቅኔ ቍንቍኔ ነቲ ምኽንያት ዝህብ እስመ ሙያኡ ይሰምዮ፤ አስረጂ እዩ፣ ማለት ምስክር ዘምጽእ ቃል፣ ንዝኾነ ግሲ ድማ ምስክር ከም ዝህብ ይነግር። እስመ ካብ ዐበይት አገባባት ይቖጽሮ፤ ኣብቲ ዝስዕቦ ግሲ ወዲቑ ነቲ ሓረግ ከይዓጾ ይሕልዎ፣ ስለዚ እቲ ግሲ ማሰሪያ ክኸውን ኣይክእልን። ኣብ ውሽጢ ሓረጉ ዘሎ ስም 'የአስረጂ ባለቤት' ይበሃል።",
+     "am": "ቅኔ ቍንቍኔ ምክንያት የሚሰጠውን እስመ ሙያውን ይሰይመዋል፤ አስረጂ ነው፣ ማስረጃ የሚያመጣ ቃል፤ ለየትኛው ግስ እንደሚያስረዳም ይናገራል። እስመን ከዐበይት አገባባት ይቆጥረዋል፤ በሚከተለው ግስ ላይ ወድቆ ዓረፍተ ነገሩን እንዳይዘጋ ይጠብቀዋል፣ ስለዚህ ያ ግስ ማሰሪያ መሆን አይችልም። በሐረጉ ውስጥ ያለው ስም 'የአስረጂ ባለቤት' ይባላል።"
+    },
+    {
+     "type": "examples",
+     "page": 66,
+     "items": [
+      {
+       "printed": "አዳም ተኰነነ እስመ አዳም በልዐ ዕፀ በለስ፡፡",
+       "page": 66,
+       "am": "አዳም ተኮነነ፡፡ አዳም ዕፀ በለስን በልቷልና፡፡",
+       "en": "Adam was condemned, for Adam ate of the fig tree. Parse: አዳም: owner (ባለቤት) of ተኰነነ · ተኰነነ: ማሰሪያ አንቀጽ · እስመ: ፍቹ ና, ሙያው አስረጂ (for ተኰነነ) · አዳም: owner of the አስረጂ · በልዐ: kept by እስመ from closing the sentence."
+      }
+     ]
+    },
+    {
+     "type": "book",
+     "page": 66,
+     "text": "በልዐ፡ እንዳያስር እስመ ይጠብቀዋል፡፡"
+    },
+    {
+     "type": "text",
+     "en": "Later, among the አገባባት that help the closing verb (ማሰሪያ አጋዥ), the book lists እስመ again, now read ‘እኮ’. Here it does not stop the verb from closing the sentence: the verb after it stays the ማሰሪያ, and እስመ only adds the 'indeed, you know' of Amharic እኮ. The book's reason for the name: these words do not bind the verb like the great አገባባት, they help it and bring in a reading such as እኮ.",
+     "ti": "ጸኒሑ፣ ነቲ ዝዓጹ ግሲ ዝሕግዛ አገባባት (ማሰሪያ አጋዥ) ኣብ ዝዘርዝረሉ፣ እቲ መጽሓፍ እስመ ደጊሙ የምጽኦ፣ ሕጂ ‘እኮ’ ተባሂሉ ይፍታሕ። ኣብዚ ነቲ ግሲ ካብ ምዕጻው ኣይዓግቶን፤ እቲ ዝስዕቦ ግሲ ማሰሪያ ኮይኑ ይተርፍ፣ እስመ ድማ ናይ ኣምሓርኛ 'እኮ' ትርጉም ጥራይ ይውስኽ። ስለምንታይ እዚ ስም ከም ዝተዋህቦ፡ ከም ዐበይት አገባባት ነቲ ግሲ ኣይኣስርዎን፣ ይሕግዝዎ እሞ ከም እኮ ዝበለ ትርጉም የምጽኡ።",
+     "am": "ቆየት ብሎ፣ የሚዘጋውን ግስ የሚረዱ አገባባትን (ማሰሪያ አጋዥ) ሲዘረዝር፣ መጽሐፉ እስመን እንደገና ያመጣዋል፤ አሁን ‘እኮ’ ተብሎ ይፈታል። እዚህ ግሱን ከመዝጋት አያግደውም፤ የሚከተለው ግስ ማሰሪያ ሆኖ ይቀራል፣ እስመ የአማርኛውን 'እኮ' ብቻ ይጨምራል። ስያሜው ለምን እንደ ተሰጠ፡ እንደ ዐበይት አገባባት ግሱን አያስሩትም፣ ይረዱታል እንጂ፤ እንደ እኮ ያለ ትርጉምም ያመጣሉ።"
+    },
+    {
+     "type": "examples",
+     "page": 124,
+     "items": [
+      {
+       "printed": "እስመ ኀረያ",
+       "page": 124,
+       "am": "መረጣት እኮ፡፡",
+       "en": "He did choose her. Parse: እስመ: ፍቹ እኮ, ሙያው ማሰሪያ አጋዥ · ኀረያ: ማሰሪያ አንቀጽ."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "en": "Two books side by side. The lesson's book gives እስመ the role of closing the sentence (ማእሰርያ, read ’ኮ) only when it is doubled with a verb (እስመ እስመ ተምህረ …). ቅኔ ቍንቍኔ shows a single እስመ read እኮ before the closing verb, and calls its role ማሰሪያ አጋዥ, a helper, while the verb itself is the ማሰሪያ.",
+     "ti": "ክልተ መጻሕፍቲ ጎኒ ንጎኒ። መጽሓፍ ናይቲ ትምህርቲ ንእስመ ሙያ ምዕጻው ሓረግ (ማእሰርያ፣ ’ኮ ተባሂሉ) ዝህቦ ምስ ግሲ ተደሪቡ ጥራይ እዩ (እስመ እስመ ተምህረ …)። ቅኔ ቍንቍኔ ግን ሓደ እስመ ቅድሚ እቲ ዝዓጹ ግሲ 'እኮ' ተባሂሉ የርኢ፣ ሙያኡ ድማ ማሰሪያ አጋዥ ይብሎ፤ ማሰሪያ ዝኸውን እቲ ግሲ ባዕሉ እዩ።",
+     "am": "ሁለት መጻሕፍት ጎን ለጎን። የትምህርቱ መጽሐፍ ለእስመ ዓረፍተ ነገርን የመዝጋት ሙያ (ማእሰርያ፣ ’ኮ ተብሎ) የሚሰጠው ከግስ ጋር ሲደረብ ብቻ ነው (እስመ እስመ ተምህረ …)። ቅኔ ቍንቍኔ ግን አንድ እስመን ከሚዘጋው ግስ በፊት 'እኮ' ተብሎ ያሳያል፣ ሙያውንም ማሰሪያ አጋዥ ይለዋል፤ ማሰሪያው ግሱ ራሱ ነው።"
+    },
+    {
+     "type": "note",
+     "ask": true,
+     "en": "Ask your teacher: when እስመ stands before a verb, how do you tell the አስረጂ that gives a reason ('for') from the ማሰሪያ አጋዥ that only means 'indeed' (እኮ)?",
+     "ti": "መምህርካ ሕተት፡ እስመ ቅድሚ ግሲ ክመጽእ ከሎ፣ ነቲ ምኽንያት ዝህብ አስረጂ ('ስለ') ካብቲ 'እኮ' ጥራይ ዝብል ማሰሪያ አጋዥ ብኸመይ ትፈልዮ?",
+     "am": "መምህርህን ጠይቅ፡ እስመ ከግስ በፊት ሲመጣ፣ ምክንያት የሚሰጠውን አስረጂ ('ና') 'እኮ' ብቻ ከሚለው ማሰሪያ አጋዥ እንዴት ትለየዋለህ?"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  "qq-inze-kama-1: p124 shows a single እስመ (እስመ ኀረያ) read እኮ as ማሰሪያ አጋዥ; the lesson's book (p27) gives እስመ the ማእሰርያ/’ኮ role only when doubled. Kept side by side; is the one-word use to be taught as normal?",
+  "qq-inze-kama-2: pp. 67 and 125 have nothing for እንዘ, እስመ, ኣምጣነ, መጠነ or ከመ (እንበለ, ዘ, ሶበ, ኑ, ሁ, እመ belong to other lessons); only pp. 66 and 124 were used."
+ ]
+}

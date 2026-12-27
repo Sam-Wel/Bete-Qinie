@@ -1,0 +1,85 @@
+{
+ "lesson": "na-sile",
+ "sections": [
+  {
+   "id": "qq-na-asreji",
+   "after": "na",
+   "title": "ና የሚሆኑ፡ አስረጂ",
+   "name": {"en": "‘ና’ that explains: አስረጂ", "ti": "‘ና’ ዝኾኑ መግለጺ፡ አስረጂ", "am": "‘ና’ የሚሆኑ አስረጂዎች"},
+   "blocks": [
+    {"type": "text",
+     "en": "ቅኔ ቍንቍኔ spells out the lesson's label አስ: when እስመ, አምጣነ or አኮኑ are read ‘ና’, their ሙያ is አስረጂ, 'the one that explains'. The name says what the clause does: it explains the hidden reason (ምስጢር) behind the main verb, why the sea split or why God, who cannot die, died. In the parse the main verb 'pulls and is not pulled' (ማሰሪያ አንቀጽ ይስባል እንጂ አይሳብም), the verb after the particle is 'kept by the particle from binding' (እንዳያስር … ይጠብቀዋል), and the subject of that inner verb is 'owner of the አስረጂ' (የአስረጂ ባለቤት).",
+     "ti": "ቅኔ ቍንቍኔ ነቲ ኣብ ትምህርቲ ዘሎ ምልክት አስ ትገልጾ፦ እስመ፣ አምጣነ ወይ አኮኑ ‘ና’ ኢሎም ክንበቡ ከለዉ ሙያኦም አስረጂ እዩ፣ 'ዝገልጽ' ማለት እዩ። እቲ ስም ንዕዮ እቲ ሓረግ ይነግር፦ ንቲ ኣብ ድሕሪ ቀንዲ ግሲ ዘሎ ሕቡእ ምኽንያት (ምስጢር) ይገልጽ፤ ስለምንታይ ባሕሪ ከም ዝተመቐለ፣ ስለምንታይ ዘይመውት ኣምላኽ ከም ዝሞተ። ኣብ ምፍታሕ፣ ቀንዲ ግሲ 'ይስሕብ እምበር ኣይስሓብን'፣ እቲ ድሕሪ ኣገባብ ዘሎ ግሲ 'ከይኣስር ኣገባብ ይሕልዎ'፣ ዋና እቲ ውሽጣዊ ግሲ ድማ 'የአስረጂ ባለቤት' ይበሃል።",
+     "am": "ቅኔ ቍንቍኔ በትምህርቱ ያለውን አስ የሚለውን ምልክት ያብራራል፤ እስመ፣ አምጣነ ወይም አኮኑ ‘ና’ ተብለው ሲነበቡ ሙያቸው አስረጂ ነው፣ 'የሚያስረዳ' ማለት ነው። ስሙ ሐረጉ የሚሠራውን ይናገራል፤ ከዋናው ግስ በስተጀርባ ያለውን ምስጢር ያስረዳል፤ ባሕሩ ለምን እንደ ተከፈለ፣ የማይሞተው አምላክ ለምን እንደ ሞተ። ሲፈታ ዋናው ግስ 'ይስባል እንጂ አይሳብም'፣ ከአገባቡ በኋላ ያለው ግስ 'እንዳያስር አገባቡ ይጠብቀዋል'፣ የዚያ ግስ ባለቤት ደግሞ 'የአስረጂ ባለቤት' ይባላል።"},
+    {"type": "examples", "page": 94, "items": [
+     {"printed": "ባሕረ ኤርትራ ተከፍለት እስመ ዘበጣ ሙሴ በበትር፡፡", "page": 94, "am": "ሙሴ በበትር መትቷታልና የኤርትራ ባሕር ተከፈለች፡፡",
+      "en": "The Red Sea split, for Moses struck it with his rod. Parse: ባሕር: subject (የቅኔ ባለቤት) of ተከፍለት · ኤርትራ: ዘርፍ of ባሕር · ተከፍለት: binding verb · እስመ: ፍቹ ና, ሙያው አስረጂ (for ተከፍለት) · ሙሴ: owner of the አስረጂ · ዘበጣ: kept by እስመ from binding · በ: ፍቹ በቁም ቀሪ, ሙያው ማድረጊያ · በትር: owner of the ማድረጊያ."},
+     {"printed": "አምላክ ሞተ አምጣነ ለብሰ ሥጋ መዋቴ", "page": 94, "am": "የሚሞት ሥጋን ለብሷልና አምላክ ሞተ።",
+      "en": "God died, for he had put on mortal flesh. Parse: አምላክ: subject of ሞተ · ሞተ: binding verb · አምጣነ: ፍቹ ና, ሙያው አስረጂ (for ሞተ) · ለብሰ: kept by አምጣነ from binding · ሥጋ: object (ተሳቢ) of ለብሰ."}
+    ]},
+    {"type": "note",
+     "en": "The third, አኮኑ, gets the same parse on p95 with a line about Abel, whose brother killed him (አኮኑ: ፍቹ ና, ሙያው አስረጂ for ሞተ; the brother is owner of the አስረጂ; the ending -ሁ is ዝርዝር). The OCR of that line is not clean, so it is described here, not quoted.",
+     "ti": "ሳልሳይ አኮኑ ኣብ ገጽ 95 ብዛዕባ ሓዉ ዝቐተሎ ኣቤል ብዝዛረብ መስመር ብተመሳሳሊ ይፍታሕ (አኮኑ፡ ፍቹ ና፣ ሙያው አስረጂ ንሞተ፤ ሓዉ የአስረጂ ባለቤት፤ -ሁ ዝርዝር)። እቲ OCR ናይቲ መስመር ንጹህ ስለ ዘይኮነ ኣይተጠቕሰን፣ ተገሊጹ ጥራይ።",
+     "am": "ሦስተኛው አኮኑ በገጽ 95 ወንድሙ ስለ ገደለው ስለ አቤል በሚናገር መስመር በተመሳሳይ ይፈታል (አኮኑ፡ ፍቹ ና፣ ሙያው አስረጂ ለሞተ፤ ወንድሙ የአስረጂ ባለቤት፤ -ሁ ዝርዝር)። የዚያ መስመር OCR ንጹሕ ስላልሆነ አልተጠቀሰም፣ ተገልጿል ብቻ።"},
+    {"type": "book", "page": 95, "text": "እስመ፣ አምጣነ እና አኮኑ ምንጊዜም የሚያስረዱት ማሰሪያ አንቀጽን ሲሆን በቀዳማይ አንቀጽና በካልአይ አንቀጽ ይወድቃሉ፡፡"},
+    {"type": "text",
+     "en": "So what they explain is always the binding verb, and the verb they fall on may be a past (ቀዳማይ) or a present-future (ካልአይ) form.",
+     "ti": "ስለዚ ዝገልጽዎ ኩሉ ግዜ ነቲ ዝኣስር ግሲ እዩ፤ ዝወድቕሉ ግሲ ድማ ቀዳማይ ወይ ካልአይ ክኸውን ይኽእል።",
+     "am": "ስለዚህ የሚያስረዱት ሁልጊዜ ማሰሪያውን ግስ ነው፤ የሚወድቁበት ግስ ደግሞ ቀዳማይ ወይም ካልአይ ሊሆን ይችላል።"}
+   ]
+  },
+  {
+   "id": "qq-na-se",
+   "after": "qq-na-asreji",
+   "title": "ሰ ምስጢር አፍራሽ",
+   "name": {"en": "ሰ ‘let alone’: ምስጢር አፍራሽ", "ti": "ሰ ‘ይትረፍ’፡ ምስጢር አፍራሽ", "am": "ሰ ‘ይቅርና’፡ ምስጢር አፍራሽ"},
+   "blocks": [
+    {"type": "note",
+     "en": "ቅኔ ቍንቍኔ teaches the ‘ይቅርና’ ሰ too, and names its ሙያ: ፍቹ ና, ሙያው ምስጢር አፍራሽ. It says this ሰ falls only on the jussive (ትእዛዝ) of five verbs: ጸንሐ 'stay', ተረስአ 'be forgotten', ተዘንግአ 'be neglected', ተኀድገ 'be left', ተርፈ 'remain'. The jussive before ሰ is kept by ሰ from binding.",
+     "ti": "ቅኔ ቍንቍኔ'ውን ነዚ ‘ይቅርና’ ዝበሃል ሰ ትምህሮ፣ ሙያኡ ድማ ትሰምዮ፦ ፍቹ ና፣ ሙያው ምስጢር አፍራሽ። እዚ ሰ ኣብ ትእዛዝ ሓሙሽተ ግሳት ጥራይ ይወድቕ ትብል፦ ጸንሐ 'ጸንሐ/ተጸበየ'፣ ተረስአ 'ተረስዐ'፣ ተዘንግአ 'ተዘንግዐ'፣ ተኀድገ 'ተሓድገ'፣ ተርፈ 'ተረፈ'። እቲ ቅድሚ ሰ ዘሎ ትእዛዝ ከይኣስር ሰ ይሕልዎ።",
+     "am": "ቅኔ ቍንቍኔም ይህን ‘ይቅርና’ የሚባለውን ሰ ያስተምራል፣ ሙያውንም ይሰይማል፤ ፍቹ ና፣ ሙያው ምስጢር አፍራሽ። ይህ ሰ በአምስት ግሶች ትእዛዝ ላይ ብቻ ይወድቃል ይላል፤ ጸንሐ 'ቆየ'፣ ተረስአ 'ተረሳ'፣ ተዘንግአ 'ተዘነጋ'፣ ተኀድገ 'ተተወ'፣ ተርፈ 'ቀረ'። ከሰ በፊት ያለው ትእዛዝ እንዳያስር ሰ ይጠብቀዋል።"},
+    {"type": "examples", "page": 103, "items": [
+     {"printed": "ይጽናሕሰ", "page": 103, "am": "ይቆይና", "en": "Let alone (that) it stay… Parse: ሰ: ፍቹ ና, ሙያው ምስጢር አፍራሽ · ይጽናሕ: kept by ሰ from binding."},
+     {"printed": "ይትኀደግሰ", "page": 103, "am": "ይተውና", "en": "Let alone (that) it be left…"},
+     {"printed": "ይትርፍሰ", "page": 103, "am": "ይቅርና", "en": "Let alone (that) it remain… (the lesson's own ይትርፍ ሰ)."}
+    ]}
+   ]
+  },
+  {
+   "id": "qq-sile-mantseria",
+   "after": "sile-noun",
+   "title": "ስለ የሚሆኑ፡ ማንጸሪያ",
+   "name": {"en": "‘ስለ’ particles: all ማንጸሪያ", "ti": "‘ስለ’ ዝኾኑ ኩሎም ማንጸሪያ", "am": "‘ስለ’ የሚሆኑ ሁሉ ማንጸሪያ"},
+   "blocks": [
+    {"type": "text",
+     "en": "ቅኔ ቍንቍኔ lists sixteen ‘ስለ’ particles in one table (with ህየንተ in its first example) and gives every one the same ሙያ: ማንጸሪያ. A noun after the particle is 'owner of the ማንጸሪያ' (የማንጸሪያ ባለቤት); a verb after it is kept from binding. Two are tied to one word only: ዐይነ falls only on ዐይን, and በቀለ only on ተበቀለ.",
+     "ti": "ቅኔ ቍንቍኔ ዓሰርተ ሽዱሽተ ‘ስለ’ ዝኾኑ ኣገባባት ኣብ ሓደ ሰንጠረዥ ትዝርዝሮም (ህየንተ ድማ ኣብ ቀዳማይ ኣብነት)፣ ንኹሎም ድማ ሓደ ሙያ ትህቦም፦ ማንጸሪያ። ድሕሪ ኣገባብ ዝመጽእ ስም 'የማንጸሪያ ባለቤት' ይበሃል፤ ግሲ እንተኾይኑ ከይኣስር ይሕሎ። ክልተ ኣብ ሓንቲ ቃል ጥራይ ይወድቁ፦ ዐይነ ኣብ ዐይን፣ በቀለ ኣብ ተበቀለ።",
+     "am": "ቅኔ ቍንቍኔ ‘ስለ’ የሚሆኑ ዐሥራ ስድስት አገባባትን በአንድ ሠንጠረዥ ይዘረዝራል (ህየንተ ደግሞ በመጀመሪያው ምሳሌ)፣ ለሁሉም አንድ ሙያ ይሰጣል፤ ማንጸሪያ። ከአገባቡ በኋላ የሚመጣ ስም 'የማንጸሪያ ባለቤት' ይባላል፤ ግስ ከሆነ እንዳያስር ይጠበቃል። ሁለቱ በአንድ ቃል ላይ ብቻ ይወድቃሉ፤ ዐይነ በዐይን፣ በቀለ በተበቀለ።"},
+    {"type": "examples", "page": 89, "items": [
+     {"printed": "ህየንተ አዳም", "page": 89, "en": "For the sake of (in place of) Adam. Parse: ህየንተ: ፍቹ ስለ, ሙያው ማንጸሪያ · አዳም: owner of the ማንጸሪያ."},
+     {"printed": "ዐይነ ዐይን", "page": 90, "am": "ስለ ዐይን", "en": "An eye for an eye. Parse: ዐይነ: ፍቹ ስለ, ሙያው ማንጸሪያ · ዐይን: owner of the ማንጸሪያ."},
+     {"printed": "በቀለ ተበቀለ", "page": 90, "am": "ስለ ተበቀለ", "en": "In return for (what) he avenged. Parse: በቀለ: ፍቹ ስለ, ሙያው ማንጸሪያ · ተበቀለ: kept by በቀለ from binding."}
+    ]},
+    {"type": "book", "page": 90, "text": "ዐይነ በዐይን ላይ ብቻ ይወድቃል።"},
+    {"type": "text",
+     "en": "The book also sorts them by how they are used. በቀለ is read ‘ስለ’ with or without the door-opener ዘ. በይነ, እንበይነ, በእንተ and ህየንተ (keeping their sense of 'in place of'), ፍዳ ('repayment') and ተውላጠ ('exchange') take ዘ before a past verb, and without ዘ work in all grammar (before nouns). ቤዛ, አስበ, እሴተ, ዐይነ, አቅመ and ተክለ are used only before nouns. እስመ, አምጣነ, በዘ, መጠነ and አቅመ are read ‘ስለ’ before a past verb with no ዘ. Last, when no particle is written but the noun is read with ‘ስለ’, the noun is labelled 'where a ማንጸሪያ went out' (ማንጸሪያ የወጣበት).",
+     "ti": "እታ መጽሓፍ ከም ኣጠቓቕማኦም'ውን ትመቕሎም። በቀለ ምስ በር ከፋች ዘ ወይ ብዘይኡ ‘ስለ’ ይንበብ። በይነ፣ እንበይነ፣ በእንተ፣ ህየንተ (ትርጉም 'ኣብ ክንዲ' ሒዞም)፣ ፍዳ ('ፍዳ/ዓስቢ') ከምኡ'ውን ተውላጠ ('ለውጢ') ቅድሚ ቀዳማይ ግሲ ዘ ይሕዙ፣ ብዘይ ዘ ድማ ኣብ ስማት ይኣትዉ። ቤዛ፣ አስበ፣ እሴተ፣ ዐይነ፣ አቅመ፣ ተክለ ኣብ ስም ጥራይ ይኣትዉ። እስመ፣ አምጣነ፣ በዘ፣ መጠነ፣ አቅመ ብዘይ ዘ ቅድሚ ቀዳማይ ግሲ ‘ስለ’ ይንበቡ። ኣገባብ ከይተጻሕፈ እቲ ስም ብ‘ስለ’ እንተ ተተርጒሙ፣ 'ማንጸሪያ የወጣበት' ይበሃል።",
+     "am": "መጽሐፉ እንደ አገባባቸውም ይከፍላቸዋል። በቀለ በር ከፋቹን ዘ ይዞም ሆነ ሳይዝ ‘ስለ’ ይሆናል። በይነ፣ እንበይነ፣ በእንተ፣ ህየንተ (ፈንታነትን ሳይለቁ)፣ ፍዳ (ብድራትን) እና ተውላጠ (ለውጥን) በቀዳማይ ግስ ፊት ዘን ይይዛሉ፣ ያለ ዘ ደግሞ በስም ላይ ይገባሉ። ቤዛ፣ አስበ፣ እሴተ፣ ዐይነ፣ አቅመ እና ተክለ በስም ላይ ብቻ ይገባሉ። እስመ፣ አምጣነ፣ በዘ፣ መጠነ እና አቅመ ያለ ዘ በቀዳማይ ግስ ፊት ‘ስለ’ ይሆናሉ። አገባቡ ሳይጻፍ ስሙ በ‘ስለ’ ከተተረጎመ 'ማንጸሪያ የወጣበት' ይባላል።"},
+    {"type": "note",
+     "en": "Two ways of naming. The lesson's book marks a ‘ስለ’ particle that opens a clause (እስመ, አምጣነ, በእንተ ዘ …) as አስ (አስረጂ) and keeps መንጸ (መንጸርያ) for those before a noun. ቅኔ ቍንቍኔ calls every ‘ስለ’ particle ማንጸሪያ, clause or noun, and keeps አስረጂ for እስመ, አምጣነ, አኮኑ when read ‘ና’. So ‘እስመ + past verb’ is አስ in one book and ማንጸሪያ in the other.",
+     "ti": "ክልተ ኣሰያምያ። መጽሓፍ ናይቲ ትምህርቲ ንሓረግ ዝኸፍት ‘ስለ’ ኣገባብ (እስመ፣ አምጣነ፣ በእንተ ዘ …) አስ (አስረጂ) ትብሎ፣ መንጸ (መንጸርያ) ድማ ነቶም ቅድሚ ስም ዝመጹ። ቅኔ ቍንቍኔ ግን ንኹሉ ‘ስለ’ ዝኾነ ኣገባብ፣ ሓረግ ይኹን ስም፣ ማንጸሪያ ትብሎ፣ አስረጂ ድማ ንእስመ፣ አምጣነ፣ አኮኑ ‘ና’ ክንበቡ ከለዉ ጥራይ። ስለዚ ‘እስመ + ቀዳማይ ግሲ’ ኣብ ሓደ መጽሓፍ አስ፣ ኣብቲ ካልእ ማንጸሪያ እዩ።",
+     "am": "ሁለት አሰያየም። የትምህርቱ መጽሐፍ ሐረግ የሚከፍተውን ‘ስለ’ አገባብ (እስመ፣ አምጣነ፣ በእንተ ዘ …) አስ (አስረጂ) ይለዋል፣ መንጸ (መንጸርያ)ን ደግሞ በስም ፊት ለሚመጡት ይተዋል። ቅኔ ቍንቍኔ ግን ሐረግም ይሁን ስም ‘ስለ’ የሆነውን አገባብ ሁሉ ማንጸሪያ ይለዋል፣ አስረጂን ደግሞ እስመ፣ አምጣነ፣ አኮኑ ‘ና’ ሲሆኑ ብቻ ይሰጣል። ስለዚህ ‘እስመ + ቀዳማይ ግስ’ በአንዱ መጽሐፍ አስ፣ በሌላው ማንጸሪያ ነው።"},
+    {"type": "note", "ask": true,
+     "en": "Ask your teacher: when እስመ before a past verb is read ‘ስለ’, is its ሙያ አስረጂ or ማንጸሪያ?",
+     "ti": "ንመምህርካ ሕተቶ፦ እስመ ቅድሚ ቀዳማይ ግሲ ‘ስለ’ ኮይኑ ክንበብ ከሎ፣ ሙያኡ አስረጂ ድዩ ወይስ ማንጸሪያ?",
+     "am": "መምህርህን ጠይቅ፦ እስመ በቀዳማይ ግስ ፊት ‘ስለ’ ሆኖ ሲነበብ ሙያው አስረጂ ነው ወይስ ማንጸሪያ?"}
+   ]
+  }
+ ],
+ "questions": [
+  "qq-na-sile-1: p89 example ፪ 'አዳም ተኰነነ እስመ በልዐ በለሰ': the image may read በለስ (6th order) not በለሰ; not quoted. Its Amharic of ፩ is printed 'ስለ አም' in OCR (likely ስለ አዳም), not quoted.",
+  "qq-na-sile-2: p95 Abel line: OCR 'አኁሁ', image reads እኁሁ (parse has እኁ); line described, not quoted.",
+  "qq-na-sile-3: p91 note ፭ example 'አዳምሀ - ስለ አዳም' (ውስጠ ታዋቂ ማንጸሪያ) — the ending -ሀ is unclear to me; not quoted.",
+  "qq-na-sile-4: p91 table of ማንጸሪያ particles gives አምጣነ ፍቹ 'እየ' and በዘ/ህየንተ both 'ስለ' and 'እንደ'; left out as belonging to the ማንጸሪያ lesson — check placement."
+ ]
+}

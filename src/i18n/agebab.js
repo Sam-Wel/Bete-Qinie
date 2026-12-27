@@ -17,6 +17,7 @@ export const AGEBAB = {
   "agebab.fromBook": { en: "From the book {book}", ti: "ካብ መጽሓፍ {book}", am: "ከመጽሐፉ {book}" },
   "agebab.src.felege-gis": { en: "ፈለገ ግስ", ti: "ፈለገ ግስ", am: "ፈለገ ግስ" },
   "agebab.src.goha-tsibah": { en: "ጎሐ ጽባሕ ዘቅኔ", ti: "ጎሐ ጽባሕ ዘቅኔ", am: "ጎሐ ጽባሕ ዘቅኔ" },
+  "agebab.src.qine-qunqune": { en: "ቅኔ ቍንቍኔ", ti: "ቅኔ ቍንቍኔ", am: "ቅኔ ቍንቍኔ" },
   "agebab.showLabels": { en: "Labels", ti: "ምልክታት", am: "ምልክቶች" },
   "agebab.labelsHint": {
     en: "The small red words are the book's labels: each word's role. Turn them off to test yourself; tap a word to see its role.",

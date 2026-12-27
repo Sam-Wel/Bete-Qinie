@@ -1,0 +1,30 @@
+{"lesson":"sabiwoch","sections":[
+{"id":"qq-forward","after":"how","title":"ወደፊት እንጂ ወደ ኋላ የማይስቡ","name":{"en":"Drawers that pull forward, not backward","ti":"ንቕድሚት እምበር ንድሕሪት ዘይስሕቡ","am":"ወደ ፊት እንጂ ወደ ኋላ የማይስቡ"},
+"blocks":[
+{"type":"text","en":"ቅኔ ቍንቍኔ adds a rule of word order. Four drawers may pull their object only from in front of them, never from behind: ሳቢ ዘር, ንዑስ አንቀጽ, ሣልስ ቅጽል (= ሣልስ ውስጠ ዘ) and ሳድስ ቅጽል (= ሳድስ ውስጠ ዘ). For the last three the limit holds when an አገባብ (such as ለ) falls on the drawer, or when it holds its own ዘርፍ: the object cannot jump over the ለ or over the ዘርፍ to reach it. Put the object after the drawer instead.","ti":"ቅኔ ቍንቍኔ ብዛዕባ ስርዓት ቃላት ሓደ ሕጊ ይውስኽ። ኣርባዕተ ሳብያት ተሳቢኦም ካብ ቅድሚኦም ጥራይ እምበር ካብ ድሕሪኦም ኣይስሕቡን፦ ሳቢ ዘር፣ ንዑስ አንቀጽ፣ ሣልስ ቅጽል (ሣልስ ውስጠ ዘ) ከምኡ'ውን ሳድስ ቅጽል (ሳድስ ውስጠ ዘ)። ነቶም ዳሕረዎት ሰለስተ እዚ ደረት ዝጸንዕ፣ ኣገባብ (ከም ለ) ምስ ዝወድቖም ወይ ናይ ገዛእ ርእሶም ዘርፊ ምስ ዝሕዙ እዩ፤ እቲ ተሳቢ ነቲ ለ ወይ ነቲ ዘርፊ ሰጊሩ ክበጽሖም ኣይክእልን። ስለዚ ተሳቢ ድሕሪ እቲ ሳቢ ይስራዕ።","am":"ቅኔ ቍንቍኔ ስለ ቃላት ቅደም ተከተል አንድ ሕግ ይጨምራል። አራት ሳቢዎች ተሳቢያቸውን ከፊታቸው እንጂ ከኋላቸው አይስቡም፤ ሳቢ ዘር፣ ንዑስ አንቀጽ፣ ሣልስ ቅጽል (ሣልስ ውስጠ ዘ) እና ሳድስ ቅጽል (ሳድስ ውስጠ ዘ)። ለኋለኞቹ ሦስቱ ይህ ገደብ የሚጸናው አገባብ (እንደ ለ) ሲወድቅባቸው ወይም የራሳቸውን ዘርፍ ሲይዙ ነው፤ ተሳቢው ለን ወይም ዘርፉን አልፎ ሊደርስባቸው አይችልም። ስለዚህ ተሳቢው ከሳቢው በኋላ ይቀመጣል።"},
+{"type":"book","page":35,"text":"ሳቢ ዘር ወደ ፊት እንጂ ወደ ኋላ አይስብም፡፡"},
+{"type":"examples","page":35,"items":[
+{"printed":"ለዕርገት ሰማየ ኤልያስ ይተግን","page":35,"am":"ወደ ሰማይ ለመውጣት ኤልያስ ይተጋል","en":"Elijah strives to ascend to heaven. ሳቢ ዘር ዕርገት draws ሰማየ from in front. Not *ሰማየ ለዕርገት ኤልያስ ይተግን: ሰማየ cannot pass over ለ to reach ዕርገት."},
+{"printed":"ዕርገተ ኤልያስ ሰማየ ተዐውቀ","page":35,"en":"Elijah's ascent to heaven became known. ዕርገተ holds its ዘርፍ ኤልያስ and still draws ሰማየ, because ሰማየ follows. Not *ሰማየ ዕርገተ ኤልያስ ተዐውቀ."},
+{"printed":"ለሰቢክ ወንጌለ ሐዋርያት ተንሥኡ","page":36,"am":"ወንጌልን ለማስተማር ሐዋርያት ተነሡ","en":"The apostles rose to preach the Gospel. ንዑስ አንቀጽ ሰቢክ under ለ draws ወንጌለ forward. Not *ወንጌለ ለሰቢክ ሐዋርያት ተንሥኡ."},
+{"printed":"ሰቢከ ሐዋርያት ወንጌለ ተአምረ","page":36,"am":"ወንጌልን የሐዋርያት መስበክ ታወቀ","en":"The apostles' preaching of the Gospel became known. ሰቢከ holds the ዘርፍ ሐዋርያት, so ወንጌለ comes after. Not *ወንጌለ ሰቢከ ሐዋርያት ተአምረ."},
+{"printed":"ለጴጥሮስ አእማሬ ምስጢር ጸውኦ እግዚኡ","page":37,"am":"ምስጢርን የሚያውቅ ጴጥሮስን ጌታው ጠራው","en":"His Lord called Peter, who knows the mystery. ሣልስ ቅጽል አእማሬ draws ምስጢር after it. Not *ምስጢረ ለአእማሪ ጴጥሮስ ጸውኦ እግዚኡ."},
+{"printed":"ዳዊት ክቡረ መንግሥት በኀበ ፳ኤል ነግሠ","page":38,"en":"David, honoured in his kingship before Israel, reigned. ሳድስ ቅጽል ክቡረ holds መንግሥት as ዘርፍ, so nothing is drawn from behind it. Not *በኀበ ፳ኤል ክቡረ መንግሥት ዳዊት ነግሠ."}]},
+{"type":"book","page":38,"text":"አገባብ ካልወደቀባቸውና ዘርፍ ካልያዙ በፊትም በኋላም መሳብ ይችላሉ።"},
+{"type":"note","en":"The book counts ባዕድ ቅጽል and መድበል ቅጽል with ሳድስ ቅጽል. Free of an አገባብ and a ዘርፍ, these drawers may pull from in front or from behind. This adds a word-order limit to the lesson's rule on ተናብቦ; it does not change which words draw.","ti":"እቲ መጽሓፍ ባዕድ ቅጽልን መድበል ቅጽልን ምስ ሳድስ ቅጽል ይቖጽሮም። ኣገባብን ዘርፍን ዘይብሎም እንተኾይኖም፣ እዞም ሳብያት ካብ ቅድሚኦም ይኹን ካብ ድሕሪኦም ክስሕቡ ይኽእሉ። እዚ ኣብቲ ናይ ተናብቦ ሕጊ ናይ ስርዓት ቃላት ደረት ይውስኽ፣ እቶም ዝስሕቡ ቃላት ግን ኣይቀየሩን።","am":"መጽሐፉ ባዕድ ቅጽልንና መድበል ቅጽልን ከሳድስ ቅጽል ጋር ይቈጥራቸዋል። አገባብና ዘርፍ ከሌላቸው እነዚህ ሳቢዎች ከፊትም ከኋላም መሳብ ይችላሉ። ይህ በትምህርቱ የተናብቦ ሕግ ላይ የቃላት ቅደም ተከተል ገደብ ይጨምራል እንጂ የሚስቡትን ቃላት አይለውጥም።"},
+{"type":"note","ask":true,"en":"Ask your teacher: in the ሣልስ example the wrong order has ለአእማሪ but the right one has አእማሬ; is the change of ending part of the rule?","ti":"መምህርካ ሕተት፦ ኣብቲ ናይ ሣልስ ኣብነት እቲ ጌጋ ስርዓት ለአእማሪ፣ እቲ ቅኑዕ ድማ አእማሬ ኣለዎ፤ እዚ ለውጢ መወዳእታ ካብቲ ሕጊ ድዩ?","am":"መምህርህን ጠይቅ፦ በሣልሱ ምሳሌ የተሳሳተው ቅደም ተከተል ለአእማሪ፣ ትክክለኛው ግን አእማሬ አለው፤ ይህ የመድረሻ ለውጥ የሕጉ አካል ነውን?"}]},
+{"id":"qq-yibe","title":"ስም የተሳቢ ባለቤት","name":{"en":"A noun as subject of the drawn clause","ti":"ስም ከም ባለቤት ተሳቢ","am":"ስም የተሳቢ ባለቤት ሲሆን"},
+"blocks":[
+{"type":"text","en":"When ይቤ 'he said' draws what was said, that drawn verb can have its own subject. The book calls that noun the ተሳቢ ባለቤት, 'owner of the ተሳቢ'. ይቤ itself is the ማሰሪያ አንቀጽ: it draws and is never drawn.","ti":"ይቤ 'በለ' ነቲ ዝተባህለ ክስሕብ ከሎ፣ እቲ ዝተሳሕበ ግስ ናይ ገዛእ ርእሱ ባለቤት ክህልዎ ይኽእል። እቲ መጽሓፍ ነቲ ስም ተሳቢ ባለቤት ይብሎ። ይቤ ባዕሉ ማሰሪያ አንቀጽ እዩ፤ ይስሕብ እምበር ኣይስሓብን።","am":"ይቤ 'አለ' የተባለውን ሲስብ፣ የተሳበው ግስ የራሱ ባለቤት ሊኖረው ይችላል። መጽሐፉ ያን ስም የተሳቢ ባለቤት ይለዋል። ይቤ ራሱ ማሰሪያ አንቀጽ ነው፤ ይስባል እንጂ አይሳብም።"},
+{"type":"book","page":69,"text":"ስም የተሳቢ ባለቤት የሚሆነው ይቤ ሲስብ ብቻ ነው፡፡"},
+{"type":"examples","page":68,"items":[
+{"printed":"ይቤ ዳዊት ተሰሐለኒ አምላኪየ","page":68,"am":"ዳዊት አምላኬ ይቅር በለኝ አለ፡፡","en":"David said, 'My God, have mercy on me.' ይቤ: ማሰሪያ አንቀጽ · ዳዊት: ባለቤት of ይቤ · ተሰሐለኒ: ተሳቢ of ይቤ · አምላክ: ባለቤት of ተሰሐለኒ · -የ: ዝርዝር"},
+{"printed":"ማርያም ትቤ ገብርኤል አብሠረኒ","page":68,"am":"ማርያም ገብርኤል አበሠረኝ አለች፡፡","en":"Mary said, 'Gabriel brought me the good news.' ትቤ: ማሰሪያ አንቀጽ · ማርያም: ባለቤት of ትቤ · አብሠረኒ: ተሳቢ of ትቤ · ገብርኤል: ተሳቢ ባለቤት"}]},
+{"type":"note","en":"ቅኔ ቍንቍኔ teaches this too: ዘንድ አንቀጽ draws but does not close the sentence, and it may have its own subject (የዘንድ ባለቤት). In አምላክ ይፈውሶ ለመጻጉእ (p. 69), 'that God may heal the paralytic', ለ reads ን and its ሙያ is ተጠቃሽ, pointing to ይፈውሶ.","ti":"ቅኔ ቍንቍኔ'ውን ነዚ ይምህር፦ ዘንድ አንቀጽ ይስሕብ እምበር ንሓረግ ኣይዓጽዎን፣ ናይ ገዛእ ርእሱ ባለቤት (የዘንድ ባለቤት) ድማ ክህልዎ ይኽእል። ኣብ አምላክ ይፈውሶ ለመጻጉእ (ገጽ 69)፣ 'ኣምላኽ ነቲ ልሙስ ምእንቲ ክፍውሶ'፣ ለ ብ'ን' ይንበብ፣ ሙያኡ ድማ ተጠቃሽ እዩ፣ ናብ ይፈውሶ ዘመልክት።","am":"ቅኔ ቍንቍኔም ይህንን ያስተምራል፤ ዘንድ አንቀጽ ይስባል እንጂ አያስርም፤ የራሱም ባለቤት (የዘንድ ባለቤት) ሊኖረው ይችላል። በአምላክ ይፈውሶ ለመጻጉእ (ገጽ 69)፣ 'አምላክ መጻጉን ይፈውሰው ዘንድ'፣ ለ 'ን' ተብሎ ይፈታል፤ ሙያውም ተጠቃሽ ነው፤ ተጠቃሽነቱ ለይፈውሶ ነው።"}]}
+],
+"questions":[
+"qq-sabiwoch-1: p.35 OCR gives 'ሊ ንዑስ አንቀጽ' for the list letter ለ.; and p.36 OCR reads 'ሣልስ ውስጠ-ሀ' where the image shows ውስጠ-ዘ. Neither line quoted.",
+"qq-sabiwoch-2: p.36–37 ሣልስ/ባዕድ ሣልስ ቅጽል tables not used: OCR scrambles them, drops the row ነደ/ነደደ, reads ሲያሚ where the image looks like ስያሚ, and በዝን where the image looks like በዝኀ.",
+"qq-sabiwoch-3: ፳ኤል (p.37–38) is taken as a shorthand for እስራኤል; please confirm.",
+"qq-sabiwoch-4: the right-order ሣልስ examples use አእማሬ while the wrong ones use ለአእማሪ (p.37); is this the book's intent or a slip?"
+]}
