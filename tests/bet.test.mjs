@@ -54,3 +54,12 @@ test("a cell outside its range does not fit; no range when nothing names it", ()
   assert.equal(ruleFor(type, 1, wedaqiFirst).range, null); // never ወዳቂ after ወዳቂ
   assert.equal(data.types.filter((t) => t.ready).length, 4);
 });
+
+test("teacher questions point at real forms and are numbered 1..n", () => {
+  const ids = new Set(data.types.map((t) => t.id));
+  data.review.items.forEach((q, i) => {
+    assert.equal(q.n, i + 1);
+    for (const id of q.types) assert.ok(ids.has(id), `question ${q.n}: unknown form ${id}`);
+    assert.ok(q.q.en && q.chosen.en, `question ${q.n} needs text`);
+  });
+});

@@ -56,5 +56,10 @@ export const BET = {
     ti: "ካብ ቅኔ ቍንቍኔ ብመምህር ዐቢይ ለቤዛ፣ ገጽ {pages}። እዚ ትምህርቲ ናይ ኣየናይ ጉባኤ ቤት (ዋድላ፣ ዋሸራ ወይ ጎንጅ) ምዃኑ ገና ኣይተፈልጠን።",
     am: "ከቅኔ ቍንቍኔ (መምህር ዐቢይ ለቤዛ)፣ ገጽ {pages}። ይህ ትምህርት የየትኛው ጉባኤ ቤት (ዋድላ፣ ዋሸራ ወይም ጎንጅ) እንደሆነ ገና አልታወቀም።",
   },
+  "bet.review": { en: "Measurement questions for the teacher ({n}) · admins only", ti: "ሕቶታት ልክ ንመምህር ({n}) · ንኣመሓደርቲ ጥራይ", am: "ለመምህሩ የልክ ጥያቄዎች ({n}) · ለአስተዳዳሪዎች ብቻ" },
+  "bet.reviewType": { en: "Open questions on this form ({n}) · admins only", ti: "ብዛዕባ እዚ ቤት ዘለዉ ሕቶታት ({n}) · ንኣመሓደርቲ ጥራይ", am: "በዚህ ቤት ላይ ያሉ ጥያቄዎች ({n}) · ለአስተዳዳሪዎች ብቻ" },
+  "bet.chosen": { en: "For now: {c}", ti: "ንሕጂ፦ {c}", am: "ለጊዜው፦ {c}" },
+  "bet.inApp": { en: "affects this page", ti: "ነዚ ገጽ ይጸልዎ", am: "ይህን ገጽ ይነካል" },
+  "bet.page": { en: "p. {p}", ti: "ገጽ {p}", am: "ገጽ {p}" },
   "bet.back": { en: "All forms", ti: "ኩሎም ቤታት", am: "ሁሉም ቤቶች" },
 };

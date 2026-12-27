@@ -4,6 +4,7 @@ import { router, useLocalSearchParams } from "expo-router";
 import { Card, Icon, ScreenContainer } from "../../components/ui";
 import BET from "../../data/bet.json";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
+import { useAuth } from "../../context/AuthContext";
 import { blocksFor, readingOf, ruleFor, typeById, typesUsingBlock } from "../../lib/bet";
 import { toGeez } from "../../lib/geezNumerals";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
@@ -79,6 +80,34 @@ function Heading({ children }) {
   return <Text style={styles.sectionTitle} accessibilityRole="header">{children}</Text>;
 }
 
+// The measurement questions Samuel is checking with his teacher (data: BET.review), for admins only.
+function ReviewList({ items, titleKey }) {
+  const t = useT();
+  const { lang } = useAppLanguage();
+  const { isAdmin } = useAuth();
+  const open = (items || []).filter((q) => q.status === "open");
+  if (!isAdmin || !open.length) return null;
+  return (
+    <Card style={[styles.card, styles.review]}>
+      <Text style={styles.reviewKicker}>{t(titleKey, { n: num(open.length, lang) })}</Text>
+      <Text style={styles.gloss}>{pick(BET.review.note, lang)}</Text>
+      {open.map((q) => (
+        <View key={q.n} style={styles.reviewItem}>
+          <Text style={styles.body}>
+            {`${num(q.n, lang)}. `}
+            {q.page ? <Text style={styles.gloss}>{`${t("bet.page", { p: num(q.page, lang) })} · `}</Text> : null}
+            {pick(q.q, lang)}
+          </Text>
+          <Text style={styles.gloss}>
+            {t("bet.chosen", { c: pick(q.chosen, lang) })}
+            {q.inApp ? `  ·  ${t("bet.inApp")}` : ""}
+          </Text>
+        </View>
+      ))}
+    </Card>
+  );
+}
+
 function Index() {
   const t = useT();
   const { lang } = useAppLanguage();
@@ -86,6 +115,7 @@ function Index() {
     <>
       <Text style={styles.title}>{t("bet.title")}</Text>
       <Text style={styles.intro}>{t("bet.intro")}</Text>
+      <ReviewList items={BET.review?.items} titleKey="bet.review" />
 
       <Heading>{t("bet.blocks")}</Heading>
       {BET.blocks.map((b) => {
@@ -363,6 +393,8 @@ function TypeView({ type }) {
         </View>
       </View>
 
+      <ReviewList items={BET.review?.items.filter((q) => q.types.includes(type.id))} titleKey="bet.reviewType" />
+
       {type.why ? (
         <Card style={styles.card}>
           <Text style={styles.cardTitle}>{t("bet.why", { n: num(type.units, lang) })}</Text>
@@ -421,6 +453,9 @@ const styles = StyleSheet.create({
   gloss: { ...typography.caption, color: colors.textSecondary },
   note: { ...typography.caption, color: colors.textSecondary, fontStyle: "italic", lineHeight: 20 },
   kicker: { ...typography.label, fontSize: 12, letterSpacing: 0.6, color: colors.textSecondary, textTransform: "uppercase" },
+  review: { borderColor: colors.rubric, borderWidth: 1, gap: spacing.sm },
+  reviewKicker: { ...typography.label, color: colors.rubric },
+  reviewItem: { gap: 2, paddingTop: spacing.sm, borderTopWidth: 1, borderTopColor: colors.borderMuted },
   wrap: { flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: 8 },
   flex: { flex: 1, minWidth: 0, gap: 6 },
   hover: { backgroundColor: colors.surfaceMuted },
