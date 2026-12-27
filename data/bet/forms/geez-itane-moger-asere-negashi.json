@@ -1,0 +1,286 @@
+{
+ "type": {
+  "id": "geez-itane-moger-asere-negashi",
+  "name": "የግእዝ ዕጣነ ሞገር አሰረ ነጋሢ",
+  "family": "ዕጣነ ሞገር",
+  "units": 3,
+  "zema": "ግእዝ",
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia",
+   "lewt"
+  ],
+  "summary": {
+   "am": "ሦስት ቤት፦ የግእዝ ዕጣነ ሞገር የመጨረሻዎቹ ሦስት ቤቶች (5–7)። የጉባኤ ቃና መደቦች፣ የሚበዝኁ ልውጥ ቤት መምቻና በመጨረሻ የዘአምላኪየ ማንደርደሪያ።",
+   "ti": "ሰለስተ ቤት፦ እቶም ናይ መወዳእታ ሰለስተ ቤታት ግእዝ ዕጣነ ሞገር (5–7)። መደባት ጉባኤ ቃና፣ ልውጥ ሚበዝኁ ዝኾነ ቤት መምቻን ኣብ መወዳእታ ማንደርደሪያ ዘአምላኪየን።",
+   "en": "Three ቤት: the last three units (5–7) of ግእዝ ዕጣነ ሞገር. ጉባኤ ቃና መደብ, a ቤት መምቻ in the ልውጥ of ሚበዝኁ, and a closing unit opening like the ዘአምላኪየ ማንደርደሪያ."
+  },
+  "notes": {
+   "am": "ከግእዝ ዕጣነ ሞገር አምስተኛው ቤት ጀምሮ ያለው ክፍል አሰረ ነጋሢ ይባላል (ገጽ 259)፤ ስለ ነገሥታት፣ ስለ ሀገርና ስለ ቤተ ክርስቲያን ወቅታዊ ጉዳይ የሚቀኙበት ስለሆነ ነው። በ፳፪ቱ ምጣኔ ቅኔያት ውስጥ ፲፯ኛ ሆኖ ለብቻው ተቈጥሯል (ገጽ 297)። ሐረጉ ፪ ፪ ፩ ሆኖ በድምሩ ፭ ነው (ከዕጣነ ሞገር ገጽ 294 የተወሰደ)።",
+   "ti": "ካብ ሓሙሻይ ቤት ግእዝ ዕጣነ ሞገር ጀሚሩ ዘሎ ክፋል አሰረ ነጋሢ ይበሃል (ገጽ 259)፤ ብዛዕባ ነገሥታት፣ ሃገርን ቤተ ክርስቲያንን ናይ ግዜኡ ጉዳይ ዝቐንዩሉ ስለ ዝኾነ እዩ። ኣብ ፳፪ ምጣኔ ቅኔያት ፲፯ይ ኮይኑ በይኑ ተቘጺሩ ኣሎ (ገጽ 297)። ሐረጉ ፪ ፪ ፩ ኮይኑ ብድምር ፭ እዩ (ካብ ዕጣነ ሞገር ገጽ 294 ዝተወስደ)።",
+   "en": "From the fifth unit of ግእዝ ዕጣነ ሞገር onward the ቅኔ is called አሰረ ነጋሢ (p259), because there poets sing of kings, the country and the Church's affairs of the day. It is counted on its own as no. 17 of the 22 ምጣኔ ቅኔያት (p297). Its ሐረግ run 2, 2, 1, 5 in all (read from ዕጣነ ሞገር, p294)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "note": {
+     "am": "የዕጣነ ሞገር አምስተኛው ቤት።",
+     "ti": "ሓሙሻይ ቤት ዕጣነ ሞገር።",
+     "en": "Unit 5 of ዕጣነ ሞገር."
+    },
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         5
+        ]
+       },
+       {
+        "r": [
+         "seyaf"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       }
+      ],
+      "note": {
+       "am": "የሰያፍ ቍጥር ለብቻው አልተጻፈም፤ ከተነሽና ተጣይ ጋር ፬–፭ ተደርጎ ተወስዷል።",
+       "ti": "ቍጽሪ ሰያፍ በይኑ ኣይተጻሕፈን፤ ምስ ተነሽን ተጣይን ፬–፭ ተገይሩ ተወሲዱ።",
+       "en": "No number is printed for ሰያፍ on its own; it is taken as 4–5 with ተነሽ and ተጣይ."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ (ልውጥ)",
+      "like": "mibezhu"
+     }
+    ],
+    "page": [
+     259,
+     260
+    ]
+   },
+   {
+    "unit": 2,
+    "note": {
+     "am": "የዕጣነ ሞገር ስድስተኛው ቤት።",
+     "ti": "ሻድሻይ ቤት ዕጣነ ሞገር።",
+     "en": "Unit 6 of ዕጣነ ሞገር."
+    },
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         3
+        ]
+       }
+      ],
+      "note": {
+       "am": "ሐረጉ ፍጹም ወዳቂ ንባብ ብቻ ነው።",
+       "ti": "ሐረጉ ፍጹም ወዳቂ ንባብ ጥራይ እዩ።",
+       "en": "The ሐረግ is ወዳቂ only."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": 260
+   },
+   {
+    "unit": 3,
+    "note": {
+     "am": "የዕጣነ ሞገር ሰባተኛው ቤት።",
+     "ti": "ሻውዓይ ቤት ዕጣነ ሞገር።",
+     "en": "Unit 7 of ዕጣነ ሞገር."
+    },
+    "parts": [
+     {
+      "name": "መነሻ መደብ (እስከ ሠረገላው)",
+      "like": "zeamlakiye",
+      "note": {
+       "am": "እስከ ሠረገላው ድረስ እንደ ዘአምላኪየ ማንደርደሪያ።",
+       "ti": "ክሳዕ ሠረገላኡ ከም ማንደርደሪያ ዘአምላኪየ።",
+       "en": "Up to its ሠረገላ, as the ዘአምላኪየ ማንደርደሪያ."
+      }
+     },
+     {
+      "name": "ቤት መምቻ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "seyaf",
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         4
+        ]
+       }
+      ]
+     }
+    ],
+    "page": 260
+   }
+  ],
+  "examples": [
+   {
+    "author": "አለቃ ተክሌ ዘዋሸራ",
+    "page": [
+     260,
+     263
+    ],
+    "bet": "ረ",
+    "lines": [
+     "ቅኑየ ሐጋይ ይብስት በጥንቃቄ ምክረ ቃለ ነቢይ እንተ አእመረ፡",
+     "ለእግዚአ ተግሳጽ ክረምት መዓቱ እስከነ ኅልፈተ ግብረ፡",
+     "ውእቱ እስመ ውስተ ቤት ተሰወረ፡፡"
+    ],
+    "tr": {
+     "am": "የበጋ ተገዥ ጽድቅ በጥንቃቄ የነቢይን ቃል ምክር ያወቀ ነው። የተግሳጽ /የቁጣ ጌታ ክረምት ቁጣው ማለፉን እስኪያደርግ ድረስ። እሱ ከቤት ተሰውሯልና።",
+     "ti": "እቲ ናይ ሓጋይ ገዛኢ ይብስት (ጽድቂ) ምኽሪ ቃል ነቢይ ብጥንቃቐ ዝፈለጠ እዩ፤ እቲ ጐይታ ተግሳጽ ክረምቲ ቍጥዓኡ ከሕልፎ ክሳዕ ዝገብር፡ ንሱ ኣብ ውሽጢ ገዛ ተሰዊሩ እዩ እሞ።",
+     "en": "Summer's subject, the dry season (righteousness), is the one who heeded the prophet's counsel with care: until winter, the lord of rebuke, lets his wrath pass, he has hidden himself in the house."
+    },
+    "sem": {
+     "am": "የበጋው ደረቅ ወራት ክረምቱ እስኪያልፍ ተደብቆ ይቈያል።",
+     "ti": "ደረቕ ወርሓት ሓጋይ ክረምቲ ክሳዕ ዝሓልፍ ተሓቢኡ ይጸንሕ።",
+     "en": "The dry summer season stays hidden until the rains of winter are over."
+    },
+    "werq": {
+     "am": "የነቢዩን ምክር የሰማ ጻድቅ የጌታ ቍጣ እስኪያልፍ ድረስ ተሰውሮ ይጠበቃል።",
+     "ti": "ምኽሪ ነቢይ ዝሰምዐ ጻድቕ ቍጥዓ ጐይታ ክሳዕ ዝሓልፍ ተሰዊሩ ይሕሎ።",
+     "en": "The righteous one who listened to the prophet's counsel is kept hidden until the Lord's anger passes."
+    },
+    "note": {
+     "am": "ይህ የግእዝ ዕጣነ ሞገር ምሳሌ 5–7ኛ ቤቶች ነው፤ መጽሐፉ ስንኞቹን ያለ ቤት ምልክት ያሳያል፤ መከፋፈሉ የእኛ ነው።",
+     "ti": "እዚ ቤታት 5–7 ናይ ኣብነት ግእዝ ዕጣነ ሞገር እዩ፤ መጽሓፉ ስንኻት ብዘይ ምልክት ቤት የርኢ፤ ምምቃሉ ናትና እዩ።",
+     "en": "These are units 5–7 of the ግእዝ ዕጣነ ሞገር example; the book prints the lines without unit marks, so the division is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "geez-itane-moger-asere-negashi-1",
+   "page": [
+    259,
+    294
+   ],
+   "q": {
+    "en": "The book gives no own unit count or ሐረግ division for አሰረ ነጋሢ. Take them from ዕጣነ ሞገር units 5–7?"
+   },
+   "chosen": {
+    "en": "3 units, ሐረግ 2+2+1 = 5, read from ዕጣነ ሞገር (p259, p294)."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-asere-negashi-2",
+   "page": 260,
+   "q": {
+    "en": "Unit 1 ሐረግ: ሰያፍ is printed at the top of p260 with no number of its own. Is it 4–5?"
+   },
+   "chosen": {
+    "en": "4–5, with ተነሽ and ተጣይ, flagged in the part note."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-asere-negashi-3",
+   "page": [
+    259,
+    297
+   ],
+   "q": {
+    "en": "Spelling: p297 OCR has አስረ ነጋሢ; pp259–260 have አሰረ."
+   },
+   "chosen": {
+    "en": "አሰረ ነጋሢ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-asere-negashi-4",
+   "page": [
+    260,
+    263
+   ],
+   "q": {
+    "en": "Example: muya has ቅኑይ and ገብረ where the verse has ቅኑየ and ግብረ. Which is right?"
+   },
+   "chosen": {
+    "en": "Verse kept as printed (ቅኑየ, ግብረ)."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-asere-negashi-5",
+   "page": [
+    260,
+    263
+   ],
+   "q": {
+    "en": "No ርቃቄ for this example in pp260–263; sem and werq come from the muya's pairs only. Right reading?"
+   },
+   "chosen": {
+    "en": "Sem: the dry season hides through winter; werq: the righteous hide till the Lord's wrath passes."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-asere-negashi-6",
+   "page": 260,
+   "q": {
+    "en": "The example is printed as lines with an unrhymed heading line; is the split into units 5–7 (3 rhymed lines, ቤት ረ) right?"
+   },
+   "chosen": {
+    "en": "One ቤት per rhymed line, as in the ዕጣነ ሞገር split."
+   },
+   "inApp": true
+  }
+ ]
+}

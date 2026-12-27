@@ -14,6 +14,7 @@ const between = (n, a, b) => n >= a && n <= b;
 export function afterMatches(code, prev) {
   if (!prev) return false;
   const [, reading, n] = prev;
+  if (Array.isArray(code)) return code.includes(reading); // a list of reading ids
   switch (code) {
     case "tenesh":
     case "tetay":

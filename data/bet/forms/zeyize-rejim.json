@@ -1,0 +1,118 @@
+{
+ "type": {
+  "id": "zeyize-rejim",
+  "name": "ረጅም ዘይዕዜ",
+  "family": "ዘይዕዜ",
+  "units": 5,
+  "zema": null,
+  "harag": true,
+  "blocks": ["gubae", "mandarderia", "lewt"],
+  "summary": {
+   "am": "አምስት ቤት፦ የጉባኤ ቃና ቤቶች፣ በሁለተኛው ቤት የዘአምላኪየ ማንደርደሪያ፣ በሦስተኛው ቤት የልውጥ ሚበዝኁ ቤት መምቻ፣ በአራተኛው ቤት ስድስት ስድስት ፊደል ያለው ቤት መምቻ።",
+   "ti": "ሓሙሽተ ቤት፦ ቤታት ጉባኤ ቃና፣ ኣብ ካልኣይ ቤት ማንደርደሪያ ዘአምላኪየ፣ ኣብ ሳልሳይ ቤት ቤት መምቻ ልውጥ ሚበዝኁ፣ ኣብ ራብዓይ ቤት ሽዱሽተ ሽዱሽተ ፊደል ዘለዎ ቤት መምቻ።",
+   "en": "Five ቤት: ጉባኤ ቃና units, the ዘአምላኪየ ማንደርደሪያ as the second, a ልውጥ ሚበዝኁ ቤት መምቻ in the third, and a six-and-six ቤት መምቻ in the fourth."
+  },
+  "why": {
+   "am": "አምስቱ ቤቶች ስብሐተ ነግሕ በአምስቱ ምዕራፎች የመደረሱ ምሳሌ ናቸው ይላል፤ ምሳሌው እንደ ዋይዜማም ነው ይላል።",
+   "ti": "እቶም ሓሙሽተ ቤታት ምሳሌ ስብሐተ ነግሕ ብሓሙሽተ ምዕራፋት ምድራሱ እዮም ይብል፤ ምሳሌኡ ከም ዋይዜማ እዩ እውን ይብል።",
+   "en": "The book says the five ቤት stand for ስብሐተ ነግሕ being sung in five ምዕራፍ; it also says its symbolism is like ዋይዜማ's.",
+   "page": [240, 281]
+  },
+  "notes": {
+   "am": "ዘይዕዜ 'አምላክ ዛሬ የገለጠልኝ ምሥጢር እንዴት ያምራል' ማለት ነው ይላል፤ ረጅም፣ ሣህልከና አጭር ተብሎ ይከፈላል። መነሻ መደቡ ከነ ተቀባዩና ማረፊያው እንደ ሚበዝኁ በልውጥ ሊሠራም ይችላል። ሐረጉ በአምስቱ ቤቶች ፬ ፩ ፪ ፪ ፪ ሆኖ በድምሩ ፲፩ ነው (ገጽ 292–293)።",
+   "ti": "ዘይዕዜ 'እቲ ኣምላኽ ሎሚ ዝገለጸለይ ምሥጢር ክንደይ ይጽብቕ' ማለት እዩ ይብል፤ ናብ ነዊሕ፣ ሣህልከን ሓጺርን ይመቐል። መነሻ መደቡ ምስ ተቀባዩን ማረፊያኡን ከም ሚበዝኁ ብልውጥ ክግበር እውን ይኽእል። ሐረጉ ኣብ ሓሙሽተ ቤታት ፬ ፩ ፪ ፪ ፪ ኮይኑ ብድምር ፲፩ እዩ (ገጽ 292–293)።",
+   "en": "The book reads ዘይዕዜ as 'how beautiful is the mystery God has shown me today'; it comes in a long, a ሣህልከ and a short form. The መነሻ with its ተቀባይ and the ማረፊያ may also be made like ሚበዝኁ, in ልውጥ. Its ሐረግ run 4, 1, 2, 2, 2 over the five ቤት, 11 in all (pp292–293)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "like": ["geez-gubae-qana", "ezl-gubae-qana"],
+    "note": {
+     "am": "መጽሐፉ በአጠቃላይ ማረፊያው በአራቱም ንባብ አምስት አምስት (፭ ፡ ፭) ነው ይላል፤ ቤቱ (ባሔው) ደግሞ ልውጥ ሚበዝኁ ነው ይላል።",
+     "ti": "መጽሓፉ ብሓፈሻ ማረፊያ ብኣርባዕቲኡ ንባብ ሓሙሽተ ሓሙሽተ (፭ ፡ ፭) እዩ ይብል፤ ቤቱ (ባሔው) ድማ ልውጥ ሚበዝኁ እዩ ይብል።",
+     "en": "The book also says, in general, that the ማረፊያ is five and five (፭ ፡ ፭) in all four readings, and that the unit's ቤት (ባሔው) is ልውጥ ሚበዝኁ."
+    },
+    "parts": [],
+    "page": 240
+   },
+   {"unit": 2, "name": "ማንደርደሪያ", "like": "zeamlakiye", "parts": [], "page": 241},
+   {
+    "unit": 3,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": "mibezhu", "note": {
+       "am": "እንደ ልውጥ ሚበዝኁ።",
+       "ti": "ከም ልውጥ ሚበዝኁ።",
+       "en": "As the ልውጥ ሚበዝኁ."
+      }}
+    ],
+    "page": 241
+   },
+   {
+    "unit": 4,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {
+      "name": "የቤት መምቻ መደብ",
+      "ranges": [{"r": ["tenesh", "tetay", "seyaf", "wedaqi"], "n": [6, 6]}],
+      "note": {
+       "am": "አራቱም ንባብ በተናባቢ ስድስት ስድስት ናቸው፤ መጽሐፉ ለተቀባዩ ልክ አይሰጥም።",
+       "ti": "ኣርባዕቲኦም ንባባት ብተናባቢ ሽዱሽተ ሽዱሽተ እዮም፤ መጽሓፉ ንተቀባዩ ልክ ኣይህብን።",
+       "en": "All four readings take six letters each, read together (በተናባቢ); the book gives no measure for its ተቀባይ."
+      }
+     }
+    ],
+    "page": 241
+   },
+   {
+    "unit": 5,
+    "like": ["geez-gubae-qana", "ezl-gubae-qana"],
+    "parts": [],
+    "page": 241
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "page": [241, 244],
+    "bet": "ሮ",
+    "lines": [
+     "ኵሉ ሠሐቀ ወተሣለቀ በመነኰሰ ሆሴዕ ቀርን ዘበቤተ ከብካብ ነጸሮ፡",
+     "ከመ ይሕሊ ማሕሌተ እስመ ቦአ እስከ አስኬማሁ መነኰስ ከበሮ፡",
+     "ወይነ ቤተ ከብካብ ጥዑም ውስተ ቤተ ከብካብ ኀበ አስከሮ፡",
+     "እስመ እንዘ ይጥዕም ወይነ ዘጽህርተ ውቅሮ፡",
+     "አልቦቱ ህዳጥ ዘዘካርያስ አእምሮ፡፡"
+    ],
+    "tr": {
+     "am": "በሠርግ ቤት ያየው ሁሉ በሆሴዕ መነኵሴ ከበሮ ፈጽሞ ሳቀ ተሳለቀ፤ ማሕሌትን ይዘፍን ዘንድ መነኵሴ ከበሮ እስከ ቆቡ ገብቷልና። የሚጣፍጥ የሠርግ ቤት ጠላ ካሰከረው ዘንድ፣ የድንጋይ ጋን ጠላን ሲቀምስ ጥቂት የዘካርያስ አእምሮ ስለሌለው።",
+     "ti": "ኣብ ቤት መርዓ ንከበሮ እቲ መነኵሴ ሆሴዕ ዝረኣየ ኩሉ ሰሓቐሉን ተላገጸሉን፤ እቲ መነኵሴ ከበሮ ማሕሌት ክዝምር ክሳብ ቆቡ ኣትዩ እዩ እሞ። ጥዑም ወይኒ ቤት መርዓ ኣስኪርዎ፣ ወይኒ ናይ እምኒ ዕትሮ ኪጥዕም ከሎ ንእሽቶ ኣእምሮ ዘካርያስ እኳ ኣይነበሮን።",
+     "en": "Everyone at the wedding house laughed and mocked when they saw the drum of Hosea the monk, for the monk-drum had gone in up to his cap to sing the chant. The sweet wine of the wedding house made him drunk; tasting the wine of the stone jar, he had not even a little of Zechariah's sense."
+    },
+    "sem": {
+     "am": "የሠርግ ወይን ጠጅ ያሰከረው መነኵሴ ሆሴዕ እስከ ቆቡ ገብቶ ሲዘፍን መሳቂያ ሆነ።",
+     "ti": "ወይኒ መርዓ ዘስከሮ መነኵሴ ሆሴዕ ክሳብ ቆቡ ኣትዩ ክዝምር መስሓቕ ኮነ።",
+     "en": "Hosea, a monk drunk on wedding wine, sings with abandon and becomes a laughing-stock."
+    },
+    "werq": {
+     "am": "ከበሮው ራሱ እንደ መነኵሴ ቆብ የለበሰ ሆኖ ለማሕሌት ያገለግላል፤ ቅኔው የሚናገረው ስለ ከበሮው ነው።",
+     "ti": "እቲ ከበሮ ባዕሉ ከም መነኵሴ ቆብ ዝለበሰ ኮይኑ ንማሕሌት የገልግል፤ ቅኔኡ ብዛዕባ እቲ ከበሮ እዩ።",
+     "en": "The drum itself, covered as a monk is capped, serves the chant: the poem is really about the ከበሮ."
+    },
+    "note": {
+     "am": "መጽሐፉ ሰባት ስንኞችን ብቻ ያሳያል፤ በአምስት ቤት መከፋፈሉ በቤቱ ፊደል (ሮ) የተደረገ የእኛ ነው።",
+     "ti": "መጽሓፉ ሸውዓተ ስንኻት ጥራይ የርኢ፤ ናብ ሓሙሽተ ቤት ምምቃሉ ብፊደል ቤት (ሮ) ዝገበርናዮ ናትና እዩ።",
+     "en": "The book prints seven lines only; dividing them into five ቤት by the rhyme letter (ሮ) is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {"key": "zeyize-rejim-1", "page": 240, "q": {"en": "The ፭ ፡ ፭ rule is for 'ማረፊያው' with no medeb named, while unit 1's ቤት መምቻ is 'like ጉባኤ ቃና'. Where does 5:5 apply?"}, "chosen": {"en": "Shown only as a note on unit 1, not as a range, until the ማረፊያ is known."}, "inApp": true},
+  {"key": "zeyize-rejim-2", "page": 240, "q": {"en": "Unit 1: 'ባሔውም ልውጥ ሚበዝኁ ነው' after saying its ቤት መምቻ is ጉባኤ ቃና. Is ልውጥ an option or the rule?"}, "chosen": {"en": "Kept as ጉባኤ ቃና with the ልውጥ line as a note."}, "inApp": true},
+  {"key": "zeyize-rejim-3", "page": 241, "q": {"en": "Unit 4 ቤት መምቻ 6:6: no ተቀባይ measure is printed."}, "chosen": {"en": "Left out; no number invented."}, "inApp": true},
+  {"key": "zeyize-rejim-4", "page": 241, "q": {"en": "Under the fifth unit's heading the book says 'የስድተኛው ቤት'. Misprint for አምስተኛው?"}, "chosen": {"en": "Read as the fifth unit."}, "inApp": true},
+  {"key": "zeyize-rejim-5", "page": [241, 244], "q": {"en": "The poem's 7 lines are not marked into 5 ቤት, and 11 ሐረግ (pp292–293) do not map plainly to them. Is the grouping right?"}, "chosen": {"en": "Five ቤት by rhyme ሮ, the first two units each joining two printed lines."}, "inApp": true},
+  {"key": "zeyize-rejim-6", "page": 241, "q": {"en": "Line 1 last word: ነጸሮ or ነጸር (p244 quotes ነጸር)? The image is hard to read."}, "chosen": {"en": "ነጸሮ, as the other rhyme lines end in ሮ."}, "inApp": true},
+  {"key": "zeyize-rejim-7", "page": 240, "q": {"en": "The book does not say whether the form is ግእዝ or ዕዝል."}, "chosen": {"en": "zema left empty."}, "inApp": false}
+ ]
+}

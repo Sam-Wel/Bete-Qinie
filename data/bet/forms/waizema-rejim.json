@@ -1,0 +1,297 @@
+{
+ "type": {
+  "id": "waizema-rejim",
+  "name": "ረጅም ዋይዜማ",
+  "family": "ዋይዜማ",
+  "units": 5,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia"
+  ],
+  "summary": {
+   "am": "አምስት ቤት፦ የጉባኤ ቃና ቤቶች፣ የዘአምላኪየ ማንደርደሪያ፣ በአራተኛው ቤት የሚጀምር መጽፊያና በመጨረሻ ማንሻ።",
+   "ti": "ሓሙሽተ ቤት፦ ቤታት ጉባኤ ቃና፣ ማንደርደሪያ ዘአምላኪየ፣ ኣብ ራብዓይ ቤት ዝጅምር መጽፊያን ኣብ መወዳእታ ማንሻን።",
+   "en": "Five ቤት: ጉባኤ ቃና units, the ማንደርደሪያ of ዘአምላኪየ, a መጽፊያ that starts at the fourth unit, and a closing ማንሻ."
+  },
+  "why": {
+   "am": "አምስቱ ቤቶች የአምስቱ አዕማደ ምሥጢር፣ የአምስቱ ቅንዋተ መስቀልና የእመቤታችን የአምስቱ ኀዘናት ምሳሌ ናቸው ይላል።",
+   "ti": "እቶም ሓሙሽተ ቤታት ምሳሌ ሓሙሽተ ኣዕማደ ምሥጢር፣ ሓሙሽተ ቅንዋተ መስቀልን ሓሙሽተ ሓዘን እግዝእትናን እዮም ይብል።",
+   "en": "The book says the five ቤት stand for the five pillars of the mystery, the five nails of the cross and the five sorrows of Our Lady.",
+   "page": [
+    228,
+    229
+   ]
+  },
+  "notes": {
+   "am": "ዋይዜማ 'ዋ! ዜማ' ማለት ነው ይላል፤ ረጅም፣ መስኮትና አጭር ተብሎ ይከፈላል። ሐረጉ በአምስቱ ቤቶች ፫ ፩ ፪ ፪ ፩ ሆኖ በድምሩ ፱ ነው (ገጽ 292)።",
+   "ti": "ዋይዜማ 'ዋ! ዜማ' ማለት እዩ ይብል፤ ናብ ነዊሕ፣ መስኮትን ሓጺርን ይመቐል። ሐረጉ ኣብ ሓሙሽተ ቤታት ፫ ፩ ፪ ፪ ፩ ኮይኑ ብድምር ፱ እዩ (ገጽ 292)።",
+   "en": "The book reads ዋይዜማ as 'ዋ! ዜማ' (oh, what a song!); it comes in a long, a መስኮት and a short form. Its ሐረግ run 3, 1, 2, 2, 1 over the five ቤት, 9 in all (p292)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "note": {
+     "am": "መነሻ መደቡ ከነ ተቀባዩ የቤት መምቻውን ዜማ ልክ ሊይዝ ይችላል።",
+     "ti": "መነሻ መደቡ ምስ ተቀባዩ ዜማ ልክ ቤት መምቻ ክሕዝ ይኽእል።",
+     "en": "The መነሻ መደብ with its ተቀባይ may also take the ቤት መምቻ measures."
+    },
+    "parts": [],
+    "page": 230
+   },
+   {
+    "unit": 2,
+    "name": "ማንደርደሪያ",
+    "like": "zeamlakiye",
+    "parts": [],
+    "page": 230
+   },
+   {
+    "unit": 3,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "note": {
+     "am": "የቤት መምቻው ዜማ ልክ በመነሻ መደቡ ላይም ሊሠራ ይችላል።",
+     "ti": "ዜማ ልክ ቤት መምቻ ኣብ መነሻ መደብ እውን ክሰርሕ ይኽእል።",
+     "en": "The ቤት መምቻ measures may also be used on the መነሻ መደብ."
+    },
+    "parts": [],
+    "page": 230
+   },
+   {
+    "unit": 4,
+    "name": "መጽፊያ",
+    "parts": [
+     {
+      "name": "የመጽፊያው መደብ መጀመሪያ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የመጽፊያው ቤት መምቻ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         6,
+         6
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       }
+      ],
+      "never": "seyaf",
+      "note": {
+       "am": "ተነሽና ተጣይ በተናባቢ ስድስት ስድስት ናቸው።",
+       "ti": "ተነሽን ተጣይን ብተናባቢ ሽዱሽተ ሽዱሽተ እዮም።",
+       "en": "ተነሽ and ተጣይ take six letters each, read together (በተናባቢ)."
+      }
+     },
+     {
+      "name": "የመጽፊያው ቤት መምቻ መደብ ተቀባይ",
+      "ranges": [
+       {
+        "after": [
+         "tenesh",
+         "seyaf"
+        ],
+        "r": [
+         "tenesh",
+         "tetay",
+         "wedaqi"
+        ],
+        "n": [
+         2,
+         2
+        ]
+       },
+       {
+        "after": [
+         "tetay"
+        ],
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         2,
+         3
+        ]
+       },
+       {
+        "after": [
+         "wedaqi"
+        ],
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         3,
+         3
+        ]
+       }
+      ],
+      "never": "seyaf"
+     }
+    ],
+    "page": [
+     230,
+     231
+    ]
+   },
+   {
+    "unit": 5,
+    "name": "ማንሻ",
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         4
+        ]
+       }
+      ],
+      "never": "seyaf"
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": "zeamlakiye",
+      "note": {
+       "am": "እንደ ዘአምላኪየ ማንደርደሪያ ቤት መምቻና ተቀባዩ።",
+       "ti": "ከም ቤት መምቻን ተቀባዩን ናይ ማንደርደሪያ ዘአምላኪየ።",
+       "en": "As the ቤት መምቻ and its ተቀባይ of the ዘአምላኪየ ማንደርደሪያ."
+      }
+     }
+    ],
+    "page": 231
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "page": [
+     231,
+     234
+    ],
+    "bet": "ከ",
+    "lines": [
+     "ዮሴፍ ባሕታዊ ወባሕታዊት ሰሎሜ ዘይሴፈዉ አምላከ፡",
+     "ይረክቡ ዐስበ ፃማሆሙ ዕሴቶሙ ሦከ፡",
+     "አምጣነ መነኑ ሰይፈ ዓለም ዘካርያስ በከ፡",
+     "ዐማፄ ሶርያሰ ጊጋር ዘዘሆከ ሆከ፡",
+     "ኀበ ነፍሱ ኢይትመየጥ እንከ፡፡"
+    ],
+    "tr": {
+     "am": "አምላክን የሚታመኑ ባሕታዊ ዮሴፍና ባሕታዊት ሰሎሜ ስለድካማቸው ዋጋ ዋጋቸው እሾህን ያገኛሉ፤ ብላሽ የሆነ የዘካርያስ ዓለም ሰይፍን ንቀዋልና። የሶርያ ዐማፂ ጊጋር ግን ወደ ነፍሱ እንግዲህ አይመለስም።",
+     "ti": "ኣምላኽ ዝኣምኑ ባሕታዊ ዮሴፍን ባሕታዊት ሰሎሜን ዓስቢ ጻማኦም ኣሻዅ ይረኽቡ፤ ከንቱ ዝኾነ ሰይፊ ዓለም ናይ ዘካርያስ ንዒቖም እዮም እሞ። ዓማጺ ሶርያ ጊጋር ግና ደጊም ናብ ነፍሱ ኣይምለስን።",
+     "en": "Joseph the hermit and Salome the hermitess, who trust in God, receive thorns as the wage of their toil, for they scorned the empty sword of the world, the sword of Zechariah. But Gigar, the rebel of Syria who stirred up turmoil, will not return to his soul again."
+    },
+    "sem": {
+     "am": "ዓለምን የናቁ ባሕታውያን የድካማቸው ዋጋ እሾህ ነው።",
+     "ti": "ንዓለም ዝነዓቑ ባሕታውያን ዋጋ ጻማኦም ኣሻዅ እዩ።",
+     "en": "Hermits who scorn the world get thorns as the wage of their labour."
+    },
+    "werq": {
+     "am": "ዘካርያስን የገደለው ሰይፍ ዮሴፍንና ሰሎሜን አልደረሰባቸውም፤ የስደት መንገዳቸው ግን እሾህ የሞላበት ነበር። ጊጋር ደግሞ በሰይፍ ሞተ።",
+     "ti": "እቲ ንዘካርያስ ዝቐተለ ሰይፊ ንዮሴፍን ሰሎሜን ኣይበጽሖምን፤ መገዲ ስደቶም ግና ብኣሻዅ ዝመልአ እዩ ነይሩ። ጊጋር ግና ብሰይፊ ሞተ።",
+     "en": "The sword that killed Zechariah never reached Joseph and Salome, though their road into exile was full of thorns; Gigar, though, died by the sword."
+    },
+    "note": {
+     "am": "መጽሐፉ ስንኞቹን ብቻ ያሳያል፤ በአምስት ቤት መከፋፈሉ በቤቱ ፊደል (ከ) የተደረገ የእኛ ነው።",
+     "ti": "መጽሓፉ ስንኻት ጥራይ የርኢ፤ ናብ ሓሙሽተ ቤት ምምቃሉ ብፊደል ቤት (ከ) ዝገበርናዮ ናትና እዩ።",
+     "en": "The book prints only the lines; dividing them into five ቤት by the rhyme letter (ከ) is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "waizema-rejim-1",
+   "page": 231,
+   "q": {
+    "en": "መጽፊያ ተቀባይ after ተነሽ/ሰያፍ: the words say ሁለት ሁለት (2:2), the OCR read ፪ ፡ ፬."
+   },
+   "chosen": {
+    "en": "2–2: the words and the page image agree."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-rejim-2",
+   "page": [
+    230,
+    231
+   ],
+   "q": {
+    "en": "The መጽፊያ ቤት መምቻ has no ሰያፍ (p230), yet p231 gives a ተቀባይ rule 'after ሰያፍ'. Which holds?"
+   },
+   "chosen": {
+    "en": "Both shown as printed: ሰያፍ never on the ቤት መምቻ; the rule after ሰያፍ kept with ተነሽ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-rejim-3",
+   "page": 231,
+   "q": {
+    "en": "After ወዳቂ the ተቀባይ is 'ሦስት ሦስት' with no numerals printed. Is it 3:3?"
+   },
+   "chosen": {
+    "en": "3–3, from the words."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-rejim-4",
+   "page": 230,
+   "q": {
+    "en": "'ማረፊያው … ፬ም ፡ ፭ም' (all four readings 4 or 5): which part is the ማረፊያ?"
+   },
+   "chosen": {
+    "en": "Not shown as a rule until the part is known."
+   },
+   "inApp": false
+  },
+  {
+   "key": "waizema-rejim-5",
+   "page": [
+    231,
+    234
+   ],
+   "q": {
+    "en": "The example is printed as lines only; is the division into five ቤት by the rhyme letter ከ right?"
+   },
+   "chosen": {
+    "en": "Five ቤት, one per rhyme line, with the first two printed lines as ቤት 1."
+   },
+   "inApp": true
+  }
+ ]
+}

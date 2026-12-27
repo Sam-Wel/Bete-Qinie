@@ -1,0 +1,215 @@
+{
+ "type": {
+  "id": "geez-kibr-yiti",
+  "name": "ግዕዝ ክብር ይእቲ",
+  "family": "ክብር ይእቲ",
+  "units": 4,
+  "zema": "ግእዝ",
+  "harag": false,
+  "blocks": [
+   "gubae",
+   "lewt"
+  ],
+  "summary": {
+   "am": "አራት ቤት፦ የጉባኤ ቃና መደቦች፣ በመጀመሪያውና በአራተኛው ቤት ልውጥ ሚበዝኁ ቤት መምቻዎች።",
+   "ti": "ኣርባዕተ ቤት፦ መደባት ጉባኤ ቃና፣ ኣብ ቀዳማይን ራብዓይን ቤት ድማ ቤት መምቻታት ልውጥ ሚበዝኁ።",
+   "en": "Four ቤት: ጉባኤ ቃና መደብ, with ቤት መምቻ parts as ልውጥ ሚበዝኁ in the first and fourth units."
+  },
+  "why": {
+   "am": "አራቱ ቤቶች የአራቱ ኪሩቤል፣ የአራቱ ወንጌላውያን፣ የአራቱ መዓዝነ ዓለም፣ የአራቱ አፍላጋት፣ የአራቱ ወቅቶች፣ የአራቱ ባሕርያተ ሥጋና የመስቀል (አራት ጫፎቹና መ-ሰ-ቀ-ል አራቱ ፊደላት) ምሳሌ ናቸው ይላል፤ የጌታ ቅዱስ ደም በአራቱ ማዕዘን መረጨቱንም ያሳያሉ ይላል (ገጽ 281)።",
+   "ti": "እቶም ኣርባዕተ ቤታት ምሳሌ ኣርባዕተ ኪሩቤል፣ ኣርባዕተ ወንጌላውያን፣ ኣርባዕተ መዓዝነ ዓለም፣ ኣርባዕተ ኣፍላጋት፣ ኣርባዕተ ወቕትታት፣ ኣርባዕተ ባሕርያተ ሥጋን መስቀልን (ኣርባዕተ ጫፋቱን መ-ሰ-ቀ-ል ኣርባዕተ ፊደላቱን) እዮም ይብል፤ ቅዱስ ደም ጐይታ ኣብ ኣርባዕተ መኣዝን ምንዛሑ እውን የመልክቱ ይብል (ገጽ 281)።",
+   "en": "The book says the four ቤት stand for the four cherubim, the four evangelists, the four corners of the world, the four rivers, the four seasons, the four elements of the body and the cross (its four ends and the four letters መ-ሰ-ቀ-ል); also for the Lord's holy blood sprinkled to the four corners (p281).",
+   "page": [
+    256,
+    281
+   ]
+  },
+  "notes": {
+   "am": "ስሙ የተሰጠው የግዕዝ ዕጣነ ሞገር ክብር ይእቲ ስለሆነ ነው፤ ከግዕዝ ዕጣነ ሞገር ጋር አብሮ ይባላል እንጂ ብቻውን አይባልም። የመጀመሪያውና የአራተኛው ቤት ዜማ ልክ አንድ ነው፤ ሁለተኛውና ሦስተኛውም አንድ ናቸው። በዜማ ልኩ ሐረግ ባይጠራም ገጽ 294 በአራቱ ቤቶች ፪ ፪ ፪ ፪ ሐረግ፣ በድምሩ ፰ ይላል።",
+   "ti": "እዚ ስም ዝተዋህቦ ክብር ይእቲ ናይ ግዕዝ ዕጣነ ሞገር ስለ ዝኾነ እዩ፤ ምስ ግዕዝ ዕጣነ ሞገር ብሓባር እዩ ዝበሃል፣ በይኑ ኣይበሃልን። ዜማ ልክ ቀዳማይን ራብዓይን ቤት ሓደ እዩ፤ ካልኣይን ሳልሳይን እውን ሓደ እዮም። ኣብ ዜማ ልኩ ሐረግ እኳ እንተዘይተጠቕሰ ገጽ 294 ኣብ ኣርባዕተ ቤታት ፪ ፪ ፪ ፪ ሐረግ፣ ብድምር ፰ ይብል።",
+   "en": "It is named as the ክብር ይእቲ of ግዕዝ ዕጣነ ሞገር, and is said together with it, never on its own. Units 1 and 4 share one ዜማ ልክ, and units 2 and 3 another. No ሐረግ part is named in its ዜማ ልክ, yet p294 counts 2, 2, 2, 2 ሐረግ over the four ቤት, 8 in all."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "መጽሐፉ ለዚህ ቤት የመነሻውን ተቀባይ አይጠቅስም።",
+       "ti": "መጽሓፉ ነዚ ቤት ተቀባይ መነሻ ኣይጠቕስን።",
+       "en": "The book names no ተቀባይ for this unit's መነሻ."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "ልውጥ ሚበዝኁ።",
+       "ti": "ልውጥ ሚበዝኁ።",
+       "en": "As ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": 256
+   },
+   {
+    "unit": 2,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 256
+   },
+   {
+    "unit": 3,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 256
+   },
+   {
+    "unit": 4,
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "ልውጥ ሚበዝኁ።",
+       "ti": "ልውጥ ሚበዝኁ።",
+       "en": "As ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": 256
+   }
+  ],
+  "examples": [
+   {
+    "author": null,
+    "page": [
+     257,
+     258
+    ],
+    "bet": "ሙ",
+    "lines": [
+     "ተመነየ ሞተ አምላክ ኖላዊሆሙ፡",
+     "ለአዳም ወሔዋን አባግኢሁ ኩሎሙ፡",
+     "አርዌ እኩይ እስመ በልዖሙ ቀዲሙ፡",
+     "ቈጽለ ቈጽለ እንዘ ይሬእዩ በዐይኖሙ፡፡"
+    ],
+    "tr": {
+     "am": "አምላክ ጠባቂያቸው ሞትን ተመኘ። ለሁሉም በጎቹ አዳምና ሔዋን፣ ክፉ አውሬ በልቷቸዋልና። በዐይናቸው ቅጠል ቅጠል ሲያዩ።",
+     "ti": "ኣምላኽ ጓሳኦም ንኹሎም ኣባጊዑ ኣዳምን ሄዋንን ኢሉ ሞት ተመነየ፤ ኣቐዲሙ ክፉእ ኣራዊት በሊዕዎም እሞ፣ ኣብ ቈጽሊ ቈጽሊ ብኣዕይንቶም እናጠመቱ።",
+     "en": "God their shepherd longed for death for the sake of all his sheep, Adam and Eve, because a wicked beast had first devoured them while their eyes were fixed on leaf after leaf."
+    },
+    "sem": {
+     "am": "እረኛው ቅጠል ሲመለከቱ በክፉ አውሬ ለተበሉት በጎቹ ሲል መሞትን ፈለገ።",
+     "ti": "እቲ ጓሳ ቈጽሊ እናረኣዩ ብክፉእ ኣራዊት ንዝተበልዑ ኣባጊዑ ኢሉ ክመውት ደለየ።",
+     "en": "A shepherd is ready to die for sheep that a beast devoured while they were grazing."
+    },
+    "werq": {
+     "am": "ዲያብሎስ ያሳታቸው አዳምና ሔዋን እንዳይጠፉ አምላክ ሥጋ ለብሶ ስለ እነርሱ ሞተ።",
+     "ti": "ዲያብሎስ ዘስሓቶም ኣዳምን ሄዋንን ከይጠፍኡ ኣምላኽ ሥጋ ለቢሱ ምእንታኦም ሞተ።",
+     "en": "So that Adam and Eve, led astray by the devil, should not be lost, God took flesh and died for them."
+    },
+    "note": {
+     "am": "መጽሐፉ ደራሲውን 'አንድ ሊቅ' ይላል፤ እያንዳንዱ ቤት አንድ ስንኝ ነው።",
+     "ti": "መጽሓፉ ደራሲኡ 'ሓደ ሊቅ' ይብሎ፤ ነፍሲ ወከፍ ቤት ሓደ ስንኪ እዩ።",
+     "en": "The book names the author only as 'a scholar'; each ቤት is one line."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "geez-kibr-yiti-1",
+   "page": 256,
+   "q": {
+    "en": "Unit 1 names only 'መነሻ መደብ' (no 'ከነ ተቀባዩ') for the ጉባኤ ቃና part; its ተቀባይ rule is not stated."
+   },
+   "chosen": {
+    "en": "መነሻ linked to ጉባኤ ቃና, with a note that no ተቀባይ is named."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-kibr-yiti-2",
+   "page": 256,
+   "q": {
+    "en": "'ልውጥ ሚበዝኁ': the book does not say which ሚበዝኁ part or what is changed."
+   },
+   "chosen": {
+    "en": "Linked to ሚበዝኁ with the note 'As ልውጥ ሚበዝኁ'."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-kibr-yiti-3",
+   "page": [
+    256,
+    294
+   ],
+   "q": {
+    "en": "No ሐረግ part is named in the ዜማ ልክ, but p294 gives 2 ሐረጋት per unit (8). Is harag false right?"
+   },
+   "chosen": {
+    "en": "harag false; the 2-per-unit count kept in the notes."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-kibr-yiti-4",
+   "page": [
+    256,
+    294
+   ],
+   "q": {
+    "en": "Name printed ግዕዝ ክብር ይእቲ on p256, ግእዝ on pp294/296/297."
+   },
+   "chosen": {
+    "en": "ግዕዝ ክብር ይእቲ, as in the section heading."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-kibr-yiti-5",
+   "page": [
+    257,
+    258
+   ],
+   "q": {
+    "en": "Line 2: verse reads ኩሎሙ, the muya on p258 ኵሎሙ; the image does not settle ኩ/ኵ."
+   },
+   "chosen": {
+    "en": "ኩሎሙ, as in the verse."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-kibr-yiti-6",
+   "page": 256,
+   "q": {
+    "en": "ክብር ይእቲ has its own ዜማ ልክ (pp256–257) inside the ዕጣነ ሞገር chapter: a separate form or part of ዕጣነ ሞገር?"
+   },
+   "chosen": {
+    "en": "Kept as its own form, with a note that it is said together with ግዕዝ ዕጣነ ሞገር."
+   },
+   "inApp": false
+  }
+ ]
+}

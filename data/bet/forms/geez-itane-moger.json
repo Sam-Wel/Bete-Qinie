@@ -1,0 +1,427 @@
+{
+ "type": {
+  "id": "geez-itane-moger",
+  "name": "ግዕዝ ዕጣነ ሞገር",
+  "family": "ዕጣነ ሞገር",
+  "units": 7,
+  "zema": "ግእዝ",
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia",
+   "lewt"
+  ],
+  "summary": {
+   "am": "ሰባት ቤት፦ የጉባኤ ቃና ቤቶች፣ ልውጥ ሚበዝኁ ቤት መምቻዎች፣ በአራተኛው ቤት የዘአምላኪየ ማንደርደሪያ፣ ከአምስተኛው ጀምሮ አሰረ ነጋሢ።",
+   "ti": "ሸውዓተ ቤት፦ ቤታት ጉባኤ ቃና፣ ቤት መምቻታት ልውጥ ሚበዝኁ፣ ኣብ ራብዓይ ቤት ማንደርደሪያ ዘአምላኪየ፣ ካብ ሓሙሻይ ጀሚሩ ድማ አሰረ ነጋሢ።",
+   "en": "Seven ቤት: ጉባኤ ቃና units, ቤት መምቻ parts as ልውጥ ሚበዝኁ, the ዘአምላኪየ ማንደርደሪያ as the fourth unit, and the አሰረ ነጋሢ from the fifth unit on."
+  },
+  "why": {
+   "am": "ሰባቱ ቤቶች የሰባቱ ተአምራት፣ የሰባቱ ሰማያት፣ የሰባቱ ዕለታትና ጌታ በመስቀል ላይ የጮኻቸው የሰባቱ ጩኸቶች ምሳሌ ናቸው ይላል።",
+   "ti": "እቶም ሸውዓተ ቤታት ምሳሌ ሸውዓተ ተኣምራት፣ ሸውዓተ ሰማያት፣ ሸውዓተ መዓልትታትን እቲ ጐይታ ኣብ መስቀል ዝጨደሮ ሸውዓተ ጭድርታትን እዮም ይብል።",
+   "en": "The book says the seven ቤት stand for the seven wonders, the seven heavens, the seven days and the seven cries of the Lord on the cross.",
+   "page": 258
+  },
+  "notes": {
+   "am": "ዕጣነ ሞገር የዕጣን ማሳረጊያ፣ የጸሎት ሁሉ መደምደሚያ ማለት ነው፤ በግእዝ ዜማ ስለሚባል ግዕዝ ተባለ። ግዕዝ ዕጣነ ሞገር ያለ ክብር ይእቲ፣ ክብር ይእቲም ያለ እርሱ አይነገርም፤ ባለቅኔው የቅዳሴውን ምሥጢር ጠንቅቆ ማወቅ አለበት። ከአምስተኛው ቤት ጀምሮ ስለ ነገሥታት፣ ስለ አገርና ስለ ቤተ ክርስቲያን ወቅታዊ ጉዳይ ስለሚናገሩ አሰረ ነጋሢ ይባላሉ። ሐረጉ በሰባቱ ቤቶች ፫ ፪ ፪ ፩ ፪ ፪ ፩ ሆኖ በድምሩ ፲፫ ነው (ገጽ 294)።",
+   "ti": "ዕጣነ ሞገር ማዕረጊ ዕጣን፣ መደምደምታ ኩሉ ጸሎት ማለት እዩ፤ ብዜማ ግእዝ ስለ ዝበሃል ግዕዝ ተባሂሉ። ግዕዝ ዕጣነ ሞገር ብዘይ ክብር ይእቲ፣ ክብር ይእቲ ድማ ብዘይኡ ኣይበሃልን፤ እቲ ባለቅኔ ምሥጢር ቅዳሴ ጽቡቕ ገይሩ ክፈልጥ ኣለዎ። ካብ ሓሙሻይ ቤት ጀሚሮም ብዛዕባ ነገሥታት፣ ሃገርን ቤተ ክርስቲያንን ናይ ግዜኡ ጉዳይ ስለ ዝዛረቡ አሰረ ነጋሢ ይበሃሉ። ሐረጉ ኣብ ሸውዓተ ቤታት ፫ ፪ ፪ ፩ ፪ ፪ ፩ ኮይኑ ብድምር ፲፫ እዩ (ገጽ 294)።",
+   "en": "ዕጣነ ሞገር means the offering-up of incense, the close of all prayer; it is called ግዕዝ because it is sung in the ግእዝ mode. ግዕዝ ዕጣነ ሞገር and ክብር ይእቲ cannot be said without each other, and the poet must know the mystery of the ቅዳሴ well. From the fifth unit on the units are called አሰረ ነጋሢ, as they speak of current matters of kings, country and church. Its ሐረግ run 3, 2, 2, 1, 2, 2, 1 over the seven ቤት, 13 in all (p294)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ቀጥሎ ያለው",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "መጽሐፉ የዚህን ክፍል ስም አይሰጥም።",
+       "ti": "መጽሓፉ ስም እዚ ክፋል ኣይህብን።",
+       "en": "The book does not name this part."
+      }
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "seyaf"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "ልውጥ ሚበዝኁ።",
+       "ti": "ልውጥ ሚበዝኁ።",
+       "en": "As ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": 259
+   },
+   {
+    "unit": 2,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 259
+   },
+   {
+    "unit": 3,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 259
+   },
+   {
+    "unit": 4,
+    "name": "ማንደርደሪያ",
+    "like": "zeamlakiye",
+    "parts": [],
+    "page": 259
+   },
+   {
+    "unit": 5,
+    "name": "አሰረ ነጋሢ",
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         5
+        ]
+       },
+       {
+        "r": [
+         "seyaf"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       }
+      ],
+      "note": {
+       "am": "ሰያፍ ያለ ቍጥር ለብቻው ተጽፏል፤ እንደ መጀመሪያው ቤት ከአራት እስከ አምስት ተደርጓል።",
+       "ti": "ሰያፍ ብዘይ ቍጽሪ በይኑ ተጻሒፉ፤ ከም ቀዳማይ ቤት ካብ ኣርባዕተ ክሳዕ ሓሙሽተ ተገይሩ።",
+       "en": "ሰያፍ is printed alone with no number; it is given 4 to 5 as in the first unit."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "ልውጥ ሚበዝኁ።",
+       "ti": "ልውጥ ሚበዝኁ።",
+       "en": "As ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": [
+     259,
+     260
+    ]
+   },
+   {
+    "unit": 6,
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         3
+        ]
+       }
+      ],
+      "note": {
+       "am": "ፍጹም ወዳቂ ንባብ ብቻ።",
+       "ti": "ፍጹም ወዳቂ ንባብ ጥራይ።",
+       "en": "ወዳቂ only."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": 260
+   },
+   {
+    "unit": 7,
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "like": "zeamlakiye",
+      "note": {
+       "am": "እስከ ሠረገላው ድረስ እንደ ዘአምላኪየ ማንደርደሪያ።",
+       "ti": "ክሳዕ ሠረገላኡ ከም ማንደርደሪያ ዘአምላኪየ።",
+       "en": "Up to its ሠረገላ, as the ዘአምላኪየ ማንደርደሪያ."
+      }
+     },
+     {
+      "name": "ቤት መምቻ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "seyaf",
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         4
+        ]
+       }
+      ]
+     }
+    ],
+    "page": 260
+   }
+  ],
+  "examples": [
+   {
+    "author": "አለቃ ተክሌ ዘዋሸራ",
+    "page": [
+     260,
+     263
+    ],
+    "bet": "ረ",
+    "lines": [
+     "እግዚአ ውላጤ ክረምት አመተ ሁከት ዘኮነት ደመና ለምንት እንተ አንበረ፡",
+     "አመ ተአዘዘት ትቅዳሕ ማየ አስተፍስሖ ፍጡረ፡",
+     "እንበለ ነጐርጓር ይእቲ እስመ ኢተሐውር ባሕረ፡",
+     "ወይእቲ በአጽልሞ ገጽ ዘትትመየጥ ድኅረ፡፡",
+     "ቅኑየ ሐጋይ ይብስት በጥንቃቄ ምክረ ቃለ ነቢይ እንተ አእመረ፡",
+     "ለእግዚአ ተግሳጽ ክረምት መዓቱ እስከነ ኅልፈተ ግብረ፡",
+     "ውእቱ እስመ ውስተ ቤት ተሰወረ፡፡"
+    ],
+    "tr": {
+     "am": "የመለወጥ ክረምት /ጌታ የሁከት አገልጋይ የሆነች ደመና ያስቀመጠ ለምንድን ነው? ፍጡርን የሚያስደስት ውሃን እንድትቀዳ በታዘዘች ጊዜ እርሷ ያለማንጎራጎር ወደ ወንዝ አትሄድም። እርሷም ፊት በማጥቆር ወደ ኋላ የምትመለስ ናትና። (አሰረ ነጋሢው) የበጋ ተገዥ ጽድቅ በጥንቃቄ የነቢይን ቃል ምክር ያወቀ ነው። የተግሳጽ /የቁጣ ጌታ ክረምት ቁጣው ማለፉን እስኪያደርግ ድረስ። እሱ ከቤት ተሰውሯልና።",
+     "ti": "እቲ ጐይታ ምልዋጥ ክረምቲ፣ ነቲ ኣገልጋሊት ህውከት ዝኾነት ደበና ስለምንታይ ኣቐሚጡዋ? ንፍጡር ዘሐጕስ ማይ ክትቀድሕ ምስ ተኣዘዘት፣ ብዘይ ምጕርምራም ናብ ባሕሪ ኣይትኸይድን እያ፤ ገጻ ኣጸልሚታ ንድሕሪት ትምለስ እያ እሞ። (አሰረ ነጋሢ) እቲ ናይ ሓጋይ ገዛኢ ደረቕ፣ ምኽሪ ቃል ነቢይ ብጥንቃቐ ፈሊጡ፣ እቲ ጐይታ ተግሳጽ ክረምቲ ኲርኡ ክሳዕ ዝሓልፍ፣ ኣብ ገዛ ተሓቢኡ እዩ እሞ።",
+     "en": "Why did the Lord of the changing winter set up the cloud, the handmaid of turmoil? When she is told to draw water that gladdens creatures, she will not go to the sea without grumbling, for she turns back with a darkened face. (አሰረ ነጋሢ) The dry one, subject of summer, carefully heeded the counsel of the prophet's word: until winter, the lord of rebuke, lets his wrath pass, he has hidden himself in the house."
+    },
+    "sem": {
+     "am": "ጌታ ደመናን ለምን አስቀመጠ ብሎ ይጠይቃል፤ ጻድቁ ደግሞ ቁጣ እስኪያልፍ በቤቱ ተደብቋል።",
+     "ti": "ጐይታ ንደበና ስለምንታይ ኣቐሚጡዋ ኢሉ ይሓትት፤ እቲ ቅኑይ ድማ ኲራ ክሳዕ ዝሓልፍ ኣብ ገዛኡ ተሓቢኡ።",
+     "en": "It asks why the lord set up a grumbling cloud; and the servant hides at home until the wrath passes."
+    },
+    "werq": {
+     "am": "ክረምት ነጐድጓዳም ደመናን ያመጣል፤ ደረቁ በጋ ደግሞ የክረምቱ ዝናብ እስኪያልፍ ተሰውሮ ይቆያል።",
+     "ti": "ክረምቲ ነጐድጓድ ዘለዎ ደበና የምጽእ፤ እቲ ደረቕ ሓጋይ ድማ ዝናብ ክረምቲ ክሳዕ ዝሓልፍ ተሓቢኡ ይጸንሕ።",
+     "en": "Winter brings the thundering cloud, and the dry season stays hidden until the winter rains are over."
+    },
+    "note": {
+     "am": "መጽሐፉ ስንኞቹን ብቻ ያሳያል፤ በሰባት ቤት መከፋፈሉ (የመጀመሪያው ቤት ከርእሱ መስመር ጋር) በቤቱ ፊደል (ረ) የተደረገ የእኛ ነው። ሰሙና ወርቁ ከመጽሐፉ ሙያ የተወሰዱ ናቸው፤ የቅኔው ርቃቄ አልታተመም።",
+     "ti": "መጽሓፉ ስንኻት ጥራይ የርኢ፤ ናብ ሸውዓተ ቤት ምምቃሉ (ቀዳማይ ቤት ምስ መስመር ርእሲ) ብፊደል ቤት (ረ) ዝገበርናዮ ናትና እዩ። ሰምን ወርቅን ካብ ሙያ መጽሓፉ ዝተወስዱ እዮም፤ ርቃቄ ናይቲ ቅኔ ኣይተሓትመን።",
+     "en": "The book prints only the lines; dividing them into seven ቤት by the rhyme letter (ረ), with the heading line joined to ቤት 1, is ours. Sem and werq follow the book's ሙያ pairs; no ርቃቄ is printed for this ቅኔ."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "geez-itane-moger-1",
+   "page": [
+    259,
+    294
+   ],
+   "q": {
+    "en": "Unit 1 adds 'ቀጥሎ ያለውም … ጉባኤ ቃና' without naming the part. What is it?"
+   },
+   "chosen": {
+    "en": "Shown as an unnamed part 'ቀጥሎ ያለው', like ጉባኤ ቃና; p294 gives unit 1 three ሐረጋት."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-2",
+   "page": [
+    255,
+    263
+   ],
+   "q": {
+    "en": "The rhyme rule (which letter is the ቤት) is not stated for this form."
+   },
+   "chosen": {
+    "en": "No rule shown; the example rhymes on ረ."
+   },
+   "inApp": false
+  },
+  {
+   "key": "geez-itane-moger-3",
+   "page": [
+    259,
+    260
+   ],
+   "q": {
+    "en": "'ልውጥ ሚበዝኁ': the book does not say which ሚበዝኁ unit or what is changed."
+   },
+   "chosen": {
+    "en": "Linked to ሚበዝኁ with the note 'As ልውጥ ሚበዝኁ'."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-4",
+   "page": [
+    259,
+    260
+   ],
+   "q": {
+    "en": "Unit 5 ሐረግ: ሰያፍ is printed alone at the top of p260 after the 4–5 bracket. 4–5 or 3–5?"
+   },
+   "chosen": {
+    "en": "4–5, as in unit 1, with a note."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-5",
+   "page": 260,
+   "q": {
+    "en": "ወዳቂ numeral: OCR '፫ - ፳', image (ከ፫ - ፭)."
+   },
+   "chosen": {
+    "en": "3–5: image and words agree."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-6",
+   "page": [
+    281,
+    282
+   ],
+   "q": {
+    "en": "'የዜማው ጽፋት ፲፩' (p281–282): which type does it belong to? p282 gives ዕጣነ ሞገር's ጽፋት as 13."
+   },
+   "chosen": {
+    "en": "Left out of the app."
+   },
+   "inApp": false
+  },
+  {
+   "key": "geez-itane-moger-7",
+   "page": [
+    258,
+    294
+   ],
+   "q": {
+    "en": "Name spelled ግዕዝ here, ግእዝ in pp294/296/297; ዐጣነ in the p294 heading."
+   },
+   "chosen": {
+    "en": "ግዕዝ ዕጣነ ሞገር as in this section; the zema stays ግእዝ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-8",
+   "page": [
+    260,
+    263
+   ],
+   "q": {
+    "en": "The example is printed as 8 lines with no unit marks; is the split into seven ቤት (heading line joined to ቤት 1) right?"
+   },
+   "chosen": {
+    "en": "Seven ቤት, one per rhyme line on ረ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-9",
+   "page": [
+    260,
+    263
+   ],
+   "q": {
+    "en": "Line 1 'አመተ' vs muya 'የዐመት ዘርፍ' (አ/ዐ); line 6 ግብረ vs muya ገብረ; line 5 ቅኑየ vs muya ቅኑይ."
+   },
+   "chosen": {
+    "en": "Verse kept as printed: አመተ, ግብረ, ቅኑየ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "geez-itane-moger-10",
+   "page": 263,
+   "q": {
+    "en": "No ርቃቄ printed and the muya breaks off on p263; sem/werq rest on the muya pairs only."
+   },
+   "chosen": {
+    "en": "sem/werq written in our words from those pairs, with an example note."
+   },
+   "inApp": true
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "type": {
+  "id": "hinsieha",
+  "name": "ሕንጼሃ",
+  "family": "ክብር ይእቲ",
+  "units": 2,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia",
+   "lewt"
+  ],
+  "summary": {
+   "am": "ሁለት ቤት፦ የመጀመሪያው ቤት መደቡ በወዳቂ ወይም በልውጥ ሚበዝኁ ይጀምርና የጉባኤ ቃና ቤት መምቻ ይይዛል፤ ሁለተኛው ቤት እንደ ዘአምላኪየ ማንደርደሪያ ነው።",
+   "ti": "ክልተ ቤት፦ ቀዳማይ ቤት መደቡ ብወዳቂ ወይ ብልውጥ ሚበዝኁ ይጅምር እሞ ቤት መምቻ ጉባኤ ቃና ይሕዝ፤ ካልኣይ ቤት ከም ማንደርደሪያ ዘአምላኪየ እዩ።",
+   "en": "Two ቤት: the first opens with a ወዳቂ መደብ or with the ልውጥ of ሚበዝኁ and takes the ጉባኤ ቃና ቤት መምቻ; the second is like the ማንደርደሪያ of ዘአምላኪየ."
+  },
+  "why": {
+   "am": "ሁለት ቤት የሆነበት ምሥጢር እንደ ግዕዝና እንደ ዕዝል ጉባኤ ቃና ነው ይላል።",
+   "ti": "ክልተ ቤት ዝኾነሉ ምሥጢር ከም ናይ ግዕዝን ዕዝልን ጉባኤ ቃና እዩ ይብል።",
+   "en": "The book says it has two ቤት for the same reason as the ግዕዝ and ዕዝል ጉባኤ ቃና.",
+   "page": 275
+  },
+  "notes": {
+   "am": "ስሙ ከቅዱስ ያሬድ \"ሕንጼሃ ወሡራሬሃ አዳም\" የተወሰደ ነው፤ ያንን መስለው ስለሚቀኙት። የሚቀኘው በኒቆዲሞስ ሰኞና ማክሰኞ ብቻ ነው፤ የዕጣነ ሞገሩ ክብር ይእቲ ሲሆን ዕጣነ ሞገሩ ሐዋርያቲሁ ከበበ ነው። ሁለቱ ቤቶች በድምሩ ፬ ሐረግ አላቸው (ገጽ 295)።",
+   "ti": "ስሙ ካብቲ ቅዱስ ያሬድ ዝደረሶ \"ሕንጼሃ ወሡራሬሃ አዳም\" ዝተወስደ እዩ፤ ነዚ መሲሎም ስለ ዝቐንይዎ። ኣብ ኒቆዲሞስ ሰኑይን ሰሉስን ጥራይ እዩ ዝቕነ፤ ናይ ዕጣነ ሞገር ክብር ይእቲ እዩ፣ ዕጣነ ሞገሩ ድማ ሐዋርያቲሁ ከበበ እዩ። ክልቲኦም ቤታት ብድምር ፬ ሐረግ ኣለዉዎም (ገጽ 295)።",
+   "en": "The name comes from St Yared's \"ሕንጼሃ ወሡራሬሃ አዳም\", which these ቅኔ imitate. It is sung only on Monday and Tuesday of ኒቆዲሞስ; it is the ክብር ይእቲ of the ዕጣነ ሞገር kind, whose ዕጣነ ሞገር is ሐዋርያቲሁ ከበበ. The two ቤት have 4 ሐረግ in all (p295)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [
+     {
+      "name": "መደብ (መጀመሪያ)",
+      "ranges": [
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         1,
+         3
+        ]
+       }
+      ],
+      "note": {
+       "am": "ወዳቂ ንባብ በተለየ ከአንድ እስከ ሦስት። ዳግመኛም መደቡ እስከ ተቀባዩ በልውጥ ሚበዝኁ ሊጀምር ይችላል።",
+       "ti": "ወዳቂ ንባብ በይኑ ካብ ሓደ ክሳብ ሰለስተ። ከምኡ ውን መደቡ ክሳብ ተቀባዩ ብልውጥ ሚበዝኁ ክጅምር ይኽእል።",
+       "en": "A ወዳቂ reading on its own, one to three letters. Or the መደብ, up to its ተቀባይ, may open with the ልውጥ of ሚበዝኁ."
+      }
+     },
+     {
+      "name": "ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "መደቡ በልውጥ ሚበዝኁ ሲጀምር ተቀባዩም እንደ ሚበዝኁ ነው።",
+       "ti": "መደቡ ብልውጥ ሚበዝኁ ምስ ዝጅምር ተቀባዩ እውን ከም ሚበዝኁ እዩ።",
+       "en": "When the መደብ opens with the ሚበዝኁ ልውጥ, its ተቀባይ follows ሚበዝኁ too."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": 275
+   },
+   {
+    "unit": 2,
+    "name": "ማንደርደሪያ",
+    "like": "zeamlakiye",
+    "note": {
+     "am": "ብዙ ጊዜ ያለ መነሻ መደብ ከሠረገላው ጀምሮ ይፈጸማል።",
+     "ti": "መብዛሕትኡ ግዜ ብዘይ መነሻ መደብ ካብ ሠረገላ ጀሚሩ ይፍጸም።",
+     "en": "Often sung without a መነሻ መደብ, starting from the ሠረገላ."
+    },
+    "parts": [],
+    "page": 276
+   }
+  ],
+  "examples": [
+   {
+    "author": "አለቃ ድስታ ዘጋይንት",
+    "page": [
+     276,
+     277
+    ],
+    "bet": "ከ",
+    "lines": [
+     "ዮሐንስ መኑ ከማከ!?",
+     "እስመ በሰማይ ወበምድር ሀሎከ፡፡"
+    ],
+    "tr": {
+     "am": "ዮሐንስ እንዳንተ ማነው!? በሰማይና በምድር አለህና፡፡",
+     "ti": "ዮሐንስ ከማኻ መን ኣሎ!? ኣብ ሰማይን ኣብ ምድርን ኣለኻ እሞ።",
+     "en": "John, who is like you? For you are in heaven and on earth."
+    },
+    "sem": {
+     "am": "ዮሐንስ በሰማይም በምድርም የሚገኝ ስለሆነ አቻ የለውም።",
+     "ti": "ዮሐንስ ኣብ ሰማይን ኣብ ምድርን ስለ ዝርከብ መዳርግቲ የብሉን።",
+     "en": "John has no equal, since he is found both in heaven and on earth."
+    },
+    "werq": {
+     "am": "መጥምቁ ዮሐንስ አንገቱ ሲቆረጥ ነፍሱ ወደ ሰማይ ዐረገች፣ ሥጋው ግን በምድር ቀረ።",
+     "ti": "ዮሐንስ መጥምቕ ክስየፍ ከሎ ነፍሱ ናብ ሰማይ ዓረገት፣ ሥጋኡ ግና ኣብ ምድሪ ተረፈ።",
+     "en": "When John the Baptist was beheaded, his soul rose to heaven while his body stayed on earth."
+    },
+    "note": {
+     "am": "መጽሐፉ ቤቶቹን በመደብ አይከፋፍላቸውም፤ እያንዳንዱን ቤት እንደ አንድ ስንኝ አቅርበናል።",
+     "ti": "መጽሓፉ ነቶም ቤታት ብመደብ ኣይመቕሎምን፤ ነፍሲ ወከፍ ቤት ከም ሓደ ስንኪ ኣቕሪብናዮ።",
+     "en": "The book does not split the units into መደብ parts; each ቤት is shown as one line."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "hinsieha-1",
+   "page": 276,
+   "q": {
+    "en": "OCR reads the last word ሀሎኩ; the page image and the p277 muya give ሀሎከ."
+   },
+   "chosen": {
+    "en": "ሀሎከ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hinsieha-2",
+   "page": [
+    275,
+    295
+   ],
+   "q": {
+    "en": "Name printed ሕንጼሃ, also ሕንጼሐ (p275, p295) and ሕንፄሃ (p275). Which spelling?"
+   },
+   "chosen": {
+    "en": "ሕንጼሃ, as in the model ቅኔ and p296 table."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hinsieha-3",
+   "page": 275,
+   "q": {
+    "en": "ዜማ (ግእዝ/ዕዝል) is not stated."
+   },
+   "chosen": {
+    "en": "Left empty."
+   },
+   "inApp": false
+  },
+  {
+   "key": "hinsieha-4",
+   "page": 295,
+   "q": {
+    "en": "p295 gives ፬ ሐረግ in all but no split per ቤት."
+   },
+   "chosen": {
+    "en": "Only the total is shown."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hinsieha-5",
+   "page": 275,
+   "q": {
+    "en": "The ቤት መምቻ is 'like the ጉባኤ ቃና' without saying ግእዝ or ዕዝል."
+   },
+   "chosen": {
+    "en": "Linked to both ጉባኤ ቃና forms, as the book's own reason names both."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hinsieha-6",
+   "page": 275,
+   "q": {
+    "en": "Only the መደብ ወዳቂ 1-3 has a number; the rest are pointers to other forms. Does the ሚበዝኁ ልውጥ replace the ወዳቂ opening or follow it?"
+   },
+   "chosen": {
+    "en": "Read 'ዳግመኛ' as an alternative opening; shown in a note."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hinsieha-7",
+   "page": [
+    276,
+    277
+   ],
+   "q": {
+    "en": "The example's units are not split into መደብ parts."
+   },
+   "chosen": {
+    "en": "Each ቤት given as one line, noted in the app."
+   },
+   "inApp": true
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { Card, Icon, ScreenContainer } from "../../components/ui";
@@ -157,8 +157,9 @@ function Index() {
       <Heading>{t("bet.types")}</Heading>
       <View style={styles.list}>
         {BET.types.map((ty, i) => (
+          <Fragment key={ty.id}>
+          {ty.family && ty.family !== BET.types[i - 1]?.family && BET.types.filter((x) => x.family === ty.family).length > 1 ? <Text style={styles.family}>{ty.family}</Text> : null}
           <Pressable
-            key={ty.id}
             disabled={!ty.ready}
             onPress={() => goType(ty.id)}
             accessibilityRole={ty.ready ? "button" : undefined}
@@ -181,6 +182,7 @@ function Index() {
             </View>
             {ty.ready ? <Icon name="chevron-forward" size={18} color={colors.textSecondary} /> : null}
           </Pressable>
+          </Fragment>
         ))}
       </View>
       <Text style={styles.sources}>{t("bet.source", { pages: pagesLabel([...BET.readings.map((r) => r.page), ...BET.blocks.map((b) => b.page)], lang) })}</Text>
@@ -212,15 +214,18 @@ function Scale() {
 
 function rangeText(range, t, lang) {
   const letters = t("bet.letters", { n: span(range.n, lang) });
-  return range.after ? `${letters} · ${t("bet.after", { what: t(`bet.after.${range.after}`) })}` : letters;
+  if (!range.after) return letters;
+  const what = Array.isArray(range.after) ? range.after.map((id) => readingOf(id)?.name || id).join(" / ") : t(`bet.after.${range.after}`);
+  return `${letters} · ${t("bet.after", { what })}`;
 }
 
 function PartRow({ part, t, lang }) {
-  const likeType = part.like ? typeById(part.like) : null;
   return (
     <View style={styles.part}>
       <Text style={styles.partName}>{part.name}</Text>
-      {likeType ? <LikeLink id={part.like} t={t} /> : null}
+      {likeIds(part.like).map((id) => (
+        <LikeLink key={id} id={id} t={t} />
+      ))}
       {(part.ranges || []).map((range, i) => (
         <View key={i} style={styles.range}>
           <View style={styles.wrap}>
@@ -238,9 +243,12 @@ function PartRow({ part, t, lang }) {
           {t("bet.skip", { list: Object.entries(part.skip).map(([id, n]) => `${readingOf(id)?.name || id} ${num(n, lang)}`).join(", ") })}
         </Text>
       ) : null}
+      {part.note ? <Text style={styles.note}>{pick(part.note, lang)}</Text> : null}
     </View>
   );
 }
+
+const likeIds = (like) => (like ? [].concat(like) : []);
 
 function LikeLink({ id, t }) {
   const ty = typeById(id);
@@ -333,6 +341,7 @@ function Example({ ex, n, type }) {
         <Text style={styles.kicker}>{t("bet.werq")}</Text>
         <Text style={styles.body}>{pick(ex.werq, lang)}</Text>
       </View>
+      {ex.note ? <Text style={styles.note}>{pick(ex.note, lang)}</Text> : null}
     </Card>
   );
 }
@@ -411,7 +420,10 @@ function TypeView({ type }) {
             {u.unit === "all" ? t("bet.allUnits") : t("bet.unit", { n: num(u.unit, lang) })}
             {u.name ? `  ${u.name}` : ""}
           </Text>
-          {u.like ? <LikeLink id={u.like} t={t} /> : null}
+          {likeIds(u.like).map((id) => (
+            <LikeLink key={id} id={id} t={t} />
+          ))}
+          {u.note ? <Text style={styles.note}>{pick(u.note, lang)}</Text> : null}
           {(u.parts || []).map((p, pi) => (
             <PartRow key={pi} part={p} t={t} lang={lang} />
           ))}
@@ -451,6 +463,7 @@ const styles = StyleSheet.create({
   rowBetween: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: spacing.md },
   body: { ...typography.bodyEthiopic, fontSize: 16, lineHeight: 26, color: colors.textPrimary },
   gloss: { ...typography.caption, color: colors.textSecondary },
+  family: { ...typography.label, color: colors.primaryDark, paddingHorizontal: 16, paddingTop: 14, paddingBottom: 4 },
   note: { ...typography.caption, color: colors.textSecondary, fontStyle: "italic", lineHeight: 20 },
   kicker: { ...typography.label, fontSize: 12, letterSpacing: 0.6, color: colors.textSecondary, textTransform: "uppercase" },
   review: { borderColor: colors.rubric, borderWidth: 1, gap: spacing.sm },

@@ -1,0 +1,417 @@
+{
+ "type": {
+  "id": "mewedes-kulkemu",
+  "name": "ኵልክሙ መወድስ",
+  "family": "መወድስ",
+  "units": 9,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia",
+   "lewt"
+  ],
+  "summary": {
+   "am": "ዘጠኝ ቤት፦ የጉባኤ ቃና ቤቶች፣ በሦስተኛው ቤት የዘአምላኪየ ማንደርደሪያ፣ የልውጥ ሚበዝኁ ቤቶችና በአምስተኛው ቤት 'ለዓለም'።",
+   "ti": "ትሽዓተ ቤት፦ ቤታት ጉባኤ ቃና፣ ኣብ ሳልሳይ ቤት ማንደርደሪያ ዘአምላኪየ፣ ቤታት ልውጥ ሚበዝኁን ኣብ ሓሙሻይ ቤት 'ለዓለም'።",
+   "en": "Nine ቤት: ጉባኤ ቃና units, the ማንደርደሪያ of ዘአምላኪየ as the third, ልውጥ ሚበዝኁ units, and the 'ለዓለም' as the fifth."
+  },
+  "why": {
+   "am": "ዘጠኙ ቤቶች የተሰዓቱ ቅዱሳን ምሳሌ ናቸው ይላል።",
+   "ti": "እቶም ትሽዓተ ቤታት ምሳሌ ተስዓቱ ቅዱሳን እዮም ይብል።",
+   "en": "The book says the nine ቤት stand for the Nine Saints.",
+   "page": 246
+  },
+  "notes": {
+   "am": "መወድስ አምላክ የሚመሰገንበት ሐዲስ ምስጋና ነው፤ ኵልክሙ የተባለው 'ኵልክሙ አሕዛብ ጥፍሑ እደዊክሙ' የሚለውን መዝሙር እየተቃኘ ስለሚቀኝ ነው። መወድስ ኵልክሙ፣ ፍታሕ ሊተና አጭር ተብሎ ይከፈላል፤ ኵልክሙ ፍታሕ ሊተ ላይ ዘጠነኛ ቤት ሲጨመር ነው። አምስተኛው ቤት 'ለዓለም ወለዓለም' በዜማ ስለሚባል ለዓለም ይባላል። ሐረጉ በድምሩ ፳ ነው፤ የፍታሕ ሊተ ፲፰ ላይ የዘጠነኛው ቤት ፪ ሲጨመር (ገጽ 293–294)።",
+   "ti": "መወድስ ኣምላኽ ዝምስገነሉ ሓድሽ ምስጋና እዩ፤ ኵልክሙ ዝተባህለ 'ኵልክሙ አሕዛብ ጥፍሑ እደዊክሙ' ዝብል መዝሙር እናተቓነየ ስለ ዝቕኘ እዩ። መወድስ ናብ ኵልክሙ፣ ፍታሕ ሊተን ሓጺርን ይመቐል፤ ኵልክሙ ኣብ ፍታሕ ሊተ ታሽዓይ ቤት ምስ ዝውሰኽ እዩ። ሓሙሻይ ቤት 'ለዓለም ወለዓለም' ብዜማ ስለ ዝበሃል ለዓለም ይበሃል። ሐረጉ ብድምር ፳ እዩ፤ ኣብ ፲፰ ናይ ፍታሕ ሊተ ፪ ናይ ታሽዓይ ቤት ምስ ዝውሰኽ (ገጽ 293–294)።",
+   "en": "A መወድስ is a new hymn of praise to God; ኵልክሙ is named for the psalm 'ኵልክሙ አሕዛብ ጥፍሑ እደዊክሙ' (O clap your hands, all ye peoples), on which it is tuned. መወድስ comes as ኵልክሙ, ፍታሕ ሊተ and short; ኵልክሙ is ፍታሕ ሊተ plus a ninth ቤት. The fifth ቤት is called ለዓለም because 'ለዓለም ወለዓለም' is sung there. Its ሐረግ total 20: the 18 of ፍታሕ ሊተ plus 2 for the ninth ቤት (pp293–294)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "note": {
+     "am": "መነሻ መደቡን በቤት መምቻ ማድረግ ይቻላል።",
+     "ti": "መነሻ መደቡ ብቤት መምቻ ክግበር ይኽእል።",
+     "en": "The መነሻ መደብ may also be made as a ቤት መምቻ."
+    },
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የመነሻ መደብ ተቀባይ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "seyaf",
+         "wedaqi"
+        ],
+        "n": [
+         6,
+         6
+        ]
+       }
+      ],
+      "note": {
+       "am": "መጽሐፉ 'ማረፊያው' ይላል፤ የመነሻው ተቀባይ ተብሎ ተወስዷል።",
+       "ti": "መጽሓፉ 'ማረፊያው' ይብል፤ ተቀባይ መነሻ ተባሂሉ ተወሲዱ።",
+       "en": "The book calls it 'the ማረፊያ'; taken here as the ተቀባይ of the መነሻ."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "የቤት መምቻ መደቡን ልውጥ ሚበዝኁ ማድረግም ይቻላል።",
+       "ti": "መደብ ቤት መምቻ ልውጥ ሚበዝኁ ክግበር እውን ይኽእል።",
+       "en": "The ቤት መምቻ መደብ may also be made as ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": 246
+   },
+   {
+    "unit": 2,
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "የቤት መምቻው መደብ በተናባቢ ስድስት ስድስት (፮ ፡ ፮) ሊሆንም ይችላል፤ ኃይለ ቃሉ እንደ ልውጥ ሚበዝኁ ነው።",
+       "ti": "መደብ ቤት መምቻ ብተናባቢ ሽዱሽተ ሽዱሽተ (፮ ፡ ፮) እውን ክኸውን ይኽእል፤ ኃይለ ቃሉ ከም ልውጥ ሚበዝኁ እዩ።",
+       "en": "The ቤት መምቻ መደብ may instead be six and six (6:6), read together (በተናባቢ); its stress is as in ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": 247
+   },
+   {
+    "unit": 3,
+    "name": "ማንደርደሪያ",
+    "like": "zeamlakiye",
+    "parts": [],
+    "page": 247
+   },
+   {
+    "unit": 4,
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "ልውጥ ሚበዝኁ።",
+       "ti": "ልውጥ ሚበዝኁ።",
+       "en": "As ልውጥ ሚበዝኁ."
+      }
+     },
+     {
+      "name": "ቀጥሎ ያለው መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "የቤት መምቻ መደቡን ልውጥ ሚበዝኁ ማድረግም ይቻላል።",
+       "ti": "መደብ ቤት መምቻ ልውጥ ሚበዝኁ ክግበር እውን ይኽእል።",
+       "en": "The ቤት መምቻ መደብ may also be made as ልውጥ ሚበዝኁ."
+      }
+     }
+    ],
+    "page": 247
+   },
+   {
+    "unit": 5,
+    "name": "ለዓለም",
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": "mibezhu",
+      "note": {
+       "am": "ልውጥ ሚበዝኁ።",
+       "ti": "ልውጥ ሚበዝኁ።",
+       "en": "As ልውጥ ሚበዝኁ."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "እንደ ሁለተኛው ቤት በተናባቢ ሊሆንም ይችላል።",
+       "ti": "ከም ካልኣይ ቤት ብተናባቢ እውን ክኸውን ይኽእል።",
+       "en": "May also be read together (በተናባቢ), as in the second ቤት."
+      }
+     },
+     {
+      "name": "የለዓለሙ መደብ",
+      "ranges": [
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         6
+        ]
+       }
+      ],
+      "note": {
+       "am": "በ'ሂ'፣ በ'ኒ' ወይም በ'ሰ' ሲከፈል ወዳቂ ንባብ ብቻ ነው።",
+       "ti": "ብ'ሂ'፣ ብ'ኒ' ወይ ብ'ሰ' ክምቀል ከሎ ወዳቂ ንባብ ጥራይ እዩ።",
+       "en": "When it is split by ሂ, ኒ or ሰ, only ወዳቂ readings are used."
+      }
+     },
+     {
+      "name": "ማረፊያው ወይም ተቀባዩ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "seyaf",
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       }
+      ]
+     }
+    ],
+    "page": [
+     247,
+     248
+    ]
+   },
+   {
+    "unit": 6,
+    "like": "mibezhu",
+    "note": {
+     "am": "መነሻውም ቤት መምቻውም ከነ ተቀባዮቻቸው ልውጥ ሚበዝኁ ናቸው።",
+     "ti": "መነሻን ቤት መምቻን ምስ ተቀባዮም ልውጥ ሚበዝኁ እዮም።",
+     "en": "Both the መነሻ and the ቤት መምቻ, with their ተቀባይ, are ልውጥ ሚበዝኁ."
+    },
+    "parts": [],
+    "page": 248
+   },
+   {
+    "unit": 7,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 248
+   },
+   {
+    "unit": 8,
+    "like": "mibezhu",
+    "note": {
+     "am": "መነሻውም ቤት መምቻውም ከነ ተቀባዮቻቸው ልውጥ ሚበዝኁ ናቸው።",
+     "ti": "መነሻን ቤት መምቻን ምስ ተቀባዮም ልውጥ ሚበዝኁ እዮም።",
+     "en": "Both the መነሻ and the ቤት መምቻ, with their ተቀባይ, are ልውጥ ሚበዝኁ."
+    },
+    "parts": [],
+    "page": 248
+   },
+   {
+    "unit": 9,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 248
+   }
+  ],
+  "examples": [
+   {
+    "author": "መጋቢ መርሻ ዘደብረ ዲማ",
+    "page": [
+     248,
+     252
+    ],
+    "bet": "ት",
+    "lines": [
+     "ልበ እስራኤል ሰረቀ በከናፍሪሁ አቤሴሎም ዕብን ማኅበረ ደቂቅ ወሕፃናት፡ እስመ ለእሉ ይእቲ መንግሥተ ሰማይ ስብሐት፡ ወፈለሰ እመካኑ እስራኤል እንተ አንገሥዎ አርምሞ ዳዊት፡ ወእም ይሁዳ ዘተረስዐት፡ ተናግሮ አይሁድ ትእማር ዘለፋ እስራኤል ጸሐፍት፡፡",
+     "ለዓለም ይቤሎሙሂ ሆሳዕና ለአዕባነ ደብር ኀለፍት፡ ኢትበሉ ለጌሠም ቅዳሴ ምግበ ዕለት፡ ወለሆሳዕና ይብልዎ ኅብስተ ሕይወት፡ ንብላዕ ወንስተይ ጌሠመ ንመውት፡ እንዘ ዮም ሰብእ አምጣነ ጌሠም መሬት፡",
+     "መልስ ንብላዕ ወንስተይ ጌሠመ ንመውት፡፡"
+    ],
+    "tr": {
+     "am": "የአሽከሮችና የሕፃናት ተባባሪ ድንጋይ /አቤሴሎም/ የእስራኤልን ልብ በከንፈሮቹ አስኮበለለ፤ መንግሥተ ሰማይ /ምስጋና/ ለእነርሱ ናትና። እስራኤል ያነገሡት ዝምታ /ዳዊትም/ ከቦታው ተሰደደ፤ የአይሁድ መናገር /ትእማርም/ ከይሁዳ የተራባች ናት። ሆሳዕና የተራራ ድንጋዮች /መንገደኞችን/ የዕለት ምግብ /ምስጋናን/ ለነገ ይቈይ አትበሉ አላቸው፤ እነርሱም ሆሳዕናን 'እንብላ እንጠጣ ነገ እንሞታለን' ይሉታል።",
+     "ti": "እቲ መሓዛ ቆልዑን ሕጻናትን ዝኾነ እምኒ (ኣቤሴሎም) ልቢ እስራኤል ብኸናፍሩ ሰረቖ፤ መንግሥተ ሰማይ (ምስጋና) ናቶም እያ እሞ። እስራኤል ዘንገስዋ ስቕታ (ዳዊት) ካብ ቦታኡ ተሰደደ፤ ዘረባ ኣይሁድ (ትእማር) ድማ ብይሁዳ ዝተረስዐት፣ ጸርፊ ጸሐፍት እስራኤል እያ። ሆሳዕና ነቶም ኣእማን ጎቦ (መገደኛታት)፣ ናይ ዕለት መግቢ (ቅዳሴ) ንጽባሕ ኣይትበሉ በሎም፤ ንሆሳዕና፣ እንጌራ ሕይወት፣ ግና 'ንብላዕ ንስተ፣ ጽባሕ ክንመውት ኢና' ይብልዎ፤ ሎሚ ሰብ፣ ጽባሕ ድማ መሬት ኢና እሞ።",
+     "en": "The stone (Absalom), companion of servants and children, stole Israel's heart with his lips, for theirs is the kingdom of heaven (praise). The silence that Israel had crowned (David) fled from its place; and the speech of the Jews (Tamar), forgotten by Judah, is the reproach of Israel's scribes. Hosanna told the stones of the mountain (the passers-by): do not put off the day's food (the liturgy) till tomorrow; yet to Hosanna, the bread of life, they say, 'Let us eat and drink, for tomorrow we die,' since today we are men and tomorrow dust."
+    },
+    "sem": {
+     "am": "አቤሴሎም የእስራኤልን ልብ ሰርቆ ዳዊት ከቦታው ይሰደዳል፤ ሰዎችም 'እንብላ እንጠጣ' ብለው ነገን ይጠብቃሉ።",
+     "ti": "ኣቤሴሎም ልቢ እስራኤል ሰሪቑ ዳዊት ካብ ቦታኡ ይስደድ፤ ሰባት ድማ 'ንብላዕ ንስተ' ኢሎም ንጽባሕ ይጽበዩ።",
+     "en": "Absalom wins Israel's heart and David is driven out; people say 'let us eat and drink' and wait for tomorrow."
+    },
+    "werq": {
+     "am": "በሆሳዕና ዕለት ድንጋዮችና ሕፃናት ሲያመሰግኑ ሰዎች ዝም አሉ፤ ምስጋናንም ለነገ አዘገዩ።",
+     "ti": "ብዕለት ሆሳዕና ኣእማንን ሕጻናትን ክምስግኑ ከለዉ ሰባት ስቕ በሉ፤ ምስጋና ድማ ንጽባሕ ኣደንጐዩ።",
+     "en": "On Palm Sunday stones and children gave praise while people kept silent and put their praise off till tomorrow."
+    },
+    "note": {
+     "am": "መጽሐፉ ቅኔውን በ'ለዓለም'ና በ'መልስ' ምልክቶች ብቻ ያሳያል፤ እዚህ የተከፈለው በእነዚያ ምልክቶች እንጂ በዘጠኙ ቤት አይደለም። የቤቱ ፊደል (ት) ከስንኞቹ መጨረሻ የተወሰደ የእኛ ነው።",
+     "ti": "መጽሓፉ ነቲ ቅኔ ብምልክታት 'ለዓለም'ን 'መልስ'ን ጥራይ የርእዮ፤ ኣብዚ ዝተመቐለ ብኣተን ምልክታት እዩ እምበር ብትሽዓተ ቤት ኣይኮነን። ፊደል ቤት (ት) ካብ መወዳእታ ስንኻት ዝወሰድናዮ ናትና እዩ።",
+     "en": "The book marks the ቅኔ only with 'ለዓለም' and 'መልስ'; it is grouped here by those marks, not by the nine ቤት. The rhyme letter ት is ours, read from the line endings."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "mewedes-kulkemu-1",
+   "page": [
+    246,
+    281
+   ],
+   "q": {
+    "en": "p281 says 'መወድስ ስምንት ቤት' (8); pp246/293/296/297 give ኵልክሙ 9."
+   },
+   "chosen": {
+    "en": "9; 8 is the ፍታሕ ሊተ count."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-2",
+   "page": 246,
+   "q": {
+    "en": "Every ጉባኤ ቃና part is 'እንደ ግእዝም እንደ ዕዝልም'; which ዜማ is the form?"
+   },
+   "chosen": {
+    "en": "zema left empty; parts point to both ግእዝ and ዕዝል ጉባኤ ቃና."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-3",
+   "page": 246,
+   "q": {
+    "en": "Unit 1 'ማረፊያው' 6:6: the book does not say which መደብ it rests."
+   },
+   "chosen": {
+    "en": "Shown as the ተቀባይ of the መነሻ, with a note."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-4",
+   "page": [
+    246,
+    248
+   ],
+   "q": {
+    "en": "'ልውጥ ሚበዝኁ': which part of ሚበዝኁ is meant is not stated."
+   },
+   "chosen": {
+    "en": "like points to mibezhu as a whole."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-5",
+   "page": 247,
+   "q": {
+    "en": "Unit 4 has two መነሻ pairs (ልውጥ ሚበዝኁ, then ጉባኤ ቃና)."
+   },
+   "chosen": {
+    "en": "Shown as two parts, in the book's order."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-6",
+   "page": 247,
+   "q": {
+    "en": "Unit 4 ቤት መምቻ printed 'ልውጥ ማበዝኁ'."
+   },
+   "chosen": {
+    "en": "Read as a typo for ሚበዝኁ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-7",
+   "page": [
+    246,
+    252
+   ],
+   "q": {
+    "en": "No rhyme rule, prohibitions or ሐረግ per unit given; ሙያ analysis is cut at p252."
+   },
+   "chosen": {
+    "en": "Nothing added; only the total 20 shown."
+   },
+   "inApp": false
+  },
+  {
+   "key": "mewedes-kulkemu-8",
+   "page": [
+    249,
+    251
+   ],
+   "q": {
+    "en": "Blurred words: ዘተረስዐት (ሰ/ስ), ይቤሎሙሂ (looks like ይመስሎሙሂ), ንብላዕ (ሙያ has ንበልዕ)."
+   },
+   "chosen": {
+    "en": "ዘተረስዐት, ይቤሎሙሂ (ሙያ p251 ይቤሎሙ), ንብላዕ as printed in the lines."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-9",
+   "page": 248,
+   "q": {
+    "en": "Rhyme letter ት is not stated, only read from the line endings."
+   },
+   "chosen": {
+    "en": "ት, with the example note saying it is ours."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-kulkemu-10",
+   "page": 249,
+   "q": {
+    "en": "Last line 'እንዘ ዮም ሰብእ አምጣነ ጌሠም መሬት' has no book translation."
+   },
+   "chosen": {
+    "en": "Translated by us in ti/en: 'since today we are men and tomorrow dust'; the book's Amharic stops before it."
+   },
+   "inApp": false
+  }
+ ]
+}

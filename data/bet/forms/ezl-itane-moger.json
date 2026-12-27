@@ -1,0 +1,129 @@
+{
+ "type": {
+  "id": "ezl-itane-moger",
+  "name": "ዕዝል ዕጣነ ሞገር",
+  "family": "ዕጣነ ሞገር",
+  "units": 11,
+  "zema": "ዕዝል",
+  "harag": true,
+  "blocks": ["gubae", "mandarderia", "lewt"],
+  "summary": {
+   "am": "ዐሥራ አንድ ቤት፦ የጉባኤ ቃና ቤቶች፣ በሦስተኛውና በአራተኛው ቤት ልውጥ ሚበዝኁ መነሻዎች፣ በስድስተኛው ቤት የዘአምላኪየ ማንደርደሪያ፣ ከሰባተኛው ጀምሮ አሰረ ነጋሢ።",
+   "ti": "ዓሰርተ ሓደ ቤት፦ ቤታት ጉባኤ ቃና፣ ኣብ ሳልሳይን ራብዓይን ቤት መነሻታት ልውጥ ሚበዝኁ፣ ኣብ ሻድሻይ ቤት ማንደርደሪያ ዘአምላኪየ፣ ካብ ሻውዓይ ጀሚሩ ድማ አሰረ ነጋሢ።",
+   "en": "Eleven ቤት: ጉባኤ ቃና units, መነሻ parts as ልውጥ ሚበዝኁ in units 3 and 4, the ዘአምላኪየ ማንደርደሪያ as the sixth unit, and the አሰረ ነጋሢ from the seventh unit on."
+  },
+  "why": {
+   "am": "ዐሥራ አንዱ ቤቶች ይሁዳ ከተለየ በኋላ ማትያስ ከመመረጡ በፊት የነበሩት የዐሥራ አንዱ ሐዋርያት ምሳሌ ናቸው ይላል።",
+   "ti": "እቶም ዓሰርተ ሓደ ቤታት ምሳሌ እቶም ይሁዳ ምስ ተፈልየ ማትያስ ቅድሚ ምምራጹ ዝነበሩ ዓሰርተ ሓደ ሃዋርያት እዮም ይብል።",
+   "en": "The book says the eleven ቤት stand for the eleven apostles, after Judas fell away and before Matthias was chosen.",
+   "page": 264
+  },
+  "notes": {
+   "am": "ሁለቱም ዕጣነ ሞገሮች ሁለት ክፍል አላቸው፦ ከመጀመሪያው እስከ ማንደርደሪያው ያለው የወሩን ወይም የዓመቱን ታሪክ ይናገራል፤ ከማንደርደሪያው በኋላ እስከ መጨረሻ ያለው አሰረ ነጋሢ ይባላል፤ ስለ ነገሥታት፣ ስለ አገር፣ ስለ ቤተ ክርስቲያንና ስለ ወቅቱ ጉዳይ ይናገራል። ይህ ክፍፍል የነፍስና የሥጋ፣ የብሉይና የሐዲስ ምሳሌ ነው። ዕዝል ክብር ይእቲ የማይለየው መግቢያው ነው። ሐረጉ በዐሥራ አንዱ ቤቶች ፪ ፩ ፪ ፩ ፪ ፩ ፪ ፪ ፩ ፪ ፩ ሆኖ በድምሩ ፲፯ ነው (ገጽ 295)። ከሰባተኛው እስከ ዐሥራ አንደኛው ቤት ያለው ዜማ ልክ በአሰረ ነጋሢው ገጽ ይገኛል።",
+   "ti": "ክልቲኦም ዕጣነ ሞገራት ክልተ ክፋል ኣለዎም፦ ካብ መጀመርታ ክሳዕ ማንደርደሪያ ዘሎ ታሪኽ ወርሒ ወይ ዓመት ይዛረብ፤ ድሕሪ ማንደርደሪያ ክሳዕ መወዳእታ ዘሎ ድማ አሰረ ነጋሢ ይበሃል፤ ብዛዕባ ነገሥታት፣ ሃገር፣ ቤተ ክርስቲያንን ናይ ግዜኡ ጉዳይን ይዛረብ። እዚ ምምቃል ምሳሌ ነፍስን ሥጋን፣ ብሉይን ሓዲስን እዩ። ዕዝል ክብር ይእቲ ዘይፍለዮ መእተዊኡ እዩ። ሐረጉ ኣብ ዓሰርተ ሓደ ቤታት ፪ ፩ ፪ ፩ ፪ ፩ ፪ ፪ ፩ ፪ ፩ ኮይኑ ብድምር ፲፯ እዩ (ገጽ 295)። ዜማ ልክ ካብ ሻውዓይ ክሳዕ ዓሰርተ ሓደ ቤት ኣብ ገጽ አሰረ ነጋሢ ይርከብ።",
+   "en": "Both ዕጣነ ሞገር forms have two parts: from the start to the ማንደርደሪያ they tell the month's or year's story; from after the ማንደርደሪያ to the end is the አሰረ ነጋሢ, on kings, country, church and current matters. The split stands for soul and body, Old and New Testament. ዕዝል ክብር ይእቲ is its inseparable preface. Its ሐረግ run 2, 1, 2, 1, 2, 1, 2, 2, 1, 2, 1 over the eleven ቤት, 17 in all (p295). The ዜማ ልክ of units 7 to 11 is on the አሰረ ነጋሢ page."
+  },
+  "units_layout": [
+   {"unit": 1, "like": ["geez-gubae-qana", "ezl-gubae-qana"], "parts": [], "page": 268},
+   {
+    "unit": 2,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {"name": "የቤት መምቻ መደብ", "ranges": [{"r": ["tenesh", "tetay", "seyaf", "wedaqi"], "n": [4, 5]}], "note": {
+       "am": "መጽሐፉ የቤት መምቻውን ተቀባይ አይጠቅስም።",
+       "ti": "መጽሓፉ ተቀባይ ቤት መምቻ ኣይጠቕስን።",
+       "en": "The book gives no rule for the ቤት መምቻ ተቀባይ."
+      }}
+    ],
+    "page": 268
+   },
+   {
+    "unit": 3,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": "mibezhu", "note": {
+       "am": "ልውጥ ሚበዝኁ።", "ti": "ልውጥ ሚበዝኁ።", "en": "As ልውጥ ሚበዝኁ."
+      }},
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]}
+    ],
+    "page": 268
+   },
+   {
+    "unit": 4,
+    "note": {
+     "am": "መጽሐፉ ለዚህ ቤት የቤት መምቻ ደንብ አይሰጥም።",
+     "ti": "መጽሓፉ ነዚ ቤት ሕጊ ቤት መምቻ ኣይህብን።",
+     "en": "The book gives no ቤት መምቻ rule for this unit."
+    },
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": "mibezhu", "note": {
+       "am": "ልውጥ ሚበዝኁ።", "ti": "ልውጥ ሚበዝኁ።", "en": "As ልውጥ ሚበዝኁ."
+      }}
+    ],
+    "page": 269
+   },
+   {
+    "unit": 5,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {"name": "ሐረግ", "ranges": [
+       {"r": ["tenesh", "seyaf", "tetay"], "n": [4, 5]},
+       {"r": ["wedaqi"], "n": [3, 5]}
+      ]},
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]}
+    ],
+    "page": 269
+   },
+   {"unit": 6, "name": "ማንደርደሪያ", "like": "zeamlakiye", "parts": [], "page": 269}
+  ],
+  "examples": [
+   {
+    "author": "መልአከ ብርሃን አድማሱ ጀንበሬ",
+    "page": [270, 275],
+    "bet": "ሉ",
+    "lines": [
+     "ህየንተ አባግእ ዘሞትከ ኖላዌ ታሕቱ ወላዕሉ፡",
+     "አባግእ ብከ ኢተኀጉሉ፡",
+     "ሙሴሰ ወዳዊት እምትጥስዮሙ ለእሉ፡",
+     "ጠስየነ እመይብሉ፡",
+     "ላዕለ አባግእ ተንሥኡ ወአባግእ ቀተሉ፡",
+     "ከማከ እስመ እም አበሳ ነጺሐ ኢይክሉ፡፡",
+     "ለዘበድኅሬነ ጸርሐት ብእሲት ታስተፋትሓ ይደሉ፡",
+     "ሰማዕተ ከሐ ወዝየ አሰረ እግዚእከ ትትሉ፡",
+     "ላዕለ ወለታ እስመ ኀየሉ፡",
+     "እድወ አመጻ ወግፍዕ ዘገዳመ ዔሉ፡",
+     "ወይእዜ ተፈጸመ ኵሉ፡፡"
+    ],
+    "tr": {
+     "am": "ስለ በጎች ፈንታ የሞትህ የታችና የላይኛው እረኛ፤ በጎች አልጠፉብህም። ዳዊትና ሙሴ ግን በጎችን ከምታጠፋቸው እኛን አጥፋን ቢሉ፣ በበጎች ላይ ተነሡና በጎችን ገደሉ፤ ከበደል መንጻትን እንዳንተ አይችሉምና። (አሰረ ነጋሢ) የጌታህን ፈለግ ትከተል ዘንድ የወዲያና የወዲህ ምስክር ጊዮርጊስ፣ በኋላችን የጮኸች ሴትን ታፈራርዳት ዘንድ ይገባል፤ ዱሩን የዞሩ የግፍና የበደል ወንዶች በሴት ልጇ ላይ አይለዋልና። ዛሬም ሁሉም ተፈጸመ።",
+     "ti": "ኣታ ኣብ ክንዲ ኣባጊዕ ዝሞትካ ጓሳ ታሕትን ላዕልን፣ ኣባጊዕ ብኣኻ ኣይጠፍኡን። ሙሴን ዳዊትን ግና፣ ነዘን ኣባጊዕ ካብ ተጥፍኣን ንዓና ኣጥፍኣና እናበሉ፣ ኣብ ልዕሊ ኣባጊዕ ተላዒሎም ኣባጊዕ ሓረዱ፤ ከማኻ ካብ በደል ክነጽሁ ኣይከኣሉን እሞ። (አሰረ ነጋሢ) ኣታ ናይ ኣብኡን ኣብዚን ሰማዕት፣ ኣሰር ጐይታኻ እትስዕብ፣ ነታ ብድሕሬና እትጭድር ሰበይቲ ክትፈርዳ ይግባእ፤ እቶም ኣብ በረኻ ዝዘሩ ሰብ ዓመጽን ግፍዕን ኣብ ልዕሊ ጓላ በርትዖም እዮም እሞ። ሕጂ ድማ ኩሉ ተፈጸመ።",
+     "en": "Shepherd of below and above, who died in the sheep's stead: through you no sheep was lost. But Moses and David, saying 'destroy us rather than these', rose up over the sheep and slaughtered sheep, for they could not, like you, be cleansed of sin. (አሰረ ነጋሢ) Martyr of there and here, who follow your Lord's footsteps: it is right that you give justice to the woman who cries out behind us, for men of violence and wrong, who roam the wilderness, have overpowered her daughter. And now all is fulfilled."
+    },
+    "sem": {
+     "am": "ስለ በጎቹ የሞተ እረኛ አንዲትም በግ አላጣም፤ ሙሴና ዳዊት ግን በጎችን ሠዉ እንጂ ከበደል ሊያነጹ አልቻሉም።",
+     "ti": "ኣብ ክንዲ ኣባጊዑ ዝሞተ ጓሳ ሓንቲ በጊዕ እኳ ኣይጠፍኣቶን፤ ሙሴን ዳዊትን ግና ኣባጊዕ ሰውኡ እምበር ካብ በደል ከንጽሁ ኣይከኣሉን።",
+     "en": "The shepherd who died for his flock lost not one sheep; Moses and David offered sheep but could not wash away sin."
+    },
+    "werq": {
+     "am": "ክርስቶስ ከሰማይ ወርዶ ሥጋ ለብሶ አዳምና ሔዋንን ከዲያብሎስ አዳናቸው፤ የሙሴና የዳዊት መሥዋዕትና ትንቢት ይህን ማድረግ አልቻለም።",
+     "ti": "ክርስቶስ ካብ ሰማይ ወሪዱ ሥጋ ለቢሱ ንኣዳምን ሄዋንን ካብ ዲያብሎስ ኣድሓኖም፤ መስዋእትን ትንቢትን ሙሴን ዳዊትን እዚ ክገብር ኣይከኣለን።",
+     "en": "Christ came down from heaven, took flesh and saved Adam and Eve from the devil, which the sacrifices and prophecies of Moses and David could not do."
+    },
+    "note": {
+     "am": "መጽሐፉ ስንኞቹን ብቻ ያሳያል፤ በዐሥራ አንድ ቤት መከፋፈሉ በቤቱ ፊደል (ሉ) የተደረገ የእኛ ነው። ከ፯ኛው ስንኝ ጀምሮ አሰረ ነጋሢ ነው። የትግርኛና የእንግሊዝኛ ትርጉም የእኛ ነው።",
+     "ti": "መጽሓፉ ስንኻት ጥራይ የርኢ፤ ናብ ዓሰርተ ሓደ ቤት ምምቃሉ ብፊደል ቤት (ሉ) ዝገበርናዮ ናትና እዩ። ካብ ሻውዓይ ስንኝ ጀሚሩ አሰረ ነጋሢ እዩ። ትርጉም ትግርኛን እንግሊዝኛን ናትና እዩ።",
+     "en": "The book prints only the lines; dividing them into eleven ቤት by the rhyme letter (ሉ) is ours. From line 7 on is the አሰረ ነጋሢ. The Tigrinya and English translations are ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {"key": "ezl-itane-moger-1", "page": [264, 269], "q": {"en": "units = 11 includes the አሰረ ነጋሢ (units 7–11). Show them here or only on the አሰረ ነጋሢ form?"}, "chosen": {"en": "Units 1–6 here; 7–11 on ezl-itane-moger-asere-negashi, with a note."}, "inApp": true},
+  {"key": "ezl-itane-moger-2", "page": [268, 269], "q": {"en": "'ልውጥ ሚበዝኁ' (units 3–4): the book does not say which ሚበዝኁ part or what is changed."}, "chosen": {"en": "Linked to ሚበዝኁ with the note 'As ልውጥ ሚበዝኁ'."}, "inApp": true},
+  {"key": "ezl-itane-moger-3", "page": 269, "q": {"en": "Unit 4 has only a መነሻ rule; no ቤት መምቻ is printed. Omitted by the book?"}, "chosen": {"en": "Only the መነሻ shown, with a unit note."}, "inApp": true},
+  {"key": "ezl-itane-moger-4", "page": 268, "q": {"en": "Unit 2 ቤት መምቻ: no ተቀባይ rule is printed."}, "chosen": {"en": "Only the ቤት መምቻ range (all four readings 4–5), with a note."}, "inApp": true},
+  {"key": "ezl-itane-moger-5", "page": [268, 295], "q": {"en": "p295 ሐረግ counts (e.g. unit 1 = 2) don't match units with a ሐረግ part in the ዜማ ልክ (only 5, 7, 8)."}, "chosen": {"en": "Counts kept in notes as printed; ሐረግ part only where the ዜማ ልክ prints one."}, "inApp": true},
+  {"key": "ezl-itane-moger-6", "page": [270, 274], "q": {"en": "Spellings: ኖላዌ (image) vs OCR ኖለዌ; ዔሉ (muya) vs OCR ዒሉ; ኢተኀጉሉ may be ኢተኀጕሉ."}, "chosen": {"en": "ኖላዌ, ዔሉ, ኢተኀጉሉ, as read in types.json; check at higher resolution."}, "inApp": true},
+  {"key": "ezl-itane-moger-7", "page": 275, "q": {"en": "types.json says no ርቃቄ is printed, but p275 has one (Christ the shepherd saving Adam and Eve)."}, "chosen": {"en": "sem/werq written in our own words from the p275 ርቃቄ."}, "inApp": true},
+  {"key": "ezl-itane-moger-8", "page": 270, "q": {"en": "The example is printed as 11 lines with only an 'አሰረ ነጋሢ' heading; is one ቤት per line right?"}, "chosen": {"en": "Eleven ቤት, one per rhyme line on ሉ."}, "inApp": true}
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "type": {
+  "id": "ezl-kibr-yiti",
+  "name": "ዕዝል ክብር ይእቲ",
+  "family": "ክብር ይእቲ",
+  "units": 4,
+  "zema": "ዕዝል",
+  "harag": true,
+  "blocks": ["gubae"],
+  "summary": {
+   "am": "አራት ቤት፦ መነሻና ቤት መምቻ መደቦቹ ሁሉ እንደ ጉባኤ ቃና ናቸው፤ በአንደኛውና በአራተኛው ቤት ሐረግ አለ።",
+   "ti": "ኣርባዕተ ቤት፦ ኩሎም መነሻን ቤት መምቻን መደባት ከም ጉባኤ ቃና እዮም፤ ኣብ ቀዳማይን ራብዓይን ቤት ሐረግ ኣሎ።",
+   "en": "Four ቤት: every መነሻ and ቤት መምቻ is like ጉባኤ ቃና; units 1 and 4 add a ሐረግ."
+  },
+  "why": {
+   "am": "ክብር ይእቲ አራት ቤት መሆኑ የጌታ ቅዱስ ደም በአራቱ የዓለም መዓዝናት የመረጨቱ ምሳሌ ነው ይላል።",
+   "ti": "ክብር ይእቲ ኣርባዕተ ቤት ምዃኑ ምሳሌ እቲ ቅዱስ ደም ጐይታ ኣብ ኣርባዕተ መኣዝናት ዓለም ምንዛሑ እዩ ይብል።",
+   "en": "The book says ክብር ይእቲ has four ቤት because the Lord's holy blood was sprinkled to the four corners of the world.",
+   "page": 281
+  },
+  "notes": {
+   "am": "በዕዝል ዜማ ስለሚዜም ዕዝል ተባለ። ከዕዝል ዕጣነ ሞገር ጋር የማይለያዩ መቅድምና መግቢያ ናቸው፤ ምሥጢራዊ ምሳሌው እንደ ግእዝ ክብር ይእቲ ነው። ሐረጉ በአራቱ ቤቶች ፪ ፪ ፪ ፪ ሆኖ በድምሩ ፰ ነው (ገጽ 294)።",
+   "ti": "ብዜማ ዕዝል ስለ ዝዝመር ዕዝል ተባሂሉ። ምስ ዕዝል ዕጣነ ሞገር ዘይፈላለዩ መቕድምን መእተዊን እዮም፤ ምሥጢራዊ ምሳሌኡ ከም ግእዝ ክብር ይእቲ እዩ። ሐረጉ ኣብ ኣርባዕተ ቤታት ፪ ፪ ፪ ፪ ኮይኑ ብድምር ፰ እዩ (ገጽ 294)።",
+   "en": "It is called ዕዝል because it is sung in the ዕዝል mode. It and ዕዝል ዕጣነ ሞገር go together as one preface and entry; its symbolism is the same as ግእዝ ክብር ይእቲ. Its ሐረግ run 2, 2, 2, 2 over the four ቤት, 8 in all (p294)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {"name": "ሐረግ", "ranges": [
+       {"r": ["tenesh", "seyaf", "tetay"], "n": [4, 5]},
+       {"r": ["wedaqi"], "n": [3, 5]}
+     ]},
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]}
+    ],
+    "page": 265
+   },
+   {"unit": 2, "like": ["geez-gubae-qana", "ezl-gubae-qana"], "parts": [], "page": 265},
+   {"unit": 3, "like": ["geez-gubae-qana", "ezl-gubae-qana"], "parts": [], "page": 265},
+   {
+    "unit": 4,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {"name": "ሐረግ", "ranges": [
+       {"r": ["tenesh", "seyaf", "tetay"], "n": [4, 5]},
+       {"r": ["wedaqi"], "n": [3, 5]}
+     ]},
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]}
+    ],
+    "page": [265, 266]
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "page": [266, 268],
+    "bet": "ተ",
+    "lines": [
+     "መፍትው ወልድ ለእመ ኀፍረ ወለእመ ኀሠሠ ሞተ፡",
+     "አኮኑ ወልደ እንበለ ዕድሜሁ ኀምስተ፡",
+     "ቢፁ ለወልድ እንበለ ይለድ አሐተ፡",
+     "ወመርአቱኒ ፀሐይ አስቈረረት ወተመሰለት አመተ፡፡"
+    ],
+    "tr": {
+     "am": "ወልድ ቢያፍር ቢሞትም አግባብ ነው። ያለ ዕድሜው አምስት ወልዷልና። የወልድ ባለንጀራው አንዲት ሳይወልድ፣ ሚስቱ ፀሐይም አጸየፈች /አስቀያሚም ሆነች/ አገልጋይንም /ባሪያን/ መሰለች።",
+     "ti": "ወልድ እንተ ሓፈረ እንተ ሞተ እውን ይግብኦ እዩ፤ ከይበጽሐ ዕድሚኡ ሓሙሽተ ወሊዱ እዩ እሞ። ብጻይ ወልድ ሓንቲ ከይወለደ፣ ሰበይቱ ፀሐይ ከኣ ጸልመተት፣ ንባርያ ድማ መሰለት።",
+     "en": "It is fitting for the Son to be ashamed, even to seek death, for he fathered five before his time. While his companion has not fathered even one, his wife the Sun turned dark and became like a slave-girl."
+    },
+    "sem": {
+     "am": "ገና በልጅነቱ አምስት ልጆች የወለደ ሰው ቢያፍር አይገርምም፤ ሚስቱም ተዋርዳ እንደ ባሪያ ሆነች።",
+     "ti": "ገና ብንእስነቱ ሓሙሽተ ቈልዑ ዝወለደ ሰብ እንተ ሓፈረ ኣይገርምን፤ ሰበይቱ ውን ተዋሪዳ ከም ባርያ ኮነት።",
+     "en": "A man who fathered five children too young may well be ashamed, and his wife is brought low like a slave."
+    },
+    "werq": {
+     "am": "ወልድ በአምስቱ ቅንዋተ መስቀል ተቸንክሮ ሞተ፤ በዚያን ጊዜ ፀሐይ ጨለመች።",
+     "ti": "ወልድ ብሓሙሽተ ቅንዋተ መስቀል ተቸንኪሩ ሞተ፤ በታ ሰዓት እቲኣ ፀሐይ ጸልመተት።",
+     "en": "The Son was nailed with the five nails of the cross and died, and the sun went dark."
+    },
+    "note": {
+     "am": "መጽሐፉ ስንኞቹን ሙሉ ብቻ ያሳያል፤ አንድ ስንኝ አንድ ቤት ብሎ መከፋፈሉ የእኛ ነው።",
+     "ti": "መጽሓፉ ስንኻት ምሉእ ጥራይ የርኢ፤ ሓደ ስንኝ ሓደ ቤት ኢልና ምምቃሉ ናትና እዩ።",
+     "en": "The book prints each line whole; taking one line as one ቤት is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {"key": "ezl-kibr-yiti-1", "page": 294, "q": {"en": "p294 gives 2 ሐረግ in every unit, but the ዜማ ልክ names a ሐረግ part only in units 1 and 4. Do units 2 and 3 have a ሐረግ?"}, "chosen": {"en": "Layout as printed on p265 (ሐረግ in units 1 and 4); the 2-2-2-2 count kept in the notes."}, "inApp": true},
+  {"key": "ezl-kibr-yiti-2", "page": 265, "q": {"en": "Every መደብ is 'like both ግእዝ and ዕዝል ጉባኤ ቃና'; the book does not say which numbers hold where the two differ."}, "chosen": {"en": "Both linked; no numbers chosen."}, "inApp": true},
+  {"key": "ezl-kibr-yiti-3", "page": [265, 266], "q": {"en": "The rules are printed inside the ዕዝል ዕጣነ ሞገር section and no ቤት (rhyme) rule is given. Is a rhyme rule missing?"}, "chosen": {"en": "No rhyme rule shown."}, "inApp": false},
+  {"key": "ezl-kibr-yiti-4", "page": [266, 267], "q": {"en": "Example is printed as whole lines, not split into መደብ; is one line per ቤት right?"}, "chosen": {"en": "Four lines, one per ቤት, rhyme letter ተ."}, "inApp": true},
+  {"key": "ezl-kibr-yiti-5", "page": [266, 267], "q": {"en": "Poem reads ቢፁ and ኀምስተ, the ሙያ list ቢፅ, ኀምስቱ and ወለደ (poem ወልደ). Which spelling?"}, "chosen": {"en": "Poem spellings kept as printed (image p266 shows ወልደ)."}, "inApp": true}
+ ]
+}

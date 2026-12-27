@@ -52,7 +52,7 @@ test("a cell outside its range does not fit; no range when nothing names it", ()
   assert.equal(ruleFor(type, 0, [["x", "tenesh", 6], ["y", "tenesh", 2], ["z", "tenesh", 5], ["w", "tenesh", 2]]).fits, false);
   const wedaqiFirst = [["a", "wedaqi", 2], ["b", "wedaqi", 3], ["c", "tenesh", 5], ["d", "tenesh", 3]];
   assert.equal(ruleFor(type, 1, wedaqiFirst).range, null); // never ወዳቂ after ወዳቂ
-  assert.equal(data.types.filter((t) => t.ready).length, 4);
+  assert.ok(data.types.filter((t) => t.ready).length >= 4);
 });
 
 test("teacher questions point at real forms and are numbered 1..n", () => {
@@ -62,4 +62,25 @@ test("teacher questions point at real forms and are numbered 1..n", () => {
     for (const id of q.types) assert.ok(ids.has(id), `question ${q.n}: unknown form ${id}`);
     assert.ok(q.q.en && q.chosen.en, `question ${q.n} needs text`);
   });
+});
+
+test("every form's links, readings and ranges are valid", () => {
+  const ids = new Set(data.types.map((t) => t.id));
+  const readings = new Set(data.readings.map((r) => r.id));
+  const likes = (l) => (l ? [].concat(l) : []);
+  for (const t of data.types) {
+    assert.ok(t.ready, `${t.id} is ready`);
+    for (const u of t.units_layout || []) {
+      for (const l of likes(u.like)) assert.ok(ids.has(l), `${t.id}: like ${l}`);
+      for (const p of u.parts || []) {
+        for (const l of likes(p.like)) assert.ok(ids.has(l), `${t.id}: like ${l}`);
+        for (const r of p.ranges || []) {
+          assert.ok(r.r.every((x) => readings.has(x)), `${t.id}/${p.name}: readings`);
+          assert.ok(r.n[0] <= r.n[1], `${t.id}/${p.name}: range`);
+          if (Array.isArray(r.after)) assert.ok(r.after.every((x) => readings.has(x)), `${t.id}/${p.name}: after`);
+        }
+      }
+    }
+  }
+  assert.ok(afterMatches(["tenesh", "seyaf"], ["x", "seyaf", 4]) && !afterMatches(["tetay"], ["x", "wedaqi", 3]));
 });

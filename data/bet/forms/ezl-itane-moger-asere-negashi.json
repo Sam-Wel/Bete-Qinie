@@ -1,0 +1,283 @@
+{
+ "type": {
+  "id": "ezl-itane-moger-asere-negashi",
+  "name": "የዕዝል ዕጣነ ሞገር አሰረ ነጋሢ",
+  "family": "ዕጣነ ሞገር",
+  "units": 5,
+  "zema": "ዕዝል",
+  "harag": true,
+  "blocks": [
+   "gubae"
+  ],
+  "summary": {
+   "am": "አምስት ቤት፦ የዕዝል ዕጣነ ሞገር የመጨረሻዎቹ አምስት ቤቶች (7–11)። ሁለቱ የመጀመሪያ ቤቶች የጉባኤ ቃና መደቦችና ሐረግ ያላቸው ሲሆኑ፣ ሦስቱ የመጨረሻዎቹ እንደ ሥላሴ 4ኛ፣ 5ኛና 6ኛ ቤቶች ናቸው።",
+   "ti": "ሓሙሽተ ቤት፦ እቶም ናይ መወዳእታ ሓሙሽተ ቤታት ዕዝል ዕጣነ ሞገር (7–11)። ክልተ ቀዳሞት ቤታት መደባት ጉባኤ ቃናን ሐረግን ኣለዎም፤ እቶም ሰለስተ ናይ መወዳእታ ከም ራብዓይ፣ ሓሙሻይን ሻድሻይን ቤት ሥላሴ እዮም።",
+   "en": "Five ቤት: the last five units (7–11) of ዕዝል ዕጣነ ሞገር. The first two have ጉባኤ ቃና መደብ around a ሐረግ; the last three are as units 4, 5 and 6 of ሥላሴ."
+  },
+  "notes": {
+   "am": "ከዕዝል ዕጣነ ሞገር ሰባተኛው ቤት ጀምሮ ያለው ክፍል አሰረ ነጋሢ ይባላል (ገጽ 269)፤ ስለ ነገሥታት፣ ስለ ሀገር፣ ስለ ቤተ ክርስቲያንና ስለ ወቅታዊ ጉዳይ ይቀኙበታል (ገጽ 264)። ሐረጉ ፪ ፪ ፩ ፪ ፩ ሆኖ በድምሩ ፰ ነው (ከዕጣነ ሞገር ገጽ 295 የተወሰደ)።",
+   "ti": "ካብ ሻውዓይ ቤት ዕዝል ዕጣነ ሞገር ጀሚሩ ዘሎ ክፋል አሰረ ነጋሢ ይበሃል (ገጽ 269)፤ ብዛዕባ ነገሥታት፣ ሃገር፣ ቤተ ክርስቲያንን ናይ ግዜኡ ጉዳይን ይቐንዩሉ (ገጽ 264)። ሐረጉ ፪ ፪ ፩ ፪ ፩ ኮይኑ ብድምር ፰ እዩ (ካብ ዕጣነ ሞገር ገጽ 295 ዝተወስደ)።",
+   "en": "From the seventh unit of ዕዝል ዕጣነ ሞገር onward the ቅኔ is called አሰረ ነጋሢ (p269); poets use it for kings, the country, the Church and matters of the day (p264). Its ሐረግ run 2, 2, 1, 2, 1, 8 in all (read from ዕጣነ ሞገር, p295)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "note": {
+     "am": "የዕጣነ ሞገር ሰባተኛው ቤት።",
+     "ti": "ሻውዓይ ቤት ዕጣነ ሞገር።",
+     "en": "Unit 7 of ዕጣነ ሞገር."
+    },
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "seyaf",
+         "tetay"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": 269
+   },
+   {
+    "unit": 2,
+    "note": {
+     "am": "የዕጣነ ሞገር ስምንተኛው ቤት።",
+     "ti": "ሻምናይ ቤት ዕጣነ ሞገር።",
+     "en": "Unit 8 of ዕጣነ ሞገር."
+    },
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "seyaf",
+         "tetay"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         3,
+         5
+        ]
+       }
+      ],
+      "note": {
+       "am": "አንዳንድ የቅኔ ሊቃውንት ሐረጉ ፍጹም ወዳቂ ብቻ ሆኖ ሦስት ሦስት ነው ይላሉ።",
+       "ti": "ገለ ሊቃውንት ቅኔ ሐረጉ ፍጹም ወዳቂ ጥራይ ኮይኑ ሰለስተ ሰለስተ እዩ ይብሉ።",
+       "en": "Some ቅኔ scholars say this ሐረግ is ወዳቂ only, three letters each."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": [
+     269,
+     270
+    ]
+   },
+   {
+    "unit": 3,
+    "like": "selassie",
+    "note": {
+     "am": "የዕጣነ ሞገር ዘጠነኛው ቤት፤ እንደ ሥላሴ አራተኛው ቤት።",
+     "ti": "ታሽዓይ ቤት ዕጣነ ሞገር፤ ከም ራብዓይ ቤት ሥላሴ።",
+     "en": "Unit 9 of ዕጣነ ሞገር: as unit 4 of ሥላሴ."
+    },
+    "parts": [],
+    "page": 270
+   },
+   {
+    "unit": 4,
+    "like": "selassie",
+    "note": {
+     "am": "የዕጣነ ሞገር ዐሥረኛው ቤት፤ እንደ ሥላሴ አምስተኛው ቤት።",
+     "ti": "ዓስራይ ቤት ዕጣነ ሞገር፤ ከም ሓሙሻይ ቤት ሥላሴ።",
+     "en": "Unit 10 of ዕጣነ ሞገር: as unit 5 of ሥላሴ."
+    },
+    "parts": [],
+    "page": 270
+   },
+   {
+    "unit": 5,
+    "like": "selassie",
+    "note": {
+     "am": "የዕጣነ ሞገር ዐሥራ አንደኛው ቤት፤ እንደ ሥላሴ ስድስተኛው ቤት።",
+     "ti": "መበል ዓሰርተ ሓደ ቤት ዕጣነ ሞገር፤ ከም ሻድሻይ ቤት ሥላሴ።",
+     "en": "Unit 11 of ዕጣነ ሞገር: as unit 6 of ሥላሴ."
+    },
+    "parts": [],
+    "page": 270
+   }
+  ],
+  "examples": [
+   {
+    "author": "መልአከ ብርሃን አድማሱ ጀንበሬ",
+    "page": [
+     270,
+     274
+    ],
+    "bet": "ሉ",
+    "lines": [
+     "ለዘበድኅሬነ ጸርሐት ብእሲት ታስተፋትሓ ይደሉ፡",
+     "ሰማዕተ ከሐ ወዝየ አሰረ እግዚእከ ትትሉ።",
+     "ላዕለ ወለታ እስመ ኀየሉ፡፡",
+     "እድወ አመጻ ወግፍዕ ዘገዳመ ዔሉ።",
+     "ወይእዜ ተፈጸመ ኵሉ፡"
+    ],
+    "tr": {
+     "am": "የጌታህን ፈለግ ትከተል ዘንድ የወዲያና የወዲህ ምስክር ጊዮርጊስ /ሰማዕት/ በኋላችን የጮኸች ሴትን ታፈራርዳት ዘንድ ይገባል። ዱሩን የዞሩ የግፍና የበደል ወንዶች በሴት ልጇ ላይ አይለዋልና። ዛሬም ሁሉም ተፈጸመ።",
+     "ti": "ኣታ ናይ ሽዑን ናይ ሕጂን ሰማዕት፡ ኣሰር ጐይታኻ ክትስዕብ፡ ነታ ብድሕሬና ዝጨደረት ሰበይቲ ክትፈርዳ ይግባእ፤ ኣብ በረኻ ዝዘሩ ሰብ ዓመጽን በደልን ንጓላ ስዒሮማ እዮም እሞ። ሕጂ ድማ ኩሉ ተፈጺሙ።",
+     "en": "Martyr of then and of now, who follow in your Lord's footsteps, it is fitting that you judge the woman who cried out behind us; for men of violence and wrong who roamed the wilderness overpowered her daughter. And now all is fulfilled."
+    },
+    "note": {
+     "am": "ይህ የዕዝል ዕጣነ ሞገር ምሳሌ 7–11ኛ ቤቶች ነው፤ መጽሐፉ ስንኞቹን ያለ ቤት ምልክት ያሳያል፤ መከፋፈሉ የእኛ ነው። የቅኔው ርቃቄ ለመጀመሪያው ክፍል ብቻ ስለተጻፈ ሰሙና ወርቁ የእኛ ንባብ ነው።",
+     "ti": "እዚ ቤታት 7–11 ናይ ኣብነት ዕዝል ዕጣነ ሞገር እዩ፤ መጽሓፉ ስንኻት ብዘይ ምልክት ቤት የርኢ፤ ምምቃሉ ናትና እዩ። ርቃቄ ቅኔ ንቐዳማይ ክፋል ጥራይ ስለ ዝተጻሕፈ ሰሙን ወርቁን ናይ ባዕልና ንባብ እዩ።",
+     "en": "These are units 7–11 of the ዕዝል ዕጣነ ሞገር example; the book prints the lines without unit marks, so the division is ours. The book's ርቃቄ covers only the first part, so the ሰም and ወርቅ here are our own reading."
+    },
+    "sem": {
+     "am": "በወንጌሉ ከኋላ እየጮኸች የለመነችው ከነዓናዊት ሴት ልጇ ስለ ተጨቈነች ፍርድ ትሻለች።",
+     "ti": "እታ ኣብ ወንጌል ብድሕሪት እናጨደረት ዝለመነት ከነኣናዊት ሰበይቲ ጓላ ስለ ዝተጨቈነት ፍርዲ ትደሊ።",
+     "en": "The Canaanite woman of the Gospel, who cried out behind the disciples, seeks justice because her daughter is oppressed."
+    },
+    "werq": {
+     "am": "ሰማዕቱ ጊዮርጊስ የጌታውን ፈለግ ተከትሎ የተገፉትን እንዲታደግ ይለመናል።",
+     "ti": "ሰማዕት ጊዮርጊስ ኣሰር ጐይታኡ ስዒቡ ንዝተገፍዑ ከድሕን ይልመን።",
+     "en": "St George the martyr, following his Lord, is asked to rescue the oppressed."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "ezl-itane-moger-asere-negashi-1",
+   "page": [
+    269,
+    295
+   ],
+   "q": {
+    "en": "The book gives no own unit count or ሐረግ division for this አሰረ ነጋሢ. Take them from ዕዝል ዕጣነ ሞገር units 7–11?"
+   },
+   "chosen": {
+    "en": "5 units, ሐረግ 2+2+1+2+1 = 8, read from ዕጣነ ሞገር (p269, p295); the total is our sum."
+   },
+   "inApp": true
+  },
+  {
+   "key": "ezl-itane-moger-asere-negashi-2",
+   "page": 270,
+   "q": {
+    "en": "Unit 8 ሐረግ: some scholars say ወዳቂ only, 3 each. Rule or note?"
+   },
+   "chosen": {
+    "en": "Kept as a part note; the main rule (4–5, ወዳቂ 3–5) stays."
+   },
+   "inApp": true
+  },
+  {
+   "key": "ezl-itane-moger-asere-negashi-3",
+   "page": 270,
+   "q": {
+    "en": "Units 9–11 are 'as ሥላሴ units 4–6'; the app can only link the type, not the unit."
+   },
+   "chosen": {
+    "en": "like: selassie, with the unit number named in each unit note."
+   },
+   "inApp": true
+  },
+  {
+   "key": "ezl-itane-moger-asere-negashi-4",
+   "page": [
+    270,
+    274
+   ],
+   "q": {
+    "en": "Verse line 4: OCR p270 has ዒሉ, the muya (p274) has ዔሉ."
+   },
+   "chosen": {
+    "en": "ዔሉ, as in the muya and types.json."
+   },
+   "inApp": true
+  },
+  {
+   "key": "ezl-itane-moger-asere-negashi-5",
+   "page": [
+    270,
+    275
+   ],
+   "q": {
+    "en": "The ርቃቄ (p275) explains only the ዕጣነ ሞገር lines. Our ሰም/ወርቅ (Canaanite woman of Mt 15; St George rescuing the oppressed): right reading?"
+   },
+   "chosen": {
+    "en": "Our own reading, marked in the example note; needs a teacher's check."
+   },
+   "inApp": true
+  },
+  {
+   "key": "ezl-itane-moger-asere-negashi-6",
+   "page": [
+    270,
+    271
+   ],
+   "q": {
+    "en": "Same ቅኔ as the ezl-itane-moger example, lines 7–11; one ቤት per line here. Right split?"
+   },
+   "chosen": {
+    "en": "One ቤት per rhymed line (ሉ)."
+   },
+   "inApp": true
+  }
+ ]
+}

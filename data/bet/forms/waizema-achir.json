@@ -1,0 +1,128 @@
+{
+ "type": {
+  "id": "waizema-achir",
+  "name": "አጭር ዋይዜማ",
+  "family": "ዋይዜማ",
+  "units": 2,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia"
+  ],
+  "summary": {
+   "am": "ሁለት ቤት ብቻ፦ በዘአምላኪየ ማንደርደሪያ ይጀምርና በጉባኤ ቃና ቤት ይጨርሳል።",
+   "ti": "ክልተ ቤት ጥራይ፦ ብማንደርደሪያ ዘአምላኪየ ይጅምር እሞ ብቤት ጉባኤ ቃና ይዛዘም።",
+   "en": "Two ቤት only: it opens with the ማንደርደሪያ of ዘአምላኪየ and closes with a ጉባኤ ቃና unit."
+  },
+  "why": {
+   "am": "አጭር የተባለው ሁለት ቤት ብቻ ስላለው ነው ይላል።",
+   "ti": "ሓጺር ዝተባህለ ክልተ ቤት ጥራይ ስለ ዘለዎ እዩ ይብል።",
+   "en": "The book says it is called short because it has only two ቤት.",
+   "page": 234
+  },
+  "notes": {
+   "am": "ከረጅሙ ዋይዜማ ሁለተኛውንና ሦስተኛውን ቤት ወስዶ የተሠራ ነው፤ ዜማ ልኩና ሙያው እንደ ረጅሙ ነው (ገጽ 234)። የራሱ የሐረግ ቍጥር አልተሰጠውም፤ ከእናቶቹ ጋር ይቈጠራል (ገጽ 295)።",
+   "ti": "ካብ ነዊሕ ዋይዜማ ካልኣይን ሳልሳይን ቤት ወሲዱ ዝተሰርሐ እዩ፤ ዜማ ልኩን ሙያኡን ከም ናይቲ ነዊሕ እዩ (ገጽ 234)። ናይ ገዛእ ርእሱ ቍጽሪ ሐረግ ኣይተዋህቦን፤ ምስ ኣዴታቱ ይቑጸር (ገጽ 295)።",
+   "en": "It is the second and third ቤት of the long ዋይዜማ; its ዜማ ልክ and ሙያ are as in the long form (p234). The book gives it no ሐረግ count of its own; it is counted with its parent forms (p295)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "name": "ማንደርደሪያ",
+    "like": "zeamlakiye",
+    "parts": [],
+    "page": 234
+   },
+   {
+    "unit": 2,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "parts": [],
+    "page": 234
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "page": 234,
+    "bet": "ከ",
+    "lines": [
+     "ይረክቡ ዐስበ ፃማሆሙ ዕሴቶሙ ሦከ፡፡",
+     "አምጣነ መነኑ ሰይፈ ዓለም ዘካርያስ በከ፡፡"
+    ],
+    "tr": {
+     "am": "ስለድካማቸው ዋጋ ዋጋቸው እሾህን ያገኛሉ፡፡ ብላሽ የሆነ የዘካርያስ ዓለም ሰይፍን ንቀዋልና፡፡",
+     "ti": "ዓስቢ ጻማኦም ኣሻዅ ይረኽቡ፤ ከንቱ ዝኾነ ሰይፊ ዓለም ናይ ዘካርያስ ንዒቖም እዮም እሞ።",
+     "en": "They receive thorns as the wage of their toil, for they scorned the empty sword of the world, the sword of Zechariah."
+    },
+    "sem": {
+     "am": "ዓለምን የናቁ ሰዎች ለድካማቸው የሚያገኙት እሾህ ነው።",
+     "ti": "ንዓለም ዝነዓቑ ሰባት ዓስቢ ጻማኦም ኣሻዅ እዩ።",
+     "en": "Those who scorn the world earn thorns for their labour."
+    },
+    "werq": {
+     "am": "ዮሴፍና ሰሎሜ ዘካርያስን ያጠፋው ሰይፍ ሳይደርስባቸው በእሾህ መካከል ተሰደዱ።",
+     "ti": "ዮሴፍን ሰሎሜን እቲ ንዘካርያስ ዘጥፍአ ሰይፊ ከይበጽሖም ኣብ ማእከል ኣሻዅ ተሰደዱ።",
+     "en": "Joseph and Salome fled among thorns, spared the sword that took Zechariah."
+    },
+    "note": {
+     "am": "ከረጅሙ ዋይዜማ ምሳሌ የተወሰዱ ሁለት ስንኞች ናቸው፤ ባለቤቱ (ዮሴፍና ሰሎሜ) በዚህ ተቈርጧል። የአማርኛው ትርጉም የመጽሐፉ (ገጽ 232) ነው።",
+     "ti": "ካብ ኣብነት ነዊሕ ዋይዜማ ዝተወስዳ ክልተ ስንኻት እየን፤ ዋና ግብሪ (ዮሴፍን ሰሎሜን) ኣብዚ ተቘሪጹ። ትርጉም ኣምሓርኛ ናይቲ መጽሓፍ (ገጽ 232) እዩ።",
+     "en": "Two lines cut from the long-form example; the subject (Joseph and Salome) drops out here. The Amharic translation is the book's (p232)."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "waizema-achir-1",
+   "page": 234,
+   "q": {
+    "en": "The book prints no ዜማ ልክ numbers for this form."
+   },
+   "chosen": {
+    "en": "Units shown as 'like' ዘአምላኪየ ማንደርደሪያ and ጉባኤ ቃና, per 'እንደላይኛው'."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-achir-2",
+   "page": 295,
+   "q": {
+    "en": "No ሐረግ count of its own ('ከእናቶቻቸው ጋር እንደተቈጠሩ')."
+   },
+   "chosen": {
+    "en": "No number shown; noted as counted with its parent forms."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-achir-3",
+   "page": 234,
+   "q": {
+    "en": "The heading is numbered ፫ኛ, a duplicate of an earlier ፫ኛ."
+   },
+   "chosen": {
+    "en": "Ignored; numbering not shown in the app."
+   },
+   "inApp": false
+  },
+  {
+   "key": "waizema-achir-4",
+   "page": [
+    232,
+    234
+   ],
+   "q": {
+    "en": "Example translation comes from the long form (p232); the subject is cut in this 2-unit version."
+   },
+   "chosen": {
+    "en": "Book's Amharic kept; example note says so."
+   },
+   "inApp": true
+  }
+ ]
+}

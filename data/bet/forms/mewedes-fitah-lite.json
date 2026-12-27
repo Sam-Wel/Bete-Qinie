@@ -1,0 +1,87 @@
+{
+ "type": {
+  "id": "mewedes-fitah-lite",
+  "name": "ፍታሕ ሊተ መወድስ",
+  "family": "መወድስ",
+  "units": 8,
+  "zema": null,
+  "harag": true,
+  "blocks": [],
+  "summary": {
+   "am": "ስምንት ቤት ያለው መወድስ፤ ዜማ ልኩ ከኵልክሙ መወድስ የመጀመሪያዎቹ ስምንት ቤቶች ጋር አንድ ነው።",
+   "ti": "ሸሞንተ ቤት ዘለዎ መወድስ፤ ዜማ ልኩ ምስቶም ቀዳሞት ሸሞንተ ቤታት ኵልክሙ መወድስ ሓደ እዩ።",
+   "en": "A መወድስ of eight ቤት; its ዜማ ልክ is the same as the first eight ቤት of ኵልክሙ መወድስ."
+  },
+  "why": {
+   "am": "ስምንቱ ቤቶች የስምንቱ የእሴይ ልጆችና የስምንቱ ብሔረ ኦሪት ምሳሌ ናቸው ይላል።",
+   "ti": "እቶም ሸሞንተ ቤታት ምሳሌ ሸሞንተ ደቂ እሴይን ሸሞንተ ብሔረ ኦሪትን እዮም ይብል።",
+   "en": "The book says the eight ቤት stand for the eight sons of Jesse and the eight books of the Octateuch (ብሔረ ኦሪት).",
+   "page": 253
+  },
+  "notes": {
+   "am": "ስሙን ያገኘው «ፍታሕ ሊተ እግዚኦ» የሚለው የዳዊት መዝሙር እየተዜመ ስለሚቃኝ ነው። ከኵልክሙ መወድስ የሚለየው ዘጠነኛ ቤት ባለመኖሩ ብቻ ነው፤ የራሱ ምሳሌ የለውም፣ የኵልክሙን ምሳሌ ይመልከቱ። ሐረጉ በስምንቱ ቤቶች ፫ ፪ ፪ ፫ ፪ ፪ ፪ ፪ ሆኖ በድምሩ ፲፰ ነው፤ የዘጠነኛው ቤት ፪ ሐረግ ሲጨመር ፳ ይሆናል (ገጽ 293–294)።",
+   "ti": "ስሙ ዝረኸበ እቲ «ፍታሕ ሊተ እግዚኦ» ዝብል መዝሙር ዳዊት እናተዘመረ ስለ ዝቕኘ እዩ። ካብ ኵልክሙ መወድስ ዝፍለ ታሽዓይ ቤት ስለ ዘይብሉ ጥራይ እዩ፤ ናይ ገዛእ ርእሱ ኣብነት የብሉን፣ ኣብነት ኵልክሙ ርአ። ሐረጉ ኣብ ሸሞንተ ቤታት ፫ ፪ ፪ ፫ ፪ ፪ ፪ ፪ ኮይኑ ብድምር ፲፰ እዩ፤ ፪ ሐረግ ታሽዓይ ቤት ምስ ዝውሰኽ ፳ ይኸውን (ገጽ 293–294)።",
+   "en": "It takes its name from being sung to David's psalm «ፍታሕ ሊተ እግዚኦ» (Judge me, O Lord). It differs from ኵልክሙ መወድስ only in lacking the ninth ቤት; it has no example of its own, see the ኵልክሙ example. Its ሐረግ run 3, 2, 2, 3, 2, 2, 2, 2 over the eight ቤት, 18 in all; adding the ninth ቤት's 2 gives 20 (pp293–294)."
+  },
+  "units_layout": [
+   {
+    "unit": "all",
+    "like": "mewedes-kulkemu",
+    "note": {
+     "am": "ስምንቱም ቤቶች እንደ ኵልክሙ መወድስ የመጀመሪያዎቹ ስምንት ቤቶች ናቸው።",
+     "ti": "ኩሎም ሸሞንተ ቤታት ከም ቀዳሞት ሸሞንተ ቤታት ኵልክሙ መወድስ እዮም።",
+     "en": "All eight ቤት are as the first eight ቤት of ኵልክሙ መወድስ."
+    },
+    "parts": [],
+    "page": 253
+   }
+  ],
+  "examples": []
+ },
+ "review": [
+  {
+   "key": "mewedes-fitah-lite-1",
+   "page": 253,
+   "q": {
+    "en": "No ዜማ ልክ of its own: p253 says it matches ኵልክሙ መወድስ except the ninth ቤት. Is one 'like' card enough?"
+   },
+   "chosen": {
+    "en": "One card for all eight ቤት, like mewedes-kulkemu (units 1–8)."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-fitah-lite-2",
+   "page": 254,
+   "q": {
+    "en": "No example of its own; p254 points to the ኵልክሙ example."
+   },
+   "chosen": {
+    "en": "No example shown; the notes point to ኵልክሙ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-fitah-lite-3",
+   "page": 253,
+   "q": {
+    "en": "The book does not say whether it is ግእዝ or ዕዝል."
+   },
+   "chosen": {
+    "en": "zema left empty."
+   },
+   "inApp": false
+  },
+  {
+   "key": "mewedes-fitah-lite-4",
+   "page": 293,
+   "q": {
+    "en": "p293 unit 3 reads 'እስከ ማንደርደሪያው መጨረሻ ፪': does the form carry a ማንደርደሪያ block?"
+   },
+   "chosen": {
+    "en": "blocks left empty until ኵልክሙ's layout settles it; the ሐረግ sum (18) agrees."
+   },
+   "inApp": false
+  }
+ ]
+}

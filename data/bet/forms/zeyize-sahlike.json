@@ -1,0 +1,90 @@
+{
+ "type": {
+  "id": "zeyize-sahlike",
+  "name": "ሣህልከ ዘይዕዜ",
+  "family": "ዘይዕዜ",
+  "units": 3,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia"
+  ],
+  "summary": {
+   "am": "ሦስት ቤት፦ ዜማ ልኩ የረጅሙን ዘይዕዜ ከመጀመሪያው ቤት እስከ ማንደርደሪያው ድረስ ይከተላል፤ የማረፊያው ቃል ከአንደኛውና ከሁለተኛው ቤት ጋር መግጠም አለበት።",
+   "ti": "ሰለስተ ቤት፦ ዜማ ልኩ ነቲ ናይ ነዊሕ ዘይዕዜ ካብ ቀዳማይ ቤት ክሳብ ማንደርደሪያ ዘሎ ይስዕብ፤ ቃል ማረፊያ ምስ ቀዳማይን ካልኣይን ቤት ክሰማማዕ ኣለዎ።",
+   "en": "Three ቤት: its measures follow the long ዘይዕዜ from the first ቤት up to the ማንደርደሪያ; the ማረፊያ word must rhyme with the first and second ቤት."
+  },
+  "why": {
+   "am": "ሦስት ሱባኤ ስለሚያደርግ ሦስት ቤት ነው፤ ፳፩ ጊዜ ይመላለሳል ይላል።",
+   "ti": "ሰለስተ ሱባኤ ስለ ዝገብር ሰለስተ ቤት እዩ፤ ፳፩ ግዜ ይመላለስ ይብል።",
+   "en": "The book says it has three ቤት because it makes three ሱባኤ (weeks of seven); it turns 21 times.",
+   "page": 282
+  },
+  "notes": {
+   "am": "«ተሠሀለኒ እግዚኦ በከመ ዕበየ ሣህልከ» የሚለው የዳዊት መዝሙር እየተዘመረ ስለ ሀገር፣ ስለ ወቅቱ ጉዳይ፣ ስለ ነገሥታትና ስለ ማሕሌት ስለሚቀኝበት ሣህልከ ተባለ ይላል። ምሥጢራዊ ምሳሌው እንደ ዘአምላኪየ ነው። የማረፊያው ቃል ከመጀመሪያውና ከሁለተኛው ቤት ጋር ካልገጠመ ሁለት ቤት ይሆናል፤ ያን ጊዜ ዘይዕዜ አይባልም። ሐረጉ ፩ ፫ ፩ ሆኖ በድምሩ ፭ ነው (ገጽ 293)።",
+   "ti": "«ተሠሀለኒ እግዚኦ በከመ ዕበየ ሣህልከ» ዝብል መዝሙር ዳዊት እናተዘመረ ብዛዕባ ሃገር፣ ጉዳይ እዋን፣ ነገሥታትን ማሕሌትን ስለ ዝቕኘዮ ሣህልከ ተባሂሉ ይብል። ምሥጢራዊ ምሳሌኡ ከም ዘአምላኪየ እዩ። ቃል ማረፊያ ምስ ቀዳማይን ካልኣይን ቤት እንተ ዘይተሰማሚዑ ክልተ ቤት ይኸውን፤ ሽዑ ዘይዕዜ ኣይበሃልን። ሐረጉ ፩ ፫ ፩ ኮይኑ ብድምር ፭ እዩ (ገጽ 293)።",
+   "en": "The book says it is named ሣህልከ because it is sung to David's psalm 'ተሠሀለኒ እግዚኦ በከመ ዕበየ ሣህልከ' (have mercy on me, O Lord, after Your great mercy) on the country, current affairs, kings and the ማሕሌት. Its hidden ምሳሌ is like ዘአምላኪየ. If the ማረፊያ word does not rhyme with the first and second ቤት, it falls to two ቤት and is no longer ዘይዕዜ. Its ሐረግ run 1, 3, 1 over the three ቤት, 5 in all (p293)."
+  },
+  "units_layout": [
+   {
+    "unit": "all",
+    "like": "zeyize-rejim",
+    "note": {
+     "am": "ዜማ ልኩ የረጅሙ ዘይዕዜ ከመጀመሪያው ቤት እስከ ማንደርደሪያው ያለውን ይመስላል (መነሻ መደብ ከነ ተቀባዩ፣ ቤት መምቻ ከነ ተቀባዩ፣ ማንደርደሪያ)፤ መጽሐፉ የፊደል ቍጥር አልሰጠም።",
+     "ti": "ዜማ ልኩ ነቲ ናይ ነዊሕ ዘይዕዜ ካብ ቀዳማይ ቤት ክሳብ ማንደርደሪያ ዘሎ ይመስል (መነሻ መደብ ምስ ተቀባዩ፣ ቤት መምቻ ምስ ተቀባዩ፣ ማንደርደሪያ)፤ መጽሓፉ ቍጽሪ ፊደላት ኣይሃበን።",
+     "en": "Its measures are like the long ዘይዕዜ from the first ቤት up to the ማንደርደሪያ (መነሻ መደብ with its ተቀባይ, ቤት መምቻ with its ተቀባይ, ማንደርደሪያ); the book prints no letter counts."
+    },
+    "parts": [],
+    "page": 244
+   }
+  ],
+  "examples": []
+ },
+ "review": [
+  {
+   "key": "zeyize-sahlike-1",
+   "page": 244,
+   "q": {
+    "en": "No example of its own: the book points to the first four lines of the ረጅም ዘይዕዜ poem (ኵሉ ሠሐቀ … መነኰስ ከበሮ). Show them here?"
+   },
+   "chosen": {
+    "en": "No example shown; the layout points to ረጅም ዘይዕዜ, where those lines appear."
+   },
+   "inApp": true
+  },
+  {
+   "key": "zeyize-sahlike-2",
+   "page": 244,
+   "q": {
+    "en": "Those lines cover two ቤት of ረጅም ዘይዕዜ (ጉባኤ ቃና + ማንደርደሪያ), but ሣህልከ has three. How do they map onto its three ቤት?"
+   },
+   "chosen": {
+    "en": "Not mapped; one 'all' card like ረጅም ዘይዕዜ, units up to its ማንደርደሪያ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "zeyize-sahlike-3",
+   "page": 244,
+   "q": {
+    "en": "No letter counts printed; blocks gubae + mandarderia are inferred from the pointer to ረጅም ዘይዕዜ units 1–2. Right?"
+   },
+   "chosen": {
+    "en": "Kept as inferred, no numbers invented."
+   },
+   "inApp": true
+  },
+  {
+   "key": "zeyize-sahlike-4",
+   "page": 244,
+   "q": {
+    "en": "The ዜማ (ግዕዝ/ዕዝል) is not stated."
+   },
+   "chosen": {
+    "en": "zema left null."
+   },
+   "inApp": false
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "type": {
+  "id": "zeyize-achir",
+  "name": "አጭር ዘይዕዜ",
+  "family": "ዘይዕዜ",
+  "units": 2,
+  "zema": null,
+  "harag": true,
+  "blocks": [],
+  "summary": {
+   "am": "ሁለት ቤት ብቻ ያለው ዘይዕዜ ነው፤ አጭር የተባለውም ስለዚህ ነው።",
+   "ti": "ክልተ ቤት ጥራይ ዘለዎ ዘይዕዜ እዩ፤ ሓጺር ዝተባህለ ድማ በዚ እዩ።",
+   "en": "A ዘይዕዜ of only two ቤት, which is why it is called short."
+  },
+  "why": {
+   "am": "ሁለት ቤት የሆነበት ምሥጢር እንደ ግእዝና ዕዝል ጉባኤ ቃና ነው ይላል።",
+   "ti": "ክልተ ቤት ዝኾነሉ ምሥጢር ከም ናይ ግእዝን ዕዝልን ጉባኤ ቃና እዩ ይብል።",
+   "en": "The book says the reason it has two ቤት is the same as for ግእዝ and ዕዝል ጉባኤ ቃና.",
+   "page": 245
+  },
+  "notes": {
+   "am": "መጽሐፉ ለዚህ ቤት የዜማ ልክ (የፊደል ቍጥር) አይሰጥም። ሐረጉ በሁለቱ ቤቶች ፩ ፪ ሆኖ በድምሩ ፫ ነው (ገጽ 293)።",
+   "ti": "መጽሓፉ ነዚ ቤት ዜማ ልክ (ቍጽሪ ፊደል) ኣይህብን። ሐረጉ ኣብ ክልተ ቤታት ፩ ፪ ኮይኑ ብድምር ፫ እዩ (ገጽ 293)።",
+   "en": "The book gives no ዜማ ልክ (letter counts) for this form. Its ሐረግ run 1, 2 over the two ቤት, 3 in all (p293)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [],
+    "page": 245,
+    "note": {
+     "am": "መጽሐፉ ለዚህ ቤት የፊደል ቍጥር አይሰጥም።",
+     "ti": "መጽሓፉ ነዚ ቤት ቍጽሪ ፊደል ኣይህብን።",
+     "en": "The book gives no letter counts for this ቤት."
+    }
+   },
+   {
+    "unit": 2,
+    "parts": [],
+    "page": 245,
+    "note": {
+     "am": "መጽሐፉ ለዚህ ቤት የፊደል ቍጥር አይሰጥም።",
+     "ti": "መጽሓፉ ነዚ ቤት ቍጽሪ ፊደል ኣይህብን።",
+     "en": "The book gives no letter counts for this ቤት."
+    }
+   }
+  ],
+  "examples": [
+   {
+    "author": "አንድ ሊቅ",
+    "page": 245,
+    "bet": "ተ",
+    "lines": [
+     "ተትኅተ ያሬድ ዘኢተትኅተ፡",
+     "ለቅኔያቲሁ ደቂቅ እስመ ኢሐነጸ ቤተ፡፡"
+    ],
+    "tr": {
+     "am": "ያሬድ ያልተዋረደውን ተዋረደ፡፡ ለቅኔያት ልጆቹ ቤት አልሠራምና፡፡",
+     "ti": "ያሬድ ዘይተዋረደ ተዋረደ፤ ንደቁ ቅኔታት ቤት ኣይሰርሓሎምን እሞ።",
+     "en": "Yared, who had never been brought low, was brought low, for he built no house for his children, the ቅኔ."
+    },
+    "sem": {
+     "am": "ለልጆቹ ቤት ያልሠራ አባት ይዋረዳል።",
+     "ti": "ንደቁ ገዛ ዘይሰርሐ ኣቦ ይዋረድ።",
+     "en": "A father who builds no house for his children is put to shame."
+    },
+    "werq": {
+     "am": "የቅዱስ ያሬድ ቅኔዎች ቤት (ቤት መምቻ) የላቸውም።",
+     "ti": "ቅኔታት ቅዱስ ያሬድ ቤት (ቤት መምቻ) የብሎምን።",
+     "en": "Saint Yared's own ቅኔ do not rhyme: they have no ቤት."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "zeyize-achir-1",
+   "page": 245,
+   "q": {
+    "en": "The book gives no ዜማ ልክ for አጭር ዘይዕዜ; it likens it to ጉባኤ ቃና only for why it has two ቤት. Should the units point to ጉባኤ ቃና?"
+   },
+   "chosen": {
+    "en": "No: units shown without rules or a 'like' link until a teacher confirms."
+   },
+   "inApp": true
+  },
+  {
+   "key": "zeyize-achir-2",
+   "page": [
+    245,
+    293
+   ],
+   "q": {
+    "en": "The example has two lines, but p293 gives 1 + 2 = 3 ሐረግ; where does the second line split?"
+   },
+   "chosen": {
+    "en": "Lines shown whole, one per ቤት; the split is not shown."
+   },
+   "inApp": false
+  },
+  {
+   "key": "zeyize-achir-3",
+   "page": 245,
+   "q": {
+    "en": "The example's author is given only as 'አንድ ሊቅ'."
+   },
+   "chosen": {
+    "en": "Shown as 'አንድ ሊቅ'."
+   },
+   "inApp": true
+  }
+ ]
+}

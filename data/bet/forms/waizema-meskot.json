@@ -1,0 +1,269 @@
+{
+ "type": {
+  "id": "waizema-meskot",
+  "name": "መስኮት ዋይዜማ",
+  "family": "ዋይዜማ",
+  "units": 3,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae",
+   "mandarderia"
+  ],
+  "summary": {
+   "am": "ሦስት ቤት፦ የረጅሙ ዋይዜማ የመጀመሪያው፣ አራተኛውና አምስተኛው ቤት ብቻ፤ ሁለተኛውና ሦስተኛው ይቀራሉ።",
+   "ti": "ሰለስተ ቤት፦ ቀዳማይ፣ ራብዓይን ሓሙሻይን ቤት ናይ ነዊሕ ዋይዜማ ጥራይ፤ ካልኣይን ሳልሳይን ይተርፉ።",
+   "en": "Three ቤት: only the first, fourth and fifth units of the long ዋይዜማ; its second and third are left out."
+  },
+  "why": {
+   "am": "መካከል ያሉትን ሁለተኛና ሦስተኛ ቤቶች ትቶ እንደ ቤት መስኮት መሃሉን ክፍት ስለሚያደርግ ሦስት ቤት ይሆናል ይላል።",
+   "ti": "ነቶም ኣብ ማእከል ዘለዉ ካልኣይን ሳልሳይን ቤታት ገዲፉ ከም መስኮት ገዛ ማእከሉ ክፉት ስለ ዝገብር ሰለስተ ቤት ይኸውን ይብል።",
+   "en": "The book says it has three ቤት because it drops the middle (second and third) units, leaving an opening like a window in a house.",
+   "page": 234
+  },
+  "notes": {
+   "am": "ዜማ ልኩ በሙሉ ከረጅሙ ዋይዜማ የተወሰደ ነው፤ የራሱ ቍጥር የለውም። ሐረጉም ከእናቱ ከረጅሙ ጋር ተቈጥሯል እንጂ ለብቻው አልተሰጠም (ገጽ 295)።",
+   "ti": "ዜማ ልኩ ብምሉኡ ካብ ነዊሕ ዋይዜማ ዝተወስደ እዩ፤ ናይ ገዛእ ርእሱ ቍጽሪ የብሉን። ሐረጉ እውን ምስ ኣዲኡ ነዊሕ እዩ ተቘጺሩ፣ በይኑ ኣይተዋህበን (ገጽ 295)።",
+   "en": "All its measures come from the long ዋይዜማ; it has no numbers of its own. Its ሐረግ are counted with its mother form, not given separately (p295)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "like": [
+     "geez-gubae-qana",
+     "ezl-gubae-qana"
+    ],
+    "note": {
+     "am": "የረጅሙ ዋይዜማ የመጀመሪያ ቤት ዜማ ልክ፤ መነሻ መደቡ ከነ ተቀባዩ የቤት መምቻውን ዜማ ልክ ሊይዝ ይችላል።",
+     "ti": "ዜማ ልክ ቀዳማይ ቤት ናይ ነዊሕ ዋይዜማ፤ መነሻ መደቡ ምስ ተቀባዩ ዜማ ልክ ቤት መምቻ ክሕዝ ይኽእል።",
+     "en": "The measures of the long ዋይዜማ's first unit; its መነሻ መደብ with its ተቀባይ may also take the ቤት መምቻ measures."
+    },
+    "parts": [],
+    "page": 234
+   },
+   {
+    "unit": 4,
+    "name": "መጽፊያ",
+    "parts": [
+     {
+      "name": "የመጽፊያው መደብ መጀመሪያ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የመጽፊያው ቤት መምቻ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         6,
+         6
+        ]
+       },
+       {
+        "r": [
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         5
+        ]
+       }
+      ],
+      "never": "seyaf",
+      "note": {
+       "am": "ተነሽና ተጣይ በተናባቢ ስድስት ስድስት ናቸው።",
+       "ti": "ተነሽን ተጣይን ብተናባቢ ሽዱሽተ ሽዱሽተ እዮም።",
+       "en": "ተነሽ and ተጣይ take six letters each, read together (በተናባቢ)."
+      }
+     },
+     {
+      "name": "የመጽፊያው ቤት መምቻ መደብ ተቀባይ",
+      "ranges": [
+       {
+        "after": [
+         "tenesh",
+         "seyaf"
+        ],
+        "r": [
+         "tenesh",
+         "tetay",
+         "wedaqi"
+        ],
+        "n": [
+         2,
+         2
+        ]
+       },
+       {
+        "after": [
+         "tetay"
+        ],
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         2,
+         3
+        ]
+       },
+       {
+        "after": [
+         "wedaqi"
+        ],
+        "r": [
+         "tenesh",
+         "tetay"
+        ],
+        "n": [
+         3,
+         3
+        ]
+       }
+      ],
+      "never": "seyaf"
+     }
+    ],
+    "page": 234,
+    "note": {
+     "am": "የረጅሙ ዋይዜማ አራተኛ ቤት (መጽፊያ) ዜማ ልክ።",
+     "ti": "ዜማ ልክ ራብዓይ ቤት (መጽፊያ) ናይ ነዊሕ ዋይዜማ።",
+     "en": "The measures of the long ዋይዜማ's fourth unit (መጽፊያ)."
+    }
+   },
+   {
+    "unit": 5,
+    "name": "ማንሻ",
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "tetay",
+         "wedaqi"
+        ],
+        "n": [
+         4,
+         4
+        ]
+       }
+      ],
+      "never": "seyaf"
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": "zeamlakiye",
+      "note": {
+       "am": "እንደ ዘአምላኪየ ማንደርደሪያ ቤት መምቻና ተቀባዩ።",
+       "ti": "ከም ቤት መምቻን ተቀባዩን ናይ ማንደርደሪያ ዘአምላኪየ።",
+       "en": "As the ቤት መምቻ and its ተቀባይ of the ዘአምላኪየ ማንደርደሪያ."
+      }
+     }
+    ],
+    "page": 234,
+    "note": {
+     "am": "የረጅሙ ዋይዜማ አምስተኛ ቤት (ማንሻ) ዜማ ልክ።",
+     "ti": "ዜማ ልክ ሓሙሻይ ቤት (ማንሻ) ናይ ነዊሕ ዋይዜማ።",
+     "en": "The measures of the long ዋይዜማ's fifth unit (ማንሻ)."
+    }
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "page": 234,
+    "bet": "ከ",
+    "lines": [
+     "ዮሴፍ ባሕታዊ ወባሕታዊት ሰሎሜ ዘይሴፈው አምላከ፡",
+     "ዐማፄ ሶርያሰ ጊጋር ዘዘሆከ ሆከ፡",
+     "ኀበ ነፍሱ ኢይትመየጥ እንከ፡፡"
+    ],
+    "tr": {
+     "am": "አምላክን የሚታመኑ ባሕታዊ ዮሴፍና ባሕታዊት ሰሎሜ … የሶርያ ዐማፂ ጊጋር ግን ወደ ነፍሱ እንግዲህ አይመለስም።",
+     "ti": "ኣምላኽ ዝኣምኑ ባሕታዊ ዮሴፍን ባሕታዊት ሰሎሜን … ዓማጺ ሶርያ ጊጋር ግና ደጊም ናብ ነፍሱ ኣይምለስን።",
+     "en": "Joseph the hermit and Salome the hermitess, who trust in God … but Gigar, the rebel of Syria who stirred up turmoil, will not return to his soul again."
+    },
+    "sem": {
+     "am": "በአምላክ የሚታመኑ ቅዱሳንና ዐማፂው ጊጋር ይነጻጸራሉ።",
+     "ti": "ኣምላኽ ዝኣምኑ ቅዱሳንን ዓማጺ ጊጋርን ይነጻጸሩ።",
+     "en": "Saints who trust God are set against the rebel Gigar."
+    },
+    "werq": {
+     "am": "ዮሴፍና ሰሎሜ በስደት ተረፉ፤ ጊጋር ግን ሞቶ ዳግም አልተመለሰም።",
+     "ti": "ዮሴፍን ሰሎሜን ብስደት ደሓኑ፤ ጊጋር ግና ሞይቱ ደጊም ኣይተመልሰን።",
+     "en": "Joseph and Salome survived in exile; Gigar died and never came back."
+    },
+    "note": {
+     "am": "ምሳሌው ከረጅሙ ዋይዜማ ምሳሌ የተቈረጠ ነው፤ ትርጉሙ ከረጅሙ ትርጉም የተወሰደ ነው። በሦስት ቤት መከፋፈሉ በቤቱ ፊደል (ከ) የተደረገ የእኛ ነው።",
+     "ti": "እቲ ምሳሌ ካብ ምሳሌ ነዊሕ ዋይዜማ ዝተቘርጸ እዩ፤ ትርጉሙ ካብ ትርጉም ናይቲ ነዊሕ ዝተወስደ እዩ። ናብ ሰለስተ ቤት ምምቃሉ ብፊደል ቤት (ከ) ዝገበርናዮ ናትና እዩ።",
+     "en": "The example is cut from the long ዋይዜማ's example, and its translation is taken from the long form's. Dividing it into three ቤት by the rhyme letter (ከ) is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "waizema-meskot-1",
+   "page": 234,
+   "q": {
+    "en": "The book gives no ዜማ ልክ numbers for this form, only 'like units 1, 4, 5 of ረጅም ዋይዜማ'."
+   },
+   "chosen": {
+    "en": "Copied the long form's unit 1, 4 and 5 rules onto units 1, 2, 3."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-meskot-2",
+   "page": 295,
+   "q": {
+    "en": "No ሐረግ count of its own; counted with its mother form."
+   },
+   "chosen": {
+    "en": "harag true, no numbers shown."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-meskot-3",
+   "page": 234,
+   "q": {
+    "en": "p234 prints ዘይሴፈው (ው); p231 has ዘይሴፈዉ (ዉ)."
+   },
+   "chosen": {
+    "en": "Kept ዘይሴፈው as printed on p234."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-meskot-4",
+   "page": 234,
+   "q": {
+    "en": "No translation for this cut; lines taken from the long form's translation (p232)."
+   },
+   "chosen": {
+    "en": "Used them, marked in the example note."
+   },
+   "inApp": true
+  },
+  {
+   "key": "waizema-meskot-5",
+   "page": 234,
+   "q": {
+    "en": "Heading numbered ፫ኛ where ፪ኛ is expected."
+   },
+   "chosen": {
+    "en": "Not shown in the app."
+   },
+   "inApp": false
+  }
+ ]
+}

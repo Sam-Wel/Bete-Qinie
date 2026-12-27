@@ -1,0 +1,241 @@
+{
+ "type": {
+  "id": "hawaryatihu-kebebe",
+  "name": "ሐዋርያቲሁ ከበበ",
+  "family": "ሐዋርያቲሁ ከበበ",
+  "units": 3,
+  "zema": null,
+  "harag": true,
+  "blocks": [
+   "gubae"
+  ],
+  "summary": {
+   "am": "ሁለት ቤት ሆኖ ይጻፋል፤ ቤቱ ግን ከመነሻ መደብ ተቀባዩ ስለሚጀምር ሦስት ይቈጠራል። ሕጉ በአብዛኛው እንደ ግእዝና ዕዝል ጉባኤ ቃና ነው።",
+   "ti": "ብክልተ ቤት ይጽሓፍ፤ ቤቱ ግና ካብ ተቀባይ መነሻ መደብ ስለ ዝጅምር ሰለስተ ይቑጸር። ሕጉ ብመብዛሕትኡ ከም ግእዝን ዕዝልን ጉባኤ ቃና እዩ።",
+   "en": "Written in two units, but counted as three ቤት because the rhyme starts at the first መነሻ መደብ ተቀባይ. Its rules mostly follow ግእዝ and ዕዝል ጉባኤ ቃና."
+  },
+  "why": {
+   "am": "ባለሁለት ቤት ቢሆንም ቤቱ ከመጀመሪያው መነሻ መደብ ተቀባይ ስለሚጀምር ሦስት ቤት ሆኖ ይቈጠራል ይላል።",
+   "ti": "ክልተ ቤት ጥራይ እኳ እንተ ኾነ፡ ቤቱ ካብ ተቀባይ ቀዳማይ መነሻ መደብ ስለ ዝጅምር ከም ሰለስተ ቤት ይቑጸር ይብል።",
+   "en": "The book says that though it has two units, it counts as three ቤት because the rhyme already begins at the first unit's መነሻ መደብ ተቀባይ.",
+   "page": [
+    277,
+    278
+   ]
+  },
+  "notes": {
+   "am": "መጽሐፉ በቅዱስ ያሬድ የተደረሰ ነው ይላል። ለአንባቢ በሦስት መስመር ቢጻፍም ትክክለኛ አቀማመጡ ሁለት መስመር ነው። ሐረጉ በሁለቱ ቤቶች ፪ ፪ ሆኖ በድምሩ ፬ ነው (ገጽ 295)።",
+   "ti": "መጽሓፉ ብቅዱስ ያሬድ ዝተደርሰ እዩ ይብል። ንኣንባቢ ብሰለስተ መስመር እኳ እንተ ተጻሕፈ፡ ቅኑዕ ኣቀማምጣኡ ክልተ መስመር እዩ። ሐረጉ ኣብ ክልቲኦም ቤታት ፪ ፪ ኮይኑ ብድምር ፬ እዩ (ገጽ 295)።",
+   "en": "The book credits it to Saint Yared. It is often written in three lines for readers, but its true layout is two lines. Its ሐረግ run 2, 2 over the two units, 4 in all (p295)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "name": "የመጀመሪያው ቤት",
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የመነሻ መደብ ተቀባይ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "ሰያፍና ወዳቂ አይገቡበትም፤ ተነሽና ተጣይ ንባብ ብቻ ነው። ቤቱም ከዚህ ይጀምራል።",
+       "ti": "ሰያፍን ወዳቂን ኣይኣትውዎን፤ ተነሽን ተጣይን ንባብ ጥራይ እዩ። ቤቱ እውን ካብዚ ይጅምር።",
+       "en": "No ሰያፍ or ወዳቂ: only ተነሽ and ተጣይ readings. The rhyme (ቤት) begins here."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ተቀባይ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": 277
+   },
+   {
+    "unit": 2,
+    "name": "ሁለተኛው ቤት",
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ],
+      "note": {
+       "am": "ከነ ተቀባዩ እንደ ዘይዕዜም ነው ይላል።",
+       "ti": "ምስ ተቀባዩ ከም ዘይዕዜ እውን እዩ ይብል።",
+       "en": "The book adds that, with its ተቀባይ, it is also like ዘይዕዜ."
+      }
+     },
+     {
+      "name": "ማሳረፊያ (የመነሻ መደብ ተቀባይ)",
+      "ranges": [
+       {
+        "r": [
+         "tenesh",
+         "seyaf",
+         "tetay",
+         "wedaqi"
+        ],
+        "n": [
+         5,
+         5
+        ]
+       }
+      ],
+      "note": {
+       "am": "እንደ ዘይዕዜ አራቱም ንባባት አምስት አምስት ናቸው፤ ለምሳሌ 'ወእመ'።",
+       "ti": "ከም ዘይዕዜ ኣርባዕቲኦም ንባባት ሓሙሽተ ሓሙሽተ እዮም፤ ንኣብነት 'ወእመ'።",
+       "en": "As in ዘይዕዜ, all four readings take five letters; the book's example is 'ወእመ'."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     },
+     {
+      "name": "የቤት መምቻ መደብ ተቀባይ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": [
+     277,
+     278
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "page": [
+     278,
+     279
+    ],
+    "kind": "ታሪክ ቅኔ",
+    "bet": "ት",
+    "lines": [
+     "አምላከ አማልክት ዳዊት ወራሴ ዘአዳም መንግሥት፡",
+     "ኰነነ ሕዝበ ምንዳቤያተ እስከ አርብዓ ዓመት።"
+    ],
+    "tr": {
+     "am": "የአዳምን መንግሥት የወረሰ የአማልክት /የአምላኮች አምላክ ዳዊት፣ ምንዳቤያት /ረሃቦች ሕዝቦችን እስከ አርባ ዓመት ድረስ ገዛ።",
+     "ti": "እቲ መንግሥቲ ኣዳም ዝወረሰ ኣምላኽ ኣማልኽቲ ዳዊት፡ ንህዝብን ጸገማትን ክሳብ ኣርብዓ ዓመት ገዝአ።",
+     "en": "David, God of gods, heir of Adam's kingdom, ruled the people and the hardships for forty years."
+    },
+    "sem": {
+     "am": "ዳዊት በእስራኤል ላይ አርባ ዓመት ነገሠ።",
+     "ti": "ዳዊት ኣብ ልዕሊ እስራኤል ኣርብዓ ዓመት ነገሰ።",
+     "en": "King David reigned over Israel for forty years."
+    },
+    "werq": {
+     "am": "ክርስቶስ በበረሃ አርባ ቀን ሲጾም ረሃብንና ጥማትን አሸነፈ።",
+     "ti": "ክርስቶስ ኣብ በረኻ ኣርብዓ መዓልቲ ክጾም ከሎ ጥሜትን ጽምእን ሰዓረ።",
+     "en": "Christ, fasting forty days in the wilderness, mastered hunger and thirst."
+    },
+    "note": {
+     "am": "መጽሐፉ የመደብ ክፍፍል አይሰጥም፤ ሁለቱን መስመሮች እንደ ሁለቱ ቤቶች ያስቀመጥነው እኛ ነን።",
+     "ti": "መጽሓፉ ምምቃል መደብ ኣይህብን፤ ነቶም ክልተ መስመራት ከም ክልተ ቤታት ዘቐመጥናዮም ንሕና ኢና።",
+     "en": "The book gives no መደብ split; setting the two printed lines as the two units is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "hawaryatihu-kebebe-1",
+   "page": 277,
+   "q": {
+    "en": "Only the unit-2 ማሳረፊያ has printed counts (፭ ፡ ፭); every other part points to ግእዝ/ዕዝል ጉባኤ ቃና. Is that complete?"
+   },
+   "chosen": {
+    "en": "Shown as 'like' those forms; no numbers invented."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hawaryatihu-kebebe-2",
+   "page": 278,
+   "q": {
+    "en": "The book's 'ማሳረፊያ' of unit 2 (e.g. ወእመ): is it the መነሻ መደብ ተቀባይ?"
+   },
+   "chosen": {
+    "en": "Mapped to the second unit's መነሻ መደብ ተቀባይ, with the book's name kept."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hawaryatihu-kebebe-3",
+   "page": 277,
+   "q": {
+    "en": "Unit 2 መነሻ is 'like ዘይዕዜ' too, but which ዘይዕዜ (ረጅም, ሣህልከ, አጭር)?"
+   },
+   "chosen": {
+    "en": "Kept as a note only; no link to one ዘይዕዜ form."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hawaryatihu-kebebe-4",
+   "page": [
+    277,
+    295
+   ],
+   "q": {
+    "en": "Three ቤት counted, but two written units (p295 speaks of ኹለቱም ቤቶች, 2+2 ሐረግ). Is units:3 with two cards right?"
+   },
+   "chosen": {
+    "en": "units 3 per pp277/296; two layout cards as printed."
+   },
+   "inApp": true
+  },
+  {
+   "key": "hawaryatihu-kebebe-5",
+   "page": [
+    277,
+    278
+   ],
+   "q": {
+    "en": "Saint Yared's own example (ሐዋርያቲሁ ከበበ እግረ አርዳኢሁ ሐጸበ …) has no translation in the book; leave it out?"
+   },
+   "chosen": {
+    "en": "Left out per the rules; the translated example by ሊቀ ሊቃውንት ያሬድ ሽፈራው is shown. Note p277 also spells it አርደኢሁ."
+   },
+   "inApp": false
+  },
+  {
+   "key": "hawaryatihu-kebebe-6",
+   "page": 279,
+   "q": {
+    "en": "The muya list spells ዐመት while the verse has ዓመት."
+   },
+   "chosen": {
+    "en": "Kept ዓመት as in the verse."
+   },
+   "inApp": true
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "type": {
+  "id": "mewedes-achir",
+  "name": "አጭር መወድስ",
+  "family": "መወድስ",
+  "units": 2,
+  "zema": null,
+  "harag": null,
+  "blocks": [
+   "gubae",
+   "mandarderia"
+  ],
+  "summary": {
+   "am": "ሁለት ቤት፦ የመጀመሪያው ቤት እንደ ጉባኤ ቃና፣ ሁለተኛው ቤት እንደ ዘአምላኪየ ማንደርደሪያ።",
+   "ti": "ክልተ ቤት፦ ቀዳማይ ቤት ከም ጉባኤ ቃና፣ ካልኣይ ቤት ከም ማንደርደሪያ ዘአምላኪየ።",
+   "en": "Two ቤት: the first built like a ጉባኤ ቃና, the second like the ማንደርደሪያ of ዘአምላኪየ."
+  },
+  "why": {
+   "am": "ሁለት ቤት መሆኑ እንደ ግእዝና እንደ ዕዝል ጉባኤ ቃና ነው ይላል።",
+   "ti": "ክልተ ቤት ምዃኑ ከም ግእዝን ዕዝልን ጉባኤ ቃና እዩ ይብል።",
+   "en": "The book says it has two ቤት after the pattern of the ግእዝ and ዕዝል ጉባኤ ቃና.",
+   "page": 254
+  },
+  "notes": {
+   "am": "ከፍታሕ ሊተና ከኵልክሙ መወድስ ተለይቶ ሁለት ቤት ብቻ ስለሆነ 'አጭር' ተባለ። በሐረግ ቈጠራው ለብቻው አልተቈጠረም፤ ከእናቱ መወድስ ጋር ይቈጠራል (ገጽ 295)።",
+   "ti": "ካብ ፍታሕ ሊተን ኵልክሙን መወድስ ተፈልዩ ክልተ ቤት ጥራይ ስለ ዝኾነ 'ሓጺር' ተባሂሉ። ኣብ ቍጽሪ ሐረግ በይኑ ኣይተቘጽረን፤ ምስ ኣዲኡ መወድስ እዩ ዝቝጸር (ገጽ 295)።",
+   "en": "Called 'short' because, unlike ፍታሕ ሊተ and ኵልክሙ መወድስ, it has only two ቤት. The ሐረግ count does not list it on its own; it is counted with its mother form, መወድስ (p295)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [
+     {
+      "name": "መነሻ መደብ ከነ ተቀባዩ",
+      "like": "geez-gubae-qana",
+      "note": {
+       "am": "እንደ ግእዝ ጉባኤ ቃና ብቻ፤ በዕዝል ጉባኤ ቃና አይሆንም።",
+       "ti": "ከም ግእዝ ጉባኤ ቃና ጥራይ፤ ብዕዝል ጉባኤ ቃና ኣይኸውንን።",
+       "en": "Only as the ግእዝ ጉባኤ ቃና; never as the ዕዝል ጉባኤ ቃና."
+      }
+     },
+     {
+      "name": "የቤት መምቻ መደብ ከነ ተቀባዩ",
+      "like": [
+       "geez-gubae-qana",
+       "ezl-gubae-qana"
+      ]
+     }
+    ],
+    "page": 254
+   },
+   {
+    "unit": 2,
+    "name": "ማንደርደሪያ",
+    "like": "zeamlakiye",
+    "parts": [],
+    "page": 254
+   }
+  ],
+  "examples": [
+   {
+    "author": null,
+    "page": [
+     254,
+     255
+    ],
+    "bet": "ቅ",
+    "lines": [
+     "ኢታኅልፎ ባጎር ለዘመንከ ዘጽድቅ፡",
+     "እስመ ባጎር ላዕለ ተነብዮ ዘመንከ ወርቅ፡፡"
+    ],
+    "tr": {
+     "am": "የጽድቅ ዘመንህን ባጎር ሰሎሞን አታሳልፈው። የተነብዮ ተማሪ ሰሎሞን ዘመንህ ወርቅ ነውና።",
+     "ti": "ኣታ ባጎር፣ ዘመን ጽድቅኻ ብኸንቱ ኣይተሕልፎ፤ ኣታ ባጎር ተምሃራይ ተነብዮ፣ ዘመንካ ወርቂ እዩ እሞ።",
+     "en": "Bagor, do not let your days of righteousness slip by; for, Bagor, disciple of the prophets, your time is gold."
+    },
+    "sem": {
+     "am": "ጊዜውን በከንቱ እንዳያሳልፍ ሰሎሞን ይመከራል፤ ዘመኑ ወርቅ ነውና።",
+     "ti": "ሰሎሞን ግዜኡ ብኸንቱ ከየሕልፍ ይምዓድ፤ ዘመኑ ወርቂ እዩ እሞ።",
+     "en": "Solomon is urged not to waste his days, because his time is gold."
+    },
+    "werq": {
+     "am": "ሰሎሞን (ባጎር) ጌታን በወርቅ መሰለው፤ ጊዜ ወርቅ እንደሚባለው ጌታ ያለበት ዘመን ውድ ነው።",
+     "ti": "ሰሎሞን (ባጎር) ንጐይታ ብወርቂ መሲልዎ፤ ግዜ ወርቂ ከም ዝበሃል፣ ጐይታ ዘለዎ ዘመን ክቡር እዩ።",
+     "en": "Solomon (Bagor) likened the Lord to gold: as time is called gold, the age that holds the Lord is precious."
+    },
+    "note": {
+     "am": "መጽሐፉ ሁለቱን ስንኞች ብቻ ያሳያል፤ እያንዳንዱን ስንኝ እንደ አንድ ቤት መቍጠሩ የእኛ ነው።",
+     "ti": "መጽሓፉ ክልተ ስንኻት ጥራይ የርኢ፤ ነፍሲ ወከፍ ስንኝ ከም ሓደ ቤት ምቝጻሩ ናትና እዩ።",
+     "en": "The book prints only the two lines; taking each line as one ቤት is ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {
+   "key": "mewedes-achir-1",
+   "page": [
+    291,
+    295
+   ],
+   "q": {
+    "en": "No ሐረግ division is given for አጭር መወድስ; p295 says it is counted with its mother."
+   },
+   "chosen": {
+    "en": "harag left null; the note says it is counted with መወድስ."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-achir-2",
+   "page": [
+    254,
+    296,
+    297
+   ],
+   "q": {
+    "en": "Not in the p296 table; is units=2 right?"
+   },
+   "chosen": {
+    "en": "2, from p254 and the p297 list."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-achir-3",
+   "page": [
+    254,
+    255
+   ],
+   "q": {
+    "en": "Line 2 prints 'ላዕለ', but the ሙያ reads 'ላዕክ … የላዕከ ዘርፍ' (translated 'ተማሪ'). Which is the word?"
+   },
+   "chosen": {
+    "en": "Kept 'ላዕለ' as printed; translations follow the ሙያ (disciple)."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-achir-4",
+   "page": 254,
+   "q": {
+    "en": "First word OCR 'ኢታኅልፎ'; is the last letter ፎ or ፍ on the image?"
+   },
+   "chosen": {
+    "en": "ኢታኅልፎ, as OCR and the ሙያ both print it."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-achir-5",
+   "page": 254,
+   "q": {
+    "en": "The book does not split the example into መደብ or ቤት; each line taken as one ቤት."
+   },
+   "chosen": {
+    "en": "One line per ቤት, with a note that it is ours."
+   },
+   "inApp": true
+  },
+  {
+   "key": "mewedes-achir-6",
+   "page": 254,
+   "q": {
+    "en": "zema not stated; the first ቤት's ቤት መምቻ may be ግእዝ or ዕዝል."
+   },
+   "chosen": {
+    "en": "zema left null."
+   },
+   "inApp": false
+  }
+ ]
+}

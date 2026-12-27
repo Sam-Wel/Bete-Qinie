@@ -1,0 +1,187 @@
+{
+ "type": {
+  "id": "selassie",
+  "name": "ሥላሴ",
+  "family": "ሥላሴ",
+  "units": 6,
+  "zema": null,
+  "harag": true,
+  "blocks": ["gubae", "mandarderia"],
+  "summary": {
+   "am": "ስድስት ቤት፦ ኃይለ ቃል ያለው የመጀመሪያ ቤት፣ የዘአምላኪየ ማንደርደሪያ፣ የጉባኤ ቃና ቤት፣ ኃይለ ቃል፣ እንደ ዋይዜማ መጽፊያና ማንሻ።",
+   "ti": "ሽዱሽተ ቤት፦ ቀዳማይ ቤት ምስ ኃይለ ቃል፣ ማንደርደሪያ ዘአምላኪየ፣ ቤት ጉባኤ ቃና፣ ኃይለ ቃል፣ ከም ናይ ዋይዜማ መጽፊያን ማንሻን።",
+   "en": "Six ቤት: a first unit with a ኃይለ ቃል, the ማንደርደሪያ of ዘአምላኪየ, a ጉባኤ ቃና unit, a ኃይለ ቃል, then the ዋይዜማ መጽፊያ and ማንሻ."
+  },
+  "why": {
+   "am": "ስድስቱ ቤቶች የስድስቱ ቃላተ ወንጌል፣ ፳፪ቱ ፍጥረታት የተፈጠሩባቸው የስድስቱ ዕለታትና የሥጋዌው ዘመን የስድስተኛው ሺህ ምሳሌ ናቸው ይላል። በሌላ ቦታ ስድስት ቤት መሆኑን በይትባረክ፣ ሥላሴ መባሉን በዋይዜማ፣ በስብሐተ ነግህና በአርያም ከመደረሱ ጋር ያያይዘዋል።",
+   "ti": "እቶም ሽዱሽተ ቤታት ምሳሌ ሽዱሽተ ቃላተ ወንጌል፣ እተን ፳፪ ፍጥረታት ዝተፈጥራለን ሽዱሽተ መዓልታትን እቲ ናይ ሥጋዌ ዘመን ዝኾነ ሻድሻይ ሽሕን እዮም ይብል። ኣብ ካልእ ቦታ ሽዱሽተ ቤት ምዃኑ ምስ ይትባረክ፣ ሥላሴ ምባሉ ድማ ምስ ዋይዜማ፣ ስብሐተ ነግህን ኣርያምን የተኣሳስሮ።",
+   "en": "The book says the six ቤት stand for the six words of the Gospel, the six days in which the 22 works of creation were made, and the sixth millennium, the age of the Incarnation. Elsewhere it ties the six ቤት to ይትባረክ and the name ሥላሴ to ዋይዜማ, ስብሐተ ነግህ and አርያም.",
+   "page": [235, 281]
+  },
+  "notes": {
+   "am": "ሥላሴ ከ'ሠለሰ' (ሦስት አደረገ) የመጣ ሲሆን ሦስትነት ማለት ነው (ገጽ 234)። ሥላሴ ብዙ ቁጥር ስለሆነ በሰምና ወርቁ በነጠላ (ለምሳሌ ነፋስ) አይመሰልም፤ ነፋሳት ይባላል (ገጽ 283)። ሐረጉ በስድስቱ ቤቶች ፬ ፩ ፪ ፩ ፪ ፩ ሆኖ በድምሩ ፲፩ ነው (ገጽ 292)።",
+   "ti": "ሥላሴ ካብ 'ሠለሰ' (ሰለስተ ገበረ) ዝመጸ ኮይኑ ሰለስትነት ማለት እዩ (ገጽ 234)። ሥላሴ ብዙሕ ቁጽሪ ስለ ዝኾነ ኣብ ሰምን ወርቅን ብንጹል (ንኣብነት ነፋስ) ኣይምሰልን፤ ነፋሳት ይበሃል (ገጽ 283)። ሐረጉ ኣብ ሽዱሽተ ቤታት ፬ ፩ ፪ ፩ ፪ ፩ ኮይኑ ብድምር ፲፩ እዩ (ገጽ 292)።",
+   "en": "ሥላሴ comes from ሠለሰ (to make three) and means threeness (p234). Since ሥላሴ is plural, the ሰም and ወርቅ may not liken it to a singular such as ነፋስ; say ነፋሳት (p283). Its ሐረግ run 4, 1, 2, 1, 2, 1 over the six ቤት, 11 in all (p292)."
+  },
+  "units_layout": [
+   {
+    "unit": 1,
+    "parts": [
+     {
+      "name": "መነሻ መደብ",
+      "like": "geez-gubae-qana",
+      "ranges": [{"r": ["tenesh", "tetay", "seyaf", "wedaqi"], "n": [6, 6]}],
+      "note": {
+       "am": "ያለ ወዳቂ እንደ ግእዝ ጉባኤ ቃና ነው፤ ከግእዝ ጉባኤ ቃና ውጭ ሲሆን ግን አራቱም ንባባት በተናባቢ ስድስት ስድስት ናቸው። እንደ ዕዝል ጉባኤ ቃና ግን ፈጽሞ አይሆንም።",
+       "ti": "ብዘይ ወዳቂ ከም ግእዝ ጉባኤ ቃና እዩ፤ ካብ ግእዝ ጉባኤ ቃና ወጻኢ ምስ ዝኸውን ግና ኣርባዕቲኦም ንባባት ብተናባቢ ሽዱሽተ ሽዱሽተ እዮም። ከም ዕዝል ጉባኤ ቃና ግና ፈጺሙ ኣይኸውንን።",
+       "en": "Like ግእዝ ጉባኤ ቃና but without ወዳቂ; when it is not ግእዝ ጉባኤ ቃና, all four readings take six letters each, read together (በተናባቢ). It is never like ዕዝል ጉባኤ ቃና."
+      }
+     },
+     {"name": "የመነሻ መደብ ተቀባይ", "ranges": [{"r": ["tenesh", "seyaf", "tetay", "wedaqi"], "n": [4, 5]}]},
+     {
+      "name": "ኃይለ ቃል ወይም አጎበር መነሻ መደብ",
+      "ranges": [
+       {"r": ["tenesh", "tetay"], "n": [6, 7]},
+       {"r": ["seyaf"], "n": [7, 8]},
+       {"r": ["wedaqi"], "n": [5, 6]}
+      ]
+     },
+     {
+      "name": "የኃይለ ቃሉ መነሻ መደብ ተቀባይ",
+      "ranges": [
+       {"after": ["tenesh", "seyaf"], "r": ["tenesh", "tetay", "seyaf", "wedaqi"], "n": [4, 4]},
+       {"after": ["tetay"], "r": ["tenesh", "tetay", "seyaf", "wedaqi"], "n": [4, 5]},
+       {"after": ["wedaqi"], "r": ["tenesh", "tetay", "seyaf", "wedaqi"], "n": [5, 5]}
+      ],
+      "note": {
+       "am": "ኃይለ ቃሉ መነሻ ከነተቀባዩ ግእዝ ጉባኤ ቃና ሲሆን አራቱም ንባባት አምስት አምስት ይሆናሉ።",
+       "ti": "መነሻ ኃይለ ቃል ምስ ተቀባዩ ግእዝ ጉባኤ ቃና ምስ ዝኸውን ኣርባዕቲኦም ንባባት ሓሙሽተ ሓሙሽተ ይኾኑ።",
+       "en": "When the ኃይለ ቃል መነሻ with its ተቀባይ is ግእዝ ጉባኤ ቃና, all four readings take five letters each."
+      }
+     },
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {"r": ["tenesh", "tetay", "seyaf"], "n": [4, 5]},
+       {"r": ["wedaqi"], "n": [3, 5]}
+      ]
+     },
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]}
+    ],
+    "page": [235, 236]
+   },
+   {"unit": 2, "name": "ማንደርደሪያ", "like": "zeamlakiye", "parts": [], "page": 236},
+   {
+    "unit": 3,
+    "parts": [
+     {"name": "መነሻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]},
+     {
+      "name": "ሐረግ",
+      "ranges": [
+       {"r": ["tenesh", "tetay", "seyaf"], "n": [4, 5]},
+       {"r": ["wedaqi"], "n": [3, 5]}
+      ],
+      "note": {
+       "am": "ሐረጉ እንደ መጀመሪያው ቤት ነው።",
+       "ti": "ሐረጉ ከም ናይ ቀዳማይ ቤት እዩ።",
+       "en": "The ሐረግ is as in the first unit."
+      }
+     },
+     {"name": "የቤት መምቻ መደብ ከነ ተቀባዩ", "like": ["geez-gubae-qana", "ezl-gubae-qana"]}
+    ],
+    "page": 236
+   },
+   {
+    "unit": 4,
+    "name": "ኃይለ ቃል",
+    "parts": [
+     {
+      "name": "ኃይለ ቃል መነሻ መደብ",
+      "ranges": [
+       {"r": ["tenesh", "tetay"], "n": [6, 7]},
+       {"r": ["seyaf"], "n": [7, 8]},
+       {"r": ["wedaqi"], "n": [5, 6]}
+      ],
+      "note": {
+       "am": "ኃይለ ቃል ስለሆነ እንደ መጀመሪያው ቤት ኃይለ ቃል መነሻ መደብ ነው።",
+       "ti": "ኃይለ ቃል ስለ ዝኾነ ከም መነሻ መደብ ኃይለ ቃል ናይ ቀዳማይ ቤት እዩ።",
+       "en": "Being a ኃይለ ቃል, it follows the first unit's ኃይለ ቃል መነሻ መደብ."
+      }
+     }
+    ],
+    "page": 236
+   },
+   {
+    "unit": 5,
+    "name": "መጽፊያ",
+    "like": "waizema-rejim",
+    "note": {
+     "am": "እንደ ረጅም ዋይዜማ መጽፊያ (አራተኛ ቤቱ) ነው፤ ሰያፍ ንባብ ግን ተለይቶ ስድስት ስድስት ይሆናል።",
+     "ti": "ከም መጽፊያ ነዊሕ ዋይዜማ (ራብዓይ ቤቱ) እዩ፤ ሰያፍ ንባብ ግና በይኑ ሽዱሽተ ሽዱሽተ ይኸውን።",
+     "en": "As the መጽፊያ (fourth unit) of ረጅም ዋይዜማ, except that ሰያፍ takes six letters each."
+    },
+    "parts": [],
+    "page": 237
+   },
+   {
+    "unit": 6,
+    "name": "ማንሻ",
+    "like": "waizema-rejim",
+    "note": {
+     "am": "እንደ ረጅም ዋይዜማ አምስተኛ ቤት (ማንሻ) ነው።",
+     "ti": "ከም ሓሙሻይ ቤት (ማንሻ) ነዊሕ ዋይዜማ እዩ።",
+     "en": "As the fifth unit (ማንሻ) of ረጅም ዋይዜማ."
+    },
+    "parts": [],
+    "page": 237
+   }
+  ],
+  "examples": [
+   {
+    "author": "ሊቀ ሊቃውንት ያሬድ ሽፈራው",
+    "topic": "ክብረ መስቀል",
+    "page": [237, 239],
+    "bet": "ረ",
+    "lines": [
+     "አንተ ዕፀ መስቀል ምንትኑመ ግፍዕ ዘተናገርኮ? ወምንት ውእቱ አበሳ ዘበላዕሌከ ተገብረ?",
+     "እስመ በርሀ መስተፃምርትከ ወለደት ዕውረ፡",
+     "ወዕውረ ዓይን ሐዘለት አሐተ ኢየሩሳሌም ማኅደረ፡",
+     "ከመ እመ ጤሜዎስ ማእምረ፡",
+     "ጤሜዎስሀ ጤሜዎስ እምአመ ተበኵረ፡",
+     "ለአንክሮ ሰማየ ወምድረ፡፡"
+    ],
+    "tr": {
+     "am": "አንተ ዕፀ መስቀል (የመስቀል እንጨት)፣ የተናገርከው ግፍ ምንድን ነው? በአንተ ላይ የተደረገው በደልስ ምንድን ነው? ብርሃን ሚስትህ ዕውር ወልዳለችና። አንዲት ከምትሆን ከኢየሩሳሌም ዕውርንም አዝላለችና። የጤሜዎስ እናት እንዳዘለች፣ ጤሜዎስ ከሆነ ጀምሮ ዐዋቂ ጤሜዎስን፣ ሰማይና ምድርን ለማድነቅ።",
+     "ti": "ኣታ ዕፀ መስቀል፣ እንታይ በደል ኢኻ ተዛሪብካ? ኣብ ልዕሌኻኸ እንታይ ጌጋ እዩ ተገይሩ? ሰበይትኻ ብርሃን ዓዊር ወሊዳ እያ እሞ፤ ካብታ ሓንቲ ማኅደር ዝኾነት ኢየሩሳሌም ድማ ዓይኑ ዝዓወረ ሓዚላ፤ ከምታ ኣዴ ጤሜዎስ ንጤሜዎስ ካብ ዝተበኾረሉ ጀሚራ ዝሓዘለቶ፣ ሰማይን ምድርን ንኸገርም።",
+     "en": "O wood of the cross, what wrong have you spoken, and what offence was done to you? For your spouse, Light, has borne a blind one, and has carried on her back a blind man from the one Jerusalem, the dwelling place, as the mother of Timaeus carried Timaeus from the day he was her firstborn, to the wonder of heaven and earth."
+    },
+    "sem": {
+     "am": "የመስቀሉ ሚስት ዕውር ልጅ ወልዳ እንደ ጤሜዎስ እናት አዝላዋለች።",
+     "ti": "ሰበይቲ መስቀል ዓዊር ውላድ ወሊዳ ከም ኣዴ ጤሜዎስ ሓዚላቶ።",
+     "en": "The cross's wife has borne a blind child and carries him, like the mother of Timaeus."
+    },
+    "werq": {
+     "am": "ሚስት የተባለችው ብርሃን ናት፣ ማደሪያ የተባለችው ኢየሩሳሌም ናት፤ ሙሉውን የወርቅ ትርጉም መጽሐፉ አልሰጠም።",
+     "ti": "ሰበይቲ ዝተባህለት ብርሃን እያ፣ ማኅደር ዝተባህለት ኢየሩሳሌም እያ፤ ምሉእ ትርጉም ወርቂ መጽሓፉ ኣይሃበን።",
+     "en": "The 'wife' is Light and the 'dwelling' is Jerusalem; the book does not spell out the full gold."
+    },
+    "note": {
+     "am": "መጽሐፉ ስንኞቹን ብቻ ያሳያል፤ በስድስት ቤት መከፋፈሉ በቤቱ ፊደል (ረ) የተደረገ የእኛ ነው። የትግርኛና የእንግሊዝኛ ትርጉም የእኛ ነው።",
+     "ti": "መጽሓፉ ስንኻት ጥራይ የርኢ፤ ናብ ሽዱሽተ ቤት ምምቃሉ ብፊደል ቤት (ረ) ዝገበርናዮ ናትና እዩ። ትርጉም ትግርኛን እንግሊዝኛን ናትና እዩ።",
+     "en": "The book prints only the lines; dividing them into six ቤት by the rhyme letter (ረ) is ours. The Tigrinya and English translations are ours."
+    }
+   }
+  ]
+ },
+ "review": [
+  {"key": "selassie-1", "page": 235, "q": {"en": "First-unit መነሻ: 'like ግእዝ ጉባኤ ቃና without ወዳቂ' and 'outside ግእዝ ጉባኤ ቃና all four 6:6'. The book does not say when each applies."}, "chosen": {"en": "Both shown on one part: like ግእዝ ጉባኤ ቃና, plus the 6–6 range, explained in the note."}, "inApp": true},
+  {"key": "selassie-2", "page": 236, "q": {"en": "ኃይለ ቃል ተቀባይ after ተጣይ: words say አራትም አምስትም (4–5), numerals look like ፭ም ፡ ፮ም."}, "chosen": {"en": "4–5, from the words."}, "inApp": true},
+  {"key": "selassie-3", "page": [235, 236], "q": {"en": "p236 says the first unit's መነሻ with its ተቀባይ is like both ግእዝ and ዕዝል ጉባኤ ቃና, against p235 (never ዕዝል). Does it mean the ኃይለ ቃል መነሻ?"}, "chosen": {"en": "Kept p235's rule (never ዕዝል) on the መነሻ; the p236 sentence not shown."}, "inApp": false},
+  {"key": "selassie-4", "page": 236, "q": {"en": "Unit 4 is 'like the first መነሻ መደብ' as a ኃይለ ቃል: only that part, or also a ተቀባይ, ሐረግ and ቤት መምቻ?"}, "chosen": {"en": "Shown as the ኃይለ ቃል መነሻ only, as printed."}, "inApp": true},
+  {"key": "selassie-5", "page": 237, "q": {"en": "Unit 5: 'ሰያፍ 6:6' — which part of the ዋይዜማ መጽፊያ does it change (the መጽፊያ ቤት መምቻ has no ሰያፍ)?"}, "chosen": {"en": "Kept as a unit note; not turned into a range."}, "inApp": true},
+  {"key": "selassie-6", "page": [237, 239], "q": {"en": "Units are not marked in the example; lines 1–3 taken as ቤት 1 since only line 3 ends in ረ. Right?"}, "chosen": {"en": "Six ቤት: lines 1–3 as ቤት 1, then one line each."}, "inApp": true},
+  {"key": "selassie-7", "page": 238, "q": {"en": "ጤሜዎስሀ: ሀ or ሁ? Hard to read in the image."}, "chosen": {"en": "ጤሜዎስሀ, as read."}, "inApp": true},
+  {"key": "selassie-8", "page": [288, 289], "q": {"en": "A second 'ሥላሴ' (ዓለም እስከ ጊዜሃ) has only four lines and no translation: does it really show six ቤት?"}, "chosen": {"en": "Left out of the app."}, "inApp": false},
+  {"key": "selassie-9", "page": 235, "q": {"en": "ዜማ (ግእዝ/ዕዝል) is not stated for ሥላሴ."}, "chosen": {"en": "Left null."}, "inApp": false}
+ ]
+}
