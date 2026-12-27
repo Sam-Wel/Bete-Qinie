@@ -14,6 +14,7 @@ export const NAV_GROUPS = [
     items: [
       { route: "verb-roots", href: "/verb-roots", title: "ግሲ", englishKey: "nav.verbs", icon: "list-outline" },
       { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline" },
+      { route: "bet", href: "/bet", title: "የቅኔ ቤቶች", englishKey: "nav.bet", icon: "layers" },
       { route: "blog", href: "/blog", title: "ቅኔ", englishKey: "nav.qine", icon: "create-outline" },
       { route: "review", href: "/review", title: "ቀጸላ", englishKey: "nav.review", icon: "refresh-outline" },
     ],

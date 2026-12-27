@@ -17,6 +17,12 @@ export const palettes = {
     gold: "#C99A2E",
     soot: "#2B2013",
 
+    // the four readings of a ቤት's last letter (ተነሽ, ተጣይ, ሰያፍ, ወዳቂ): bars, chips, text
+    readTenesh: "#2F5F9A",
+    readTetay: "#3F6F3A",
+    readSeyaf: "#9A6A0A",
+    readWedaqi: "#A23B26",
+
     background: "#FBF6EA",
     surface: "#FFFFFF",
     surfaceMuted: "#F4EEDD",
@@ -61,6 +67,11 @@ export const palettes = {
     ochre: "#E6B95A",
     gold: "#DDB24E",
     soot: "#0B0805",
+
+    readTenesh: "#7FAEE6",
+    readTetay: "#9DBB7C",
+    readSeyaf: "#E6B95A",
+    readWedaqi: "#E8806A",
 
     background: "#15100A",
     surface: "#211910",
