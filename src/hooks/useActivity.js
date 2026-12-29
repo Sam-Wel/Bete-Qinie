@@ -26,6 +26,7 @@ function start() {
     })
     .catch(() => {
       loaded = true;
+      listeners.forEach((l) => l());
     });
 }
 
@@ -43,5 +44,8 @@ const subscribe = (listener) => {
   listeners.add(listener);
   return () => listeners.delete(listener);
 };
+
+// true once the stored log has been read
+export const useActivityLoaded = () => useSyncExternalStore(subscribe, () => loaded, () => false);
 
 export const useActivityLog = () => useSyncExternalStore(subscribe, () => log, () => log);

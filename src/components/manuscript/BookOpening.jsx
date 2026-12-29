@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 import Animated, { Easing, runOnJS, useAnimatedStyle, useSharedValue, withDelay, withTiming } from "react-native-reanimated";
 import { CrossMenuIcon } from "../ui/CrossMenuIcon";
 import { Harag } from "./Harag";
@@ -12,7 +13,8 @@ const LEATHER = "#5A3520";
 const TOOLING = "#C99A2E";
 
 let replay = null;
-// Played once each time the app loads (opening it, or refreshing the page).
+// Played once on a device; the flag is kept here (the lab can still replay it).
+const PLAYED_KEY = "bete-qinie:opening-played:v1";
 let playedThisLoad = false;
 
 // Whether the book is open on screen now, for things that should wait until it has
@@ -33,7 +35,7 @@ export function playOpening() {
   replay?.();
 }
 
-// "Opening the book": each time the app is opened or refreshed, a tooled-leather cover with its cross
+// "Opening the book": the first time the app is opened on a device, a tooled-leather cover with its cross
 // swings open onto a frontispiece (ቤተ ቅኔ in red inside a ሐረግ frame), then the page
 // fades to the app. About two seconds; a tap anywhere skips it. Never with Reduce Motion.
 export function BookOpening() {
@@ -51,7 +53,20 @@ export function BookOpening() {
   useEffect(() => {
     if (!on || reduced || playedThisLoad) return;
     playedThisLoad = true;
-    setShow(true);
+    const play = () => {
+      setShow(true);
+      AsyncStorage.setItem(PLAYED_KEY, "1").catch(() => {});
+    };
+    // the web reads at once, so nothing writes itself in under the cover before it shows
+    if (Platform.OS === "web") {
+      let played = null;
+      try {
+        played = window.localStorage.getItem(PLAYED_KEY);
+      } catch {
+        // storage blocked: the book opens each time, as before
+      }
+      if (!played) play();
+    } else AsyncStorage.getItem(PLAYED_KEY).then((v) => !v && play(), play);
   }, [on, reduced]);
 
   useEffect(() => {

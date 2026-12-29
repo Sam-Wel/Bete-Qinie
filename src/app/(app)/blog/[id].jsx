@@ -4,6 +4,7 @@ import { Link, router, Stack, useLocalSearchParams } from "expo-router";
 import { QINE } from "../../../data/qine";
 import { supabase } from "../../../lib/supabaseClient";
 import { BlogContent } from "../../../components/BlogContent";
+import { PoemNotes } from "../../../components/PoemNotes";
 import { useAuth } from "../../../context/AuthContext";
 import { ScreenContainer, Button, Badge, ScreenHeader, EmptyState } from "../../../components/ui";
 import { colors, fontFamily, spacing, typography } from "../../../theme";
@@ -105,6 +106,7 @@ export default function BlogPostDetail() {
         </Link>
       ) : null}
       <BlogContent content={post.content} baseStyle={styles.content} />
+      <PoemNotes content={post.content} />
 
       {canEdit && (
         <View style={styles.actionsRow}>

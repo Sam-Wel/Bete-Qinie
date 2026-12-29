@@ -1,5 +1,6 @@
+import { useEffect } from "react";
 import { View } from "react-native";
-import { useSegments } from "expo-router";
+import { useGlobalSearchParams, usePathname, useSegments } from "expo-router";
 import { Drawer } from "expo-router/drawer";
 import { colors } from "../../theme";
 import { AppHeader } from "../../components/AppHeader";
@@ -8,6 +9,8 @@ import { BottomTabs } from "../../components/nav/BottomTabs";
 import { useIsWide } from "../../hooks/useIsWide";
 import { pageInfo, sectionOf } from "../../lib/navigation";
 import { useT } from "../../hooks/useAppLanguage";
+import { markRoadStep } from "../../hooks/useRoad";
+import { stepFor } from "../../lib/road";
 
 // Wide screens: a permanent sidebar. Phones: bottom tabs, hidden inside a game
 // (pages with a Back to a hub) so nothing gets tapped by accident.
@@ -16,6 +19,14 @@ export default function AppLayout() {
   const t = useT();
   const route = useSegments()[1] || "index";
   const showTabs = !wide && !pageInfo(route).backTo;
+
+  // "Start here": opening one of its ten pages ticks that step
+  const pathname = usePathname();
+  const { l, t: form } = useGlobalSearchParams();
+  useEffect(() => {
+    const step = stepFor(pathname, { l, t: form });
+    if (step) markRoadStep(step);
+  }, [pathname, l, form]);
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>

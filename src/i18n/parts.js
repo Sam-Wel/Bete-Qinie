@@ -1,0 +1,30 @@
+// The names of the parts of a ቤት and of the four readings: one table for የቅኔ ቤቶች and መዐቀኒ.
+// ትግርኛ: the ትግርኛ names. አማርኛ and English: the names the አማርኛ teaching books use
+// (English adds a short gloss on the line under).
+export const PARTS = {
+  "part.lead": { en: "መነሻ መደብ", ti: "መደብ", am: "መነሻ መደብ" },
+  "part.lead.short": { en: "መነሻ", ti: "መደብ", am: "መነሻ" },
+  "part.lead.gloss": { en: "opens the line", ti: "ንመስመር ይኸፍት", am: "መስመሩን ይከፍታል" },
+  "part.leadReply": { en: "የመነሻ መደብ ተቀባይ", ti: "ተቀባሊ መደብ", am: "የመነሻ መደብ ተቀባይ" },
+  "part.leadReply.short": { en: "ተቀባይ", ti: "ተቀባሊ", am: "ተቀባይ" },
+  "part.leadReply.gloss": { en: "answers the opening", ti: "ንመደብ ይቕበሎ", am: "መነሻውን ይቀበላል" },
+  "part.rhyme": { en: "የቤት መምቻ መደብ", ti: "መውቀዒ ቤት", am: "የቤት መምቻ መደብ" },
+  "part.rhyme.short": { en: "ቤት መምቻ", ti: "መውቀዒ", am: "ቤት መምቻ" },
+  "part.rhyme.gloss": { en: "leads to the rhyme", ti: "ናብ ቤት የብጽሕ", am: "ወደ ቤት ያደርሳል" },
+  "part.rhymeReply": { en: "የቤት መምቻ መደብ ተቀባይ", ti: "ቤት", am: "የቤት መምቻ መደብ ተቀባይ" },
+  "part.rhymeReply.short": { en: "መምቻ ተቀባይ", ti: "ቤት", am: "መምቻ ተቀባይ" },
+  "part.rhymeReply.gloss": { en: "closes the line with the rhyme", ti: "ንመስመር ብቤት ይዓጽዎ", am: "መስመሩን በቤት ይዘጋል" },
+  "part.harag": { en: "ሐረግ", ti: "ሐረግ", am: "ሐረግ" },
+  "part.harag.short": { en: "ሐረግ", ti: "ሐረግ", am: "ሐረግ" },
+  "part.reply": { en: "ተቀባይ", ti: "ተቀባሊ", am: "ተቀባይ" },
+  "part.reply.short": { en: "ተቀባይ", ti: "ተቀባሊ", am: "ተቀባይ" },
+  "part.rest": { en: "ማረፊያ", ti: "መዕረፊ", am: "ማረፊያ" },
+  "part.rest.short": { en: "ማረፊያ", ti: "መዕረፊ", am: "ማረፊያ" },
+  "part.leadWith": { en: "መነሻ መደብ ከነ ተቀባዩ", ti: "መደብ ምስ ተቀባሊኡ", am: "መነሻ መደብ ከነ ተቀባዩ" },
+  "part.rhymeWith": { en: "የቤት መምቻ መደብ ከነ ተቀባዩ", ti: "መውቀዒ ቤት ምስ ቤቱ", am: "የቤት መምቻ መደብ ከነ ተቀባዩ" },
+  "part.other": { en: "ትግርኛ: {name}", ti: "አማርኛ፦ {name}", am: "ትግርኛ፦ {name}" },
+  "nibab.tenesh": { en: "ተነሽ", ti: "ተነሽ", am: "ተነሽ" },
+  "nibab.tetay": { en: "ተጣይ", ti: "ተጣይ", am: "ተጣይ" },
+  "nibab.seyaf": { en: "ሰያፍ", ti: "ስያፍ", am: "ሰያፍ" },
+  "nibab.wedaqi": { en: "ወዳቂ", ti: "ወዳቂ", am: "ወዳቂ" },
+};

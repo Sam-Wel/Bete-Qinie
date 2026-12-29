@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
+import { BookRef, usePlainRefs, useShowRefs } from "../../components/BookRef";
+import { useMounted } from "../../hooks/useMounted";
 import { Button, Card, Icon, ScreenContainer, Tabs } from "../../components/ui";
 import { MistakesList } from "../../components/agebab/MistakesList";
 import { Quiz } from "../../components/agebab/Quiz";
@@ -92,12 +94,13 @@ function useLesson(meta) {
 // ---- the list of lessons, part by part
 function LessonList({ onOpen, best }) {
   const t = useT();
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   return AGEBAB.outline.map((part) => (
     <View key={part.id} style={styles.part}>
       <View style={styles.partHead}>
-        <Text style={styles.partName}>{pick(part.name, lang)}</Text>
-        <Text style={styles.gloss}>{t("agebab.pages", { pages: spanLabel(part.pages, lang) })}</Text>
+        <Text style={styles.partName}>{plain(pick(part.name, lang))}</Text>
+        <BookRef><Text style={styles.gloss}>{t("agebab.pages", { pages: spanLabel(part.pages, lang) })}</Text></BookRef>
       </View>
       <View style={styles.list}>
         {part.lessons.map((l, i) => {
@@ -115,7 +118,7 @@ function LessonList({ onOpen, best }) {
                   <Text style={styles.bestText}>{t("agebab.quiz.best", { s: num(best[l.id].score, lang), n: num(best[l.id].total, lang) })}</Text>
                 </View>
               ) : null}
-              <Text style={styles.gloss}>{`${l.source ? `${bookName(l.source, t)} · ` : ""}${t("agebab.pages", { pages: pagesLabel(l.pages, lang) })}`}</Text>
+              <BookRef><Text style={styles.gloss}>{`${l.source ? `${bookName(l.source, t)} · ` : ""}${t("agebab.pages", { pages: pagesLabel(l.pages, lang) })}`}</Text></BookRef>
               {l.ready ? <Icon name="chevron-forward" size={18} color={colors.textSecondary} /> : null}
             </>
           );
@@ -136,6 +139,7 @@ function LessonList({ onOpen, best }) {
 // ---- the glossary: every term and label the book uses
 function TermList() {
   const t = useT();
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   return AGEBAB.groups.map((group) => (
     <View key={group.id} style={styles.part}>
@@ -147,9 +151,9 @@ function TermList() {
               <Text style={styles.termName}>{term.name}</Text>
               {term.labels?.length ? <Text style={styles.termLabels}>{term.labels.filter((l) => l !== term.name).join(" · ")}</Text> : null}
             </View>
-            <Text style={styles.body}>{pick(term, lang)}</Text>
+            <Text style={styles.body}>{plain(pick(term, lang))}</Text>
             <View style={styles.termFoot}>
-              {term.pages?.length ? <Text style={styles.gloss}>{t("agebab.pages", { pages: pagesLabel(term.pages, lang) })}</Text> : null}
+              {term.pages?.length ? <BookRef><Text style={styles.gloss}>{t("agebab.pages", { pages: pagesLabel(term.pages, lang) })}</Text></BookRef> : null}
               {term.unsure ? <Text style={styles.note}>{t("agebab.unsure")}</Text> : null}
             </View>
           </View>
@@ -173,7 +177,7 @@ function BookQuote({ block }) {
   return (
     <View style={styles.quote}>
       <Text style={styles.quoteText}>{block.text}</Text>
-      <Text style={styles.gloss}>{`${bookName(block.source, t)} · ${t("agebab.pages", { pages: pagesLabel([block.page], lang) })}`}</Text>
+      <BookRef><Text style={styles.gloss}>{`${bookName(block.source, t)} · ${t("agebab.pages", { pages: pagesLabel([block.page], lang) })}`}</Text></BookRef>
     </View>
   );
 }
@@ -204,12 +208,14 @@ const hasLabels = (lesson) =>
 function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
   const t = useT();
   const { lang } = useAppLanguage();
+  const showRefs = useShowRefs();
+  const plain = usePlainRefs();
   return (
     <View style={styles.example}>
-      {item.lead || item.page !== blockPage || item.source ? (
+      {item.lead || (showRefs && (item.page !== blockPage || item.source)) ? (
         <View style={styles.exampleHead}>
           {item.lead ? <Text style={styles.lead}>{item.lead.replace(/[=፣\s]+$/, "")}</Text> : null}
-          {item.source ? <Text style={styles.gloss}>{`${bookName(item.source, t)} · ${t("agebab.pages", { pages: pagesLabel([item.page], lang) })}`}</Text>
+          {!showRefs ? null : item.source ? <Text style={styles.gloss}>{`${bookName(item.source, t)} · ${t("agebab.pages", { pages: pagesLabel([item.page], lang) })}`}</Text>
             : item.page !== blockPage ? <Text style={styles.gloss}>{t("agebab.pages", { pages: pagesLabel([item.page], lang) })}</Text> : null}
         </View>
       ) : null}
@@ -224,7 +230,7 @@ function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
       </View>
       {item.am && !bare ? <Text style={styles.am}>{`/${item.am}/`}</Text> : null}
       {item.ti_book && !bare ? <Text style={styles.am}>{`/${item.ti_book}/`}</Text> : null}
-      {bare ? null : <Text style={styles.en}>{item.en}</Text>}
+      {bare ? null : <Text style={styles.en}>{plain(item.en)}</Text>}
       {item.issue ? <Text style={styles.note}>{t("agebab.copyQuestion", { id: item.issue })}</Text> : null}
     </View>
   );
@@ -232,6 +238,7 @@ function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
 
 function Note({ block }) {
   const t = useT();
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   const { isAdmin } = useAuth();
   // my open questions (what I'm not sure of) show only to admins, who review the page;
@@ -241,7 +248,7 @@ function Note({ block }) {
   return (
     <View style={[styles.noteBox, (block.question || block.ask) && styles.noteQuestion]}>
       {kicker ? <Text style={styles.noteKicker}>{kicker}</Text> : null}
-      <Text style={styles.noteText}>{pick(block, lang)}</Text>
+      <Text style={styles.noteText}>{plain(pick(block, lang))}</Text>
     </View>
   );
 }
@@ -263,11 +270,12 @@ function ReviewQuestions({ questions }) {
 
 function Block({ block, labels, onWord }) {
   const { lang } = useAppLanguage();
+  const plain = usePlainRefs();
   switch (block.type) {
     case "book":
       return <BookQuote block={block} />;
     case "text":
-      return <Paragraphs text={pick(block, lang)} />;
+      return <Paragraphs text={plain(pick(block, lang))} />;
     case "table":
       return <Table block={block} />;
     case "note":
@@ -363,7 +371,7 @@ function Printed({ pages }) {
       {open
         ? pages.map((pg) => (
             <View key={pg.page} style={styles.printedPage}>
-              <Text style={styles.kicker}>{t("agebab.pages", { pages: pagesLabel([pg.page], lang) })}</Text>
+              <BookRef><Text style={styles.kicker}>{t("agebab.pages", { pages: pagesLabel([pg.page], lang) })}</Text></BookRef>
               {pg.lines.map((line, i) => (
                 <Text key={i} style={styles.printedLine}>
                   {line.map((r, k) => (
@@ -380,6 +388,8 @@ function Printed({ pages }) {
 
 function LessonView({ meta, onOpen, onBack, progress }) {
   const t = useT();
+  const showRefs = useShowRefs();
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   const lesson = useLesson(meta);
   useEffect(() => recordActivity("lesson"), [meta.id]); // a lesson opened is a day at work (home page)
@@ -408,7 +418,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
         <Text style={styles.backText}>{t("agebab.allLessons")}</Text>
       </Pressable>
       <View style={styles.lessonHead}>
-        <Text style={styles.kicker}>{`${t("agebab.lesson", { n: num(meta.n, lang) })} · ${meta.source ? `${bookName(meta.source, t)} · ` : ""}${t("agebab.pages", { pages: pagesLabel(meta.pages, lang) })}`}</Text>
+        <Text style={styles.kicker}>{[t("agebab.lesson", { n: num(meta.n, lang) }), showRefs && meta.source ? bookName(meta.source, t) : null, showRefs ? t("agebab.pages", { pages: pagesLabel(meta.pages, lang) }) : null].filter(Boolean).join(" · ")}</Text>
         <Text style={styles.lessonTitle}>{meta.title}</Text>
         <Text style={styles.lessonName}>{pick(meta.name, lang)}</Text>
       </View>
@@ -429,7 +439,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
         <>
           <Card style={[styles.card, styles.short]}>
             <Text style={styles.kicker}>{t("agebab.inShort")}</Text>
-            <Text style={styles.body}>{pick(lesson.data.summary, lang)}</Text>
+            <Text style={styles.body}>{plain(pick(lesson.data.summary, lang))}</Text>
           </Card>
           {hasLabels(lesson.data) ? <View style={styles.labelsBar}>
             <Pressable onPress={() => setLabels((v) => !v)} accessibilityRole="switch" accessibilityState={{ checked: labels }}
@@ -444,7 +454,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
               <View style={styles.sectionHead}>
                 <Text style={styles.sectionTitle}>{s.title}</Text>
                 <Text style={styles.sectionName}>{pick(s.name, lang)}</Text>
-                {s.source ? <Text style={styles.gloss}>{t("agebab.fromBook", { book: bookName(s.source, t) })}</Text> : null}
+                {s.source ? <BookRef><Text style={styles.gloss}>{t("agebab.fromBook", { book: bookName(s.source, t) })}</Text></BookRef> : null}
               </View>
               {s.blocks.map((b, i) => <Block key={i} block={b} labels={labels} onWord={showWord} />)}
             </Card>
@@ -486,9 +496,12 @@ function LessonView({ meta, onOpen, onBack, progress }) {
 
 export default function Agebab() {
   const t = useT();
-  const { l: lessonParam, tab: tabParam } = useLocalSearchParams();
+  const { l: rawLesson, tab: tabParam } = useLocalSearchParams();
+  // the first draw matches the pre-built page (the list), then the linked lesson opens
+  const lessonParam = useMounted() ? rawLesson : undefined;
   const [tab, setTab] = useState(["terms", "mistakes"].includes(tabParam) ? tabParam : "lessons");
   const progress = useAgebabProgress();
+  const showRefs = useShowRefs();
   const [review, setReview] = useState(null); // questions of a review run from the Mistakes tab
   const [rebuilt, setRebuilt] = useState({ loading: true, items: [] }); // the missed questions, as they were asked
   const meta = READY.find((l) => l.id === lessonParam);
@@ -521,14 +534,16 @@ export default function Agebab() {
         <Quiz review questions={review} renderExample={quizExample} progress={progress} onBack={() => setReview(null)} onReview={() => setReview(buildReview(progress.mistakes, Object.fromEntries(READY.filter((l) => lessonFiles.has(l.id)).map((l) => [l.id, lessonFiles.get(l.id)])), AGEBAB))} />
       ) : (
         <>
-          <Text style={styles.intro}>{t("agebab.intro")}</Text>
+          <Text style={styles.intro}>{t(showRefs ? "agebab.intro" : "agebab.intro.plain")}</Text>
           <Tabs center tabs={[{ key: "lessons", label: t("agebab.tab.lessons") }, { key: "terms", label: t("agebab.tab.terms") }, { key: "mistakes", label: progress.mistakes.length ? `${t("agebab.tab.mistakes")} · ${progress.mistakes.length}` : t("agebab.tab.mistakes") }]} value={tab} onChange={setTab} style={styles.tabs} />
           {tab === "lessons" ? <LessonList onOpen={open} best={progress.best} /> : null}
           {tab === "terms" ? <TermList /> : null}
           {tab === "mistakes" ? <MistakesList items={rebuilt.items} lessons={READY} loading={rebuilt.loading} onReview={() => setReview(buildReview(progress.mistakes, Object.fromEntries(rebuilt.items.map((q) => [q.lesson, lessonFiles.get(q.lesson)])), AGEBAB))} /> : null}
         </>
       )}
-      <Text style={styles.sources}>{t("agebab.sources")}</Text>
+      <BookRef>
+        <Text style={styles.sources}>{t("agebab.sources")}</Text>
+      </BookRef>
     </ScreenContainer>
   );
 }

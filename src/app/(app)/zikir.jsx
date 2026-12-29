@@ -12,6 +12,7 @@ import { specialLabel, specialReadings } from "../../lib/gitsaweSpecial";
 import { toGeez } from "../../lib/geezNumerals";
 import { readingParagraphs, splitVerses, tidy } from "../../lib/zikirText";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
+import { BookRef, useShowRefs } from "../../components/BookRef";
 import { useReadingSize } from "../../hooks/useReadingSize";
 import { useWindowDimensions } from "../../hooks/useWindowDimensions";
 import { dateLocale } from "../../i18n";
@@ -163,6 +164,7 @@ function ReadButton({ onPress }) {
 function SaintCard({ entry, kicker, note }) {
   const t = useT();
   const [open, setOpen] = useState(false);
+  const showRefs = useShowRefs();
   const pages = `የወር ታሪክ · ${t("zikir.pages", { pages: pagesLabel(entry.pages) })}`;
   return (
     <Card style={styles.card}>
@@ -172,7 +174,7 @@ function SaintCard({ entry, kicker, note }) {
       <View style={styles.chips}>
         {entry.era ? <Chip>{`የ${entry.era}`}</Chip> : null}
         {entry.homeland.map((h) => <Chip key={h}>{`አገሩ ${h}`}</Chip>)}
-        <Chip>{pages}</Chip>
+        <BookRef><Chip>{pages}</Chip></BookRef>
       </View>
 
       {entry.forQine.length ? (
@@ -197,7 +199,7 @@ function SaintCard({ entry, kicker, note }) {
       {entry.story ? (
         <>
           <ReadButton onPress={() => setOpen(true)} />
-          <Reader open={open} onClose={() => setOpen(false)} kicker={pages} title={entry.title}>
+          <Reader open={open} onClose={() => setOpen(false)} kicker={showRefs ? pages : undefined} title={entry.title}>
             <Paragraphs items={readingParagraphs(entry.story)} />
           </Reader>
         </>
@@ -241,13 +243,14 @@ function WerqCard({ section, kicker }) {
 function FeastStoryCard({ story }) {
   const t = useT();
   const [open, setOpen] = useState(false);
+  const showRefs = useShowRefs();
   const book = story.sources.filter((s) => !s.url);
   const web = story.sources.filter((s) => s.url);
   return (
     <Card style={styles.card}>
       <Text style={styles.kicker}>{t("zikir.feastStory")}</Text>
       <Text style={styles.saintTitle}>{story.title}</Text>
-      {book.length ? (
+      {showRefs && book.length ? (
         <View style={styles.chips}>
           {book.map((s) => <Chip key={s.label} tone="rubric">{s.label}</Chip>)}
         </View>
@@ -377,7 +380,7 @@ function SinksarCard({ sinksar, dayLabel }) {
   const source = `ስንክሳር · ${t("zikir.pages", { pages: pagesLabel(sinksar.pages) })}`;
   return (
     <Card style={styles.card}>
-      <Text style={styles.gloss}>{source}</Text>
+      <BookRef><Text style={styles.gloss}>{source}</Text></BookRef>
       <View>
         {sinksar.items.map((item, i) => <Commemoration key={i} item={item} first={i === 0} kicker={`ስንክሳር · ${dayLabel}`} />)}
       </View>
@@ -457,7 +460,7 @@ function GitsaweCard({ gitsawe, dayLabel, special, book }) {
       <View style={styles.headingBlock}>
         {heading ? <Text style={styles.cardHeading}>{tidy(heading)}</Text> : null}
         {chosen ? <Text style={styles.why}>{whyLine(t, lang, chosen)}</Text> : null}
-        <Text style={styles.gloss}>{`ግጻዌ ዘመምህር አሚናዳብ · ${t("zikir.pages", { pages: pagesLabel(pages) })}`}</Text>
+        <BookRef><Text style={styles.gloss}>{`ግጻዌ ዘመምህር አሚናዳብ · ${t("zikir.pages", { pages: pagesLabel(pages) })}`}</Text></BookRef>
       </View>
       {chosen?.assumed ? <Text style={styles.note}>{t("zikir.gitsaweAssumed")}</Text> : null}
       {entry?.note ? <Text style={styles.werqNote}>{`«${entry.note}»`}</Text> : null}
@@ -632,7 +635,7 @@ export default function Zikir() {
           {weekday ? <SaintCard entry={{ ...weekday, title: `የዕለት ታሪክ · ${weekday.title}` }} kicker={t("zikir.weekdayTitle")} /> : null}
 
           {!yearly.length && !names.length && !month.sem.length && !year && !seasonal.length ? <Text style={styles.note}>{t("zikir.empty")}</Text> : null}
-          <Text style={styles.sources}>{t("zikir.sources")}</Text>
+          <BookRef><Text style={styles.sources}>{t("zikir.sources")}</Text></BookRef>
         </>
       ) : null}
 

@@ -6,10 +6,14 @@ import { colors, fontFamily, radii, spacing, typography } from "../theme";
 import { LINE_TYPES, ORDINALS, buildMeasureTable, haregRows, meterTables } from "../lib/keneMeters";
 import { useKeneMeters } from "../hooks/useKeneMeters";
 import { useT } from "../hooks/useAppLanguage";
+import { PART_KEYS, nibabKey } from "../lib/partNames";
+
+const partLabel = (t, label) => (PART_KEYS[label] ? t(`part.${PART_KEYS[label]}`) : label === "መዕረፊ" ? t("part.rest") : label === "መውቀዒ ቤት" ? t("part.rhyme") : label);
 
 const countSlots = (line) => line.parts.reduce((n, part) => n + (part.kind === "hareg" ? 1 : 2), 0);
 
 function HaregTable({ rows, title, note }) {
+  const t = useT();
   return (
     <View style={styles.hareg}>
       <Text style={styles.haregTitle}>{title}</Text>
@@ -20,7 +24,7 @@ function HaregTable({ rows, title, note }) {
           <Text style={[styles.haregCell, styles.haregCorner]} />
           {LINE_TYPES.map((type) => (
             <Text key={type.key} style={[styles.haregCell, styles.haregHead]}>
-              {type.label}
+              {t(nibabKey(type.key))}
             </Text>
           ))}
         </View>
@@ -29,7 +33,7 @@ function HaregTable({ rows, title, note }) {
           <View key={i} style={[styles.haregRow, styles.haregRowBorder]}>
             <Text style={[styles.haregCell, styles.haregHead]}>
               ቤት {ORDINALS[row.index]}
-              {row.required ? `\n${row.label}` : ""}
+              {row.required ? `\n${partLabel(t, row.label)}` : ""}
             </Text>
             {LINE_TYPES.map((type) => (
               <Text key={type.key} style={styles.haregCell}>
@@ -69,15 +73,15 @@ export function MeterTables() {
 
       <View style={styles.tables}>
         {tables.map((table) => {
-          const built = buildMeasureTable(table);
+          const built = buildMeasureTable(table, Object.fromEntries(LINE_TYPES.map((type) => [type.key, t(nibabKey(type.key))])));
           return <KeneMeasureTable key={table.id} {...built} title={tables.length > 1 ? built.title : null} />;
         })}
 
-        {hareg.length ? <HaregTable rows={hareg} title="ሐረግ" note={t("meter.optionalEvery")} /> : null}
+        {hareg.length ? <HaregTable rows={hareg} title={t("part.harag")} note={t("meter.optionalEvery")} /> : null}
         {named.length ? (
           <HaregTable
             rows={named}
-            title={[...new Set(named.map((row) => row.label))].join(" · ")}
+            title={[...new Set(named.map((row) => partLabel(t, row.label)))].join(" · ")}
             note={t("meter.ownMeasure")}
           />
         ) : null}

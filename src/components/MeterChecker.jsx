@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
 import { useWindowDimensions } from "../hooks/useWindowDimensions";
+import { router } from "expo-router";
 import Animated, { FadeIn, useAnimatedStyle, useSharedValue, withSpring } from "react-native-reanimated";
 import { LinearGradient } from "expo-linear-gradient";
 import { OrnamentDivider } from "./ui/OrnamentDivider";
@@ -13,7 +14,6 @@ import {
   METERS,
   NOT_ALLOWED,
   ORDINALS,
-  TYPE_LABEL,
   buildLineSlots,
   isAllowed,
   meterTables,
@@ -26,6 +26,10 @@ import { useAuth } from "../context/AuthContext";
 import { supabase } from "../lib/supabaseClient";
 import { clearDraft, draftFits, hasContent, loadDraft, saveDraft } from "../lib/meaqeniDraft";
 import { useT } from "../hooks/useAppLanguage";
+import { nibabKey } from "../lib/partNames";
+import { PartsKey } from "./PartsKey";
+import { exampleState, EXAMPLE_METER } from "../lib/meaqeniExample";
+import BET from "../data/bet.json";
 
 const SPRING = { damping: 15, stiffness: 300 };
 const EMPTY = { type: null, count: null, text: "", skipped: false };
@@ -36,6 +40,13 @@ const CELL_MAX = 280;
 const CELL_GAP = 20;
 // Past this width a long line wraps onto a second row instead of scrolling sideways.
 const WRAP_LINES_AT = 720;
+
+// A segment's name in the learner's language (the same table as የቅኔ ቤቶች).
+const slotName = (t, slot, short) => {
+  if (!slot.nameKey) return short ? slot.short : slot.label;
+  const name = t(`part.${slot.nameKey}${short ? ".short" : ""}`);
+  return slot.mark ? `${name} ${slot.mark}` : name;
+};
 
 const buildState = (meter) =>
   meter.lines.map((def) => ({
@@ -70,13 +81,14 @@ function Chip({ label, selected, muted, onPress }) {
 
 // Each cell is a complete, legal answer — one tap sets both the type and the count.
 function OptionMatrix({ options, value, optional, skipLabel, onPick, onSkip }) {
+  const t = useT();
   return (
     <View style={styles.matrix}>
       {LINE_TYPES.map((type) => {
         const counts = options[type.key];
         return (
           <View key={type.key} style={styles.matrixRow}>
-            <Text style={[styles.matrixType, !counts && styles.matrixTypeMuted]}>{type.label}</Text>
+            <Text style={[styles.matrixType, !counts && styles.matrixTypeMuted]}>{t(nibabKey(type.key))}</Text>
             {counts ? (
               <View style={styles.matrixCounts}>
                 {counts.map((count) => (
@@ -134,7 +146,7 @@ const LINE_HEIGHT = 28;
 function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onChangeText, onLayout }) {
   const t = useT();
   const measured = !unused && Boolean(value.type) && value.count != null && !value.skipped;
-  const result = unused ? null : value.skipped ? "none" : measured ? `${TYPE_LABEL[value.type]} ${value.count}` : null;
+  const result = unused ? null : value.skipped ? "none" : measured ? `${t(nibabKey(value.type))} ${value.count}` : null;
 
   return (
     <View onLayout={onLayout} style={[styles.cell, unused && styles.cellUnused]}>
@@ -155,7 +167,7 @@ function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onC
           value={value.text}
           onChangeText={onChangeText}
           onFocus={onFocus}
-          accessibilityLabel={slot.label}
+          accessibilityLabel={slotName(t, slot)}
           style={[styles.cellInput, styles.cellInputOver]}
           multiline
         />
@@ -165,11 +177,11 @@ function SlotCell({ slot, value, active, broken, unused, onFocus, onMeasure, onC
         onPress={onMeasure}
         hitSlop={8}
         accessibilityRole="button"
-        accessibilityLabel={t("meter.measureLabel", { slot: slot.label })}
+        accessibilityLabel={t("meter.measureLabel", { slot: slotName(t, slot) })}
         style={({ hovered, focused }) => [styles.caption, (hovered || focused) && styles.captionHover]}
       >
         <Text style={styles.captionName} numberOfLines={1}>
-          {slot.short}
+          {slotName(t, slot, true)}
           {result ? (
             <Text
               style={[
@@ -206,6 +218,9 @@ export function MeterChecker() {
   const [saved, setSaved] = useState(null);
   const [hydrated, setHydrated] = useState(false);
   const [restored, setRestored] = useState(false);
+  // The model verse shown to someone with no draft of their own. It is never saved, as a
+  // draft or as their ቅኔ; the first change makes it theirs.
+  const [isExample, setIsExample] = useState(false);
   const scrollers = useRef({});
   useEffect(() => rememberMeter(meterId), [meterId]);
   const cellX = useRef({});
@@ -230,6 +245,10 @@ export function MeterChecker() {
         setState(draft.state);
         setTitle(draft.title ?? "");
         setRestored(true);
+      } else if (!hasContent(draft)) {
+        setMeterId(EXAMPLE_METER);
+        setState(exampleState(BET, buildState(METERS[0])));
+        setIsExample(true);
       }
       setHydrated(true);
     });
@@ -240,10 +259,10 @@ export function MeterChecker() {
   }, []);
 
   useEffect(() => {
-    if (!hydrated) return;
+    if (!hydrated || isExample) return;
     const timer = setTimeout(() => saveDraft({ meterId, state, title }), 400);
     return () => clearTimeout(timer);
-  }, [hydrated, meterId, state, title]);
+  }, [hydrated, isExample, meterId, state, title]);
 
   // Advancing can land on a cell that is scrolled off the side, so bring it into view.
   // Cells are as wide as their words, so each one's position is read from its layout.
@@ -271,17 +290,20 @@ export function MeterChecker() {
     return !state[lineIndex].slots[slot.key].type || readyOf(lineIndex, slot);
   };
 
-  const patchSlot = (lineIndex, slotKey, next) =>
+  // Trying a measure leaves the example an example; writing words makes it the learner's.
+  const patchSlot = (lineIndex, slotKey, next) => {
+    if ("text" in next) setIsExample(false);
     setState((prev) =>
       prev.map((line, i) =>
         i === lineIndex ? { ...line, slots: { ...line.slots, [slotKey]: { ...line.slots[slotKey], ...next } } } : line
       )
     );
+  };
 
   // Re-measuring a pair invalidates whatever was picked inside it, so clear both slots.
   // Moving a መውቀዒ ቤት to another sheet can also change which sheet measures the line's
   // መደብ, so those pairs are cleared with it.
-  const patchPart = (lineIndex, partIndex, next) =>
+  const patchPart = (lineIndex, partIndex, next) => {
     setState((prev) =>
       prev.map((line, i) => {
         if (i !== lineIndex) return line;
@@ -299,6 +321,7 @@ export function MeterChecker() {
         };
       })
     );
+  };
 
   const advanceFrom = (lineIndex, slotKey) => {
     const at = sequence.findIndex((s) => s.line === lineIndex && s.slot === slotKey);
@@ -324,6 +347,7 @@ export function MeterChecker() {
   };
 
   const switchMeter = (next) => {
+    setIsExample(false);
     setMeterId(next.id);
     setState(buildState(next));
     setActive({ line: 0, slot: "s0" });
@@ -334,6 +358,7 @@ export function MeterChecker() {
   };
 
   const reset = () => {
+    setIsExample(false);
     setState(buildState(meter));
     setActive({ line: 0, slot: "s0" });
     setMeasuring(null);
@@ -409,7 +434,7 @@ export function MeterChecker() {
               : partMeasure(meter.lines[measuring.line], slot.part, state[measuring.line]),
           options: optionsOf(measuring.line, slot),
           needed: neededOf(measuring.line, slot),
-          leadLabel: slots.find((s) => s.key === slot.leadKey)?.label,
+          leadLabel: slot.leadKey ? slotName(t, slots.find((s) => s.key === slot.leadKey)) : undefined,
         };
       })()
     : null;
@@ -433,6 +458,19 @@ export function MeterChecker() {
       </Text>
 
       {restored ? <Text style={styles.restored}>{t("meter.restored")}</Text> : null}
+
+      {isExample ? (
+        <View style={styles.example}>
+          <Text style={styles.exampleText}>{t("meter.example")}</Text>
+          <Pressable onPress={reset} accessibilityRole="button" style={styles.exampleButton}>
+            <Text style={styles.exampleButtonText}>{t("meter.exampleClear")}</Text>
+          </Pressable>
+        </View>
+      ) : null}
+      <PartsKey />
+      <Pressable onPress={() => router.navigate({ pathname: "/bet", params: { t: "geez-gubae-qana" } })} accessibilityRole="link">
+        <Text style={styles.whatLink}>{t("meter.whatIsMedeb")}</Text>
+      </Pressable>
 
       {slotsByLine.map((slots, lineIndex) => {
         const cells = slots.map((slot) => {
@@ -501,7 +539,7 @@ export function MeterChecker() {
                   return (
                     <View key={slot.key} style={styles.finaleSegment}>
                       {words ? <Text style={styles.finaleWords}>{words}</Text> : null}
-                      <Text style={styles.finalePattern}>{`${TYPE_LABEL[value.type]} ${value.count}`}</Text>
+                      <Text style={styles.finalePattern}>{`${t(nibabKey(value.type))} ${value.count}`}</Text>
                     </View>
                   );
                 })}
@@ -510,7 +548,7 @@ export function MeterChecker() {
           })}
           <Harag thickness={12} style={{ marginTop: spacing.md }} />
 
-          {user ? (
+          {isExample ? null : user ? (
             <View style={styles.save}>
               <TextInput
                 value={title}
@@ -534,7 +572,7 @@ export function MeterChecker() {
             <Text style={styles.saveHint}>{t("meter.signIn")}</Text>
           )}
 
-          {!poemText() && user ? (
+          {!poemText() && user && !isExample ? (
             <Text style={styles.saveHint}>{t("meter.typeWords")}</Text>
           ) : null}
           {saved ? (
@@ -543,7 +581,7 @@ export function MeterChecker() {
         </Animated.View>
       ) : null}
 
-      {touched ? (
+      {touched && !isExample ? (
         <Pressable onPress={reset} style={styles.resetButton}>
           <Text style={styles.resetText}>{t("meter.startOver")}</Text>
         </Pressable>
@@ -561,7 +599,7 @@ export function MeterChecker() {
               <>
                 <View style={styles.sheetHeader}>
                   <View style={{ flex: 1 }}>
-                    <Text style={styles.sheetTitle}>{sheet.slot.label}</Text>
+                    <Text style={styles.sheetTitle}>{slotName(t, sheet.slot)}</Text>
                     <Text style={styles.sheetCaption}>
                       ቤት {ORDINALS[measuring.line]}
                       {showsTableNames && sheet.measure ? ` · ${sheet.measure.table.name}` : ""}
@@ -579,7 +617,7 @@ export function MeterChecker() {
                 {sheet.part.kind === "medeb" && sheet.part.sourceChoice && !sheet.measure.fixed ? (
                   <Toggle
                     hint={t("meter.measureBy")}
-                    options={MEASURE_SOURCES}
+                    options={MEASURE_SOURCES.map((o) => ({ ...o, label: t(o.key === "medeb" ? "part.lead" : "part.rhyme") }))}
                     activeKey={sheet.measure.source}
                     onSelect={(source) => patchPart(measuring.line, sheet.slot.part, { source })}
                   />
@@ -773,6 +811,12 @@ const styles = StyleSheet.create({
   saveHint: { ...typography.caption, color: colors.textMuted, marginTop: spacing.xs, textAlign: "center" },
   saveOk: { ...typography.caption, color: colors.success, marginTop: spacing.xs },
   saveError: { ...typography.caption, color: colors.dangerDark, marginTop: spacing.xs },
+
+  example: { gap: spacing.xs, padding: spacing.sm, borderRadius: radii.md, backgroundColor: colors.primaryLight },
+  exampleText: { ...typography.caption, fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 21, color: colors.textPrimary },
+  exampleButton: { alignSelf: "flex-start", minHeight: 40, justifyContent: "center", paddingHorizontal: spacing.md, borderRadius: radii.md, borderWidth: 1.5, borderColor: colors.primaryDark },
+  exampleButtonText: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, color: colors.primaryDark },
+  whatLink: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, color: colors.primaryDark, textDecorationLine: "underline", paddingVertical: 6 },
 
   restored: {
     ...typography.caption,

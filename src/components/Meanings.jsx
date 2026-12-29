@@ -5,6 +5,7 @@ import { colors, fontFamily, radii, spacing } from "../theme";
 import { Icon } from "./ui/Icon";
 import { useAppLanguage, useT } from "../hooks/useAppLanguage";
 import { creditLabel } from "../lib/lexicon";
+import { useShowRefs } from "./BookRef";
 
 const LANGS = ["ti", "am", "en"];
 const LANG_NAMES = { ti: "ትግርኛ", am: "አማርኛ", en: "English" };
@@ -27,8 +28,9 @@ function translationOf(x, lang) {
 // The book (and page) a gloss comes from, small and muted.
 function Credit({ list }) {
   const { lang } = useAppLanguage();
+  const showRefs = useShowRefs();
   const labels = [...new Set((list || []).map((c) => creditLabel(c, lang)).filter(Boolean))];
-  return labels.length ? <Text style={styles.credit}>{`  ${labels.join(" · ")}`}</Text> : null;
+  return showRefs && labels.length ? <Text style={styles.credit}>{`  ${labels.join(" · ")}`}</Text> : null;
 }
 
 // A small language name before a line that is not in the chosen language.
