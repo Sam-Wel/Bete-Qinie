@@ -168,9 +168,17 @@
         },
         {
           "type": "note",
-          "refs": true, "en": "The last four rows agree with ፈለገ ግስ, which shows the same four persons (ቤትየ, ቤቶሙ, ቤታ, ቤቶን) unchanged. The book prints ማኅደርክሙ for the ተገብሮ but ማኅደረከሙ for the ገቢር; both are given as printed.",
+          "refs": true,
+          "en": "The last four rows agree with ፈለገ ግስ, which shows the same four persons (ቤትየ, ቤቶሙ, ቤታ, ቤቶን) unchanged. The book prints ማኅደርክሙ for the ተገብሮ but ማኅደረከሙ for the ገቢር; both are given as printed.",
           "ti": "እተን ናይ መወዳእታ ኣርባዕተ መስመራት ምስ ፈለገ ግስ ይሰማምዓ፣ ንሱ እውን ነዞም ኣርባዕተ መራሕያን (ቤትየ፣ ቤቶሙ፣ ቤታ፣ ቤቶን) ከይተቐየሩ የርእዮም። እቲ መጽሓፍ ንተገብሮ ማኅደርክሙ፣ ንገቢር ግን ማኅደረከሙ ይጽሕፍ፤ ክልቲኦም ከምቲ ዝተሓተሙ ቀሪቦም።",
           "am": "የመጨረሻዎቹ አራት ረድፎች ከፈለገ ግስ ጋር ይስማማሉ፤ እሱም እነዚህን አራት መራሕያን (ቤትየ፣ ቤቶሙ፣ ቤታ፣ ቤቶን) ሳይለወጡ ያሳያል። መጽሐፉ ለተገብሮ ማኅደርክሙ፣ ለገቢር ግን ማኅደረከሙ ይጽፋል፤ ሁለቱም እንደ ታተሙ ቀርበዋል።"
+        },
+        {
+          "type": "note",
+          "ask": true,
+          "en": "For አንትሙ the table has ማኅደርክሙ but ማኅደረከሙ. Does the ገቢር end in -ከሙ or -ክሙ?",
+          "ti": "ን አንትሙ እቲ ሰንጠረዥ ማኅደርክሙን ማኅደረከሙን ይብል። መወዳእታ ገቢር -ከሙ ድዩ ወይስ -ክሙ?",
+          "am": "ለአንትሙ ሰንጠረዡ ማኅደርክሙና ማኅደረከሙ ይላል። የገቢሩ መድረሻ -ከሙ ነው ወይስ -ክሙ?"
         }
       ]
     },
