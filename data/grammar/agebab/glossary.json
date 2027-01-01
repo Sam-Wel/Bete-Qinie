@@ -403,7 +403,7 @@
     {
       "id": "asreji",
       "group": "particle",
-      "name": "አስረጂ",
+      "name": "አስረጅ",
       "labels": [
         "አስረጂ",
         "ኣስፊ",
@@ -416,14 +416,13 @@
         14,
         15
       ],
-      "en": "On a particle: it opens a clause with its own verb (አንቀ), such as 'because …' or 'when …'. The subject of that clause is labelled የኣስ ባቤ. The book's word is አስረጂ (p14). ኣስፊ marks the same thing (one sentence is ሳኣሰፊ on p18 and ሳኣስ on p28).",
-      "unsure": true,
-      "question": "Is ኣስ short for አስረጂ (p14 'ተቀድሞ አስረጂ'), and is ኣስፊ the same thing or a different word?"
+      "en": "On a particle: it opens a clause with its own verb (አንቀ), such as 'because …' or 'when …'. The subject of that clause is labelled የኣስ ባቤ. ኣስ is short for አስረጅ, which the book spells አስረጂ (p14). ኣስፊ stands in the same place (one sentence is ሳኣሰፊ on p18 and ሳኣስ on p28).",
+      "question": "Is ኣስፊ the same word as ኣስ (አስረጅ), or a different one such as አስፈች?"
     },
     {
       "id": "menserya",
       "group": "particle",
-      "name": "መንጸርያ",
+      "name": "ማንጸርያ",
       "labels": [
         "መንጸርያ",
         "መንጸ",
@@ -433,9 +432,7 @@
         16,
         26
       ],
-      "en": "On a particle: it governs a noun, not a clause (ኀበ<sup>ወደ መንጸ</sup> ፈርዖን 'to Pharaoh'). The book names መንጸርያ as one use of በ (p26).",
-      "unsure": true,
-      "question": "Is መንጸ (መን) short for መንጸርያ, and does it mean the particle governs a noun rather than a clause?"
+      "en": "On a particle: it governs a noun, not a clause (ኀበ<sup>ወደ መንጸ</sup> ፈርዖን 'to Pharaoh'). መንጸ is short for ማንጸርያ, which the book spells መንጸርያ and names as one use of በ (p26)."
     },
     {
       "id": "menesha",
