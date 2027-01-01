@@ -31,6 +31,18 @@ export function decide(road, account, hasProgress) {
   return account in road.started ? road : { ...road, started: { ...road.started, [account]: !hasProgress } };
 }
 
+// Whether someone already has progress: true or false, or null while that can't be told. Signed
+// in, only once every read of the account has succeeded (a failed read is not "nothing").
+export function progressVerdict({ signedIn, accountRead = {}, best, mistakes, stats, runs, posts, days, draft }) {
+  if (signedIn && !(accountRead.words && accountRead.lessons && accountRead.posts)) return null;
+  const kept = Object.keys(best || {}).length > 0 || Boolean(mistakes?.length) || Object.keys(stats || {}).length > 0 || Boolean(runs?.length) || Boolean(posts?.length);
+  // signed out, what the device itself kept counts too
+  return kept || (!signedIn && (Boolean(days?.length) || Boolean(draft)));
+}
+
+// The morning-word card: only someone on the road waits for its first step.
+export const noteCardDue = (road, account, best) => road.started[account] === false || Object.keys(best || {}).length > 0 || Boolean(road.done.qine);
+
 // Which step a page is, or null. params: the query of the address.
 export function stepFor(pathname, params = {}) {
   if (pathname === "/agebab") return ROAD.find((s) => s.lesson && s.lesson === params.l)?.id ?? null;

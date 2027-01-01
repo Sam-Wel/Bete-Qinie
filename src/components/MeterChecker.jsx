@@ -28,7 +28,7 @@ import { clearDraft, draftFits, hasContent, loadDraft, saveDraft } from "../lib/
 import { useT } from "../hooks/useAppLanguage";
 import { nibabKey } from "../lib/partNames";
 import { PartsKey } from "./PartsKey";
-import { exampleState, EXAMPLE_METER } from "../lib/meaqeniExample";
+import { exampleState, typedOverExample, EXAMPLE_METER } from "../lib/meaqeniExample";
 import BET from "../data/bet.json";
 
 const SPRING = { damping: 15, stiffness: 300 };
@@ -292,7 +292,11 @@ export function MeterChecker() {
 
   // Trying a measure leaves the example an example; writing words makes it the learner's.
   const patchSlot = (lineIndex, slotKey, next) => {
-    if ("text" in next) setIsExample(false);
+    if (isExample && "text" in next) {
+      setIsExample(false);
+      setState(typedOverExample(buildState(meter), lineIndex, slotKey, next.text));
+      return;
+    }
     setState((prev) =>
       prev.map((line, i) =>
         i === lineIndex ? { ...line, slots: { ...line.slots, [slotKey]: { ...line.slots[slotKey], ...next } } } : line

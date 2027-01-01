@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Platform, Pressable, StyleSheet, Text, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
-import { BookRef, usePlainRefs, useShowRefs } from "../../components/BookRef";
+import { BookRef, useHeadingRefs, usePlainRefs, useShowRefs } from "../../components/BookRef";
 import { useMounted } from "../../hooks/useMounted";
 import { Button, Card, Icon, ScreenContainer, Tabs } from "../../components/ui";
 import { MistakesList } from "../../components/agebab/MistakesList";
@@ -388,6 +388,7 @@ function Printed({ pages }) {
 
 function LessonView({ meta, onOpen, onBack, progress }) {
   const t = useT();
+  const heading = useHeadingRefs();
   const showRefs = useShowRefs();
   const plain = usePlainRefs();
   const { lang } = useAppLanguage();
@@ -452,8 +453,8 @@ function LessonView({ meta, onOpen, onBack, progress }) {
           {lesson.data.sections.map((s) => (
             <Card key={s.id} style={styles.card}>
               <View style={styles.sectionHead}>
-                <Text style={styles.sectionTitle}>{s.title}</Text>
-                <Text style={styles.sectionName}>{pick(s.name, lang)}</Text>
+                <Text style={styles.sectionTitle}>{heading(s.title)}</Text>
+                <Text style={styles.sectionName}>{heading(pick(s.name, lang))}</Text>
                 {s.source ? <BookRef><Text style={styles.gloss}>{t("agebab.fromBook", { book: bookName(s.source, t) })}</Text></BookRef> : null}
               </View>
               {s.blocks.map((b, i) => <Block key={i} block={b} labels={labels} onWord={showWord} />)}

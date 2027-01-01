@@ -25,6 +25,7 @@ export function useAgebabProgress() {
   const [loaded, setLoaded] = useState(false);
   const ref = useRef(progress);
   const remote = useRef(false); // the account table answered, so saves go to it
+  const [readFor, setReadFor] = useState(null); // the account whose progress was read from it
   const timer = useRef(null);
   const me = useRef({}).current;
 
@@ -53,6 +54,7 @@ export function useAgebabProgress() {
     let live = true;
     setLoaded(false);
     remote.current = false;
+    setReadFor(null);
     (async () => {
       let p = await store.load();
       let changed = false;
@@ -61,6 +63,7 @@ export function useAgebabProgress() {
           const { data, error } = await supabase.from(TABLE).select("data").eq("user_id", userId).maybeSingle();
           if (!error) {
             remote.current = true;
+            if (live) setReadFor(userId);
             const theirs = data?.data ? { ...emptyProgress(), ...data.data } : null;
             const merged = theirs ? mergeProgress(p, theirs) : p;
             changed = !theirs || !sameProgress(merged, theirs);
@@ -104,5 +107,5 @@ export function useAgebabProgress() {
     recordActivity("quiz");
     commit(applyScore(ref.current, lesson, score, total));
   }, [commit]);
-  return { ...progress, loaded, answer, finish };
+  return { ...progress, loaded, accountRead: Boolean(userId) && readFor === userId, answer, finish };
 }

@@ -6,7 +6,7 @@ import { useAppLanguage } from "./useAppLanguage";
 import { useActivityLoaded, useActivityLog } from "./useActivity";
 import { useAgebabProgress } from "./useAgebabProgress";
 import { updateRoad, useRoad } from "./useRoad";
-import { decide, roadNow } from "../lib/road";
+import { decide, progressVerdict, roadNow } from "../lib/road";
 import { useHomePosts } from "./useHomePosts";
 import { useBadges } from "./useDueCount";
 import { useLexiconWordOfDay } from "./useLexicon";
@@ -78,14 +78,16 @@ export function useHomeData(wide) {
   const decided = account in road.started;
   // own posts are read after the account is known, so wait for them too
   const settled = roadReady && logLoaded && agebab.loaded && wp.ready && !blog.loading && (!userId || ownPosts !== null) && !authLoading;
-  const kept = Object.keys(agebab.best).length > 0 || agebab.mistakes.length > 0 || Object.keys(stats).length > 0 || Boolean(ownPosts?.length);
-  // signed out, what the device itself kept counts too (today's entries are this first visit)
-  const hasProgress = userId ? kept : kept || Object.keys(log || {}).some((day) => day !== dayKey(now));
+  const accountRead = { words: wp.mode === "account", lessons: agebab.accountRead, posts: blog.ownRead };
+  // today's entries are this first visit itself
+  const days0 = Object.keys(log || {}).filter((day) => day !== dayKey(now));
+  const facts = { signedIn: Boolean(userId), accountRead, best: agebab.best, mistakes: agebab.mistakes, stats, runs: wp.runs, posts: ownPosts, days: days0 };
+  const verdict = progressVerdict(facts);
   useEffect(() => {
-    if (!settled || decided) return;
+    if (!settled || decided || verdict === null) return;
     // a half-measured ቅኔ on this device is progress too
-    loadDraft().then((draft) => updateRoad((r) => decide(r, account, hasProgress || (!userId && hasContent(draft)))));
-  }, [settled, decided, account, userId, hasProgress]);
+    loadDraft().then((draft) => updateRoad((r) => decide(r, account, progressVerdict({ ...facts, draft: hasContent(draft) }))));
+  }, [settled, decided, account, verdict]); // eslint-disable-line react-hooks/exhaustive-deps
   const titleOf = (id) => LESSONS.find((l) => l.id === id)?.title || id;
   const due = badges.due;
   const mistakes = agebab.mistakes.length;

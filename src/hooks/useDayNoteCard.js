@@ -3,6 +3,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useDayNote } from "./useDayNote";
 import { useAgebabProgress } from "./useAgebabProgress";
 import { useRoad } from "./useRoad";
+import { noteCardDue } from "../lib/road";
 
 const KEY = "bete-qinie:day-note:card"; // set once the card was answered (Allow or Not now): never shown again on this device
 
@@ -11,10 +12,10 @@ const KEY = "bete-qinie:day-note:card"; // set once the card was answered (Allow
 // "ios": iPhone/iPad in the browser (push only works from the Home Screen): a hint, no button.
 export function useDayNoteCard() {
   const dn = useDayNote();
-  // never the first thing a visitor meets: only after a first lesson (or step 1 of the road)
+  // never the first thing a new visitor meets: on the road it waits for a first lesson (step 1)
   const { best } = useAgebabProgress();
   const { road } = useRoad();
-  const begun = Object.keys(best).length > 0 || Boolean(road.done.qine);
+  const begun = noteCardDue(road, dn.user?.id ?? "anon", best);
   const [dismissed, setDismissed] = useState(null); // null until read from storage
   useEffect(() => {
     AsyncStorage.getItem(KEY).then((v) => setDismissed(Boolean(v)), () => setDismissed(true));

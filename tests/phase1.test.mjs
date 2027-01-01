@@ -6,8 +6,9 @@ import { ruleFor } from "../src/lib/bet.js";
 import { exampleForPoem, exampleLines, poemForExample } from "../src/lib/poems.js";
 import { PART_KEYS } from "../src/lib/partNames.js";
 import { STRINGS } from "../src/i18n/index.js";
-import { POEM_STEP_ID, ROAD, decide, emptyRoad, roadNow, stepFor } from "../src/lib/road.js";
-import { stripPageRefs } from "../src/lib/bookRefs.js";
+import { POEM_STEP_ID, ROAD, decide, emptyRoad, noteCardDue, progressVerdict, roadNow, stepFor } from "../src/lib/road.js";
+import { exampleState, typedOverExample } from "../src/lib/meaqeniExample.js";
+import { stripHeadingRefs, stripPageRefs } from "../src/lib/bookRefs.js";
 
 const json = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8"));
 const BET = json("../src/data/bet.json");
@@ -94,4 +95,36 @@ test("page numbers are cut from prose for learners", () => {
   const kept = "a time (ጎሐ ጽባሕ ዘቅኔ has ማድረጊያ 'ጊዜ')";
   assert.equal(stripPageRefs(kept), kept);
   for (const part of AGEBAB.outline) for (const l of ["en", "ti", "am"]) assert.doesNotMatch(stripPageRefs(part.name[l]), /ግስ\)|ዘቅኔ/);
+});
+
+test("a signed-in learner is judged only once every account read has succeeded", () => {
+  const all = { words: true, lessons: true, posts: true };
+  for (const miss of Object.keys(all)) assert.equal(progressVerdict({ signedIn: true, accountRead: { ...all, [miss]: false } }), null);
+  assert.equal(progressVerdict({ signedIn: true, accountRead: all }), false);
+  assert.equal(progressVerdict({ signedIn: true, accountRead: all, runs: [{ at: 1 }] }), true); // quiz only
+  assert.equal(progressVerdict({ signedIn: false }), false);
+  assert.equal(progressVerdict({ signedIn: false, draft: true }), true);
+});
+
+test("the morning-word card waits only for someone on the road", () => {
+  const on = decide(emptyRoad(), "anon", false);
+  assert.equal(noteCardDue(on, "anon", {}), false);
+  assert.equal(noteCardDue({ ...on, done: { qine: true } }, "anon", {}), true);
+  assert.equal(noteCardDue(decide(emptyRoad(), "u1", true), "u1", {}), true);
+});
+
+test("typing over the example keeps only the typed cell", () => {
+  const cell = { type: null, count: null, text: "", skipped: false };
+  const empty = [0, 1].map(() => ({ parts: [], slots: { s0: cell, s1: cell, s2: cell, s3: cell } }));
+  assert.equal(exampleState(BET, empty)[1].slots.s0.text, "አኮኑ");
+  const next = typedOverExample(empty, 0, "s1", "ቃለ");
+  const words = next.flatMap((line) => Object.values(line.slots).map((v) => v.text));
+  assert.deepEqual(words.filter(Boolean), ["ቃለ"]);
+});
+
+test("section headings lose their book's name, in the data as it is", () => {
+  assert.equal(stripHeadingRefs("ፈለገ ግስ: the five voices"), "the five voices");
+  assert.equal(stripHeadingRefs("በ: each reading (ጎሐ ጽባሕ ዘቅኔ)"), "በ: each reading");
+  assert.equal(stripHeadingRefs("የበ ሙያ በቅኔ ቍንቍኔ"), "የበ ሙያ");
+  assert.equal(stripHeadingRefs("The followers in ፈለገ ግስ"), "The followers");
 });
