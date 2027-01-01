@@ -10,19 +10,21 @@ import { recordActivity } from "../../hooks/useActivity";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { markLessonDone, useLearn } from "../../hooks/useLearn";
 import { useMounted } from "../../hooks/useMounted";
-import { countLabel, doneCount, nextLesson, pick } from "../../lib/learn";
+import { countLabel, doneCount, nextLesson, openCourses, pick } from "../../lib/learn";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
 // ትምህርት: short lessons of one idea, each ending in practice (src/data/learn.js).
 // ?l=Z1.1 opens a lesson.
 const open = (id) => router.setParams({ l: id });
 
+const byHand = {}; // courses the learner opened or closed, kept while a lesson is open
+
 function CourseCard({ course, done, current }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const num = (n) => countLabel([n, n], lang);
   const next = nextLesson(course, done);
-  const [chosen, setChosen] = useState(null); // opened or closed by hand
+  const [chosen, setChosen] = useState(byHand[course.id] ?? null);
   const shown = chosen ?? current;
   return (
     <Card style={styles.card}>
@@ -49,7 +51,7 @@ function CourseCard({ course, done, current }) {
         ))}
       </View>
       </> : null}
-      <Button variant="secondary" accessibilityState={{ expanded: shown }} aria-expanded={shown} onPress={() => setChosen(!shown)}>{shown ? t("learn.closeCourse") : t("learn.openCourse", { n: num(course.lessons.length) })}</Button>
+      <Button variant="secondary" accessibilityState={{ expanded: shown }} aria-expanded={shown} onPress={() => { byHand[course.id] = !shown; setChosen(!shown); }}>{shown ? t("learn.closeCourse") : t("learn.openCourse", { n: num(course.lessons.length) })}</Button>
     </Card>
   );
 }
@@ -117,7 +119,7 @@ export default function Learn() {
       {at ? <LessonView {...at} /> : (
         <>
           <Text style={styles.body}>{t("learn.intro")}</Text>
-          {COURSES.map((c) => <CourseCard key={c.id} course={c} done={done} current={c === (COURSES.find((x) => nextLesson(x, done)) || COURSES[0])} />)}
+          {COURSES.map((c) => <CourseCard key={c.id} course={c} done={done} current={openCourses(COURSES, done).includes(c)} />)}
           <Text style={styles.small}>{t("learn.more")}</Text>
         </>
       )}

@@ -41,7 +41,7 @@ export const QETELE = {
           no(T("to praise", "ምምስጋን", "ማመስገን"), T("An English dictionary names a verb by “to …”. Ge'ez names it by what he did.", "ግእዝ ንግሲ ብ'ምግባር' ኣይኮነን ዝሰምዮ፤ ብዝገበሮ እዩ ዝሰምዮ።", "ግእዝ ግስን የሚጠራው 'ማድረግ' በሚለው ሳይሆን እሱ ባደረገው ነው።")),
           no(T("they praised", "ንሳቶም ኣመስገኑ", "እነሱ አመሰገኑ"), T("For many men the last letter would change. Here it is ግእዝ: one man.", "ንብዙሓት ሰብኡት እቲ ናይ መወዳእታ ፊደል ምተቐየረ። ኣብዚ ግእዝ እዩ፦ ሓደ ሰብኣይ።", "ለብዙ ወንዶች የመጨረሻው ፊደል ይለወጥ ነበር። እዚህ ግእዝ ነው፦ አንድ ወንድ።")),
         ] },
-        { id: "G2.1d", kind: "mark", prompt: T("ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ. “A teacher bowed to a teacher at midnight.” Tap the verb.", "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ። «መምህር ፍርቂ ለይቲ ንመምህር ሰገደ።» ነቲ ግሲ ጠውቖ።", "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ። «መምህር በእኩለ ሌሊት ለመምህር ሰገደ።» ግሱን ተጫን።"), words: [{ g: "ረቢ" }, { g: "ሰገደ", on: true }, { g: "በመንፈቀ ሌሊት" }, { g: "ለረቢ" }], why: T("ሰገደ, he bowed. It tells what was done, and ends in ግእዝ: one man did it.", "ሰገደ። እንታይ ከም ዝተገብረ ይነግር፣ ብግእዝ ድማ ይውድእ፦ ሓደ ሰብኣይ ገበሮ።", "ሰገደ። የተደረገውን ይናገራል፤ በግእዝም ይጨርሳል፦ አንድ ወንድ አደረገው።") },
+        { id: "G2.1d", kind: "mark", prompt: T("ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ. “A teacher bowed to a teacher at midnight.” Tap the verb.", "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ። «መምህር ንመምህር ኣብ ፍርቂ ለይቲ ሰገደ።» ነቲ ግሲ ጠውቖ።", "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ። «መምህር ለመምህር በእኩለ ሌሊት ሰገደ።» ግሱን ተጫን።"), words: [{ g: "ረቢ" }, { g: "ሰገደ", on: true }, { g: "በመንፈቀ ሌሊት" }, { g: "ለረቢ" }], why: T("ሰገደ, he bowed. It tells what was done, and ends in ግእዝ: one man did it.", "ሰገደ። እንታይ ከም ዝተገብረ ይነግር፣ ብግእዝ ድማ ይውድእ፦ ሓደ ሰብኣይ ገበሮ።", "ሰገደ። የተደረገውን ይናገራል፤ በግእዝም ይጨርሳል፦ አንድ ወንድ አደረገው።") },
       ],
     },
     {
@@ -56,7 +56,7 @@ export const QETELE = {
       ],
       questions: [
         { id: "G2.2a", kind: "match", prompt: T("Who did it?", "መን ገበሮ?", "ማን አደረገው?"), pairs: [["ቀተለ", "ውእቱ"], ["ቀተሉ", "ውእቶሙ"], ["ቀተለት", "ይእቲ"], ["ቀተላ", "ውእቶን"]], why: T("ግእዝ he · ካዕብ they, men · ት she · ራብዕ they, women.", "ግእዝ ንሱ · ካዕብ ንሳቶም · ት ንሳ · ራብዕ ንሳተን።", "ግእዝ እሱ · ካዕብ እነሱ (ወንዶች) · ት እሷ · ራብዕ እነሱ (ሴቶች)።") },
-        { id: "G2.2b", kind: "choose", prompt: T("ዮሐንስ ወንጌለ ___. “John preached the Gospel.”", "ዮሐንስ ወንጌለ ___። «ዮሃንስ ወንጌል ሰበኸ።»", "ዮሐንስ ወንጌለ ___። «ዮሐንስ ወንጌልን ሰበከ።»"), choices: [
+        { id: "G2.2b", kind: "choose", prompt: T("ዮሐንስ ወንጌለ ___. “John taught the Gospel.”", "ዮሐንስ ወንጌለ ___። «ዮሃንስ ወንጌል ሰበኸ።»", "ዮሐንስ ወንጌለ ___። «ዮሐንስ ወንጌልን አስተማረ።»"), choices: [
           yes("ሰበከ", T("John is one man: ግእዝ.", "ዮሃንስ ሓደ ሰብኣይ እዩ፦ ግእዝ።", "ዮሐንስ አንድ ወንድ ነው፦ ግእዝ።")),
           no("ሰበኩ", T("ካዕብ is for ውእቶሙ, many men. John is one.", "ካዕብ ንውእቶሙ እዩ፣ ንብዙሓት ሰብኡት። ዮሃንስ ሓደ እዩ።", "ካዕብ ለውእቶሙ፣ ለብዙ ወንዶች፣ ነው። ዮሐንስ አንድ ነው።")),
           no("ሰበከት", T("ት is for ይእቲ, a woman.", "ት ንይእቲ እያ፣ ንሓንቲ ሰበይቲ።", "ት ለይእቲ፣ ለአንዲት ሴት፣ ነው።")),
@@ -135,7 +135,7 @@ export const QETELE = {
       blocks: [
         text("You know all ten now. They are the same on every verb. Cover the forms, say each one aloud, then look.", "ሕጂ ንዓሰርቲኦም ትፈልጦም ኢኻ። ንኹሉ ግሲ ሓደ እዮም። ነቶም ቃላት ሸፊንካ ነፍሲ ወከፎም ዓው ኢልካ በሎም፣ ደሓር ርአ።", "አሁን አሥሩንም ታውቃቸዋለህ። ለሁሉም ግስ አንድ ናቸው። ቃላቱን ሸፍነህ እያንዳንዱን ጮክ ብለህ በል፤ ከዚያ ተመልከት።"),
         { type: "forms", verbs: PLAIN, persons: ALL, hide: true },
-        text("Hold them in three groups. Far: ግእዝ, ካዕብ, ት, ራብዕ. Near: ከ, ክሙ, ኪ, ክን. Ourselves: ኩ, ነ. Near and ourselves always stand on a ሳድስ.", "ብሰለስተ ጕጅለ ሓዞም። ርሑቕ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቀረባ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ንርእስና፦ ኩ፣ ነ። ቀረባን ርእስናን ኩሉ ግዜ ኣብ ሳድስ ይቖሙ።", "በሦስት ቡድን ያዛቸው። ሩቅ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቅርብ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ለራሳችን፦ ኩ፣ ነ። ቅርቦቹና የራሳችን ሁልጊዜ በሳድስ ላይ ይቆማሉ።", { ours: true }),
+        text("Hold them in three groups. Far: ግእዝ, ካዕብ, ት, ራብዕ. Near: ከ, ክሙ, ኪ, ክን. Ourselves: ኩ, ነ. Near and ourselves always stand on a ሳድስ. The endings are the same on every verb; a few verbs, such as መጽአ, change inside as well.", "ብሰለስተ ጕጅለ ሓዞም። ርሑቕ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቀረባ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ንርእስና፦ ኩ፣ ነ። ቀረባን ርእስናን ኩሉ ግዜ ኣብ ሳድስ ይቖሙ። እቶም መወዳእታታት ንኹሉ ግሲ ሓደ እዮም፤ ቁሩባት ግስታት ግን፣ ከም መጽአ፣ ኣብ ውሽጦም'ውን ይቕየሩ።", "በሦስት ቡድን ያዛቸው። ሩቅ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቅርብ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ለራሳችን፦ ኩ፣ ነ። ቅርቦቹና የራሳችን ሁልጊዜ በሳድስ ላይ ይቆማሉ። መድረሻዎቹ ለሁሉም ግስ አንድ ናቸው፤ ጥቂት ግሶች ግን፣ እንደ መጽአ፣ በውስጣቸውም ይለወጣሉ።", { ours: true }),
       ],
       questions: [
         { id: "G2.5f", kind: "forms", n: 6, persons: ALL, verbs: PLAIN },
@@ -151,8 +151,9 @@ export const QETELE = {
         text("What if the verb already ends in ከ? ባረከ, he blessed. For “you” we would expect ባረክከ, but nobody writes that. The two ከ become one letter, said double: ባረከ.", "እቲ ግሲ ድሮ ብከ እንተ ዝውድእከ? ባረከ፣ ባረኸ። ን«ንስኻ» ባረክከ ምተጸበና፤ ግን ከምኡ ኣይጽሓፍን። እተን ክልተ ከ ሓንቲ ፊደል ይኾና፣ ጸቒጥካ ይንበባ፦ ባረከ።", "ግሱ አስቀድሞ በከ ቢጨርስስ? ባረከ። ለ«አንተ» ባረክከ ይጠበቅ ነበር፤ ግን እንዲህ አይጻፍም። ሁለቱ ከ አንድ ፊደል ይሆናሉ፣ ጠብቀውም ይነበባሉ፦ ባረከ።"),
         { type: "forms", verbs: ["ባረከ", "ማሕረከ"], persons: ["ውእቱ", "አንተ", "ውእቶሙ", "አነ", "አንትሙ", "ንሕነ"] },
         text("So two pairs look alike on paper. ባረከ is “he blessed” or “you blessed”; ባረኩ is “they blessed” or “I blessed”. The rest of the sentence tells you which.", "ስለዚ ክልተ ጽምዲ ብጽሕፈት ይመሳሰሉ። ባረከ «ንሱ ባረኸ» ወይ «ንስኻ ባረኽካ» እዩ፤ ባረኩ «ንሳቶም ባረኹ» ወይ «ኣነ ባረኽኩ» እዩ። ኣየናይ ምዃኑ እቲ ዝተረፈ ሓረግ ይነግረካ።", "ስለዚህ ሁለት ጥንዶች በጽሕፈት ይመሳሰላሉ። ባረከ «እሱ ባረከ» ወይም «አንተ ባረክህ» ነው፤ ባረኩ «እነሱ ባረኩ» ወይም «እኔ ባረክሁ» ነው። የትኛው እንደሆነ የቀረው ዐረፍተ ነገር ይነግርሃል።"),
-        text("Four letters swallow: ቀ, ከ and ገ swallow an ending in ከ; ነ swallows only the ነ of “we”.", "ዝውሕጡ ፊደላት ኣርባዕተ እዮም፦ ቀ፣ ከን ገን ንብከ ዝጅምር መወዳእታ ይውሕጡ፤ ነ ግን ነታ ነ ናይ «ንሕና» ጥራይ ትውሕጥ።", "የሚውጡ ፊደላት አራት ናቸው፦ ቀ፣ ከና ገ በከ የሚጀምረውን መድረሻ ይውጣሉ፤ ነ ግን የ«እኛ»ን ነ ብቻ ይውጣል።"),
+        text("Four letters swallow. ከ swallows the ከ of every ending; ቀ and ገ swallow the ከ of “you”; ነ swallows only the ነ of “we”.", "ዝውሕጡ ፊደላት ኣርባዕተ እዮም። ከ ነታ ከ ናይ ኵሉ መወዳእታ ትውሕጥ፤ ቀን ገን ነታ ከ ናይ «ንስኻ» ይውሕጣ፤ ነ ግን ነታ ነ ናይ «ንሕና» ጥራይ ትውሕጥ።", "የሚውጡ ፊደላት አራት ናቸው። ከ የመድረሻዎችን ሁሉ ከ ይውጣል፤ ቀና ገ የ«አንተ»ን ከ ይውጣሉ፤ ነ ግን የ«እኛ»ን ነ ብቻ ይውጣል።"),
         { type: "rows", rows: [["ኀደገ ኵሎ መዓተከ", T("You left all your anger. (not ኀደግከ)", "ኵሉ ቍጥዓኻ ሓደግካ። (ኀደግከ ኣይበሃልን)", "ቍጣህን ሁሉ ተውህ። (ኀደግከ አይልም)")], ["ሰበከ ለነ ልደተ እግዚእ", T("You preached to us the birth of the Lord. (not ሰበክከ)", "ልደት ጐይታ ሰበኽካልና። (ሰበክከ ኣይበሃልን)", "የጌታን ልደት ሰበክህልን። (ሰበክከ አይልም)")], ["ንሕነሰ አመነ", T("As for us, we believed. (not አመንነ)", "ንሕናስ ኣመንና። (አመንነ ኣይበሃልን)", "እኛስ አመንን። (አመንነ አይልም)")]] },
+        note("አምነ, he believed, also changes inside before these endings, as መጽአ did: ም becomes መ, so “we believed” is አመነ.", "አምነ፣ ኣመነ፣ ከም መጽአ ቅድሚ እዞም መወዳእታታት ኣብ ውሽጡ'ውን ይቕየር፦ ም መ ትኸውን፤ ስለዚ «ንሕና ኣመንና» አመነ እዩ።", "አምነ፣ አመነ፣ እንደ መጽአ ከእነዚህ መድረሻዎች በፊት በውስጡም ይለወጣል፦ ም መ ይሆናል፤ ስለዚህ «እኛ አመንን» አመነ ነው።"),
       ],
       questions: [
         { id: "G2.6a", kind: "choose", prompt: T("ባረከ for አንተ. How is it written?", "ባረከ ንአንተ ብኸመይ ይጽሓፍ?", "ባረከ ለአንተ እንዴት ይጻፋል?"), choices: [
@@ -165,9 +166,9 @@ export const QETELE = {
           no(T("“he”: ገ is ግእዝ, so it can only be “he”", "«ንሱ»፦ ገ ግእዝ ስለ ዝኾነ 'ንሱ' ጥራይ እዩ", "«እሱ»፦ ገ ግእዝ ስለሆነ 'እሱ' ብቻ ነው"), T("After ቀ, ከ or ገ it can also be “you”. Here መዓተከ, your anger, decides.", "ድሕሪ ቀ፣ ከ ወይ ገ 'ንስኻ'ውን ክኸውን ይኽእል። ኣብዚ መዓተከ፣ ቍጥዓኻ፣ ይውስኖ።", "ከቀ፣ ከከ ወይም ከገ በኋላ 'አንተ'ም ሊሆን ይችላል። እዚህ መዓተከ፣ ቍጣህን፣ ይወስነዋል።")),
         ] },
         { id: "G2.6c", kind: "choose", prompt: T("አምነ, he believed. “We believed” is:", "አምነ፣ ኣመነ። «ንሕና ኣመንና»፦", "አምነ፣ አመነ። «እኛ አመንን»፦"), choices: [
-          yes("አመነ", T("ነ swallows the ነ of “we”.", "ነ ነታ ነ ናይ «ንሕና» ትውሕጣ።", "ነ የ«እኛ»ን ነ ይውጣል።")),
+          yes("አመነ", T("ነ swallows the ነ of “we”, and ም opens to መ inside.", "ነ ነታ ነ ናይ «ንሕና» ትውሕጣ፤ ኣብ ውሽጢ ድማ ም መ ትኸውን።", "ነ የ«እኛ»ን ነ ይውጣል፤ በውስጥም ም መ ይሆናል።")),
           no("አመንነ", T("The two ነ are written as one.", "እተን ክልተ ነ ከም ሓንቲ ይጽሓፋ።", "ሁለቱ ነ እንደ አንድ ይጻፋሉ።")),
-          no("አመኑ", T("ካዕብ is for ውእቶሙ: they believed.", "ካዕብ ንውእቶሙ እዩ፦ ንሳቶም ኣመኑ።", "ካዕብ ለውእቶሙ ነው፦ እነሱ አመኑ።")),
+          no("አምኑ", T("ካዕብ is for ውእቶሙ: they believed.", "ካዕብ ንውእቶሙ እዩ፦ ንሳቶም ኣመኑ።", "ካዕብ ለውእቶሙ ነው፦ እነሱ አመኑ።")),
         ] },
         { id: "G2.6s", kind: "spell", verb: "ባረከ", person: "ንሕነ" },
         { id: "G2.6f", kind: "forms", n: 3, persons: ALL, verbs: ["ባረከ", "ማሕረከ", "ሰበከ"] },
@@ -181,7 +182,7 @@ export const QETELE = {
         text("When the doer is named, the verb must fit the name: one man, one woman, or many.", "እቲ ገባሪ ብስም ክጥቀስ ከሎ፣ እቲ ግሲ ምስቲ ስም ክሰማማዕ ኣለዎ፦ ሓደ ሰብኣይ፣ ሓንቲ ሰበይቲ፣ ወይ ብዙሓት።", "ባለቤቱ በስም ሲጠራ ግሱ ከስሙ ጋር መስማማት አለበት፦ አንድ ወንድ፣ አንዲት ሴት፣ ወይም ብዙዎች።"),
         { type: "line", words: [w("አብርሃም", "Abraham", "ኣብርሃም", "አብርሃም"), w("ተወክፈ", "received", "ተቐበለ", "ተቀበለ"), w("ነግደ", "a guest", "ጋሻ", "እንግዳን")], tr: T("Abraham received a guest. One man: ፈ, ግእዝ.", "ኣብርሃም ጋሻ ተቐበለ። ሓደ ሰብኣይ፦ ፈ፣ ግእዝ።", "አብርሃም እንግዳን ተቀበለ። አንድ ወንድ፦ ፈ፣ ግእዝ።") },
         { type: "line", words: [w("ሐና", "Hanna", "ሃና", "ሐና"), w("ወለደት", "bore", "ወለደት", "ወለደች"), w("ማርያምሀ", "Mary", "ንማርያም", "ማርያምን")], tr: T("Hanna bore Mary. One woman: ት.", "ሃና ንማርያም ወለደታ። ሓንቲ ሰበይቲ፦ ት።", "ሐና ማርያምን ወለደች። አንዲት ሴት፦ ት።") },
-        { type: "line", words: [w("፲ወ፪ ሐዋርያት", "the twelve apostles", "፲፪ ሃዋርያት", "፲፪ቱ ሐዋርያት"), w("ሰበኩ", "preached", "ሰበኹ", "ሰበኩ"), w("ወንጌለ", "the Gospel", "ወንጌል", "ወንጌልን")], tr: T("The twelve apostles preached the Gospel. Many men: ኩ, ካዕብ.", "፲፪ ሃዋርያት ወንጌል ሰበኹ። ብዙሓት ሰብኡት፦ ኩ፣ ካዕብ።", "፲፪ቱ ሐዋርያት ወንጌልን ሰበኩ። ብዙ ወንዶች፦ ኩ፣ ካዕብ።") },
+        { type: "line", words: [w("፲ወ፪ ሐዋርያት", "the twelve apostles", "፲፪ ሃዋርያት", "፲፪ቱ ሐዋርያት"), w("ሰበኩ", "taught", "ሰበኹ", "አስተማሩ"), w("ወንጌለ", "the Gospel", "ወንጌል", "ወንጌልን")], tr: T("The twelve apostles taught the Gospel. Many men: ኩ, ካዕብ.", "፲፪ ሃዋርያት ወንጌል ሰበኹ። ብዙሓት ሰብኡት፦ ኩ፣ ካዕብ።", "፲፪ቱ ሐዋርያት ወንጌልን አስተማሩ። ብዙ ወንዶች፦ ኩ፣ ካዕብ።") },
         text("To find the doer in any ቅኔ, go to the verb first and ask it “who?” Who received? Abraham. For a thing, ask “what?”", "ኣብ ዝኾነ ቅኔ ነቲ ገባሪ ንምርካብ፣ ቅድም ናብቲ ግሲ ኪድ እሞ «መን?» ኢልካ ሕተቶ። መን ተቐበለ? ኣብርሃም። ንነገር ግን «እንታይ?» በል።", "በማንኛውም ቅኔ ባለቤቱን ለማግኘት መጀመሪያ ወደ ግሱ ሂድና «ማን?» ብለህ ጠይቀው። ማን ተቀበለ? አብርሃም። ለነገር ግን «ምን?» በል።"),
       ],
       questions: [
@@ -191,11 +192,11 @@ export const QETELE = {
           no("ወለደ", T("That is for one man.", "እዚ ንሓደ ሰብኣይ እዩ።", "ይህ ለአንድ ወንድ ነው።")),
           no("ወለዳ", T("ራብዕ is for many women. Hanna is one.", "ራብዕ ንብዙሓት ኣንስቲ እዩ። ሃና ሓንቲ እያ።", "ራብዕ ለብዙ ሴቶች ነው። ሐና አንዲት ናት።")),
         ] },
-        { id: "G2.7c", kind: "choose", prompt: T("፲ወ፪ ሐዋርያት ___ ወንጌለ. “The twelve apostles preached the Gospel.”", "፲ወ፪ ሐዋርያት ___ ወንጌለ። «፲፪ ሃዋርያት ወንጌል ሰበኹ።»", "፲ወ፪ ሐዋርያት ___ ወንጌለ። «፲፪ቱ ሐዋርያት ወንጌልን ሰበኩ።»"), choices: [
+        { id: "G2.7c", kind: "choose", prompt: T("፲ወ፪ ሐዋርያት ___ ወንጌለ. “The twelve apostles taught the Gospel.”", "፲ወ፪ ሐዋርያት ___ ወንጌለ። «፲፪ ሃዋርያት ወንጌል ሰበኹ።»", "፲ወ፪ ሐዋርያት ___ ወንጌለ። «፲፪ቱ ሐዋርያት ወንጌልን አስተማሩ።»"), choices: [
           yes("ሰበኩ", T("Many men: ካዕብ.", "ብዙሓት ሰብኡት፦ ካዕብ።", "ብዙ ወንዶች፦ ካዕብ።")),
-          no("ሰበከ", T("That is one preacher. Here there are twelve.", "እዚ ሓደ ሰባኺ እዩ። ኣብዚ ግን ዓሰርተው ክልተ እዮም።", "ይህ አንድ ሰባኪ ነው። እዚህ ግን አሥራ ሁለት ናቸው።")),
+          no("ሰበከ", T("That is one teacher. Here there are twelve.", "እዚ ሓደ ሰባኺ እዩ። ኣብዚ ግን ዓሰርተው ክልተ እዮም።", "ይህ አንድ አስተማሪ ነው። እዚህ ግን አሥራ ሁለት ናቸው።")),
           no("ሰበካ", T("ራብዕ is for many women.", "ራብዕ ንብዙሓት ኣንስቲ እዩ።", "ራብዕ ለብዙ ሴቶች ነው።")),
-          no("ሰበክሙ", T("That is “you preached”, said to them, not about them.", "እዚ «ንስኻትኩም ሰበኽኩም» እዩ፦ ንዓኣቶም ዝበሃል፣ ብዛዕባኦም ኣይኮነን።", "ይህ «እናንተ ሰበካችሁ» ነው፦ ለእነሱ የሚባል እንጂ ስለ እነሱ አይደለም።")),
+          no("ሰበክሙ", T("That is “you taught”, said to them, not about them.", "እዚ «ንስኻትኩም ሰበኽኩም» እዩ፦ ንዓኣቶም ዝበሃል፣ ብዛዕባኦም ኣይኮነን።", "ይህ «እናንተ አስተማራችሁ» ነው፦ ለእነሱ የሚባል እንጂ ስለ እነሱ አይደለም።")),
         ] },
         { id: "G2.7d", kind: "choose", prompt: T("Who can stand before ሐነጸት ቤታ, “… built her house”?", "ቅድሚ ሐነጸት ቤታ፣ «… ቤታ ሃነጸት»፣ ክቐውም ዝኽእል መን እዩ?", "ከሐነጸት ቤታ፣ «… ቤቷን ሠራች»፣ በፊት ሊቆም የሚችለው ማን ነው?"), choices: [
           yes("ሐና", T("ት wants one woman.", "ት ሓንቲ ሰበይቲ ትደሊ።", "ት አንዲት ሴት ይፈልጋል።")),
@@ -207,12 +208,12 @@ export const QETELE = {
     {
       id: "G2.8",
       goal: T("ኢ undoes the verb", "ኢ ንግሲ ተፍርሶ", "ኢ ግስን ታፈርሳለች"),
-      ref: "ቅኔ ቍንቍኔ 24–25 (ኢ አሉታ) · ፴፫ አገባብ፣ ፊት–ኋላ (አዳም ወሔዋን …)",
+      ref: "ቅኔ ቍንቍኔ 24–25 (ኢ አሉታ) · ኢያፍቀረ፣ ኢአምነ፦ በብዙ መጻሕፍት · ፴፫ አገባብ፣ ፊት–ኋላ (አዳም ወሔዋን …)",
       blocks: [
         text("To say that it did not happen, put ኢ in front. The ending stays as it was, and still tells who.", "ከም ዘይኮነ ንምዝራብ፣ ቅድሚኡ ኢ ግበር። እቲ መወዳእታ ከምዘለዎ ይተርፍ፣ መን ምዃኑ ድማ ይነግር።", "እንዳልሆነ ለመናገር ከፊቱ ኢ አድርግ። መድረሻው እንዳለ ይቀራል፤ ማን እንደሆነም ይናገራል።"),
         { type: "rows", rows: [["ቀደሰ → ኢቀደሰ", T("he praised → he did not praise", "ኣመስገነ → ኣየመስገነን", "አመሰገነ → አላመሰገነም")], ["ነበረ → ኢነበረ", T("he sat → he did not sit", "ተቐመጠ → ኣይተቐመጠን", "ተቀመጠ → አልተቀመጠም")], ["ከሠተ → ኢከሠተ", T("he revealed → he did not reveal", "ገለጸ → ኣይገለጸን", "ገለጠ → አልገለጠም")], ["አእመረ → ኢያእመረ", T("he knew → he did not know", "ፈለጠ → ኣይፈለጠን", "ዐወቀ → አላወቀም")]] },
-        text("Look at the last one. When the verb begins with አ, that አ turns into ያ after ኢ: ኢያእመረ.", "ነቲ ናይ መወዳእታ ርአዮ። እቲ ግሲ ብአ ክጅምር ከሎ፣ እታ አ ድሕሪ ኢ ያ ትኸውን፦ ኢያእመረ።", "የመጨረሻውን ተመልከት። ግሱ በአ ሲጀምር ያ አ ከኢ በኋላ ያ ይሆናል፦ ኢያእመረ።"),
-        { type: "line", words: [w("አዳም ወሔዋን", "Adam and Eve", "ኣዳምን ሄዋንን", "አዳምና ሔዋን"), w("ኢረከቡ", "did not find", "ኣይረኸቡን", "አላገኙም"), w("ግዕዛነ", "freedom", "ነጻነት", "ነጻነትን")], tr: T("Adam and Eve did not find freedom.", "ኣዳምን ሄዋንን ነጻነት ኣይረኸቡን።", "አዳምና ሔዋን ነጻነትን አላገኙም።") },
+        text("Look at the last one. After ኢ the አ of አእመረ turns into ያ: ኢያእመረ. So does አፍቀረ, he loved: ኢያፍቀረ. But አምነ, he believed, keeps its አ: ኢአምነ. Learn such verbs as you meet them.", "ነቲ ናይ መወዳእታ ርአዮ። ድሕሪ ኢ እታ አ ናይ አእመረ ያ ትኸውን፦ ኢያእመረ። አፍቀረ'ውን ከምኡ፦ ኢያፍቀረ። አምነ፣ ኣመነ፣ ግን አኡ ኣይቅይርን፦ ኢአምነ። ከምዚኦም ዝኣመሰሉ ግስታት ክትረኽቦም ከለኻ ተማሃሮም።", "የመጨረሻውን ተመልከት። ከኢ በኋላ የአእመረ አ ያ ይሆናል፦ ኢያእመረ። አፍቀረ፣ ወደደ፣ም እንዲሁ፦ ኢያፍቀረ። አምነ፣ አመነ፣ ግን አውን አይለውጥም፦ ኢአምነ። እንዲህ ያሉትን ግሶች ስታገኛቸው ተማራቸው።"),
+        { type: "line", words: [w("አዳም ወሔዋን", "Adam and Eve", "ኣዳምን ሄዋንን", "አዳምና ሔዋን"), w("ኢረከቡ", "did not find", "ኣይረኸቡን", "አላገኙም"), w("ግዕዛነ", "freedom", "ነጻነት", "ነጻነትን"), w("እስከ አመ ተሰቅለ", "until he was crucified", "ክሳብ ዝስቀል", "እስኪሰቀል ድረስ"), w("እግዚእነ", "our Lord", "ጐይታና", "ጌታችን")], tr: T("Adam and Eve did not find freedom until our Lord was crucified.", "ኣዳምን ሄዋንን ጐይታና ክሳብ ዝስቀል ነጻነት ኣይረኸቡን።", "አዳምና ሔዋን ጌታችን እስኪሰቀል ድረስ ነጻነትን አላገኙም።") },
         text("When you give the ሙያ, this ኢ is not taken apart from its verb. ኢቀደሰ is one piece, just as ቀደሰ is.", "ሙያ ክትህብ ከለኻ፣ እዛ ኢ ካብ ግሳ ኣይትፍለን። ኢቀደሰ ከም ቀደሰ ሓደ ቃል እዩ።", "ሙያ ስትሰጥ ይህች ኢ ከግሷ አትለይም። ኢቀደሰ እንደ ቀደሰ አንድ ቃል ነው።"),
       ],
       questions: [
@@ -222,13 +223,13 @@ export const QETELE = {
           no("ነበሩ", T("That is “they sat”.", "እዚ «ንሳቶም ተቐመጡ» እዩ።", "ይህ «እነሱ ተቀመጡ» ነው።")),
         ] },
         { id: "G2.8b", kind: "choose", prompt: T("አእመረ, he knew. “He did not know” is:", "አእመረ፣ ፈለጠ። «ኣይፈለጠን»፦", "አእመረ፣ ዐወቀ። «አላወቀም»፦"), choices: [
-          yes("ኢያእመረ", T("After ኢ the አ becomes ያ.", "ድሕሪ ኢ እታ አ ያ ትኸውን።", "ከኢ በኋላ አ ያ ይሆናል።")),
+          yes("ኢያእመረ", T("After ኢ the አ of this verb becomes ያ.", "ድሕሪ ኢ እታ አ ናይዚ ግሲ ያ ትኸውን።", "ከኢ በኋላ የዚህ ግስ አ ያ ይሆናል።")),
           no("ያእመረ", T("The አ has turned into ያ, but the ኢ itself is missing.", "እታ አ ያ ኮይና፤ እታ ኢ ግን የላን።", "አ ያ ሆኗል፤ ኢ ራሷ ግን የለችም።")),
           no("አእመረት", T("That is “she knew”.", "እዚ «ንሳ ፈለጠት» እዩ።", "ይህ «እሷ ዐወቀች» ነው።")),
         ] },
-        { id: "G2.8c", kind: "choose", prompt: T("አዳም ወሔዋን ኢረከቡ ግዕዛነ. What does it say?", "አዳም ወሔዋን ኢረከቡ ግዕዛነ። እንታይ ይብል?", "አዳም ወሔዋን ኢረከቡ ግዕዛነ። ምን ይላል?"), choices: [
-          yes(T("Adam and Eve did not find freedom.", "ኣዳምን ሄዋንን ነጻነት ኣይረኸቡን።", "አዳምና ሔዋን ነጻነትን አላገኙም።")),
-          no(T("Adam and Eve found freedom.", "ኣዳምን ሄዋንን ነጻነት ረኸቡ።", "አዳምና ሔዋን ነጻነትን አገኙ።"), T("You passed over the ኢ.", "ነታ ኢ ሓሊፍካያ።", "ኢን አልፈሃታል።")),
+        { id: "G2.8c", kind: "choose", prompt: T("አዳም ወሔዋን ኢረከቡ ግዕዛነ እስከ አመ ተሰቅለ እግዚእነ. What does it say?", "አዳም ወሔዋን ኢረከቡ ግዕዛነ እስከ አመ ተሰቅለ እግዚእነ። እንታይ ይብል?", "አዳም ወሔዋን ኢረከቡ ግዕዛነ እስከ አመ ተሰቅለ እግዚእነ። ምን ይላል?"), choices: [
+          yes(T("They did not find freedom until our Lord was crucified.", "ጐይታና ክሳብ ዝስቀል ነጻነት ኣይረኸቡን።", "ጌታችን እስኪሰቀል ድረስ ነጻነትን አላገኙም።")),
+          no(T("They found freedom until our Lord was crucified.", "ጐይታና ክሳብ ዝስቀል ነጻነት ረኸቡ።", "ጌታችን እስኪሰቀል ድረስ ነጻነትን አገኙ።"), T("You passed over the ኢ.", "ነታ ኢ ሓሊፍካያ።", "ኢን አልፈሃታል።")),
           no(T("Adam did not find Eve.", "ኣዳም ንሄዋን ኣይረኸባን።", "አዳም ሔዋንን አላገኛትም።"), T("ቡ is ካዕብ: two or more did it. Both are the doers.", "ቡ ካዕብ እዩ፦ ክልተ ወይ ልዕሊኡ ገይሮምዎ። ክልቲኦም ገበርቲ እዮም።", "ቡ ካዕብ ነው፦ ሁለት ወይም ከዚያ በላይ አድርገውታል። ሁለቱም ባለቤቶች ናቸው።")),
         ] },
         { id: "G2.8d", kind: "choose", prompt: T("ኢቀደስኩ. Who, and what?", "ኢቀደስኩ። መን፣ እንታይ?", "ኢቀደስኩ። ማን፣ ምን?"), choices: [

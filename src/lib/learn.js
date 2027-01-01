@@ -113,4 +113,10 @@ export function parseLearn(text) {
 export const finishLesson = (state, id, missed, day) => ({ ...state, done: { ...state.done, [id]: { day, missed } } });
 export const keepMade = (state, id, fields) => ({ ...state, made: { ...state.made, [id]: fields } });
 export const nextLesson = (course, done) => course.lessons.find((l) => !done[l.id]) || null;
+// which courses stand open in the list: those begun and not finished, or else the first unfinished one
+export function openCourses(courses, done) {
+  const left = courses.filter((c) => nextLesson(c, done));
+  const begun = left.filter((c) => doneCount(c, done));
+  return begun.length ? begun : left.length ? left.slice(0, 1) : courses.slice(0, 1);
+}
 export const doneCount = (course, done) => course.lessons.filter((l) => done[l.id]).length;

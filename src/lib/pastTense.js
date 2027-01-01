@@ -33,7 +33,7 @@ export const VERBS = {
   ባረከ: T("he blessed", "ባረኸ", "ባረከ"),
   ክህለ: T("he was able", "ከኣለ", "ቻለ"),
   ሴሰየ: T("he fed", "መገበ", "መገበ"),
-  ሰበከ: T("he preached", "ሰበኸ", "ሰበከ"),
+  ሰበከ: T("he preached, taught", "ሰበኸ", "አስተማረ"),
   ሐነጸ: T("he built", "ሃነጸ", "ሠራ"),
 };
 

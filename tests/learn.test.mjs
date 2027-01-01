@@ -5,7 +5,7 @@ import test from "node:test";
 import { COURSES, LESSON_BY_ID } from "../src/data/learn.js";
 import { STRINGS, translate } from "../src/i18n/index.js";
 import { agebabToday, dayMarks, dayKey, record } from "../src/lib/activity.js";
-import { READINGS, afterAnswer, allowed, buildCells, buildPractice, doneCount, fillText, finishLesson, fits, isCellRight, keepMade, madeLine, mayPlace, nextLesson, parseLearn, partOf, tableQuestions } from "../src/lib/learn.js";
+import { READINGS, afterAnswer, allowed, buildCells, buildPractice, doneCount, fillText, finishLesson, fits, isCellRight, keepMade, madeLine, mayPlace, nextLesson, openCourses, parseLearn, partOf, tableQuestions } from "../src/lib/learn.js";
 
 const BET = JSON.parse(fs.readFileSync(new URL("../src/data/bet.json", import.meta.url), "utf8"));
 const LANGS = ["en", "ti", "am"];
@@ -166,4 +166,14 @@ test("the courses send the learner to lessons that exist", () => {
   const ids = JSON.parse(fs.readFileSync(new URL("../src/data/agebab.json", import.meta.url), "utf8"));
   const text = JSON.stringify(ids);
   for (const c of COURSES) for (const n of c.needs) assert.ok(text.includes(`"id":"${n.lesson}"`), n.lesson);
+});
+
+test("the list opens the courses in hand, or the first one left", () => {
+  const ids = (done) => openCourses(COURSES, done).map((c) => c.id);
+  const all = (c) => Object.fromEntries(c.lessons.map((l) => [l.id, {}]));
+  assert.deepEqual(ids({}), ["Q1"]);
+  assert.deepEqual(ids({ "Z1.1": {} }), ["Z1"]);
+  assert.deepEqual(ids({ "Z1.1": {}, "Q1.1": {} }), ["Q1", "Z1"]);
+  assert.deepEqual(ids(all(COURSES[0])), ["G2"]);
+  assert.deepEqual(ids(Object.assign({}, ...COURSES.map(all))), ["Q1"]);
 });
