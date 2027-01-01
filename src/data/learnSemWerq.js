@@ -31,11 +31,11 @@ const M = {
   death: T("death", "ሞት", "ሞት"),
 };
 const VINE_LINE = [gold("ዮሐንስ", M.john), wax("ወይን", M.vine), wax("ፍሬ", M.fruit), gold("ወንጌል", M.gospel), wax("ፈረየ", M.bore)];
-const DEATH_TR = T("The angel of heaven left the stew, death; for the stew, death, is made with flesh.", "መልኣኽ ሰማይ ነቲ ጸብሒ፣ ሞት፣ ገደፎ፤ ጸብሒ፣ ሞት፣ ብሥጋ እያ ተሰሪሓ እሞ።", "የሰማይ መልአክ ወጥን፣ ሞትን፣ ተዋት፤ ወጥ፣ ሞት፣ በሥጋ ተሠርታለችና።");
+const DEATH_TR = T("The angel of heaven left the stew, death; for the stew, death, is made with flesh.", "መልኣኽ ሰማይ ነታ ጸብሒ፣ ሞት፣ ገደፋ፤ ጸብሒ፣ ሞት፣ ብሥጋ እያ ተሰሪሓ እሞ።", "የሰማይ መልአክ ወጥን፣ ሞትን፣ ተዋት፤ ወጥ፣ ሞት፣ በሥጋ ተሠርታለችና።");
 const GRAVE_TR = T("The harlot, the grave, said to the son of thunder: if you hate me, there is another who loves me.", "እታ ኣመንዝራ፣ መቓብር፣ ንወልደ ነጎድጓድ በለቶ፦ ንስኻ እንተ ጸላእካኒ፣ ዘፍቅረኒ ካልእ ኣሎ።", "ዘማ፣ መቃብር፣ ወልደ ነጎድጓድን አለችው፦ አንተ ብትጠላኝ የሚወደኝ ሌላ አለ።");
 
 const ROLE = {
-  who: T("one ምሳሌ, the owner (ባለቤት) of the verb", "ሓደ ምሳሌ፣ ባለቤት ናይቲ ግሲ", "አንድ ምሳሌ፣ የግሱ ባለቤት"),
+  who: T("one ምሳሌ, the subject (ባለቤት) of the verb", "ሓደ ምሳሌ፣ ባለቤት ናይቲ ግሲ", "አንድ ምሳሌ፣ የግሱ ባለቤት"),
   what: T("one ምሳሌ, drawn by the verb (ተሳቢ)", "ሓደ ምሳሌ፣ ተሳቢ ናይቲ ግሲ", "አንድ ምሳሌ፣ የግሱ ተሳቢ"),
   binds: T("the verb that binds the line: it draws, and nothing draws it", "ማእሰርያ፦ ንሱ ይስሕብ፣ ንዕኡ ግን ዝስሕቦ የልቦን", "ማሰሪያ አንቀጽ፦ ይስባል እንጂ አይሳብም"),
 };
@@ -89,7 +89,7 @@ export const SEM_WERQ = {
       ref: "ቅኔ ቍንቍኔ 39, 41, 46 (ሀ፣ ለ)",
       blocks: [
         text("The teachers say: ሰም is the ማኅደር of the ወርቅ, the house it lives in. You see the house; the one who lives there is inside.", "መምህራን ከምዚ ይብሉ፦ ሰም ማኅደር ናይ ወርቅ እዩ፤ እቲ ዝነብረሉ ቤት ማለት እዩ። ነቲ ቤት ትርእዮ፤ እቲ ዝነብሮ ግን ኣብ ውሽጢ እዩ ዘሎ።", "መምህራን እንዲህ ይላሉ፦ ሰም ማኅደረ ወርቅ ነው፤ ወርቅ የሚኖርበት ቤት ማለት ነው። ቤቱን ታያለህ፤ የሚኖርበት ግን በውስጥ ነው።"),
-        { type: "line", words: [{ g: "በልዐ", tr: M.ate }, wax("ኅብስተ", M.bread), gold("ሃይማኖት", M.faith)], tr: T("He ate bread, that is, faith.", "እንጀራ፣ ማለት እምነት፣ በልዐ።", "እንጀራን፣ ማለትም ሃይማኖትን፣ በላ።") },
+        { type: "line", words: [wax("በልዐ", M.ate), wax("ኅብስተ", M.bread), gold("ሃይማኖት", M.faith)], tr: T("He ate bread, that is, faith.", "እንጀራ፣ ማለት እምነት፣ በልዐ።", "እንጀራን፣ ማለትም ሃይማኖትን፣ በላ።") },
         text("ኅብስት is the house; ሃይማኖት lives in it. Someone passing by hears a man eating bread. Someone who goes in finds a man who took in the faith.", "ኅብስት እቲ ቤት እዩ፤ ሃይማኖት ኣብኡ ትነብር። ብደገ ዝሓልፍ ሰብ፣ እንጀራ ዝበልዕ ሰብ ይሰምዕ። ናብ ውሽጢ ዝኣቱ ግን ንእምነት ዝተቐበለ ሰብ ይረክብ።", "ኅብስት ቤቱ ነው፤ ሃይማኖት በውስጡ ትኖራለች። በውጭ የሚያልፍ እንጀራ የሚበላ ሰው ይሰማል። ወደ ውስጥ የሚገባ ግን ሃይማኖትን የተቀበለ ሰው ያገኛል።"),
         text("The gold is the true thought you want to pass on; the wax is where you hide it.", "ወርቅ እቲ ከተመሓላልፎ ዝደለኻዮ ሓቀኛ ሓሳብ እዩ፤ ሰም ድማ እቲ እትሓብኣሉ ቦታ።", "ወርቅ ልታስተላልፈው የፈለግኸው እውነተኛ ሐሳብ ነው፤ ሰም ደግሞ የምትደብቅበት ቦታ ነው።"),
       ],
@@ -149,7 +149,7 @@ export const SEM_WERQ = {
         text("Two sentences become one line in three steps. Put each wax noun beside its gold. Keep the wax verb. Leave the gold verb unsaid.", "ክልተ ሓረጋት ብሰለስተ ስጕምቲ ሓደ መስመር ይኾኑ። ንነፍሲ ወከፍ ስም ሰም ኣብ ጎኒ ወርቁ ኣቐምጦ። ነቲ ግሲ ሰም ዓቅቦ። ነቲ ግሲ ወርቅ ኣይትበሎ።", "ሁለት ዐረፍተ ነገሮች በሦስት እርምጃ አንድ መስመር ይሆናሉ። እያንዳንዱን የሰም ስም በወርቁ አጠገብ አስቀምጥ። የሰሙን ግስ ያዝ። የወርቁን ግስ አትናገረው።"),
         { type: "line", words: VINE_LINE, tr: T("John, the vine, bore the Gospel as fruit.", "ዮሃንስ፣ እቲ ወይኒ፣ ወንጌል ከም ፍረ ፈረየ።", "ዮሐንስ፣ ወይኑ፣ ወንጌልን እንደ ፍሬ አፈራ።") },
         text("Each wax with its gold is called a ምሳሌ, a likeness: ዮሐንስ and ወይን are one; ፍሬ and ወንጌል are another.", "ሰም ምስ ወርቁ ምሳሌ ይበሃል፦ ዮሐንስን ወይንን ሓደ ምሳሌ፤ ፍሬን ወንጌልን ድማ ካልእ።", "ሰም ከወርቁ ጋር ምሳሌ ይባላል፦ ዮሐንስና ወይን አንድ ምሳሌ፤ ፍሬና ወንጌል ሌላ ምሳሌ።"),
-        text("The first pair may stand either way: ዮሐንስ ወይን or ወይን ዮሐንስ.", "እቲ ቀዳማይ ጽምዲ ብኽልቲኡ መንገዲ ክቐውም ይኽእል፦ ዮሐንስ ወይን ወይ ወይን ዮሐንስ።", "የመጀመሪያው ጥንድ በሁለቱም መንገድ ሊቆም ይችላል፦ ዮሐንስ ወይን ወይም ወይን ዮሐንስ።"),
+        text("The first pair may stand either way: ዮሐንስ ወይን or ወይን ዮሐንስ. And see: alone it was ወንጌለ; beside its wax it stands plain, ወንጌል. Lesson 10 shows why.", "እቲ ቀዳማይ ጽምዲ ብኽልቲኡ መንገዲ ክቐውም ይኽእል፦ ዮሐንስ ወይን ወይ ወይን ዮሐንስ። ርአ'ውን፦ በይኑ ከሎ ወንጌለ ነበረ፤ ኣብ ጎኒ ሰሙ ግን ወንጌል ጥራይ ኮይኑ። ምኽንያቱ ትምህርቲ ፲ ተርኢ።", "የመጀመሪያው ጥንድ በሁለቱም መንገድ ሊቆም ይችላል፦ ዮሐንስ ወይን ወይም ወይን ዮሐንስ። ይህንም ተመልከት፦ ብቻውን ሳለ ወንጌለ ነበረ፤ በሰሙ አጠገብ ግን ወንጌል ብቻ ሆነ። ምክንያቱን ትምህርት ፲ ያሳያል።"),
       ],
       questions: [
         { id: "Q1.4a", kind: "order", items: ["ዮሐንስ", "ወይን", "ፍሬ", "ወንጌል", "ፈረየ"], orders: [[0, 1, 2, 3, 4], [1, 0, 2, 3, 4]], prompt: T("Build the joined line as in the lesson: who, what, and the verb.", "ነቲ ዝተጸምበረ መስመር ከምቲ ኣብ ትምህርቲ ስርሓዮ፦ መን፣ እንታይ፣ ደሓር እቲ ግሲ።", "የተዋሐደውን መስመር እንደ ትምህርቱ ሥራው፦ ማን፣ ምን፣ ከዚያ ግሱ።"), why: T("ዮሐንስ ወይን ፍሬ ወንጌል ፈረየ. ወይን ዮሐንስ may open it just as well.", "ዮሐንስ ወይን ፍሬ ወንጌል ፈረየ። ወይን ዮሐንስ ኢልካ'ውን ክትከፍቶ ትኽእል።", "ዮሐንስ ወይን ፍሬ ወንጌል ፈረየ። ወይን ዮሐንስ ብለህም ልትከፍተው ትችላለህ።") },
@@ -162,7 +162,7 @@ export const SEM_WERQ = {
         { id: "Q1.4d", kind: "choose", prompt: T("What is a wax together with its gold called?", "ሰም ምስ ወርቁ ብሓባር እንታይ ይበሃል?", "ሰም ከወርቁ ጋር በአንድነት ምን ይባላል?"), choices: [
           yes("ምሳሌ"),
           no("ማኅደር", T("ማኅደር is the wax alone: the house. The two together are a ምሳሌ.", "ማኅደር እቲ ሰም ጥራይ እዩ፦ እቲ ቤት። ክልቲኦም ብሓባር ምሳሌ ይበሃሉ።", "ማኅደር ሰሙ ብቻ ነው፦ ቤቱ። ሁለቱ በአንድነት ምሳሌ ይባላሉ።")),
-          no("ዘርፍ", T("A ዘርፍ is an owner, as ሰማይ in መልአከ ሰማይ, the angel of heaven. A likeness is a ምሳሌ.", "ዘርፍ ዋና እቲ ነገር እዩ፣ ከም ሰማይ ኣብ መልአከ ሰማይ፣ መልኣኽ ሰማይ። ምምሳል ግን ምሳሌ ይበሃል።", "ዘርፍ ባለንብረት ነው፣ እንደ ሰማይ በመልአከ ሰማይ። መመሳሰሉ ግን ምሳሌ ይባላል።")),
+          no("ዘርፍ", T("A ዘርፍ tells whose a thing is, as ሰማይ in መልአከ ሰማይ, the angel of heaven. A likeness is a ምሳሌ.", "ዘርፍ እቲ ነገር ናይ መን ምዃኑ ይነግር፣ ከም ሰማይ ኣብ መልአከ ሰማይ፣ መልኣኽ ሰማይ። ምምሳል ግን ምሳሌ ይበሃል።", "ዘርፍ ነገሩ የማን እንደሆነ ይናገራል፣ እንደ ሰማይ በመልአከ ሰማይ። መመሳሰሉ ግን ምሳሌ ይባላል።")),
         ] },
       ],
     },
@@ -217,7 +217,7 @@ export const SEM_WERQ = {
         ] },
         { id: "Q1.6b", kind: "choose", prompt: T("And ፍሬ – ወንጌል?", "ፍሬ – ወንጌልከ?", "ፍሬ – ወንጌልስ?"), choices: [
           yes(ROLE.what, T("Bore what? Fruit, the Gospel.", "እንታይ ፈረየ? ፍረ፣ ወንጌል።", "ምን አፈራ? ፍሬን፣ ወንጌልን።")),
-          no(ROLE.who, T("The owner is the one who bore: ዮሐንስ – ወይን.", "ባለቤት እቲ ዝፈረየ እዩ፦ ዮሐንስ – ወይን።", "ባለቤቱ ያፈራው ነው፦ ዮሐንስ – ወይን።")),
+          no(ROLE.who, T("The subject is the one who bore: ዮሐንስ – ወይን.", "ባለቤት እቲ ዝፈረየ እዩ፦ ዮሐንስ – ወይን።", "ባለቤቱ ያፈራው ነው፦ ዮሐንስ – ወይን።")),
           no(T("two roles: ፍሬ has one and ወንጌል another", "ክልተ ሙያ፦ ፍሬ ናይ በይኑ፣ ወንጌል ናይ በይኑ", "ሁለት ሙያ፦ ፍሬ የራሱ፣ ወንጌል የራሱ"), T("A ምሳሌ works as one. Wax and gold take a single ሙያ together.", "ምሳሌ ከም ሓደ እዩ ዝሰርሕ። ሰምን ወርቅን ብሓባር ሓንቲ ሙያ ይወስዱ።", "ምሳሌ እንደ አንድ ይሠራል። ሰምና ወርቅ በአንድነት አንድ ሙያ ይወስዳሉ።")),
         ] },
         { id: "Q1.6c", kind: "choose", prompt: T("ፈረየ ይስባል እንጂ አይሳብም. What does that mean?", "«ፈረየ ይስባል እንጂ አይሳብም»። እንታይ ማለት እዩ?", "ፈረየ ይስባል እንጂ አይሳብም። ምን ማለት ነው?"), choices: [
@@ -254,7 +254,7 @@ export const SEM_WERQ = {
         ] },
         { id: "Q1.7d", kind: "choose", prompt: T("What is the ሙያ of ጽጌ – ተጋድሎ?", "ሙያ ናይ ጽጌ – ተጋድሎ እንታይ እዩ?", "የጽጌ – ተጋድሎ ሙያ ምንድን ነው?"), choices: [
           yes(ROLE.what, T("The same pattern as ፍሬ – ወንጌል.", "ከምቲ ናይ ፍሬ – ወንጌል።", "እንደ ፍሬ – ወንጌል ነው።")),
-          no(ROLE.who, T("The owner is the one who bloomed: ደንጐላ – ጊዮርጊስ.", "ባለቤት እቲ ዝዓምበበ እዩ፦ ደንጐላ – ጊዮርጊስ።", "ባለቤቱ ያበበው ነው፦ ደንጐላ – ጊዮርጊስ።")),
+          no(ROLE.who, T("The subject is the one who bloomed: ደንጐላ – ጊዮርጊስ.", "ባለቤት እቲ ዝዓምበበ እዩ፦ ደንጐላ – ጊዮርጊስ።", "ባለቤቱ ያበበው ነው፦ ደንጐላ – ጊዮርጊስ።")),
           no(ROLE.binds, T("That is ጸገየ.", "ንሱ ጸገየ እዩ።", "እሱ ጸገየ ነው።")),
         ] },
       ],
@@ -264,22 +264,22 @@ export const SEM_WERQ = {
       goal: T("Tell the two stories apart", "ነቶም ክልተ ታሪኻት ፈላልዮም", "ሁለቱን ታሪኮች ለይተህ ተናገር"),
       ref: "ቅኔ ቍንቍኔ 46, 48–49 (ሲራቀቅ)",
       blocks: [
-        text("To open a ቅኔ, tell the wax story whole, then the gold story whole, and never mix them. The teachers call this ማራቀቅ. Here is a real one; its first two words say: “the stew, death”.", "ንቅኔ ንምፍታሕ፣ ንታሪኽ ሰም ምሉእ ንገር፣ ደሓር ንታሪኽ ወርቅ ምሉእ፤ ፈጺምካ ኣይትሓውሶም። መምህራን ነዚ ማራቀቅ ይብልዎ። ሓደ ሓቀኛ ቅኔ እንሆ፤ ቀዳሞት ክልተ ቃላቱ፦ «ነቲ ጸብሒ፣ ሞት»።", "ቅኔን ለመፍታት የሰሙን ታሪክ በሙሉ፣ ከዚያ የወርቁን ታሪክ በሙሉ ተናገር፤ ፈጽሞ አትቀላቅላቸው። መምህራን ይህን ማራቀቅ ይሉታል። እውነተኛ ቅኔ እነሆ፤ የመጀመሪያዎቹ ሁለት ቃላት፦ «ወጥን፣ ሞትን»።"),
+        text("To open a ቅኔ, tell the wax story whole, then the gold story whole, and never mix them. The teachers call this ማራቀቅ. Here is a real one; its first two words say: “the stew, death”.", "ንቅኔ ንምፍታሕ፣ ንታሪኽ ሰም ምሉእ ንገር፣ ደሓር ንታሪኽ ወርቅ ምሉእ፤ ፈጺምካ ኣይትሓውሶም። መምህራን ነዚ ማራቀቅ ይብልዎ። ሓደ ሓቀኛ ቅኔ እንሆ፤ ቀዳሞት ክልተ ቃላቱ፦ «ነታ ጸብሒ፣ ሞት»።", "ቅኔን ለመፍታት የሰሙን ታሪክ በሙሉ፣ ከዚያ የወርቁን ታሪክ በሙሉ ተናገር፤ ፈጽሞ አትቀላቅላቸው። መምህራን ይህን ማራቀቅ ይሉታል። እውነተኛ ቅኔ እነሆ፤ የመጀመሪያዎቹ ሁለት ቃላት፦ «ወጥን፣ ሞትን»።"),
         { type: "line", words: [wax("ለፀብሕ", M.stew), gold("ሞት", M.death), { g: "መልአከ ሰማይ", tr: T("the angel of heaven", "መልኣኽ ሰማይ", "የሰማይ መልአክ") }, { g: "ኀደጋ", tr: T("left it", "ገደፋ", "ተዋት") }] },
         { type: "line", words: [wax("ፀብሕ", M.stew), gold("ሞት", M.death), { g: "እስመ ተሠርዐት", tr: T("for it is made", "ተሰሪሓ እያ እሞ", "ተሠርታለችና") }, { g: "በሥጋ", tr: T("with flesh", "ብሥጋ", "በሥጋ") }], tr: DEATH_TR },
-        text("In a fasting season someone visits a relative and is served meat stew. Seeing it, the guest says, “I do not eat meat stew in the fast,” and leaves it.", "ብወርሒ ጾም ሓደ ሰብ ንዘመዱ ክበጽሕ ከደ፤ ጸብሒ ሥጋ ቀሪቡሉ። ምስ ረኣዮ፦ «ብጾም ጸብሒ ሥጋ ኣይበልዕን» ኢሉ ገደፎ።", "አንድ ሰው በጾም ወቅት ከዘመድ ቤት ሲስተናገድ የሥጋ ወጥ ይቀርብለታል። አይቶም «በጾም ወቅት የሥጋ ወጥ አልበላም» ብሎ ይተወዋል።", { side: "sem" }),
+        text("In a fasting season someone visits a relative and is served meat stew. Seeing it, the guest says, “I do not eat meat stew in the fast,” and leaves it.", "ብወርሒ ጾም ሓደ ሰብ ንዘመዱ ክበጽሕ ከደ፤ ጸብሒ ሥጋ ቀሪባትሉ። ምስ ረኣያ፦ «ብጾም ጸብሒ ሥጋ ኣይበልዕን» ኢሉ ገደፋ።", "አንድ ሰው በጾም ወቅት ከዘመድ ቤት ሲስተናገድ የሥጋ ወጥ ይቀርብለታል። አይቶም «በጾም ወቅት የሥጋ ወጥ አልበላም» ብሎ ይተወዋል።", { side: "sem" }),
         text("An angel does not die, for he has not put on the flesh that death enters.", "መልኣኽ ኣይመውትን፤ ነቲ ሞት ዝኣትዎ ሥጋ ኣይለበሰን እሞ።", "መልአክ አይሞትም፤ ሞት የሚገባበትን ሥጋ አልለበሰምና።", { side: "werq" }),
       ],
       questions: [
         { id: "Q1.8a", kind: "choose", prompt: T("Which is the wax story of ለፀብሕ ሞት …, told whole and unmixed?", "ታሪኽ ሰም ናይ ለፀብሕ ሞት …፣ ምሉእን ዘይተሓወሰን፣ ኣየናይ እዩ?", "የለፀብሕ ሞት … የሰም ታሪክ፣ ሙሉና ያልተቀላቀለ፣ የትኛው ነው?"), choices: [
-          yes(T("In the fast, a guest leaves the meat stew.", "ብጾም፣ ሓደ ጋሻ ንጸብሒ ሥጋ ገደፎ።", "በጾም ወቅት እንግዳው የሥጋ ወጡን ተወ።")),
+          yes(T("In the fast, a guest leaves the meat stew.", "ብጾም፣ ሓደ ጋሻ ንጸብሒ ሥጋ ገደፋ።", "በጾም ወቅት እንግዳው የሥጋ ወጡን ተወ።")),
           no(T("An angel does not die, having no flesh.", "መልኣኽ ሥጋ ስለ ዘይብሉ ኣይመውትን።", "መልአክ ሥጋ ስለሌለው አይሞትም።"), T("That is the gold story.", "እዚ ታሪኽ ወርቅ እዩ።", "ይህ የወርቁ ታሪክ ነው።")),
-          no(T("In the fast, a guest leaves death.", "ብጾም፣ ሓደ ጋሻ ንሞት ገደፎ።", "በጾም ወቅት እንግዳው ሞትን ተወ።"), T("This mixes the two. Death belongs to the gold story; the guest leaves a stew.", "እዚ ንኽልቲኡ ይሕውስ። ሞት ናይ ታሪኽ ወርቅ እዩ፤ እቲ ጋሻ ዝገደፎ ጸብሒ እዩ።", "ይህ ሁለቱን ይቀላቅላል። ሞት የወርቁ ታሪክ ነው፤ እንግዳው የተወው ወጥን ነው።")),
+          no(T("In the fast, a guest leaves death.", "ብጾም፣ ሓደ ጋሻ ንሞት ገደፎ።", "በጾም ወቅት እንግዳው ሞትን ተወ።"), T("This mixes the two. Death belongs to the gold story; the guest leaves a stew.", "እዚ ንኽልቲኡ ይሕውስ። ሞት ናይ ታሪኽ ወርቅ እዩ፤ እቲ ጋሻ ዝገደፋ ጸብሒ እያ።", "ይህ ሁለቱን ይቀላቅላል። ሞት የወርቁ ታሪክ ነው፤ እንግዳው የተወው ወጥን ነው።")),
         ] },
         { id: "Q1.8b", kind: "choose", prompt: T("And the gold story?", "ታሪኽ ወርቅከ?", "የወርቁ ታሪክስ?"), choices: [
           yes(T("An angel does not die, having no flesh.", "መልኣኽ ሥጋ ስለ ዘይብሉ ኣይመውትን።", "መልአክ ሥጋ ስለሌለው አይሞትም።")),
           no(T("An angel does not eat meat stew.", "መልኣኽ ጸብሒ ሥጋ ኣይበልዕን።", "መልአክ የሥጋ ወጥ አይበላም።"), T("This mixes the two. The stew belongs to the wax story; in the gold, its place is death.", "እዚ ንኽልቲኡ ይሕውስ። ጸብሒ ናይ ታሪኽ ሰም እዩ፤ ኣብ ወርቅ ቦታኡ ሞት እዩ።", "ይህ ሁለቱን ይቀላቅላል። ወጡ የሰሙ ታሪክ ነው፤ በወርቁ ቦታው ሞት ነው።")),
-          no(T("In the fast, a guest leaves the meat stew.", "ብጾም፣ ሓደ ጋሻ ንጸብሒ ሥጋ ገደፎ።", "በጾም ወቅት እንግዳው የሥጋ ወጡን ተወ።"), T("That is the wax story.", "እዚ ታሪኽ ሰም እዩ።", "ይህ የሰሙ ታሪክ ነው።")),
+          no(T("In the fast, a guest leaves the meat stew.", "ብጾም፣ ሓደ ጋሻ ንጸብሒ ሥጋ ገደፋ።", "በጾም ወቅት እንግዳው የሥጋ ወጡን ተወ።"), T("That is the wax story.", "እዚ ታሪኽ ሰም እዩ።", "ይህ የሰሙ ታሪክ ነው።")),
         ] },
         { id: "Q1.8c", kind: "mark", prompt: T("Tap the ወርቅ in the first line.", "ኣብቲ ቀዳማይ መስመር ነቲ ወርቅ ጠውቖ።", "በመጀመሪያው መስመር ወርቁን ተጫን።"), words: [{ g: "ለፀብሕ" }, { g: "ሞት", on: true }, { g: "መልአከ ሰማይ" }, { g: "ኀደጋ" }], why: T("ፀብሕ, stew, is the house; ሞት, death, lives in it.", "ፀብሕ እቲ ቤት እዩ፤ ሞት ኣብኡ ይነብር።", "ፀብሕ፣ ወጥ፣ ቤቱ ነው፤ ሞት በውስጡ ይኖራል።") },
         { id: "Q1.8d", kind: "choose", prompt: T("One word of this ቅኔ serves both stories as it stands. Which?", "ሓደ ቃል ናይዚ ቅኔ፣ ከምዘለዎ፣ ንኽልቲኡ ታሪኽ የገልግል። ኣየናይ?", "ከዚህ ቅኔ አንድ ቃል እንዳለ ለሁለቱም ታሪኮች ያገለግላል። የትኛው?"), choices: [
@@ -303,7 +303,7 @@ export const SEM_WERQ = {
         text("Now all four on one ጉባኤ ቃና. “The son of thunder” is John the Evangelist.", "ሕጂ ኣርባዕቲኡ ኣብ ሓደ ጉባኤ ቃና። «ወልደ ነጎድጓድ» ዮሃንስ ወንጌላዊ እዩ።", "አሁን አራቱንም በአንድ ጉባኤ ቃና ላይ። «ወልደ ነጎድጓድ» ዮሐንስ ወንጌላዊ ነው።"),
         { type: "line", words: [wax("ዘማ", T("a harlot", "ኣመንዝራ", "ዘማ")), gold("መቅበርት", T("the grave", "መቓብር", "መቃብር")), { g: "ለወልደ ነጎድጓድ", tr: T("to the son of thunder", "ንወልደ ነጎድጓድ", "ወልደ ነጎድጓድን") }, { g: "ትቤሎ", tr: T("said to him", "በለቶ", "አለችው") }] },
         { type: "line", words: [{ g: "እመ ትጸልአኒ", tr: T("if you hate me", "እንተ ጸላእካኒ", "ብትጠላኝ") }, { g: "አንተ", tr: T("you", "ንስኻ", "አንተ") }, { g: "ዘያፈቅረኒ", tr: T("one who loves me", "ዘፍቅረኒ", "የሚወደኝ") }, { g: "ሀሎ", tr: T("there is", "ኣሎ", "አለ") }], tr: GRAVE_TR },
-        { type: "rows", rows: [["ዘማ – መቅበርት", T("one ምሳሌ, the owner of ትቤሎ", "ሓደ ምሳሌ፣ ባለቤት ናይ ትቤሎ", "አንድ ምሳሌ፣ የትቤሎ ባለቤት")], ["ትቤሎ", T("the verb that binds", "ማእሰርያ", "ማሰሪያ አንቀጽ")]] },
+        { type: "rows", rows: [["ዘማ – መቅበርት", T("one ምሳሌ, the subject of ትቤሎ", "ሓደ ምሳሌ፣ ባለቤት ናይ ትቤሎ", "አንድ ምሳሌ፣ የትቤሎ ባለቤት")], ["ትቤሎ", T("the verb that binds", "ማእሰርያ", "ማሰሪያ አንቀጽ")]] },
         text("A woman who goes from man to man is refused by one. “If you hate me,” she says, “there is another who loves me.”", "ካብ ሰብኣይ ናብ ሰብኣይ እትኸይድ ሰበይቲ፣ ሓደ ኣብያዋ። «ንስኻ እንተ ጸላእካኒ፣ ዘፍቅረኒ ካልእ ኣሎ» በለቶ።", "በአንድ ወንድ ያልተወሰነች ሴት የጠየቀችው ወንድ እምቢ አላት። «አንተ ብትጠላኝ የሚወደኝ ሌላ አለ» አለችው።", { side: "sem" }),
         text("The grave did not get John: he has not died, and is in the land of the living.", "መቓብር ንዮሃንስ ኣይረኸበቶን፦ ክሳዕ ሕጂ ኣይሞተን፣ ኣብ ብሔረ ሕያዋን ኣሎ።", "መቃብር ዮሐንስን አላገኘችውም፦ እስካሁን አልሞተም፤ በብሔረ ሕያዋን አለ።", { side: "werq" }),
         { type: "note", en: "Some teachers count five steps: they tell the stories apart before giving the ሙያ, and end with the message of the whole ቅኔ.", ti: "ገለ መምህራን ሓሙሽተ ስጕምቲ ይቖጽሩ፦ ቅድሚ ሙያ ነቶም ታሪኻት ይፈላልዩ፣ ኣብ መወዳእታ ድማ መልእኽቲ ናይቲ ምሉእ ቅኔ ይነግሩ።", am: "አንዳንድ መምህራን አምስት እርምጃ ይቈጥራሉ፦ ከሙያው በፊት ሰሙንና ወርቁን ይለያሉ፤ በመጨረሻም የቅኔውን ዋና መልእክት ይናገራሉ።" },
@@ -311,7 +311,7 @@ export const SEM_WERQ = {
       questions: [
         { id: "Q1.9a", kind: "order", items: ["ንባብ", "ትርጉም", "ሙያ", "ሰምና ወርቅ"], prompt: T("Put the four steps in the order of this lesson.", "ነቶም ኣርባዕተ ስጕምቲ ብተርታ ናይዚ ትምህርቲ ኣቐምጦም።", "አራቱን እርምጃዎች በዚህ ትምህርት ተርታ አስቀምጥ።"), why: T("Read, translate, give the ሙያ, then tell wax and gold apart.", "ኣንብብ፣ ተርጕም፣ ሙያ ሃብ፣ ደሓር ሰምን ወርቅን ፈላሊ።", "አንብብ፣ ተርጕም፣ ሙያ ስጥ፣ ከዚያ ሰምና ወርቁን ለይ።") },
         { id: "Q1.9b", kind: "mark", prompt: T("Tap the ወርቅ.", "ነቲ ወርቅ ጠውቖ።", "ወርቁን ተጫን።"), words: [{ g: "ዘማ" }, { g: "መቅበርት", on: true }, { g: "ለወልደ ነጎድጓድ" }, { g: "ትቤሎ" }], why: T("መቅበርት, the grave, is meant. ዘማ houses it.", "እቲ ዝተሓስበ መቅበርት፣ መቓብር፣ እዩ። ዘማ ማኅደሩ እያ።", "የታሰበው መቅበርት፣ መቃብር፣ ነው። ዘማ ማኅደሩ ናት።") },
-        { id: "Q1.9c", kind: "choose", prompt: T("“ዘማ – መቅበርት: a ምሳሌ, the owner of ትቤሎ.” Which step is this?", "«ዘማ – መቅበርት፦ ምሳሌ፣ ባለቤት ናይ ትቤሎ።» እዚ ኣየናይ ስጕምቲ እዩ?", "«ዘማ – መቅበርት፦ ምሳሌ፣ የትቤሎ ባለቤት።» ይህ የትኛው እርምጃ ነው?"), choices: [
+        { id: "Q1.9c", kind: "choose", prompt: T("“ዘማ – መቅበርት: a ምሳሌ, the subject of ትቤሎ.” Which step is this?", "«ዘማ – መቅበርት፦ ምሳሌ፣ ባለቤት ናይ ትቤሎ።» እዚ ኣየናይ ስጕምቲ እዩ?", "«ዘማ – መቅበርት፦ ምሳሌ፣ የትቤሎ ባለቤት።» ይህ የትኛው እርምጃ ነው?"), choices: [
           yes("ሙያ"),
           no("ትርጉም", T("ትርጉም says what the words mean. This says what work they do.", "ትርጉም ቃላት እንታይ ማለት ምዃኖም ይነግር። እዚ ግን እንታይ ስራሕ ከም ዝሰርሑ እዩ ዝነግር።", "ትርጉም የቃላቱን ፍቺ ይናገራል። ይህ ግን የሚሠሩትን ሥራ ነው።")),
           no("ንባብ", T("ንባብ is only reading the words aloud.", "ንባብ ነቶም ቃላት ዓው ኢልካ ምንባብ ጥራይ እዩ።", "ንባብ ቃላቱን ማንበብ ብቻ ነው።")),
@@ -326,11 +326,11 @@ export const SEM_WERQ = {
     {
       id: "Q1.10",
       goal: T("What the wax lends the gold", "ሰም ንወርቅ ዘለቅሖ", "ሰም ለወርቅ የሚያተርፍለት"),
-      ref: "ቅኔ ቍንቍኔ 39–41 · ሠረገላ 27 · (ቍጥሩ፦ አገባብ ፮፣ ቍንቍኔና ፈለገ ግስ ፭)",
+      ref: "ቅኔ ቍንቍኔ 39–41 · ፈለገ ግዕዝ 58 (የታተመ 112) · ሠረገላ 27 · (ቍጥሩ፦ አገባብ ፮፣ ቍንቍኔና ፈለገ ግስ ፭)",
       blocks: [
         text("The gold often stands as one bare word. What it lacks it borrows from its wax. You have met one loan already: the verb, አጽንዐ hidden under በልዐ. Here are three more.", "ወርቅ መብዛሕትኡ ግዜ ሓደ ጥራይ ቃል ኮይኑ ይቐውም። ዝጐደሎ ካብ ሰሙ ይልቃሕ። ሓደ ልቓሕ ድሮ ርኢኻ ኣለኻ፦ እቲ ግሲ፣ አጽንዐ ኣብ ትሕቲ በልዐ። ተወሳኺ ሰለስተ እኒሆ።", "ወርቅ ብዙ ጊዜ አንድ ባዶ ቃል ሆኖ ይቆማል። የጐደለውን ከሰሙ ይዋሳል። አንዱን አስቀድመህ አይተሃል፦ ግሱን፣ አጽንዐ ከበልዐ ሥር። ሦስት ተጨማሪ እነሆ።"),
         { type: "rows", rows: [
-          ["ጊዮርጊስ ርኁብ በልዐ ኅብስቶ ሃይማኖተ", T("An owner. ኅብስቶ is “his bread”, so ሃይማኖተ is understood as “his faith”.", "ዋና። ኅብስቶ 'እንጀራኡ' ማለት እዩ፤ ስለዚ ሃይማኖተ 'እምነቱ' ተባሂሉ ይርዳእ።", "ባለቤትን (ዝርዝር)። ኅብስቶ 'እንጀራውን' ነው፤ ስለዚህ ሃይማኖተ 'ሃይማኖቱን' ተብሎ ይተረጐማል።")],
+          ["ጊዮርጊስ ርኁብ በልዐ ኅብስቶ ሃይማኖተ", T("Whose it is. ኅብስቶ is “his bread”, so ሃይማኖተ is understood as “his faith”.", "ናይ መን ምዃኑ (ዝርዝር)። ኅብስቶ 'እንጀራኡ' ማለት እዩ፤ ስለዚ ሃይማኖተ 'እምነቱ' ተባሂሉ ይርዳእ።", "የማን መሆኑን (ዝርዝር)። ኅብስቶ 'እንጀራውን' ነው፤ ስለዚህ ሃይማኖተ 'ሃይማኖቱን' ተብሎ ይተረጐማል።")],
           ["በልዐ ኅብስተ ሃይማኖት ጥዑመ", T("A describing word. ጥዑም, tasty, suits the bread; for the faith it means ጽኑዕ, firm.", "ቅጽል። ጥዑም ንእንጀራ ይሰማማዕ፤ ንእምነት ግን ጽኑዕ ማለት ይኸውን።", "ቅጽልን። ጥዑም ለእንጀራ ይስማማል፤ ለሃይማኖት ግን ጽኑዕ የሚል ቅጽል ያተርፍለታል።")],
           ["ኅብስተ ሃይማኖት", T("An ending. ኅብስተ takes the ተ that shows it is drawn, and ሃይማኖት needs none.", "መወዳእታ። ተሳቢ ምዃኑ እተርኢ 'ተ' ኅብስተ ይወስዳ፤ ሃይማኖት ኣየድልዮን።", "መድረሻን። ተሳቢነቱን የሚያሳየውን 'ተ' ኅብስተ ይይዛል፤ ሃይማኖት አያስፈልገውም።")],
         ] },
@@ -350,7 +350,7 @@ export const SEM_WERQ = {
         { id: "Q1.10c", kind: "choose", prompt: T("በልዐ ኅብስቶ ሃይማኖተ. How is ሃይማኖተ understood?", "በልዐ ኅብስቶ ሃይማኖተ። ሃይማኖተ ብኸመይ ይርዳእ?", "በልዐ ኅብስቶ ሃይማኖተ። ሃይማኖተ እንዴት ይተረጐማል?"), choices: [
           yes(T("his faith", "እምነቱ", "ሃይማኖቱን"), T("It borrows “his” from ኅብስቶ, his bread.", "ነቲ 'ናቱ' ካብ ኅብስቶ፣ እንጀራኡ፣ ይልቃሕ።", "'የእርሱን' ከኅብስቶ፣ ከእንጀራው፣ ይዋሳል።")),
           no(T("your faith", "እምነትካ", "ሃይማኖትህን"), T("The ending of ኅብስቶ says “his”, not “your”.", "መወዳእታ ናይ ኅብስቶ 'ናቱ' እዩ ዝብል፣ 'ናትካ' ኣይኮነን።", "የኅብስቶ መድረሻ 'የእርሱ' ነው የሚለው እንጂ 'የአንተ' አይደለም።")),
-          no(T("nobody's faith in particular", "ናይ ዝኾነ ሰብ ዘይኮነት እምነት", "የማንም ያልሆነ ሃይማኖት"), T("The word alone shows no owner, but its wax does, and the gold borrows it.", "እቲ ቃል በይኑ ዋና ኣየርእን፤ ሰሙ ግን የርኢ፣ ወርቅ ድማ ይልቃሖ።", "ቃሉ ብቻውን ባለቤት አያሳይም፤ ሰሙ ግን ያሳያል፤ ወርቁም ይዋሰዋል።")),
+          no(T("nobody's faith in particular", "ናይ ዝኾነ ሰብ ዘይኮነት እምነት", "የማንም ያልሆነ ሃይማኖት"), T("The word alone does not say whose, but its wax does, and the gold borrows it.", "እቲ ቃል በይኑ ናይ መን ምዃኑ ኣይነግርን፤ ሰሙ ግን የርኢ፣ ወርቅ ድማ ይልቃሖ።", "ቃሉ ብቻውን የማን እንደሆነ አያሳይም፤ ሰሙ ግን ያሳያል፤ ወርቁም ይዋሰዋል።")),
         ] },
         { id: "Q1.10d", kind: "match", prompt: T("በልዐ ኅብስተ ሃይማኖት ጥዑመ. What does each wax word stand for?", "በልዐ ኅብስተ ሃይማኖት ጥዑመ። ነፍሲ ወከፍ ቃል ሰም ንምንታይ ይውክል?", "በልዐ ኅብስተ ሃይማኖት ጥዑመ። እያንዳንዱ የሰም ቃል ለምን ይቆማል?"), pairs: [["በልዐ", "አጽንዐ"], ["ኅብስት", "ሃይማኖት"], ["ጥዑም", "ጽኑዕ"]], why: T("He ate tasty bread: he held a firm faith.", "ጥዑም እንጀራ በልዐ፦ ጽኑዕ እምነት ሓዘ።", "ጥዑም እንጀራ በላ፦ ጽኑዕ ሃይማኖትን አጸና።") },
       ],
@@ -363,7 +363,7 @@ export const SEM_WERQ = {
         text("Everything so far, on a line we made for practice. First the two plain sentences.", "ክሳዕ ሕጂ ዝተማሃርካዮ ኩሉ፣ ኣብ ንልምምድ ዝሰራሕናዮ መስመር። ቅድም እቶም ክልተ ንጹር ሓረጋት።", "እስካሁን የተማርኸው ሁሉ፣ ለልምምድ በሠራነው መስመር ላይ። መጀመሪያ ሁለቱ ግልጽ ዐረፍተ ነገሮች።", ours),
         { type: "rows", rows: [["ጳውሎስ ሃይማኖተ መሀረ", T("gold: Paul taught the faith", "ወርቅ፦ ጳውሎስ እምነት መሃረ", "ወርቅ፦ ጳውሎስ ሃይማኖትን አስተማረ")], ["ነዳቂ ቤተ ሐነጸ", T("wax: a mason built a house", "ሰም፦ ነዳቓይ ቤት ሃነጸ", "ሰም፦ ግንበኛ ቤትን ሠራ")]] },
         { type: "line", words: [gold("ጳውሎስ", T("Paul", "ጳውሎስ", "ጳውሎስ")), wax("ነዳቂ", T("a mason", "ነዳቓይ", "ግንበኛ")), wax("ቤተ", T("a house", "ቤት", "ቤትን")), gold("ሃይማኖት", M.faith), wax("ሐነጸ", T("built", "ሃነጸ", "ሠራ"))], tr: T("Paul, the mason, built the faith as a house.", "ጳውሎስ፣ እቲ ነዳቓይ፣ ንእምነት ከም ቤት ሃነጻ።", "ጳውሎስ፣ ግንበኛው፣ ሃይማኖትን እንደ ቤት ሠራ።") },
-        text("The places are always the same: gold who · wax who · wax what · gold what · wax verb. The wax “what” takes the ending (ቤተ); the gold after it stays plain (ሃይማኖት).", "እቶም ቦታታት ኩሉ ግዜ ሓደ እዮም፦ ወርቅ መን · ሰም መን · ሰም እንታይ · ወርቅ እንታይ · ግሲ ሰም። እቲ 'እንታይ' ናይ ሰም ነታ መወዳእታ ይወስድ (ቤተ)፤ እቲ ድሕሪኡ ዝመጽእ ወርቅ ከምዘለዎ ይተርፍ (ሃይማኖት)።", "ቦታዎቹ ሁልጊዜ አንድ ናቸው፦ ወርቅ ማን · ሰም ማን · ሰም ምን · ወርቅ ምን · የሰም ግስ። የሰሙ 'ምን' መድረሻውን ይይዛል (ቤተ)፤ ከእርሱ በኋላ ያለው ወርቅ እንዳለ ይቀራል (ሃይማኖት)።"),
+        text("Use this order for your first line: gold who · wax who · wax what · gold what · wax verb. The wax “what” takes the ending (ቤተ); the gold after it stays plain (ሃይማኖት). Words like ፍሬ and ጽጌ look the same with or without the ending. Later you may turn the first pair round.", "ንቀዳማይ መስመርካ በዚ ተርታ ተጠቐም፦ ወርቅ መን · ሰም መን · ሰም እንታይ · ወርቅ እንታይ · ግሲ ሰም። እቲ 'እንታይ' ናይ ሰም ነታ መወዳእታ ይወስድ (ቤተ)፤ እቲ ድሕሪኡ ዝመጽእ ወርቅ ከምዘለዎ ይተርፍ (ሃይማኖት)። ከም ፍሬን ጽጌን ዝኣመሰሉ ቃላት ኣይልወጡን። ደሓር ነቲ ቀዳማይ ጽምዲ ክትገላብጦ ትኽእል።", "ለመጀመሪያ መስመርህ በዚህ ተርታ ተጠቀም፦ ወርቅ ማን · ሰም ማን · ሰም ምን · ወርቅ ምን · የሰም ግስ። የሰሙ 'ምን' መድረሻውን ይይዛል (ቤተ)፤ ከእርሱ በኋላ ያለው ወርቅ እንዳለ ይቀራል (ሃይማኖት)። እንደ ፍሬና ጽጌ ያሉ ቃላት አይለወጡም። በኋላ የመጀመሪያውን ጥንድ ልታገላብጠው ትችላለህ።"),
         text("No idea yet? Take a saint you love and one thing they did. Then look around you: a shepherd with his sheep, a lamp in a room, rain on dry ground.", "ሓሳብ የብልካን? ሓደ እትፈትዎ ቅዱስን ሓደ ዝገበሮ ነገርን ውሰድ። ደሓር ኣብ ዙርያኻ ጠምት፦ ጓሳ ምስ ኣባጊዑ፣ መብራህቲ ኣብ ክፍሊ፣ ዝናብ ኣብ ንቑጽ መሬት።", "ሐሳብ የለህም? የምትወደውን አንድ ቅዱስና ያደረገውን አንድ ነገር ያዝ። ከዚያ ዙሪያህን ተመልከት፦ እረኛ ከበጎቹ ጋር፣ መብራት በክፍል ውስጥ፣ ዝናብ በደረቅ መሬት ላይ።", ours),
       ],
       questions: [

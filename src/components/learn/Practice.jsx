@@ -249,7 +249,7 @@ function Make({ q, onDone }) {
           <Button onPress={() => { saveMade(q.id, Object.fromEntries(MAKE_FIELDS.map((f) => [f, fields[f].trim()]))); onDone(true); }}>{t("learn.make.keep")}</Button>
         </>
       ) : null}
-      <Button variant="secondary" onPress={() => onDone(true)}>{t("learn.make.later")}</Button>
+      <Button variant="secondary" onPress={() => onDone(true, true)}>{t("learn.make.later")}</Button>
     </>
   );
 }
@@ -263,15 +263,17 @@ export function Practice({ lesson, form, onFinish }) {
   const [queue, setQueue] = useState(() => buildPractice(lesson, form));
   const [turn, setTurn] = useState(0);
   const [missed, setMissed] = useState(() => new Set());
+  const [later, setLater] = useState(false); // the learner's own line was put off: the lesson stays open
   const q = queue[0];
   const again = missed.has(q?.id);
-  const done = (right) => {
+  const done = (right, putOff = false) => {
     const miss = right ? missed : new Set(missed).add(q.id);
     const rest = afterAnswer(queue, right, again);
     setMissed(miss);
     setQueue(rest);
     setTurn(turn + 1);
-    if (!rest.length) onFinish(miss.size);
+    if (putOff) setLater(true);
+    if (!rest.length) onFinish(miss.size, later || putOff);
   };
   if (!q) return null;
   const Question = KINDS[q.kind] || Choose;

@@ -52,6 +52,7 @@ export const LEARN = {
   "learn.make.honest": { en: "The app has only put your words in order. It has not checked the spelling or the grammar, or judged the ቅኔ.", ti: "እዚ ኣፕ ንቃላትካ ኣብ ቦታኦም ጥራይ እዩ ኣቐሚጥዎም። ኣጸሓሕፋን ሰዋስውን ኣይመርመረን፣ ነቲ ቅኔ'ውን ኣይፈረደን።", am: "ይህ መተግበሪያ ቃላትህን በቦታቸው ብቻ ነው ያስቀመጠው። አጻጻፉንና ሰዋስዉን አልመረመረም፤ ቅኔውንም አልፈረደም።" },
   "learn.make.keep": { en: "Keep my line", ti: "መስመረይ ዓቅብ", am: "መስመሬን አስቀምጥ" },
   "learn.make.later": { en: "I will make one later", ti: "ደሓር ክሰርሕ እየ", am: "በኋላ እሠራለሁ" },
+  "learn.make.waiting": { en: "The practice is done. This lesson stays open until you make your line; come back when you have an idea.", ti: "እቲ ልምምድ ተወዲኡ። መስመርካ ክሳብ እትሰርሕ እዚ ትምህርቲ ክፉት ይጸንሕ፤ ሓሳብ ምስ መጸካ ተመለስ።", am: "ልምምዱ አልቋል። መስመርህን እስክትሠራ ድረስ ይህ ትምህርት ክፍት ሆኖ ይቆያል፤ ሐሳብ ሲመጣልህ ተመለስ።" },
   "learn.cell": { en: "{part}: how many ቀለም may a {reading} have?", ti: "{part}፦ {reading} ክንደይ ቀለም ክህልዎ ይኽእል?", am: "{part}፦ {reading} ስንት ቀለም ሊኖረው ይችላል?" },
   "learn.cellAfter": { en: "{part}, after {after}: how many ቀለም may a {reading} have?", ti: "{part} ድሕሪ {after}፦ {reading} ክንደይ ቀለም ክህልዎ ይኽእል?", am: "{part} ከ{after} በኋላ፦ {reading} ስንት ቀለም ሊኖረው ይችላል?" },
   "learn.fromForm": { en: "Learn this measure by heart: 6 short lessons", ti: "ነዚ ልክ ብቃልካ ተማሃሮ፦ ፮ ሓጸርቲ ትምህርትታት", am: "ይህን ልክ በቃልህ ተማር፦ ፮ አጫጭር ትምህርቶች" },
