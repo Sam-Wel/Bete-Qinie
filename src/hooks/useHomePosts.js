@@ -12,7 +12,7 @@ const HISTORY_DAYS = 100; // a little more than the longest days chart (84)
 //    listed; the one picked is then fetched whole.
 // { ownPosts: null when signed out, fathers: post | null, loading }
 export function useHomePosts(userId, now) {
-  const [state, setState] = useState({ ownPosts: null, ids: null, loading: true });
+  const [state, setState] = useState({ ownPosts: null, ownReadFor: null, ids: null, loading: true });
   const [father, setFather] = useState({ id: null, post: null });
 
   useEffect(() => {
@@ -28,6 +28,7 @@ export function useHomePosts(userId, now) {
       if (!live) return;
       setState({
         ownPosts: userId ? (own.error ? [] : own.data || []) : null,
+        ownReadFor: userId && !own.error ? userId : null,
         ids: pub.error ? [] : (pub.data || []).filter((p) => p.is_published !== false),
         loading: false,
       });
@@ -56,5 +57,5 @@ export function useHomePosts(userId, now) {
     };
   }, [pickId]);
 
-  return { ownPosts: state.ownPosts, fathers: father.id === pickId ? father.post : null, loading: state.loading };
+  return { ownPosts: state.ownPosts, ownRead: Boolean(userId) && state.ownReadFor === userId, fathers: father.id === pickId ? father.post : null, loading: state.loading };
 }

@@ -78,6 +78,12 @@ export const HOME = {
   "home.qine.signedOutNote": { en: "sign in to keep it", ti: "ንምዕቃብ እተዉ", am: "ለማስቀመጥ ይግቡ" },
   "home.qine.a11y": { en: "ቅኔ: {state}", ti: "ቅኔ፦ {state}", am: "ቅኔ፦ {state}" },
 
+  "home.road.title": { en: "Start here", ti: "ካብዚ ጀምሩ", am: "ከዚህ ይጀምሩ" },
+  "home.road.a11y": { en: "Step {n} of {total}", ti: "ስጉምቲ {n} ካብ {total}", am: "ደረጃ {n} ከ{total}" },
+  "home.road.blocks": { en: "The building blocks of ቅኔ", ti: "መሰረታት ቅኔ", am: "የቅኔ መሠረቶች" },
+  "home.road.gubae": { en: "The first form of ቅኔ", ti: "ቀዳማይ ቤት ቅኔ", am: "የመጀመሪያው የቅኔ ቤት" },
+  "home.road.poem": { en: "Its model verse", ti: "ኣብነት ቅኔኡ", am: "የዚሁ ምሳሌ ቅኔ" },
+  "home.road.meaqeni": { en: "Measure it yourself", ti: "ባዕልኹም ለክዑ", am: "ራስዎ ይለኩ" },
   "home.continue": { en: "Continue where you left off", ti: "ዝገደፍኩምዎ ቀጽሉ", am: "ያቆሙበትን ይቀጥሉ" },
   "home.continue.lesson": { en: "አገባብ · Lesson {n} of {total}", ti: "አገባብ · ትምህርቲ {n} ካብ {total}", am: "አገባብ · ትምህርት {n} ከ{total}" },
   "home.resume": { en: "Resume", ti: "ቀጽሉ", am: "ይቀጥሉ" },

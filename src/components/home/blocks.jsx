@@ -57,10 +57,38 @@ export function TodayBlock({ d }) {
 }
 
 // ---- Continue where you left off: the next አገባብ lesson ----
+// "Start here": someone new follows ten existing things, one card, one dot each
+function RoadCard({ d }) {
+  const t = useT();
+  const { step, n, done } = d.road;
+  const { lang } = d;
+  const lesson = step.lesson ? d.lessons.find((l) => l.id === step.lesson) : null;
+  const title = lesson?.title || step.title;
+  const line = lesson ? lesson.name?.[lang] || lesson.name?.en : t(`home.road.${step.id}`);
+  return (
+    <Block label={t("home.road.title")}>
+      <Eyebrow>{t("home.road.title")}</Eyebrow>
+      <View style={styles.row}>
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <Text style={styles.lessonTitle} numberOfLines={2}>{title}</Text>
+          {line && line !== title ? <Text style={styles.small} numberOfLines={2}>{line}</Text> : null}
+        </View>
+        <SolidButton onPress={() => router.navigate(step.href)}>{n > 1 ? t("home.resume") : t("home.begin")}</SolidButton>
+      </View>
+      <View style={styles.dots} accessible accessibilityLabel={t("home.road.a11y", { n: num(n, lang), total: num(done.length, lang) })}>
+        {done.map((isDone, i) => (
+          <View key={i} style={[styles.dot, isDone && styles.dotDone, i === n - 1 && styles.dotNow]} />
+        ))}
+      </View>
+    </Block>
+  );
+}
+
 export function ContinueBlock({ d }) {
   const t = useT();
   const { lang } = d;
   const lesson = d.next;
+  if (d.road) return <RoadCard d={d} />;
   if (!lesson) {
     return (
       <Block label={t("home.continue")}>
@@ -428,6 +456,10 @@ const styles = StyleSheet.create({
   ringCell: { flex: 1, alignItems: "center", gap: 2, minWidth: 0 },
   ringTop: { fontFamily: fontFamily.ethiopicBold, fontSize: 14, lineHeight: 20, color: colors.textPrimary, textAlign: "center" },
   ringNote: { fontFamily: fontFamily.ethiopicRegular, fontSize: 11, lineHeight: 16, color: colors.textMuted, textAlign: "center" },
+  dots: { flexDirection: "row", gap: 8 },
+  dot: { width: 10, height: 10, borderRadius: 5, borderWidth: 1.5, borderColor: colors.border },
+  dotDone: { backgroundColor: colors.primaryDark, borderColor: colors.primaryDark },
+  dotNow: { borderColor: colors.primary, borderWidth: 3 },
   numTile: { width: 46, height: 46, borderRadius: radii.lg, backgroundColor: colors.primaryLight, alignItems: "center", justifyContent: "center" },
   numTileText: { fontFamily: fontFamily.ethiopicBold, fontSize: 22, color: colors.rubric },
   lessonTitle: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, lineHeight: 26, color: colors.textPrimary },

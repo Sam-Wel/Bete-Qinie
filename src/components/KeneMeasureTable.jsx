@@ -1,9 +1,12 @@
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { colors, fontFamily, radii, spacing } from "../theme";
+import { useT } from "../hooks/useAppLanguage";
+import { useWindowDimensions } from "../hooks/useWindowDimensions";
 
 const CELL_MIN_WIDTH = 700;
 
 function Cell({ children, flex = 1, bold, header, last, style }) {
+  const small = useWindowDimensions().width < CELL_MIN_WIDTH + 40;
   return (
     <View
       style={[
@@ -14,19 +17,20 @@ function Cell({ children, flex = 1, bold, header, last, style }) {
         style,
       ]}
     >
-      <Text style={[styles.cellText, bold && styles.cellTextBold, header && styles.cellTextHeader]}>{children}</Text>
+      <Text style={[styles.cellText, small && styles.cellTextSmall, bold && styles.cellTextBold, header && styles.cellTextHeader]}>{children}</Text>
     </View>
   );
 }
 
 function SubHeaderRow({ last }) {
+  const t = useT();
   return (
     <View style={[styles.row, !last && styles.rowBorderBottom]}>
-      <Cell flex={1}>ወዳቂ</Cell>
-      <Cell flex={1}>ተጣይ</Cell>
-      <Cell flex={1}>ተነሽ</Cell>
+      <Cell flex={1}>{t("nibab.wedaqi")}</Cell>
+      <Cell flex={1}>{t("nibab.tetay")}</Cell>
+      <Cell flex={1}>{t("nibab.tenesh")}</Cell>
       <Cell flex={1} last>
-        ስያፍ
+        {t("nibab.seyaf")}
       </Cell>
     </View>
   );
@@ -46,7 +50,24 @@ function QuadRow({ values, borderBottom }) {
   );
 }
 
-export function KeneMeasureTable({ title, rowGroupLabel, receivingLabel, houseLabel, mewqeHeaderLabel, rows }) {
+// Wide enough, the two halves stand side by side as printed; on a phone they are stacked, so
+// no column is cut off.
+export function KeneMeasureTable(props) {
+  const narrow = useWindowDimensions().width < CELL_MIN_WIDTH + 40;
+  const { rows } = props;
+  if (!narrow || !rows.some((row) => row.medeb) || !rows.some((row) => row.mewqe)) return <Sheet {...props} narrow={narrow} />;
+  const medeb = rows.filter((row) => row.medeb).map((row) => ({ ...row, mewqe: "", bet: [] }));
+  const mewqe = rows.filter((row) => row.mewqe).map((row) => ({ ...row, medeb: "" }));
+  return (
+    <View>
+      <Sheet {...props} rows={medeb} narrow />
+      <Sheet {...props} title={null} rows={mewqe} narrow />
+    </View>
+  );
+}
+
+function Sheet({ title, rowGroupLabel, receivingLabel, houseLabel, mewqeHeaderLabel, rows, narrow }) {
+  const t = useT();
   // A table with one side only (ልውጥ ሚ በዝሑ has no መደብ, ዋዜማ መክፈቻ no መውቀዒ ቤት) drops the
   // other side's columns rather than printing them empty.
   const hasMedeb = rows.some((row) => row.medeb);
@@ -61,26 +82,26 @@ export function KeneMeasureTable({ title, rowGroupLabel, receivingLabel, houseLa
         style={{ width: "100%" }}
         contentContainerStyle={styles.scrollContent}
       >
-        <View style={[styles.table, { minWidth: hasMedeb && hasMewqe ? CELL_MIN_WIDTH : CELL_MIN_WIDTH / 2 }]}>
+        <View style={[styles.table, narrow ? styles.tableNarrow : { minWidth: hasMedeb && hasMewqe ? CELL_MIN_WIDTH : CELL_MIN_WIDTH / 2 }]}>
           {/* Header row A */}
           <View style={[styles.row, styles.rowBorderBottom]}>
             {hasMedeb ? (
               <>
                 <Cell flex={1.3} header bold>
-                  መደብ
+                  {t("part.lead")}
                 </Cell>
                 <Cell flex={4} header bold last={!hasMewqe}>
-                  ተቀባሊ መደብ
+                  {t("part.leadReply")}
                 </Cell>
               </>
             ) : null}
             {hasMewqe ? (
               <>
                 <Cell flex={1.3} header bold>
-                  {"መውቀዒ ቤት"}
+                  {t("part.rhyme")}
                 </Cell>
                 <Cell flex={4} header bold last>
-                  ቤት
+                  {t("part.rhymeReply")}
                 </Cell>
               </>
             ) : null}
@@ -204,6 +225,8 @@ const styles = StyleSheet.create({
     color: colors.textPrimary,
     textAlign: "center",
   },
+  cellTextSmall: { fontSize: 12 },
+  tableNarrow: { width: "100%" },
   cellTextBold: {
     fontFamily: fontFamily.ethiopicBold,
   },

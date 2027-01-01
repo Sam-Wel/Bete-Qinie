@@ -2,6 +2,7 @@
 // terms and its labels stay as printed; these are the page's own words around them.
 export const AGEBAB = {
   "nav.agebab": { en: "Grammar", ti: "ሰዋስው", am: "ሰዋስው" },
+  "agebab.intro.plain": { en: "The rules of ቅኔ grammar, one lesson at a time. Each lesson explains a rule and reads its examples word by word.", ti: "ሕግታት ሰዋስው ቅኔ፣ ሓደ ትምህርቲ በብሓደ። ነፍሲ ወከፍ ትምህርቲ ሓደ ሕጊ ይገልጽ፤ ኣብነታቱ ድማ ቃል ብቃል የንብብ።", am: "የቅኔ ሰዋስው ሕጎች፣ አንድ ትምህርት በአንድ። እያንዳንዱ ትምህርት አንድ ሕግ ያብራራል፤ ምሳሌዎቹንም ቃል በቃል ያነባል።" },
   "agebab.intro": {
     en: "The rules of ቅኔ grammar as the book ቅኔ አገባብ ና ተገብሮ ና ገቢር teaches them, in its own order. Each lesson quotes the book, explains it, and reads its examples word by word.",
     ti: "ሕግታት ሰዋስው ቅኔ፣ ከምቲ መጽሓፍ ቅኔ አገባብ ና ተገብሮ ና ገቢር ዝምህሮ፣ ብናይ ባዕሉ ስርዓት። ነፍሲ ወከፍ ትምህርቲ ነቲ መጽሓፍ ይጠቅስ፣ ይገልጾ፣ ኣብነታቱ ድማ ቃል ብቓል የንብብ።",
@@ -19,11 +20,7 @@ export const AGEBAB = {
   "agebab.src.goha-tsibah": { en: "ጎሐ ጽባሕ ዘቅኔ", ti: "ጎሐ ጽባሕ ዘቅኔ", am: "ጎሐ ጽባሕ ዘቅኔ" },
   "agebab.src.qine-qunqune": { en: "ቅኔ ቍንቍኔ", ti: "ቅኔ ቍንቍኔ", am: "ቅኔ ቍንቍኔ" },
   "agebab.showLabels": { en: "Labels", ti: "ምልክታት", am: "ምልክቶች" },
-  "agebab.labelsHint": {
-    en: "The small red words are the book's labels: each word's role. Turn them off to test yourself; tap a word to see its role.",
-    ti: "እተን ንኣሽቱ ቀያሕ ቃላት ምልክታት ናይቲ መጽሓፍ እየን፤ ተራ ነፍሲ ወከፍ ቃል። ንርእስኹም ንምፍታን ኣጥፍእወን፤ ተራ ሓደ ቃል ንምርኣይ ጠውቕዎ።",
-    am: "ትናንሾቹ ቀይ ቃላት የመጽሐፉ ምልክቶች ናቸው፤ የእያንዳንዱ ቃል ሚና። ራስዎን ለመፈተን ያጥፏቸው፤ የቃልን ሚና ለማየት ቃሉን ይንኩ።",
-  },
+  "agebab.labelsHint": { en: "The small red words are labels: each word's role. Turn them off to test yourself; tap a word to see its role.", ti: "እተን ንኣሽቱ ቀያሕ ቃላት ምልክታት እየን፤ ተራ ነፍሲ ወከፍ ቃል። ንርእስኹም ንምፍታን ኣጥፍእወን፤ ተራ ሓደ ቃል ንምርኣይ ጠውቕዎ።", am: "ትናንሽ ቀይ ቃላት ምልክቶች ናቸው፤ የእያንዳንዱ ቃል ሚና። ራስዎን ለመፈተን ያጥፏቸው፤ የአንድን ቃል ሚና ለማየት ቃሉን ይንኩ።" },
   // the quiz after a lesson, and the mistakes to review
   "agebab.tab.mistakes": { en: "Mistakes", ti: "ጌጋታት", am: "ስህተቶች" },
   "agebab.quiz.start": { en: "Test yourself", ti: "ንርእስኹም ፈትኑ", am: "ራስዎን ይፈትኑ" },

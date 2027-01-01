@@ -240,9 +240,9 @@ export const HELP_TEXT = {
     am: ["ከላይ ዕለቱ ቤተ ክርስቲያን እንደምትጠብቀው፤ የጌታ በዓል፣ ጾሙ እና የማን ዓመታዊ በዓል እንደሆነ፣ በባሕረ ሐሳብ የተቈጠረ።", "ከዚያ ዛሬ የሚታሰቡ፤ ለእያንዳንዳቸው ለቅኔ የሚነገረውና የሚነጻጸሩበት፣ ሙሉ ታሪካቸው በአንድ ንክኪ።", "ከዚያ ከሰምና ወርቅ የዕለቱ የወርቅ ቃላት ይከተላሉ፤ በጾምና በዐቢይ ጾም የወቅቱም። ቀን ለመቀየር ‹ › ይጠቀሙ።"],
   }),
   ...guide("agebab", { en: "አገባብ · Grammar", ti: "አገባብ · ሰዋስው", am: "አገባብ · ሰዋስው" }, {
-    en: ["Lessons from the book ቅኔ አገባብ ና ተገብሮ ና ገቢር, in the book's order. Each quotes the book, explains the rule, and reads the examples word by word.", "The small red words over an example are the book's labels: each word's role. Turn Labels off to test yourself, and tap any word to see what its label means.", "Terms and labels lists every name the book uses, with what it means."],
-    ti: ["ትምህርትታት ካብ መጽሓፍ ቅኔ አገባብ ና ተገብሮ ና ገቢር፣ ብስርዓት ናይቲ መጽሓፍ። ነፍሲ ወከፍ ነቲ መጽሓፍ ይጠቅስ፣ ነቲ ሕጊ ይገልጽ፣ ኣብነታቱ ድማ ቃል ብቓል የንብብ።", "እተን ኣብ ልዕሊ ኣብነት ዘለዋ ንኣሽቱ ቀያሕ ቃላት ምልክታት ናይቲ መጽሓፍ እየን፤ ተራ ነፍሲ ወከፍ ቃል። ንርእስኹም ንምፍታን ምልክታት ኣጥፍኡ፣ ትርጉም ምልክት ሓደ ቃል ንምርኣይ ድማ ጠውቕዎ።", "ቃላትን ምልክታትን ኩሉ እቲ መጽሓፍ ዝጥቀመሉ ስም ምስ ትርጉሙ ይዝርዝር።"],
-    am: ["ቅኔ አገባብ ና ተገብሮ ና ገቢር ከሚለው መጽሐፍ የተወሰዱ ትምህርቶች፣ በመጽሐፉ ቅደም ተከተል። እያንዳንዱ መጽሐፉን ይጠቅሳል፣ ሕጉን ያብራራል፣ ምሳሌዎቹንም ቃል በቃል ያነብባል።", "በምሳሌው ላይ ያሉት ትናንሽ ቀይ ቃላት የመጽሐፉ ምልክቶች ናቸው፤ የእያንዳንዱ ቃል ሚና። ራስዎን ለመፈተን ምልክቶችን ያጥፉ፣ የአንድን ቃል ምልክት ትርጉም ለማየት ደግሞ ቃሉን ይንኩ።", "ቃላትና ምልክቶች መጽሐፉ የሚጠቀምበትን እያንዳንዱን ስም ከትርጉሙ ጋር ይዘረዝራል።"],
+    en: ["The rules of ቅኔ grammar, one lesson at a time. Each explains a rule and reads its examples word by word.", "The small red words over an example are labels: each word's role. Turn Labels off to test yourself, and tap any word to see what its label means.", "Terms and labels lists every name used, with what it means."],
+    ti: ["ሕግታት ሰዋስው ቅኔ፣ ሓደ ትምህርቲ በብሓደ። ነፍሲ ወከፍ ሓደ ሕጊ ይገልጽ፤ ኣብነታቱ ድማ ቃል ብቓል የንብብ።", "እተን ኣብ ልዕሊ ኣብነት ዘለዋ ንኣሽቱ ቀያሕ ቃላት ምልክታት እየን፤ ተራ ነፍሲ ወከፍ ቃል። ንርእስኹም ንምፍታን ምልክታት ኣጥፍኡ፣ ትርጉም ምልክት ሓደ ቃል ንምርኣይ ድማ ጠውቕዎ።", "ቃላትን ምልክታትን ኩሉ ዝጥቀመሉ ስም ምስ ትርጉሙ ይዝርዝር።"],
+    am: ["የቅኔ ሰዋስው ሕጎች፣ አንድ ትምህርት በአንድ። እያንዳንዱ አንድ ሕግ ያብራራል፤ ምሳሌዎቹንም ቃል በቃል ያነብባል።", "በምሳሌው ላይ ያሉት ትናንሽ ቀይ ቃላት ምልክቶች ናቸው፤ የእያንዳንዱ ቃል ሚና። ራስዎን ለመፈተን ምልክቶችን ያጥፉ፣ የአንድን ቃል ምልክት ትርጉም ለማየት ደግሞ ቃሉን ይንኩ።", "ቃላትና ምልክቶች የሚለው ክፍል እያንዳንዱን ስም ከትርጉሙ ጋር ይዘረዝራል።"],
   }),
   ...guide("bet", { en: "የቅኔ ቤቶች · ቅኔ forms", ti: "ቤታት ቅኔ", am: "የቅኔ ቤቶች" }, {
     en: ["How each kind of ቅኔ is built. Start with the three building blocks and the four readings.", "Open a form to see how many letters each part takes, then tap a word in the examples to see the rule it meets."],

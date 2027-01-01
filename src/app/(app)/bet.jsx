@@ -5,6 +5,13 @@ import { Card, Icon, ScreenContainer } from "../../components/ui";
 import BET from "../../data/bet.json";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { useAuth } from "../../context/AuthContext";
+import { BookRef, usePlainRefs, useShowRefs } from "../../components/BookRef";
+import { otherLang } from "../../components/PartsKey";
+import { translate } from "../../i18n";
+import { PART_KEYS, BASIC_PARTS, nibabKey } from "../../lib/partNames";
+import { useMounted } from "../../hooks/useMounted";
+import { useElderPoems } from "../../hooks/useElderPoems";
+import { poemForExample } from "../../lib/poems";
 import { blocksFor, readingOf, ruleFor, typeById, typesUsingBlock } from "../../lib/bet";
 import { toGeez } from "../../lib/geezNumerals";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
@@ -55,15 +62,19 @@ function LastLetter({ text, style, mark }) {
   );
 }
 
+// a part or reading as the learner's language names it (the same table as መዐቀኒ)
+const partName = (t, name) => (PART_KEYS[name] ? t(`part.${PART_KEYS[name]}`) : name);
+const readingName = (t, id) => (readingOf(id) ? t(nibabKey(id)) : id);
+
 const goType = (id) => router.setParams({ t: id });
 const goIndex = () => router.setParams({ t: undefined });
 
 function ReadingChip({ id, extra }) {
-  const r = readingOf(id);
+  const t = useT();
   const c = colorOf(id);
   return (
     <View style={[styles.chip, { borderColor: c }]}>
-      <Text style={[styles.chipText, { color: c }]}>{r ? r.name : id}{extra ? ` · ${extra}` : ""}</Text>
+      <Text style={[styles.chipText, { color: c }]}>{readingName(t, id)}{extra ? ` · ${extra}` : ""}</Text>
     </View>
   );
 }
@@ -110,6 +121,7 @@ function ReviewList({ items, titleKey }) {
 
 function Index() {
   const t = useT();
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   return (
     <>
@@ -128,11 +140,11 @@ function Index() {
                 <Text style={styles.cardTitle}>{b.name}</Text>
                 {ready ? <Icon name="chevron-forward" size={18} color={colors.textSecondary} /> : null}
               </View>
-              <Text style={styles.body}>{pick(b.what, lang)}</Text>
+              <Text style={styles.body}>{plain(pick(b.what, lang))}</Text>
               <View style={styles.wrap}>
                 {b.parts.map((p) => (
                   <View key={p} style={styles.partChip}>
-                    <Text style={styles.partChipText}>{p}</Text>
+                    <Text style={styles.partChipText}>{partName(t, p)}</Text>
                   </View>
                 ))}
               </View>
@@ -147,7 +159,7 @@ function Index() {
         {BET.readings.map((r) => (
           <Card key={r.id} style={styles.readingCard}>
             <ReadingChip id={r.id} />
-            <Text style={styles.body}>{pick(r.what, lang)}</Text>
+            <Text style={styles.body}>{plain(pick(r.what, lang))}</Text>
             <Text style={styles.examples}>{r.ex.join(" · ")}</Text>
           </Card>
         ))}
@@ -174,7 +186,7 @@ function Index() {
                     {ty.zema ? <Fact>{t("bet.zema", { z: ty.zema })}</Fact> : null}
                     <Fact>{t(ty.harag ? "bet.harag.yes" : "bet.harag.no")}</Fact>
                   </View>
-                  <Text style={styles.gloss}>{pick(ty.summary, lang)}</Text>
+                  <Text style={styles.gloss}>{plain(pick(ty.summary, lang))}</Text>
                 </>
               ) : (
                 <Text style={styles.gloss}>{t("bet.coming")}</Text>
@@ -185,7 +197,9 @@ function Index() {
           </Fragment>
         ))}
       </View>
-      <Text style={styles.sources}>{t("bet.source", { pages: pagesLabel([...BET.readings.map((r) => r.page), ...BET.blocks.map((b) => b.page)], lang) })}</Text>
+      <BookRef>
+        <Text style={styles.sources}>{t("bet.source", { pages: pagesLabel([...BET.readings.map((r) => r.page), ...BET.blocks.map((b) => b.page)], lang) })}</Text>
+      </BookRef>
     </>
   );
 }
@@ -215,14 +229,24 @@ function Scale() {
 function rangeText(range, t, lang) {
   const letters = t("bet.letters", { n: span(range.n, lang) });
   if (!range.after) return letters;
-  const what = Array.isArray(range.after) ? range.after.map((id) => readingOf(id)?.name || id).join(" / ") : t(`bet.after.${range.after}`);
+  const what = Array.isArray(range.after) ? range.after.map((id) => readingName(t, id)).join(" / ") : t(`bet.after.${range.after}`);
   return `${letters} · ${t("bet.after", { what })}`;
 }
 
-function PartRow({ part, t, lang }) {
+// introduce: the first time a part is met on the page, its name in the other language too
+function PartRow({ part, t, lang, introduce }) {
+  const showRefs = useShowRefs();
+  const plain = usePlainRefs();
+  const key = PART_KEYS[part.name];
   return (
     <View style={styles.part}>
-      <Text style={styles.partName}>{part.name}</Text>
+      <Text style={styles.partName}>{partName(t, part.name)}</Text>
+      {introduce && BASIC_PARTS.includes(key) ? (
+        <Text style={styles.gloss}>
+          {lang === "en" ? `${t(`part.${key}.gloss`)} · ` : ""}
+          {t("part.other", { name: translate(otherLang(lang), `part.${key}`) })}
+        </Text>
+      ) : null}
       {likeIds(part.like).map((id) => (
         <LikeLink key={id} id={id} t={t} />
       ))}
@@ -237,13 +261,14 @@ function PartRow({ part, t, lang }) {
           <Text style={styles.gloss}>{rangeText(range, t, lang)}</Text>
         </View>
       ))}
-      {part.never ? <Text style={[styles.never, { color: colorOf(part.never) }]}>{t("bet.never", { r: readingOf(part.never)?.name || part.never })}</Text> : null}
+      {part.never ? <Text style={[styles.never, { color: colorOf(part.never) }]}>{t("bet.never", { r: readingName(t, part.never) })}</Text> : null}
       {part.skip ? (
         <Text style={styles.gloss}>
-          {t("bet.skip", { list: Object.entries(part.skip).map(([id, n]) => `${readingOf(id)?.name || id} ${num(n, lang)}`).join(", ") })}
+          {t("bet.skip", { list: Object.entries(part.skip).map(([id, n]) => `${readingName(t, id)} ${num(n, lang)}`).join(", ") })}
         </Text>
       ) : null}
-      {part.note ? <Text style={styles.note}>{pick(part.note, lang)}</Text> : null}
+      {part.note ? <Text style={styles.note}>{plain(pick(part.note, lang))}</Text> : null}
+      {showRefs && part.refNote ? <Text style={styles.note}>{pick(part.refNote, lang)}</Text> : null}
     </View>
   );
 }
@@ -261,9 +286,10 @@ function LikeLink({ id, t }) {
   );
 }
 
-function Example({ ex, n, type }) {
+function Example({ ex, n, type, poem }) {
   const t = useT();
   const { lang } = useAppLanguage();
+  const plain = usePlainRefs();
   const [sel, setSel] = useState(null); // [row, col] of the tapped grid cell
   const row = sel ? ex.grid[sel[0]] : null;
   const rule = sel ? ruleFor(type, sel[1], row) : null;
@@ -290,7 +316,7 @@ function Example({ ex, n, type }) {
                     style={({ hovered }) => [styles.cell, { borderColor: on ? colorOf(reading) : colors.border }, on && styles.cellOn, hovered && styles.hover]}
                   >
                     <LastLetter text={word} mark={ci === r.length - 1} style={styles.cellWord} />
-                    <Text style={[styles.cellReading, { color: colorOf(reading) }]}>{readingOf(reading)?.name}</Text>
+                    <Text style={[styles.cellReading, { color: colorOf(reading) }]}>{readingName(t, reading)}</Text>
                     <Text style={styles.cellLetters}>{t("bet.letters", { n: num(letters, lang) })}</Text>
                   </Pressable>
                 );
@@ -304,10 +330,10 @@ function Example({ ex, n, type }) {
                 <ReadingChip id={cell[1]} />
                 <Fact>{t("bet.letters", { n: num(cell[2], lang) })}</Fact>
               </View>
-              {rule.part ? <Text style={styles.partName}>{rule.part.name}</Text> : null}
+              {rule.part ? <Text style={styles.partName}>{partName(t, rule.part.name)}</Text> : null}
               {rule.range ? (
                 <Text style={styles.body}>
-                  {`${rule.range.r.map((id) => readingOf(id)?.name).join(" · ")} · ${rangeText(rule.range, t, lang)}`}
+                  {`${rule.range.r.map((id) => readingName(t, id)).join(" · ")} · ${rangeText(rule.range, t, lang)}`}
                   {rule.fits ? `  ✓ ${t("bet.fits")}` : ""}
                 </Text>
               ) : null}
@@ -331,17 +357,23 @@ function Example({ ex, n, type }) {
             </View>
           ) : null}
         </View>
-        <Text style={styles.body}>{pick(ex.tr, lang)}</Text>
+        <Text style={styles.body}>{plain(pick(ex.tr, lang))}</Text>
       </View>
       <View style={styles.box}>
         <Text style={styles.kicker}>{t("bet.sem")}</Text>
-        <Text style={styles.body}>{pick(ex.sem, lang)}</Text>
+        <Text style={styles.body}>{plain(pick(ex.sem, lang))}</Text>
       </View>
       <View style={styles.box}>
         <Text style={styles.kicker}>{t("bet.werq")}</Text>
-        <Text style={styles.body}>{pick(ex.werq, lang)}</Text>
+        <Text style={styles.body}>{plain(pick(ex.werq, lang))}</Text>
       </View>
-      {ex.note ? <Text style={styles.note}>{pick(ex.note, lang)}</Text> : null}
+      {ex.note ? <Text style={styles.note}>{plain(pick(ex.note, lang))}</Text> : null}
+      {poem ? (
+        <Pressable onPress={() => router.navigate({ pathname: "/blog/[id]", params: { id: String(poem.id) } })} accessibilityRole="link" style={({ hovered }) => [styles.like, hovered && styles.hover]}>
+          <Text style={styles.likeText}>{t("bet.readPoem", { title: poem.title })}</Text>
+          <Icon name="chevron-forward" size={16} color={colors.primaryDark} />
+        </Pressable>
+      ) : null}
     </Card>
   );
 }
@@ -378,6 +410,10 @@ function Exercise({ ex }) {
 function TypeView({ type }) {
   const t = useT();
   const { lang } = useAppLanguage();
+  const plain = usePlainRefs();
+  const poems = useElderPoems(!!type.examples?.length);
+  const introduced = new Set();
+  const first = (name) => (introduced.has(name) ? false : !!introduced.add(name));
   return (
     <>
       <Pressable onPress={goIndex} accessibilityRole="button" style={({ hovered }) => [styles.back, hovered && styles.hover]}>
@@ -391,7 +427,7 @@ function TypeView({ type }) {
           {type.zema ? <Fact>{t("bet.zema", { z: type.zema })}</Fact> : null}
           <Fact>{t(type.harag ? "bet.harag.yes" : "bet.harag.no")}</Fact>
         </View>
-        <Text style={styles.intro}>{pick(type.summary, lang)}</Text>
+        <Text style={styles.intro}>{plain(pick(type.summary, lang))}</Text>
         <View style={styles.wrap}>
           <Text style={styles.gloss}>{t("bet.uses")}</Text>
           {blocksFor(type).map((b) => (
@@ -407,10 +443,10 @@ function TypeView({ type }) {
       {type.why ? (
         <Card style={styles.card}>
           <Text style={styles.cardTitle}>{t("bet.why", { n: num(type.units, lang) })}</Text>
-          <Text style={styles.body}>{pick(type.why, lang)}</Text>
+          <Text style={styles.body}>{plain(pick(type.why, lang))}</Text>
         </Card>
       ) : null}
-      {type.notes ? <Text style={styles.note}>{pick(type.notes, lang)}</Text> : null}
+      {type.notes ? <Text style={styles.note}>{plain(pick(type.notes, lang))}</Text> : null}
 
       <Heading>{t("bet.howBuilt")}</Heading>
       <Scale />
@@ -423,24 +459,28 @@ function TypeView({ type }) {
           {likeIds(u.like).map((id) => (
             <LikeLink key={id} id={id} t={t} />
           ))}
-          {u.note ? <Text style={styles.note}>{pick(u.note, lang)}</Text> : null}
+          {u.note ? <Text style={styles.note}>{plain(pick(u.note, lang))}</Text> : null}
           {(u.parts || []).map((p, pi) => (
-            <PartRow key={pi} part={p} t={t} lang={lang} />
+            <PartRow key={pi} part={p} t={t} lang={lang} introduce={first(p.name)} />
           ))}
         </Card>
       ))}
 
       {(type.examples || []).map((ex, i) => (
-        <Example key={`${type.id}-${i}`} ex={ex} n={i + 1} type={type} />
+        <Example key={`${type.id}-${i}`} ex={ex} n={i + 1} type={type} poem={poemForExample(poems, ex)} />
       ))}
       {type.exercise ? <Exercise ex={type.exercise} /> : null}
-      <Text style={styles.sources}>{t("bet.source", { pages: pagesLabel(typePages(type), lang) })}</Text>
+      <BookRef>
+        <Text style={styles.sources}>{t("bet.source", { pages: pagesLabel(typePages(type), lang) })}</Text>
+      </BookRef>
     </>
   );
 }
 
 export default function Bet() {
-  const { t: typeParam } = useLocalSearchParams();
+  const { t: rawParam } = useLocalSearchParams();
+  // the first draw matches the pre-built page (the list), then the linked form opens
+  const typeParam = useMounted() ? rawParam : undefined;
   const type = typeById(Array.isArray(typeParam) ? typeParam[0] : typeParam);
   const open = type?.ready ? type : null;
   // keyed by the form, so each one opens at its top

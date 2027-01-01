@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { BookRef } from "../BookRef";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Button, Card, Icon } from "../ui";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
@@ -39,7 +40,7 @@ export function QuestionPrompt({ q, renderExample, reveal }) {
         {q.match ? <Text style={styles.count}>{t("agebab.quiz.bookMatch")}</Text> : null}
         {q.context ? <Text style={styles.context}>{q.context}</Text> : null}
         <Text style={styles.ask}>{q.q}</Text>
-        <Text style={styles.source}>{t("agebab.quiz.bookSource", { src: t(`agebab.src.${q.source}`), page: q.page })}</Text>
+        <BookRef><Text style={styles.source}>{t("agebab.quiz.bookSource", { src: t(`agebab.src.${q.source}`), page: q.page })}</Text></BookRef>
       </>
     );
   }

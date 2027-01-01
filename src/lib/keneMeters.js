@@ -632,9 +632,13 @@ function numberRepeats(slots) {
     if (totals[slot.label] < 2) return slot;
     seen[slot.label] = (seen[slot.label] ?? 0) + 1;
     const mark = ORDINALS[seen[slot.label] - 1];
-    return { ...slot, label: `${slot.label} ${mark}`, short: `${slot.short} ${mark}` };
+    return { ...slot, mark, label: `${slot.label} ${mark}`, short: `${slot.short} ${mark}` };
   });
 }
+
+// The custom part names → their key in src/i18n/parts.js (a name without one is shown as is).
+const NAME_KEYS = { ተቀባሊ: "reply", መዕረፊ: "rest", "መውቀዒ ቤት": "rhyme" };
+const PAIR_KEYS = { medeb: ["lead", "leadReply"], mewqe: ["rhyme", "rhymeReply"] };
 
 export function buildLineSlots(lineDef) {
   const slots = [];
@@ -648,6 +652,7 @@ export function buildLineSlots(lineDef) {
         role: "single",
         label: part.label ?? "ሐረግ",
         short: part.label ?? "ሐረግ",
+        nameKey: part.label ? NAME_KEYS[part.label] : "harag",
         caption: part.required ? "Measured on its own" : "Optional — may be left out",
         optional: !part.required,
       });
@@ -657,7 +662,9 @@ export function buildLineSlots(lineDef) {
     // A pair may carry its own names (ኃይለ ቃል), and an optional pair is left out by
     // leaving its lead empty — the follow then has nothing to answer to.
     const named = (index, fallback) =>
-      part.names ? { label: part.names[index], short: part.names[index] } : fallback;
+      part.names
+        ? { label: part.names[index], short: part.names[index], nameKey: NAME_KEYS[part.names[index]] }
+        : { ...fallback, nameKey: PAIR_KEYS[part.kind][index] };
 
     const leadKey = `s${slots.length}`;
     slots.push({
@@ -792,10 +799,10 @@ function orderedEntries(table) {
   return [...table.filter((e) => e.branches.length), ...table.filter((e) => !e.branches.length)];
 }
 
-function leadCell(entry) {
-  if (!entry.branches.length) return TYPE_LABEL[entry.type];
+function leadCell(entry, names) {
+  if (!entry.branches.length) return names[entry.type];
   const [first, ...rest] = entry.branches;
-  return [`${TYPE_LABEL[entry.type]} ${formatCounts(first.counts)}`, ...rest.map((b) => formatCounts(b.counts))].join(
+  return [`${names[entry.type]} ${formatCounts(first.counts)}`, ...rest.map((b) => formatCounts(b.counts))].join(
     "\n"
   );
 }
@@ -814,15 +821,16 @@ function mergedFollowCells(entry) {
   );
 }
 
-export function buildMeasureTable(table) {
+// names: the readings as the learner's language spells them
+export function buildMeasureTable(table, names = TYPE_LABEL) {
   const left = orderedEntries(table.medeb);
   const right = orderedEntries(table.mewqe);
   const blank = Object.fromEntries(TYPE_KEYS.map((key) => [key, ""]));
 
   const rows = Array.from({ length: Math.max(left.length, right.length) }, (_, i) => ({
-    medeb: left[i] ? leadCell(left[i]) : "",
+    medeb: left[i] ? leadCell(left[i], names) : "",
     tekebali: left[i] ? mergedFollowCells(left[i]) : blank,
-    mewqe: right[i] ? leadCell(right[i]) : "",
+    mewqe: right[i] ? leadCell(right[i], names) : "",
     bet: right[i] ? right[i].branches.map((b) => followCells(b.follow)) : [blank],
   }));
 
