@@ -4,9 +4,9 @@
   "name": { "en": "The word that binds the sentence", "ti": "ንሓረግ ዝኣስር ቃል", "am": "ዓረፍተ ነገርን የሚያስር ቃል" },
   "pages": [9],
   "summary": {
-    "en": "Every sentence is tied together by one word, its ማእሰርያ, 'the binder' (from አሰረ 'to bind'). The book counts 15 kinds of word that can bind: the verb in its 3 forms, the particles ለ and በ, and 10 fixed words such as ቦ 'there is', ይቤ 'said' and ውእቱ 'is'. Any other word can close a sentence too, except a ቦዝ verb and ኣምጣነ. Then it is a መመርመሪያ ማእሰርያ.",
-    "ti": "ነፍሲ ወከፍ ሓረግ ብሓደ ቃል እዩ ዝእሰር፤ እዚ ቃል ማእሰርያ ይበሃል (ካብ 'ኣሰረ')። እቲ መጽሓፍ ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ይቖጽር፤ ግስ ብሰለስተ ቅርጽታቱ፣ ኣገባባት ለን በን፣ ከምኡ'ውን ከም ቦ 'ኣሎ'፣ ይቤ 'በለ'፣ ውእቱ 'እዩ' ዝኣመሰሉ ዓሰርተ ነባራት። ብዘይካ ቦዝ ግስን ኣምጣነን ካልእ ቃል'ውን ንሓረግ ክዓጽዎ ይኽእል፤ ሽዑ መመርመሪያ ማእሰርያ ይበሃል።",
-    "am": "እያንዳንዱ ዓረፍተ ነገር በአንድ ቃል ይታሰራል፤ ይህ ቃል ማእሰርያ ይባላል (ከ'አሰረ')። መጽሐፉ ማእሰርያ ሊሆኑ የሚችሉ ፲፭ ዓይነት ቃላትን ይቆጥራል፤ ግስ በሦስቱ መልኮቹ፣ ለ እና በ አገባቦች፣ እንዲሁም እንደ ቦ 'አለ፣ ይገኛል'፣ ይቤ 'አለ፣ ተናገረ'፣ ውእቱ 'ነው' ያሉ አሥር ነባሮች። ከቦዝ ግስና ከኣምጣነ በቀር ሌላ ቃልም ዓረፍተ ነገሩን ሊዘጋ ይችላል፤ ያን ጊዜ መመርመሪያ ማእሰርያ ይባላል።"
+    "en": "Every sentence is tied together by one word, its ማእሰርያ, 'the binder' (from አሰረ 'to bind'). There are 15 kinds of word that can bind: the verb in its 3 forms, the particles ለ and በ, and 10 fixed words such as ቦ 'there is', ይቤ 'said' and ውእቱ 'is'. Any other word can close a sentence too, except a ቦዝ verb and ኣምጣነ. Then it is a መመርመሪያ ማእሰርያ.",
+    "ti": "ነፍሲ ወከፍ ሓረግ ብሓደ ቃል እዩ ዝእሰር፤ እዚ ቃል ማእሰርያ ይበሃል (ካብ 'ኣሰረ')። ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ኣለዉ፤ ግስ ብሰለስተ ቅርጽታቱ፣ ኣገባባት ለን በን፣ ከምኡ'ውን ከም ቦ 'ኣሎ'፣ ይቤ 'በለ'፣ ውእቱ 'እዩ' ዝኣመሰሉ ዓሰርተ ነባራት። ብዘይካ ቦዝ ግስን ኣምጣነን ካልእ ቃል'ውን ንሓረግ ክዓጽዎ ይኽእል፤ ሽዑ መመርመሪያ ማእሰርያ ይበሃል።",
+    "am": "እያንዳንዱ ዓረፍተ ነገር በአንድ ቃል ይታሰራል፤ ይህ ቃል ማእሰርያ ይባላል (ከ'አሰረ')። ማእሰርያ ሊሆኑ የሚችሉ ፲፭ ዓይነት ቃላት አሉ፤ ግስ በሦስቱ መልኮቹ፣ ለ እና በ አገባቦች፣ እንዲሁም እንደ ቦ 'አለ፣ ይገኛል'፣ ይቤ 'አለ፣ ተናገረ'፣ ውእቱ 'ነው' ያሉ አሥር ነባሮች። ከቦዝ ግስና ከኣምጣነ በቀር ሌላ ቃልም ዓረፍተ ነገሩን ሊዘጋ ይችላል፤ ያን ጊዜ መመርመሪያ ማእሰርያ ይባላል።"
   },
   "sections": [
     {
@@ -17,9 +17,9 @@
         { "type": "book", "page": 9, "text": "ማእሰርያ የሚሆኑ ቀለማት ፲፭ ናቸው፣ ከሐላፊ አንቀጽ ፣ ከ አገባብ 2፣ ከ ነባር 10 ናቸው" },
         {
           "type": "text",
-          "en": "A sentence can have many words, but one of them ties the rest together and closes it: the ማእሰርያ, 'the binder'. Most often it is the main verb. In the book's raised labels it is written ማእ.\n\nThe book counts 15 kinds of word that can be the binder: the verb, 2 particles (ለ and በ) and 10 ነባር, fixed words that are not conjugated like a verb. It names only ሐላፊ አንቀጽ for the verb, but its examples give three forms, ሐላፊ, ትንቢት and ትእዛዝ, which makes 15.",
-          "ti": "ሓረግ ብዙሓት ቃላት ክህልዎ ይኽእል፣ ሓደ ካብኣቶም ግን ነቶም ካልኦት ኣሲሩ ንሓረግ ይዓጽዎ፤ እዚ ማእሰርያ ይበሃል። መብዛሕትኡ ግዜ ቀንዲ ግስ እዩ። ኣብቶም ናይቲ መጽሓፍ ልዕል ኢሎም ዝተጻሕፉ ምልክታት 'ማእ' ተባሂሉ ይጽሓፍ።\n\nእቲ መጽሓፍ ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ይቖጽር፤ ግስ፣ ክልተ ኣገባባት (ለን በን)፣ ከምኡ'ውን ዓሰርተ ነባራት፣ ማለት ከም ግስ ዘይርብሑ ቅዉማት ቃላት። ንግስ 'ሐላፊ አንቀጽ' ጥራይ ይጠቅስ፣ ኣብነታቱ ግን ሰለስተ ቅርጽታት ይህቡ፤ ሐላፊ፣ ትንቢትን ትእዛዝን። በዚ ድማ ፲፭ ይኾኑ።",
-          "am": "ዓረፍተ ነገር ብዙ ቃላት ሊኖሩት ይችላል፤ ከእነርሱ አንዱ ግን ሌሎቹን አስሮ ዓረፍተ ነገሩን ይዘጋዋል፤ ይህ ማእሰርያ ይባላል። ብዙውን ጊዜ ዋናው ግስ ነው። በመጽሐፉ ከፍ ብለው በተጻፉት ምልክቶች 'ማእ' ተብሎ ይጻፋል።\n\nመጽሐፉ ማእሰርያ ሊሆኑ የሚችሉ ፲፭ ዓይነት ቃላትን ይቆጥራል፤ ግስ፣ ሁለት አገባቦች (ለ እና በ)፣ እንዲሁም አሥር ነባሮች፣ ማለትም እንደ ግስ የማይረቡ ጽኑ ቃላት። ለግሱ 'ሐላፊ አንቀጽ' ብቻ ይጠቅሳል፤ ምሳሌዎቹ ግን ሦስት መልኮችን ይሰጣሉ፤ ሐላፊ፣ ትንቢትና ትእዛዝ። በዚህም ፲፭ ይሆናሉ።"
+          "en": "A sentence can have many words, but one of them ties the rest together and closes it: the ማእሰርያ, 'the binder'. Most often it is the main verb. In the small raised labels it is written ማእ.\n\nThere are 15 kinds of word that can be the binder: the verb in its 3 forms (ሐላፊ, ትንቢት and ትእዛዝ), 2 particles (ለ and በ) and 10 ነባር, fixed words that are not conjugated like a verb.",
+          "ti": "ሓረግ ብዙሓት ቃላት ክህልዎ ይኽእል፣ ሓደ ካብኣቶም ግን ነቶም ካልኦት ኣሲሩ ንሓረግ ይዓጽዎ፤ እዚ ማእሰርያ ይበሃል። መብዛሕትኡ ግዜ ቀንዲ ግስ እዩ። ኣብቶም ልዕል ኢሎም ዝተጻሕፉ ምልክታት 'ማእ' ተባሂሉ ይጽሓፍ።\n\nማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ኣለዉ፤ ግስ ብሰለስተ ቅርጽታቱ (ሐላፊ፣ ትንቢትን ትእዛዝን)፣ ክልተ ኣገባባት (ለን በን)፣ ከምኡ'ውን ዓሰርተ ነባራት፣ ማለት ከም ግስ ዘይርብሑ ቅዉማት ቃላት።",
+          "am": "ዓረፍተ ነገር ብዙ ቃላት ሊኖሩት ይችላል፤ ከእነርሱ አንዱ ግን ሌሎቹን አስሮ ዓረፍተ ነገሩን ይዘጋዋል፤ ይህ ማእሰርያ ይባላል። ብዙውን ጊዜ ዋናው ግስ ነው። ከፍ ብለው በተጻፉት ምልክቶች 'ማእ' ተብሎ ይጻፋል።\n\nማእሰርያ ሊሆኑ የሚችሉ ፲፭ ዓይነት ቃላት አሉ፤ ግስ በሦስቱ መልኮቹ (ሐላፊ፣ ትንቢትና ትእዛዝ)፣ ሁለት አገባቦች (ለ እና በ)፣ እንዲሁም አሥር ነባሮች፣ ማለትም እንደ ግስ የማይረቡ ጽኑ ቃላት።"
         },
         {
           "type": "table",
@@ -64,9 +64,9 @@
         },
         {
           "type": "text",
-          "en": "One sentence, three times: first in the past, then in the future, then as a wish. Only the binder changes. ኣብ 'father' is labelled ሰምዕ and መርቆሬዎስ ወርቅ: the title is the wax and the name is the gold, and the name is also the subject (ባቤ). ሰምና ወርቅ has its own lesson (p13). The book is the teaching of የኔታ ዕዝራ of ደብረ ድማኅ ኣቡነ መርቆሬዎስ (p32), so its examples often name the saint.",
-          "ti": "ሓደ ሓረግ ሰለስተ ግዜ፤ ቀዳማይ ብሓላፊ፣ ደሓር ብመጻኢ፣ ደሓር ከም ምንዮት። ዝቕየር ማእሰርያ ጥራይ እዩ። ኣብ 'ኣቦ' ሰምዕ፣ መርቆሬዎስ ድማ ወርቅ ተባሂሎም ተመልኪቶም፤ እቲ ማዕርግ ሰም፣ እቲ ስም ድማ ወርቅ እዩ፣ እቲ ስም ከኣ ባለቤት (ባቤ) እዩ። ሰምና ወርቅ ናይ ባዕሉ ትምህርቲ ኣለዎ (ገጽ ፲፫)። እዚ መጽሓፍ ትምህርቲ የኔታ ዕዝራ ናይ ደብረ ድማኅ ኣቡነ መርቆሬዎስ እዩ (ገጽ ፴፪)፤ ስለዚ ኣብነታቱ ብዙሕ ግዜ ስም እቲ ቅዱስ ይጠቕሱ።",
-          "am": "አንድ ዓረፍተ ነገር ሦስት ጊዜ፤ መጀመሪያ በኃላፊ፣ ከዚያ በወደፊት፣ ከዚያ እንደ ምኞት። የሚለወጠው ማእሰርያው ብቻ ነው። ኣብ 'አባት' ሰምዕ፣ መርቆሬዎስ ደግሞ ወርቅ ተብለው ተመልክተዋል፤ ማዕረጉ ሰም፣ ስሙ ደግሞ ወርቅ ነው፤ ስሙም ባለቤት (ባቤ) ነው። ሰምና ወርቅ የራሱ ትምህርት አለው (ገጽ ፲፫)። ይህ መጽሐፍ የደብረ ድማኅ ኣቡነ መርቆሬዎስ የየኔታ ዕዝራ ትምህርት ነው (ገጽ ፴፪)፤ ስለዚህ ምሳሌዎቹ ብዙ ጊዜ የቅዱሱን ስም ይጠቅሳሉ።"
+          "en": "One sentence, three times: first in the past, then in the future, then as a wish. Only the binder changes. ኣብ 'father' is labelled ሰምዕ and መርቆሬዎስ ወርቅ: the title is the wax and the name is the gold, and the name is also the subject (ባቤ). ሰምና ወርቅ has its own lesson (p13). Many of the examples name this saint.",
+          "ti": "ሓደ ሓረግ ሰለስተ ግዜ፤ ቀዳማይ ብሓላፊ፣ ደሓር ብመጻኢ፣ ደሓር ከም ምንዮት። ዝቕየር ማእሰርያ ጥራይ እዩ። ኣብ 'ኣቦ' ሰምዕ፣ መርቆሬዎስ ድማ ወርቅ ተባሂሎም ተመልኪቶም፤ እቲ ማዕርግ ሰም፣ እቲ ስም ድማ ወርቅ እዩ፣ እቲ ስም ከኣ ባለቤት (ባቤ) እዩ። ሰምና ወርቅ ናይ ባዕሉ ትምህርቲ ኣለዎ (ገጽ ፲፫)። ብዙሓት ካብቶም ኣብነታት ስም እዚ ቅዱስ ይጠቕሱ።",
+          "am": "አንድ ዓረፍተ ነገር ሦስት ጊዜ፤ መጀመሪያ በኃላፊ፣ ከዚያ በወደፊት፣ ከዚያ እንደ ምኞት። የሚለወጠው ማእሰርያው ብቻ ነው። ኣብ 'አባት' ሰምዕ፣ መርቆሬዎስ ደግሞ ወርቅ ተብለው ተመልክተዋል፤ ማዕረጉ ሰም፣ ስሙ ደግሞ ወርቅ ነው፤ ስሙም ባለቤት (ባቤ) ነው። ሰምና ወርቅ የራሱ ትምህርት አለው (ገጽ ፲፫)። ከምሳሌዎቹ ብዙዎቹ የዚህን ቅዱስ ስም ይጠቅሳሉ።"
         }
       ]
     },
@@ -128,9 +128,9 @@
         {
           "type": "note",
           "mine": true,
-          "en": "ኪራም is a name: Hiram, king of Tyre, as the Amharic Bible spells it. p13 pairs it with ኣብርሃም again (ኣብርሃም ና ኪራም).",
-          "ti": "ኪራም ስም እዩ፤ ኪራም ንጉሥ ጢሮስ፣ ከምቲ መጽሓፍ ቅዱስ ብኣምሓርኛ ዝጽሕፎ። ገጽ ፲፫ እንደገና ምስ ኣብርሃም የጣምሮ (ኣብርሃም ና ኪራም)።",
-          "am": "ኪራም ስም ነው፤ የጢሮስ ንጉሥ ኪራም፣ የአማርኛ መጽሐፍ ቅዱስ እንደሚጽፈው። ገጽ ፲፫ እንደገና ከኣብርሃም ጋር ያጣምረዋል (ኣብርሃም ና ኪራም)።"
+          "en": "ኪራም is a name: Hiram, king of Tyre, as the Amharic Bible spells it.",
+          "ti": "ኪራም ስም እዩ፤ ኪራም ንጉሥ ጢሮስ፣ ከምቲ መጽሓፍ ቅዱስ ብኣምሓርኛ ዝጽሕፎ።",
+          "am": "ኪራም ስም ነው፤ የጢሮስ ንጉሥ ኪራም፣ የአማርኛ መጽሐፍ ቅዱስ እንደሚጽፈው።"
         }
       ]
     },
@@ -142,9 +142,9 @@
         { "type": "book", "page": 9, "text": "ሌሎች ግን ከ ቦዝ ኣንቀጽና ከ ‘ኣምጣነ’ በስተቀር ሁላቸው መመርመሪያ ማእሰርያ ይሆናሉ ፣ ለ ‘ውእቱ’ ቦታ የለውም ይላል።" },
         {
           "type": "text",
-          "en": "Beyond the 15, any word can close a sentence, except a ቦዝ verb ('having done …') and ኣምጣነ. Then it is a መመርመሪያ ማእሰርያ, labelled መ.ማእ or መመ ማእ. Usually it is a noun or an adjective said of the subject, and the sentence has no ውእቱ: as the book puts it, there is no place for ውእቱ. Two examples from later in the book:",
-          "ti": "ብዘይካቶም ፲፭፣ ብዘይካ ቦዝ ግስ ('…ኢሉ') ን ኣምጣነን ዝኾነ ቃል ንሓረግ ክዓጽዎ ይኽእል። ሽዑ መመርመሪያ ማእሰርያ ይበሃል፣ 'መ.ማእ' ወይ 'መመ ማእ' ተባሂሉ ይምልከት። መብዛሕትኡ ግዜ ብዛዕባ ባለቤት ዝንገር ስም ወይ ቅጽል እዩ፣ እቲ ሓረግ ድማ ውእቱ የብሉን፤ ከምቲ እቲ መጽሓፍ ዝብሎ፣ ንውእቱ ቦታ የብሉን። ካብቲ መጽሓፍ ክልተ ኣብነታት፦",
-          "am": "ከ፲፭ቱ ሌላ፣ ከቦዝ ግስ ('…ቶ') እና ከኣምጣነ በቀር ማንኛውም ቃል ዓረፍተ ነገሩን ሊዘጋ ይችላል። ያን ጊዜ መመርመሪያ ማእሰርያ ይባላል፤ 'መ.ማእ' ወይም 'መመ ማእ' ተብሎ ይመለከታል። ብዙውን ጊዜ ስለ ባለቤቱ የሚነገር ስም ወይም ቅጽል ነው፤ ዓረፍተ ነገሩም ውእቱ የለውም፤ መጽሐፉ እንደሚለው ለውእቱ ቦታ የለውም። ከመጽሐፉ ሁለት ምሳሌዎች፦"
+          "en": "Beyond the 15, any word can close a sentence, except a ቦዝ verb ('having done …') and ኣምጣነ. Then it is a መመርመሪያ ማእሰርያ, labelled መ.ማእ or መመ ማእ. Usually it is a noun or an adjective said of the subject, and the sentence has no ውእቱ: there is no place for it. Two examples:",
+          "ti": "ብዘይካቶም ፲፭፣ ብዘይካ ቦዝ ግስ ('…ኢሉ') ን ኣምጣነን ዝኾነ ቃል ንሓረግ ክዓጽዎ ይኽእል። ሽዑ መመርመሪያ ማእሰርያ ይበሃል፣ 'መ.ማእ' ወይ 'መመ ማእ' ተባሂሉ ይምልከት። መብዛሕትኡ ግዜ ብዛዕባ ባለቤት ዝንገር ስም ወይ ቅጽል እዩ፣ እቲ ሓረግ ድማ ውእቱ የብሉን፤ ንውእቱ ቦታ የብሉን። ክልተ ኣብነታት፦",
+          "am": "ከ፲፭ቱ ሌላ፣ ከቦዝ ግስ ('…ቶ') እና ከኣምጣነ በቀር ማንኛውም ቃል ዓረፍተ ነገሩን ሊዘጋ ይችላል። ያን ጊዜ መመርመሪያ ማእሰርያ ይባላል፤ 'መ.ማእ' ወይም 'መመ ማእ' ተብሎ ይመለከታል። ብዙውን ጊዜ ስለ ባለቤቱ የሚነገር ስም ወይም ቅጽል ነው፤ ዓረፍተ ነገሩም ውእቱ የለውም፤ ለውእቱ ቦታ የለውም። ሁለት ምሳሌዎች፦"
         },
         {
           "type": "examples",

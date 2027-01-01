@@ -13,9 +13,9 @@
       "blocks": [
         {
           "type": "text",
-          "en": "ጎሐ ጽባሕ ዘቅኔ gives a simple test. Read the line in Amharic: if a word comes out with the ending -ን ('-n', the Amharic object mark) and no ለ stands before it in the Ge'ez, its ሙያ is ተሳቢ. But if that -ን comes from the particle ለ, the word is a ተጠቃሽ (the word ለ points to), not a ተሳቢ.",
-          "ti": "ጎሐ ጽባሕ ዘቅኔ ቀሊል መፈተኒ ይህበና። ነቲ ሓረግ ብኣምሓርኛ ምስ ተርጎምካዮ፣ ሓደ ቃል '-ን' ሒዙ እንተ መጺኡ እሞ ኣብቲ ግእዝ ቅድሚኡ ለ እንተ ዘየለ፣ ሙያኡ ተሳቢ እዩ። እቲ '-ን' ካብ ለ እንተ መጺኡ ግን፣ እቲ ቃል ተጠቃሽ እዩ እምበር ተሳቢ ኣይበሃልን።",
-          "am": "ጎሐ ጽባሕ ዘቅኔ ቀላል መፈተኛ ይሰጠናል። ስንኙን በአማርኛ ስንፈታው አንድ ቃል '-ን' ይዞ ቢመጣና በግእዙ ከፊቱ ለ ከሌለ፣ ሙያው ተሳቢ ነው። ያ '-ን' የመጣው ከለ ከሆነ ግን ቃሉ ተጠቃሽ እንጂ ተሳቢ አይባልም።"
+          "en": "Here is a simple test. Read the line in Amharic: if a word comes out with the ending -ን ('-n', the Amharic object mark) and no ለ stands before it in the Ge'ez, its ሙያ is ተሳቢ. But if that -ን comes from the particle ለ, the word is a ተጠቃሽ (the word ለ points to), not a ተሳቢ.",
+          "ti": "ቀሊል መፈተኒ ኣሎ። ነቲ ሓረግ ብኣምሓርኛ ምስ ተርጎምካዮ፣ ሓደ ቃል '-ን' ሒዙ እንተ መጺኡ እሞ ኣብቲ ግእዝ ቅድሚኡ ለ እንተ ዘየለ፣ ሙያኡ ተሳቢ እዩ። እቲ '-ን' ካብ ለ እንተ መጺኡ ግን፣ እቲ ቃል ተጠቃሽ እዩ እምበር ተሳቢ ኣይበሃልን።",
+          "am": "ቀላል መፈተኛ አለ። ስንኙን በአማርኛ ስንፈታው አንድ ቃል '-ን' ይዞ ቢመጣና በግእዙ ከፊቱ ለ ከሌለ፣ ሙያው ተሳቢ ነው። ያ '-ን' የመጣው ከለ ከሆነ ግን ቃሉ ተጠቃሽ እንጂ ተሳቢ አይባልም።"
         },
         {
           "type": "book",
@@ -62,9 +62,9 @@
         },
         {
           "type": "text",
-          "en": "When giving the ሙያ, the book names the drawer: ሰማይ and ምድር, joined by ወ, are 'the ተሳቢዎች of ገብረ'; ቤት is 'the ተሳቢ of ሐነፀ'; ብእሲ is 'the ተሳቢ of ኮነ'. It adds that only verbs and the drawing derived forms (ዘሮች) can have a ተሳቢ.",
-          "ti": "ሙያ ክህብ ከሎ፣ እቲ መጽሓፍ ነቲ ሳቢ ብስሙ ይጠቅሶ፤ ሰማይን ምድርን ብወ ተኣሳሲሮም 'ናይ ገብረ ተሳብያት' እዮም፣ ቤት 'ናይ ሐነፀ ተሳቢ'፣ ብእሲ 'ናይ ኮነ ተሳቢ'። ተሳቢ ክህልዎም ዝኽእሉ ኣናቅጽን ዝስሕቡ ዘራትን ጥራይ ምዃኖም'ውን ይውስኽ።",
-          "am": "ሙያ ሲሰጥ መጽሐፉ ሳቢውን በስሙ ይጠራዋል፤ ሰማይና ምድር በወ ተያይዘው 'የገብረ ተሳቢዎች'፣ ቤት 'የሐነፀ ተሳቢ'፣ ብእሲ 'የኮነ ተሳቢ' ናቸው። ተሳቢ ሊኖራቸው የሚችሉ አናቅጽና የሚስቡ ዘሮች ብቻ መሆናቸውንም ያክላል።"
+          "en": "When giving the ሙያ, name the drawer: ሰማይ and ምድር, joined by ወ, are 'the ተሳቢዎች of ገብረ'; ቤት is 'the ተሳቢ of ሐነፀ'; ብእሲ is 'the ተሳቢ of ኮነ'. Only verbs and the drawing derived forms (ዘሮች) can have a ተሳቢ.",
+          "ti": "ሙያ ክትህብ ከለኻ፣ ነቲ ሳቢ ብስሙ ጥቀሶ፤ ሰማይን ምድርን ብወ ተኣሳሲሮም 'ናይ ገብረ ተሳብያት' እዮም፣ ቤት 'ናይ ሐነፀ ተሳቢ'፣ ብእሲ 'ናይ ኮነ ተሳቢ'። ተሳቢ ክህልዎም ዝኽእሉ ኣናቅጽን ዝስሕቡ ዘራትን ጥራይ እዮም።",
+          "am": "ሙያ ስትሰጥ ሳቢውን በስሙ ጥራው፤ ሰማይና ምድር በወ ተያይዘው 'የገብረ ተሳቢዎች'፣ ቤት 'የሐነፀ ተሳቢ'፣ ብእሲ 'የኮነ ተሳቢ' ናቸው። ተሳቢ ሊኖራቸው የሚችሉ አናቅጽና የሚስቡ ዘሮች ብቻ ናቸው።"
         }
       ]
     },
@@ -80,9 +80,9 @@
       "blocks": [
         {
           "type": "text",
-          "en": "ጎሐ ጽባሕ ዘቅኔ runs a single phrase, ገብረ ሰላመ 'he made peace', through every form that draws, so you can see that ሰላመ keeps its object ending -ä whatever the drawer is.",
-          "ti": "ጎሐ ጽባሕ ዘቅኔ ሓንቲ ሓረግ፣ ገብረ ሰላመ 'ሰላም ገበረ'፣ ብኹሎም ዝስሕቡ ቅርጽታት የሕልፋ፤ ሳቢ ዝኾነ ይኹን፣ ሰላመ ነቲ ናይ ተሳቢ መወዳእታኡ (ግእዝ) ከም ዝሕዝ ንክትርእይ።",
-          "am": "ጎሐ ጽባሕ ዘቅኔ አንዲት ሐረግ፣ ገብረ ሰላመ 'ሰላምን አደረገ'፣ በሁሉም በሚስቡ መልኮች ያሳልፋታል፤ ሳቢው ማንም ቢሆን ሰላመ የተሳቢ መድረሻውን (ግእዝ) እንደሚይዝ እንድታይ።"
+          "en": "Here a single phrase, ገብረ ሰላመ 'he made peace', runs through every form that draws, so you can see that ሰላመ keeps its object ending -ä whatever the drawer is.",
+          "ti": "ኣብዚ ሓንቲ ሓረግ፣ ገብረ ሰላመ 'ሰላም ገበረ'፣ ብኹሎም ዝስሕቡ ቅርጽታት ትሓልፍ፤ ሳቢ ዝኾነ ይኹን፣ ሰላመ ነቲ ናይ ተሳቢ መወዳእታኡ (ግእዝ) ከም ዝሕዝ ንክትርእይ።",
+          "am": "እዚህ አንዲት ሐረግ፣ ገብረ ሰላመ 'ሰላምን አደረገ'፣ በሁሉም በሚስቡ መልኮች ታልፋለች፤ ሳቢው ማንም ቢሆን ሰላመ የተሳቢ መድረሻውን (ግእዝ) እንደሚይዝ እንድታይ።"
         },
         {
           "type": "table",
@@ -195,9 +195,9 @@
       "blocks": [
         {
           "type": "text",
-          "en": "In a short reminder after a worked ቅኔ, the book adds three special drawers. ይቤ 'he said' draws a ገቢር word, a ተገብሮ word, and even whole verbs (what was said). ነባር verbs like አልቦ 'there is not' and አኮ 'it is not' draw only a ተገብሮ word, and may draw it from in front or from behind. ውእቱ 'he is' also draws only a ተገብሮ word, but only one that comes after it.",
-          "ti": "ድሕሪ ሓደ ዝተመሃዘ ቅኔ፣ እቲ መጽሓፍ ብሓጺር መዘኻኸሪ ሰለስተ ፍሉያት ሳብያት ይውስኽ። ይቤ 'በለ' ገቢር ቃል፣ ተገብሮ ቃል፣ ኣናቅጽ'ውን (እቲ ዝተባህለ) ይስሕብ። ከም አልቦ 'የለን'፣ አኮ 'ኣይኮነን' ዝኣመሰሉ ነባር ኣናቅጽ ተገብሮ ጥራይ ይስሕቡ፣ ካብ ቅድሚኦም ይኹን ካብ ድሕሪኦም። ውእቱ ግን ተገብሮ ጥራይ፣ ንሱ'ውን ድሕሪኡ ዝመጽእ ጥራይ ይስሕብ።",
-          "am": "መጽሐፉ አንድ ቅኔ ከፈታ በኋላ በአጭር ማስታወሻ ሦስት ልዩ ሳቢዎችን ይጨምራል። ይቤ 'አለ' ገቢር ቃልን፣ ተገብሮ ቃልን፣ አናቅጽንም (የተባለውን) ይስባል። እንደ አልቦ 'የለም'፣ አኮ 'አይደለም' ያሉ ነባር አናቅጽ ተገብሮን ብቻ ይስባሉ፤ ከፊታቸውም ከኋላቸውም። ውእቱ ግን ተገብሮን ብቻ፣ ያውም ከኋላው የሚመጣውን ብቻ ይስባል።"
+          "en": "There are also three special drawers. ይቤ 'he said' draws a ገቢር word, a ተገብሮ word, and even whole verbs (what was said). ነባር verbs like አልቦ 'there is not' and አኮ 'it is not' draw only a ተገብሮ word, and may draw it from in front or from behind. ውእቱ 'he is' also draws only a ተገብሮ word, but only one that comes after it.",
+          "ti": "ሰለስተ ፍሉያት ሳብያት'ውን ኣለዉ። ይቤ 'በለ' ገቢር ቃል፣ ተገብሮ ቃል፣ ኣናቅጽ'ውን (እቲ ዝተባህለ) ይስሕብ። ከም አልቦ 'የለን'፣ አኮ 'ኣይኮነን' ዝኣመሰሉ ነባር ኣናቅጽ ተገብሮ ጥራይ ይስሕቡ፣ ካብ ቅድሚኦም ይኹን ካብ ድሕሪኦም። ውእቱ ግን ተገብሮ ጥራይ፣ ንሱ'ውን ድሕሪኡ ዝመጽእ ጥራይ ይስሕብ።",
+          "am": "ሦስት ልዩ ሳቢዎችም አሉ። ይቤ 'አለ' ገቢር ቃልን፣ ተገብሮ ቃልን፣ አናቅጽንም (የተባለውን) ይስባል። እንደ አልቦ 'የለም'፣ አኮ 'አይደለም' ያሉ ነባር አናቅጽ ተገብሮን ብቻ ይስባሉ፤ ከፊታቸውም ከኋላቸውም። ውእቱ ግን ተገብሮን ብቻ፣ ያውም ከኋላው የሚመጣውን ብቻ ይስባል።"
         },
         {
           "type": "book",
@@ -206,15 +206,15 @@
         },
         {
           "type": "text",
-          "en": "The book shows ይቤ drawing a verb in the ሙያ of the ዘአምላኪየ ቅኔ on p. 122: the verb ኢይልከፈኒ 'let it not touch me' is given as the ተሳቢ of ይብል 'he says'.",
-          "ti": "እቲ መጽሓፍ ኣብ ገጽ 122፣ ኣብ ሙያ ናይቲ ዘአምላኪየ ቅኔ፣ ይቤ ግስ ከም ዝስሕብ የርኢ፤ እቲ ግስ ኢይልከፈኒ 'ኣይትትንክፈኒ' ናይ ይብል 'ይብል' ተሳቢ ተባሂሉ ይወሃብ።",
-          "am": "መጽሐፉ በገጽ 122፣ በዘአምላኪየ ቅኔ ሙያ ውስጥ፣ ይቤ ግስን እንደሚስብ ያሳያል፤ ግሱ ኢይልከፈኒ 'አይንካኝ' የይብል 'ይላል' ተሳቢ ተብሎ ተሰጥቶታል።"
+          "en": "ይቤ draws a verb in one ዘአምላኪየ ቅኔ (p. 122): the verb ኢይልከፈኒ 'let it not touch me' is given as the ተሳቢ of ይብል 'he says'.",
+          "ti": "ኣብ ሓደ ዘአምላኪየ ቅኔ (ገጽ 122) ይቤ ግስ ይስሕብ፤ እቲ ግስ ኢይልከፈኒ 'ኣይትትንክፈኒ' ናይ ይብል 'ይብል' ተሳቢ ተባሂሉ ይወሃብ።",
+          "am": "በአንድ ዘአምላኪየ ቅኔ (ገጽ 122) ይቤ ግስን ይስባል፤ ግሱ ኢይልከፈኒ 'አይንካኝ' የይብል 'ይላል' ተሳቢ ተብሎ ተሰጥቶታል።"
         },
         {
           "type": "note",
-          "en": "Our lesson's 8 drawers are all verb forms that take a noun object. ጎሐ ጽባሕ ዘቅኔ also calls ይቤ a drawer of whole verbs, and treats ነባር verbs and ውእቱ as drawers of a ተገብሮ word: what we would call their subject or predicate. The two books use ሳቢ in a narrower and a wider sense.",
-          "ti": "እቶም ኣብ ትምህርትና ዘለዉ ፰ ሳብያት ኩሎም ስም ተሳቢ ዝሕዙ ቅርጽታት ግስ እዮም። ጎሐ ጽባሕ ዘቅኔ ግን ንይቤ ኣናቅጽ ዝስሕብ ይብሎ፣ ንነባር ኣናቅጽን ንውእቱን ድማ ተገብሮ ዝስሕቡ ይገብሮም፤ ንሕና ባለቤቶም ወይ መግለጺኦም ንብሎ። ክልቲኦም መጻሕፍቲ ንሳቢ ብጸቢብን ብሰፊሕን ትርጉም ይጥቀሙሉ።",
-          "am": "በትምህርታችን ያሉት ፰ ሳቢዎች ሁሉም ስም ተሳቢ የሚይዙ የግስ መልኮች ናቸው። ጎሐ ጽባሕ ዘቅኔ ግን ይቤን አናቅጽን የሚስብ ይለዋል፤ ነባር አናቅጽንና ውእቱን ደግሞ ተገብሮን የሚስቡ ያደርጋቸዋል፤ እኛ ባለቤታቸው ወይም መግለጫቸው የምንለውን። ሁለቱ መጻሕፍት ሳቢን በጠባብና በሰፊ ትርጉም ይጠቀሙበታል።"
+          "en": "Our lesson's 8 drawers are all verb forms that take a noun object. Some teachers also call ይቤ a drawer of whole verbs, and treat ነባር verbs and ውእቱ as drawers of a ተገብሮ word: what we would call their subject or predicate. So ሳቢ has a narrower and a wider sense.",
+          "ti": "እቶም ኣብ ትምህርትና ዘለዉ ፰ ሳብያት ኩሎም ስም ተሳቢ ዝሕዙ ቅርጽታት ግስ እዮም። ገሊኦም መምህራን ግን ንይቤ ኣናቅጽ ዝስሕብ ይብልዎ፣ ንነባር ኣናቅጽን ንውእቱን ድማ ተገብሮ ዝስሕቡ ይገብርዎም፤ ንሕና ባለቤቶም ወይ መግለጺኦም ንብሎ። ስለዚ ሳቢ ጸቢብን ሰፊሕን ትርጉም ኣለዎ።",
+          "am": "በትምህርታችን ያሉት ፰ ሳቢዎች ሁሉም ስም ተሳቢ የሚይዙ የግስ መልኮች ናቸው። አንዳንድ መምህራን ግን ይቤን አናቅጽን የሚስብ ይሉታል፤ ነባር አናቅጽንና ውእቱን ደግሞ ተገብሮን የሚስቡ ያደርጓቸዋል፤ እኛ ባለቤታቸው ወይም መግለጫቸው የምንለውን። ስለዚህ ሳቢ ጠባብና ሰፊ ትርጉም አለው።"
         },
         {
           "type": "note",

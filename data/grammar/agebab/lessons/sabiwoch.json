@@ -10,9 +10,9 @@
   "am": "ተሳቢ የሚስቡ ቃላት"
  },
  "summary": {
-  "en": "A ሳቢ, 'drawer', is a word that draws another word to itself as its object (ተሳቢ). The book counts 8: 3 ዐቢያን 'major', which draw and also bind the sentence (the finite verb in the past, the future and the command), and 5 ንኡሳን 'minor', which draw but cannot bind. It then says how each draws: some only with the object in the accusative, some only in the construct state (ተናብቦ), some both ways.",
-  "ti": "ሳቢ ማለት ካልእ ቃል ናብ ርእሱ ስሒቡ ተሳቢኡ ዝገብሮ ቃል እዩ። እቲ መጽሓፍ ፰ ይቖጽር፤ ፫ ዐቢያን፣ ማለት ዝስሕቡን ንሓረግ ድማ ዝኣስሩን (ግስ ብሓላፊ፣ ብትንቢትን ብትእዛዝን)፣ ከምኡ'ውን ፭ ንኡሳን፣ ዝስሕቡ ግን ክኣስሩ ዘይክእሉ። ደሓር ነፍሲ ወከፎም ብኸመይ ከም ዝስሕቡ ይገልጽ፤ ገሊኦም ብዘይ ምንባብ ጥራይ፣ ገሊኦም ብተናብቦ ጥራይ፣ ገሊኦም ድማ ብኽልቲኡ።",
-  "am": "ሳቢ ማለት ሌላውን ቃል ወደ ራሱ ስቦ ተሳቢው የሚያደርገው ቃል ነው። መጽሐፉ ፰ ይቆጥራል፤ ፫ ዐቢያን፣ ማለትም የሚስቡና ዓረፍተ ነገሩንም የሚያስሩ (ግስ በኃላፊ፣ በትንቢትና በትእዛዝ)፣ እንዲሁም ፭ ንኡሳን፣ የሚስቡ ግን ማሰር የማይችሉ። ከዚያም እያንዳንዳቸው እንዴት እንደሚስቡ ያስረዳል፤ አንዳንዶቹ ሳይናበቡ ብቻ፣ አንዳንዶቹ ተናብበው ብቻ፣ አንዳንዶቹ በሁለቱም።"
+  "en": "A ሳቢ, 'drawer', is a word that draws another word to itself as its object (ተሳቢ). There are 8: 3 ዐቢያን 'major', which draw and also bind the sentence (the finite verb in the past, the future and the command), and 5 ንኡሳን 'minor', which draw but cannot bind. Each draws in its own way: some only with the object in the accusative, some only in the construct state (ተናብቦ), some both ways.",
+  "ti": "ሳቢ ማለት ካልእ ቃል ናብ ርእሱ ስሒቡ ተሳቢኡ ዝገብሮ ቃል እዩ። ፰ እዮም፤ ፫ ዐቢያን፣ ማለት ዝስሕቡን ንሓረግ ድማ ዝኣስሩን (ግስ ብሓላፊ፣ ብትንቢትን ብትእዛዝን)፣ ከምኡ'ውን ፭ ንኡሳን፣ ዝስሕቡ ግን ክኣስሩ ዘይክእሉ። ነፍሲ ወከፎም ብናይ ገዛእ ርእሶም መገዲ ይስሕቡ፤ ገሊኦም ብዘይ ምንባብ ጥራይ፣ ገሊኦም ብተናብቦ ጥራይ፣ ገሊኦም ድማ ብኽልቲኡ።",
+  "am": "ሳቢ ማለት ሌላውን ቃል ወደ ራሱ ስቦ ተሳቢው የሚያደርገው ቃል ነው። ፰ ናቸው፤ ፫ ዐቢያን፣ ማለትም የሚስቡና ዓረፍተ ነገሩንም የሚያስሩ (ግስ በኃላፊ፣ በትንቢትና በትእዛዝ)፣ እንዲሁም ፭ ንኡሳን፣ የሚስቡ ግን ማሰር የማይችሉ። እያንዳንዳቸው በራሳቸው መንገድ ይስባሉ፤ አንዳንዶቹ ሳይናበቡ ብቻ፣ አንዳንዶቹ ተናብበው ብቻ፣ አንዳንዶቹ በሁለቱም።"
  },
  "sections": [
   {
@@ -175,9 +175,16 @@
     },
     {
      "type": "note",
+     "refs": true,
      "en": "The book's list gives nine headings, but it counts 5 ንኡሳን. The likeliest count takes ሣልስ ውስጠዘ and ሳድስ ውስጠዘ as one, as the book itself says a few lines later (ሣልስ ውስጠዘ ና ሳድስ ውስጠዘ ባንድ ይቆጠራሉ). This is our reading, not the book's words (question agebab-sabiwoch-1). The book also writes መበላቸው and በመሆን ናቸው where መባላቸው and በመሆናቸው ነው are meant (issue 15).",
      "ti": "ኣብቲ ዝርዝር ትሽዓተ ኣርእስቲ ኣለው፣ እቲ መጽሓፍ ግን ፭ ንኡሳን ይብል። ዝያዳ ዝመስል ቍጽሪ ሣልስ ውስጠዘን ሳድስ ውስጠዘን ከም ሓደ ምቑጻር እዩ፤ እቲ መጽሓፍ ባዕሉ ቍሩብ ጸኒሑ 'ሣልስ ውስጠዘ ና ሳድስ ውስጠዘ ባንድ ይቆጠራሉ' ይብል። እዚ ናትና ንባብ እዩ (ሕቶ agebab-sabiwoch-1)። ብተወሳኺ 'መባላቸው'ን 'በመሆናቸው ነው'ን ክብል ደሊዩ 'መበላቸው'ን 'በመሆን ናቸው'ን ጽሒፉ (ጉዳይ 15)።",
      "am": "በዝርዝሩ ዘጠኝ ርእሶች አሉ፤ መጽሐፉ ግን ፭ ንኡሳን ይላል። ይበልጥ የሚመስለው ቆጠራ ሣልስ ውስጠዘንና ሳድስ ውስጠዘን እንደ አንድ መቁጠር ነው፤ መጽሐፉ ራሱ ጥቂት ቆይቶ 'ሣልስ ውስጠዘ ና ሳድስ ውስጠዘ ባንድ ይቆጠራሉ' ይላል። ይህ የእኛ ንባብ ነው (ጥያቄ agebab-sabiwoch-1)። ደግሞም 'መባላቸው'ና 'በመሆናቸው ነው' ለማለት 'መበላቸው'ና 'በመሆን ናቸው' ብሎ ጽፏል (ጉዳይ 15)።"
+    },
+    {
+     "type": "note",
+     "en": "The list above has nine headings, yet only 5 ንኡሳን are counted. The likeliest count takes ሣልስ ውስጠዘ and ሳድስ ውስጠዘ as one. This is our reading; ask your teacher too.",
+     "ti": "ኣብቲ ላዕሊ ዘሎ ዝርዝር ትሽዓተ ኣርእስቲ ኣለዉ፣ ንኡሳን ግን ፭ ጥራይ እዮም ዝቝጸሩ። ዝያዳ ዝመስል ኣቈጻጽራ፣ ሣልስ ውስጠዘን ሳድስ ውስጠዘን ከም ሓደ ምቝጻር እዩ። እዚ ናትና ንባብ እዩ፤ ንመምህርካ'ውን ሕተት።",
+     "am": "ከላይ ባለው ዝርዝር ዘጠኝ ርእሶች አሉ፤ ንኡሳን ግን ፭ ብቻ ተብለው ይቆጠራሉ። ይበልጥ የሚመስለው ቆጠራ ሣልስ ውስጠዘንና ሳድስ ውስጠዘን እንደ አንድ መቁጠር ነው። ይህ የእኛ ንባብ ነው፤ መምህርህንም ጠይቅ።"
     }
    ]
   },
@@ -293,6 +300,7 @@
     },
     {
      "type": "note",
+     "refs": true,
      "en": "The book's ንኡስ ኣንቀጽ example (headed ንኡስ ኣንቀአጽ, issue 16), መጠነ ከዊኖተ መላእክት 'as much as being angels', is left out here: its label የይከተደ on መላእክት cannot be read (question agebab-sabiwoch-4). The ሳቢ ዘር line binds with ይክል 'he was able', while the book's Amharic gives ተማረ 'he learned'; we follow the Amharic (question agebab-sabiwoch-2).",
      "ti": "ኣብነት ንኡስ ኣንቀጽ (ኣርእስቱ 'ንኡስ ኣንቀአጽ'፣ ጉዳይ 16)፣ 'መጠነ ከዊኖተ መላእክት' 'ከም ምዃን መላእኽቲ'፣ ኣብዚ ኣይኣተወን፤ ኣብ መላእክት ዘሎ ምልክት 'የይከተደ' ክንበብ ስለ ዘይክእል (ሕቶ agebab-sabiwoch-4)። መስመር ሳቢ ዘር ብ'ይክል' (ከኣለ) ይእሰር፣ ትርጉም ኣምሓርኛ ግን 'ተማረ' ይብል፤ ነቲ ኣምሓርኛ ሰዒብናዮ (ሕቶ agebab-sabiwoch-2)።",
      "am": "የንኡስ ኣንቀጽ ምሳሌ (ርእሱ 'ንኡስ ኣንቀአጽ'፣ ጉዳይ 16)፣ 'መጠነ ከዊኖተ መላእክት' 'መላእክትን መሆን ያህል'፣ እዚህ አልገባም፤ በመላእክት ላይ ያለው ምልክት 'የይከተደ' ሊነበብ ስለማይችል (ጥያቄ agebab-sabiwoch-4)። የሳቢ ዘር መስመር በ'ይክል' (ቻለ) ይታሰራል፤ የአማርኛው ትርጉም ግን 'ተማረ' ይላል፤ አማርኛውን ተከትለናል (ጥያቄ agebab-sabiwoch-2)።"
@@ -407,9 +415,9 @@
     },
     {
      "type": "note",
-     "en": "This reading of ስም ሁሉ ዘርፍ አይዝም ('no noun takes its ዘርፍ before it') is ours (question agebab-sabiwoch-3).",
-     "ti": "እዚ ንባብ 'ስም ሁሉ ዘርፍ አይዝም' ናትና እዩ (ሕቶ agebab-sabiwoch-3)።",
-     "am": "ይህ የ'ስም ሁሉ ዘርፍ አይዝም' ንባብ የእኛ ነው (ጥያቄ agebab-sabiwoch-3)።"
+     "en": "This reading of ስም ሁሉ ዘርፍ አይዝም ('no noun takes its ዘርፍ before it') is ours.",
+     "ti": "እዚ ንባብ 'ስም ሁሉ ዘርፍ አይዝም' ናትና እዩ።",
+     "am": "ይህ የ'ስም ሁሉ ዘርፍ አይዝም' ንባብ የእኛ ነው።"
     }
    ]
   }
