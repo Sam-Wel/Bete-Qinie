@@ -75,7 +75,7 @@ export const COURSES = [
         questions: [
           { id: "Z1.2a", kind: "choose", rule: { part: "lead" }, prompt: { en: "Which of these can open a ግእዝ ጉባኤ ቃና?", ti: "ካብዚኦም ንግእዝ ጉባኤ ቃና ክኸፍት ዝኽእል ኣየናይ እዩ?", am: "ከእነዚህ ግእዝ ጉባኤ ቃናን ሊከፍት የሚችለው የቱ ነው?" }, choices: [
             yes(W.rebbi), yes(W.letsebh),
-            no(W.bemenfeqe, "A {tetay} opens with {2-4}. Seven belongs later, to the {rhyme}.", "{tetay} ብ{2-4} እዩ ዝኸፍት። ሸውዓተ ደሓር እዩ ዝመጽእ፣ ን{rhyme}።", "{tetay} በ{2-4} ይከፍታል። ሰባት በኋላ ይመጣል፣ ለ{rhyme}።"),
+            no(W.bemenfeqe, "A {tetay} opens with {2-4}. Seven belongs later, to the {rhyme}.", "{tetay} ብ{2-4} እዩ ዝኸፍት። ሸውዓተ ደሓር እዩ ዝመጽእ፣ ን{rhyme}።", "{tetay} በ{2-4} ይከፍታል። ሰባት በኋላ ይመጣል፣ ለቤት መምቻ መደብ።"),
             no(W.esme, "A {seyaf} opens with {3-5}. This one has {6}.", "{seyaf} ብ{3-5} እዩ ዝኸፍት። እዚ ግን {6} ኣለዎ።", "{seyaf} በ{3-5} ይከፍታል። ይህ ግን {6} አለው።"),
           ] },
           { id: "Z1.2b", kind: "choose", rule: { part: "lead", reading: "wedaqi" }, prompt: { en: "A {wedaqi} opens the line. How many ቀለም may it have?", ti: "{wedaqi} ነቲ መስመር ይኸፍት። ክንደይ ቀለም ክህልዎ ይኽእል?", am: "{wedaqi} መስመሩን ይከፍታል። ስንት ቀለም ሊኖረው ይችላል?" }, choices: [
@@ -91,13 +91,13 @@ export const COURSES = [
           { id: "Z1.2d", kind: "choose", rule: { part: "lead" }, prompt: { en: "One of these can open a line. Which?", ti: "ሓደ ካብዚኦም ንመስመር ክኸፍት ይኽእል። ኣየናይ?", am: "ከእነዚህ አንዱ መስመር ሊከፍት ይችላል። የቱ?" }, choices: [
             yes(W.segede),
             no(W.melake, "A {tetay} of {6} is too big to open: {2-4}.", "{tetay} ናይ {6} ንመኽፈቲ ብዙሕ ዓቢ እዩ፤ {2-4} እዩ ክኸውን ዘለዎ።", "የ{6} {tetay} ለመነሻ በጣም ትልቅ ነው፤ {2-4} መሆን አለበት።"),
-            no(W.emne, "A {tetay} of {6} is the size of a {rhyme}. To open it has {2-4}.", "{tetay} ናይ {6} ዓቐን {rhyme} እዩ። ክኸፍት ግን {2-4} እዩ።", "የ{6} {tetay} የ{rhyme} መጠን ነው። ለመክፈት ግን {2-4} ነው።"),
+            no(W.emne, "A {tetay} of {6} is the size of a {rhyme}. To open it has {2-4}.", "{tetay} ናይ {6} ዓቐን {rhyme} እዩ። ክኸፍት ግን {2-4} እዩ።", "የ{6} {tetay} የቤት መምቻ መደብ መጠን ነው። ለመክፈት ግን {2-4} ነው።"),
           ] },
         ],
       },
       {
         id: "Z1.3",
-        goal: { en: "The answer looks back", ti: "እቲ ተቐባሊ ንድሕሪት ይርኢ", am: "ተቀባዩ ወደ ኋላ ያያል" },
+        goal: { en: "The answer looks back", ti: "እቲ ተቀባሊ ንድሕሪት ይርኢ", am: "ተቀባዩ ወደ ኋላ ያያል" },
         ref: "ጎሐ 25, 42 · የቅኔ ሞያ 57L · ቅኔ ቍንቍኔ 211 ማስታወሻ ፩",
         blocks: [
           { type: "text", en: "The {leadReply} depends on the word before it. First ask how the {lead} was read, then count.", ti: "{leadReply} ኣብቲ ቅድሚኡ ዘሎ ቃል ይምርኮስ። ቅድም {lead} ብኸመይ ከም ዝተነበበ ሕተት፣ ደሓር ቍጸር።", am: "{leadReply} ከእርሱ በፊት ባለው ቃል ላይ ይመሠረታል። መጀመሪያ {lead} እንዴት እንደ ተነበበ ጠይቅ፣ ከዚያ ቍጠር።" },
@@ -108,13 +108,13 @@ export const COURSES = [
         questions: [
           { id: "Z1.3a", kind: "choose", rule: { part: "leadReply", after: W.rebbi }, prompt: { en: "The opening is ረቢ, a {wedaqi}. Which word can answer it?", ti: "እቲ መኽፈቲ ረቢ እዩ፣ {wedaqi}። ክቕበሎ ዝኽእል ቃል ኣየናይ እዩ?", am: "መነሻው ረቢ ነው፣ {wedaqi}። ሊቀበለው የሚችለው ቃል የቱ ነው?" }, choices: [
             yes(W.segede), yes(W.atsbaet),
-            no(W.mot, "After a {wedaqi} the answer has {3}. Two follows a {tenesh}, a {seyaf} or a {tetay}.", "ድሕሪ {wedaqi} ተቐባሊ {3} እዩ። ክልተ ድሕሪ {tenesh}፣ {seyaf} ወይ {tetay} እዩ ዝመጽእ።", "ከ{wedaqi} በኋላ ተቀባዩ {3} ነው። ሁለት የሚመጣው ከ{tenesh}፣ ከ{seyaf} ወይም ከ{tetay} በኋላ ነው።"),
+            no(W.mot, "After a {wedaqi} a {tetay} that answers has {3}. Two follows a {tenesh}, a {seyaf} or a {tetay}.", "ድሕሪ {wedaqi} ዝቕበል {tetay} {3} እዩ። ክልተ ድሕሪ {tenesh}፣ {seyaf} ወይ {tetay} እዩ ዝመጽእ።", "ከ{wedaqi} በኋላ የሚቀበል {tetay} {3} ነው። ሁለት የሚመጣው ከ{tenesh}፣ ከ{seyaf} ወይም ከ{tetay} በኋላ ነው።"),
             no(W.lerebbi, "The count is right, but a {wedaqi} never answers the opening. It may open; it may not answer.", "ቍጽሩ ልክዕ እዩ፣ {wedaqi} ግን ነቲ መኽፈቲ ፈጺሙ ኣይቕበሎን። ክኸፍት ይኽእል፣ ክቕበል ግን ኣይክእልን።", "ቍጥሩ ትክክል ነው፤ {wedaqi} ግን መነሻውን ፈጽሞ አይቀበልም። መክፈት ይችላል፣ መቀበል ግን አይችልም።"),
           ] },
           { id: "Z1.3b", kind: "choose", rule: { part: "leadReply", after: W.letsebh }, prompt: { en: "The opening is ለፀብሕ, a {tetay}. Which word can answer it?", ti: "እቲ መኽፈቲ ለፀብሕ እዩ፣ {tetay}። ክቕበሎ ዝኽእል ቃል ኣየናይ እዩ?", am: "መነሻው ለፀብሕ ነው፣ {tetay}። ሊቀበለው የሚችለው ቃል የቱ ነው?" }, choices: [
             yes(W.mot), yes(W.segede),
             no(W.akonu, "A {wedaqi} never answers the opening, whatever its count.", "{wedaqi} ቍጽሩ ዝኾነ ይኹን ነቲ መኽፈቲ ፈጺሙ ኣይቕበሎን።", "{wedaqi} ቍጥሩ ምንም ቢሆን መነሻውን ፈጽሞ አይቀበልም።"),
-            no(W.melake, "Six is too many: after a {tetay} the answer has {2-3}.", "ሽዱሽተ ብዙሕ እዩ፤ ድሕሪ {tetay} ተቐባሊ {2-3} እዩ።", "ስድስት ብዙ ነው፤ ከ{tetay} በኋላ ተቀባዩ {2-3} ነው።"),
+            no(W.melake, "Six is too many: after a {tetay} a {tetay} that answers has {2-3}.", "ሽዱሽተ ብዙሕ እዩ፤ ድሕሪ {tetay} ዝቕበል {tetay} {2-3} እዩ።", "ስድስት ብዙ ነው፤ ከ{tetay} በኋላ የሚቀበል {tetay} {2-3} ነው።"),
           ] },
           { id: "Z1.3c", kind: "choose", rule: { part: "leadReply", neverReading: true }, prompt: { en: "Which reading never answers the opening?", ti: "ነቲ መኽፈቲ ፈጺሙ ዘይቕበሎ ንባብ ኣየናይ እዩ?", am: "መነሻውን ፈጽሞ የማይቀበለው ንባብ የቱ ነው?" }, choices: [
             { reading: "wedaqi", right: true },
@@ -134,7 +134,7 @@ export const COURSES = [
         goal: { en: "The big word before the rhyme", ti: "ቅድሚ ቤት ዝመጽእ ዓቢ ቃል", am: "ከቤቱ በፊት የሚመጣው ትልቅ ቃል" },
         ref: "የቅኔ ሞያ 56R–57L · ጎሐ 53 · ግስ ወሰዋስው 453 (ቅኔ ቍንቍኔ 211–212: ተጣይ 5–7)",
         blocks: [
-          { type: "text", en: "The {rhyme} is the longest part of the line. Often it is two words read as one: በመንፈቀ ሌሊት.", ti: "{rhyme} እቲ ዝነውሐ ክፋል ናይቲ መስመር እዩ። መብዛሕትኡ ግዜ ከም ሓደ ዝንበቡ ክልተ ቃላት እዩ፦ በመንፈቀ ሌሊት።", am: "{rhyme} የመስመሩ ረጅሙ ክፍል ነው። ብዙውን ጊዜ እንደ አንድ የሚነበቡ ሁለት ቃላት ነው፦ በመንፈቀ ሌሊት።" },
+          { type: "text", en: "The {rhyme} is normally the longest part of the line. Often it is two words read as one: በመንፈቀ ሌሊት.", ti: "{rhyme} መብዛሕትኡ ግዜ እቲ ዝነውሐ ክፋል ናይቲ መስመር እዩ። ብዙሕ ግዜ ከም ሓደ ዝንበቡ ክልተ ቃላት እዩ፦ በመንፈቀ ሌሊት።", am: "{rhyme} አብዛኛውን ጊዜ የመስመሩ ረጅሙ ክፍል ነው። ብዙ ጊዜ እንደ አንድ የሚነበቡ ሁለት ቃላት ነው፦ በመንፈቀ ሌሊት።" },
           { type: "table", part: "rhyme" },
           { type: "note", en: "Some teachers also count a {tetay} of {5} here.", ti: "ገሊኦም መምህራን ኣብዚ {tetay} ናይ {5}'ውን ይቖጽሩ።", am: "አንዳንድ መምህራን እዚህ የ{5} {tetay}ንም ይቆጥራሉ።" },
           { type: "verse", example: 1, lines: [0, 1], show: ["reading", "count"], only: [2], tr: true },
@@ -167,7 +167,7 @@ export const COURSES = [
         goal: { en: "The rhyme word keeps the balance", ti: "ቃል ቤት ሚዛን ይሕሉ", am: "የቤቱ ቃል ሚዛን ይጠብቃል" },
         ref: "ጎሐ 27 · የቅኔ ሞያ 57L · ቅኔ ቍንቍኔ 212",
         blocks: [
-          { type: "text", en: "The last part, the {rhymeReply}, looks back at the big word. What the big word loses, the last word gains.", ti: "እቲ ናይ መወዳእታ ክፋል፣ {rhymeReply}፣ ናብቲ ዓቢ ቃል ንድሕሪት ይርኢ። እቲ ዓቢ ቃል ዝጐደሎ፣ እቲ ናይ መወዳእታ ቃል ይምልኦ።", am: "የመጨረሻው ክፍል፣ {rhymeReply}፣ ወደ ትልቁ ቃል ወደ ኋላ ያያል። ትልቁ ቃል የጐደለውን የመጨረሻው ቃል ይሞላዋል።" },
+          { type: "text", en: "The last part, the {rhymeReply}, looks back at the big word. After a {tenesh} or a {seyaf}, what the big word loses, the last word gains. After a {tetay} it is free, {2-3}; after a {wedaqi}, always {3}.", ti: "እቲ ናይ መወዳእታ ክፋል፣ {rhymeReply}፣ ናብቲ ዓቢ ቃል ንድሕሪት ይርኢ። ድሕሪ {tenesh} ወይ {seyaf}፣ እቲ ዓቢ ቃል ዝጐደሎ እቲ ናይ መወዳእታ ቃል ይምልኦ። ድሕሪ {tetay} ነጻ እዩ፣ {2-3}፤ ድሕሪ {wedaqi} ግን ኩሉ ግዜ {3}።", am: "የመጨረሻው ክፍል፣ {rhymeReply}፣ ወደ ትልቁ ቃል ወደ ኋላ ያያል። ከ{tenesh} ወይም ከ{seyaf} በኋላ፣ ትልቁ ቃል የጐደለውን የመጨረሻው ቃል ይሞላዋል። ከ{tetay} በኋላ ነጻ ነው፣ {2-3}፤ ከ{wedaqi} በኋላ ግን ሁልጊዜ {3}።" },
           { type: "table", part: "rhymeReply" },
           { type: "verse", example: 1, lines: [0, 1], show: ["reading", "count"], only: [2, 3] },
           { type: "note", en: "A {seyaf} is never the last word of a line.", ti: "{seyaf} ፈጺሙ ናይ መስመር መወዳእታ ቃል ኣይከውንን።", am: "{seyaf} ፈጽሞ የመስመር የመጨረሻ ቃል አይሆንም።" },
@@ -200,13 +200,13 @@ export const COURSES = [
         goal: { en: "By heart", ti: "ብቃልካ", am: "በቃልህ" },
         ref: "የቅኔ ሞያ 57L · ቅኔ ቍንቍኔ 206–209",
         blocks: [
-          { type: "text", en: "Say the verse aloud until you need no help. If you forget a rule later, ask the verse: it holds the answer.", ti: "ሓገዝ ክሳብ ዘየድልየካ ነቲ ቅኔ ዓው ኢልካ በሎ። ደሓር ሕጊ እንተ ረሲዕካ፣ ንቅኔኻ ሕተቶ፤ እቲ መልሲ ኣብኡ ኣሎ።", am: "እርዳታ እስከማያስፈልግህ ድረስ ቅኔውን ጮክ ብለህ በለው። በኋላ ሕግ ከረሳህ ቅኔውን ጠይቀው፤ መልሱ በእርሱ ውስጥ አለ።" },
+          { type: "text", en: "Say the verse aloud until you need no help. If you forget a rule later, ask the verse: it shows one right way.", ti: "ሓገዝ ክሳብ ዘየድልየካ ነቲ ቅኔ ዓው ኢልካ በሎ። ደሓር ሕጊ እንተ ረሲዕካ፣ ንቅኔኻ ሕተቶ፤ ሓደ ልክዕ መንገዲ የርእየካ።", am: "እርዳታ እስከማያስፈልግህ ድረስ ቅኔውን ጮክ ብለህ በለው። በኋላ ሕግ ከረሳህ ቅኔውን ጠይቀው፤ አንድ ትክክለኛ መንገድ ያሳይሃል።" },
           { type: "verse", example: 0, lines: [0, 1], show: ["reading", "count"], recite: true, tr: true, gold: true },
-          { type: "text", ours: true, en: "Four hooks to hold on to: the opening is small · the answer looks back · the big word comes before the rhyme · the last word keeps the balance. And two nevers: a {wedaqi} never answers the opening; a {seyaf} never ends the line.", ti: "ኣርባዕተ መትሓዚ፦ እቲ መኽፈቲ ንእሽቶ እዩ · እቲ ተቐባሊ ንድሕሪት ይርኢ · እቲ ዓቢ ቃል ቅድሚ ቤት ይመጽእ · እቲ ናይ መወዳእታ ቃል ሚዛን ይሕሉ። ክልተ 'ፈጺሙ' ድማ፦ {wedaqi} ንመኽፈቲ ፈጺሙ ኣይቕበልን፤ {seyaf} ንመስመር ፈጺሙ ኣይዛዝምን።", am: "አራት መያዣዎች፦ መነሻው ትንሽ ነው · ተቀባዩ ወደ ኋላ ያያል · ትልቁ ቃል ከቤቱ በፊት ይመጣል · የመጨረሻው ቃል ሚዛን ይጠብቃል። ሁለት 'ፈጽሞ'ም፦ {wedaqi} መነሻውን ፈጽሞ አይቀበልም፤ {seyaf} መስመርን ፈጽሞ አይጨርስም።" },
+          { type: "text", ours: true, en: "Four hooks to hold on to: the opening is small · the answer looks back · the big word comes before the rhyme · the last word keeps the balance. And two nevers: a {wedaqi} never answers the opening; a {seyaf} never ends the line.", ti: "ኣርባዕተ መትሓዚ፦ እቲ መኽፈቲ ንእሽቶ እዩ · እቲ ተቀባሊ ንድሕሪት ይርኢ · እቲ ዓቢ ቃል ቅድሚ ቤት ይመጽእ · እቲ ናይ መወዳእታ ቃል ሚዛን ይሕሉ። ክልተ 'ፈጺሙ' ድማ፦ {wedaqi} ንመኽፈቲ ፈጺሙ ኣይቕበልን፤ {seyaf} ንመስመር ፈጺሙ ኣይዛዝምን።", am: "አራት መያዣዎች፦ መነሻው ትንሽ ነው · ተቀባዩ ወደ ኋላ ያያል · ትልቁ ቃል ከቤቱ በፊት ይመጣል · የመጨረሻው ቃል ሚዛን ይጠብቃል። ሁለት 'ፈጽሞ'ም፦ {wedaqi} መነሻውን ፈጽሞ አይቀበልም፤ {seyaf} መስመርን ፈጽሞ አይጨርስም።" },
         ],
         questions: [
           { id: "Z1.6a", kind: "order", items: "verse", example: 0, prompt: { en: "Rebuild the verse. Tap its eight parts in order.", ti: "ነቲ ቅኔ ደጊምካ ስርሓዮ። ነቶም ሸሞንተ ክፋላቱ ብተርታ ጠውቖም።", am: "ቅኔውን መልሰህ ሥራው። ስምንቱን ክፍሎቹን በተርታ ተጫን።" }, why: { en: "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ / አኮኑ አፅባዕት እምነ አፅባዕት የዐቢ.", ti: "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ / አኮኑ አፅባዕት እምነ አፅባዕት የዐቢ።", am: "ረቢ ሰገደ በመንፈቀ ሌሊት ለረቢ / አኮኑ አፅባዕት እምነ አፅባዕት የዐቢ።" } },
-          { id: "Z1.6b", kind: "cells", n: 6 },
+          { id: "Z1.6b", kind: "cells", n: 6, except: ["cell:rhyme::tetay"] },
         ],
       },
     ],

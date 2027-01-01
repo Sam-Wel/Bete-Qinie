@@ -69,8 +69,9 @@ export function shuffle(list, rng = Math.random) {
   return a;
 }
 // n cells to fill, each with the answer and three other counts of the same table (nearest first)
-export function buildCells(form, n, rng = Math.random) {
-  const all = tableQuestions(form);
+// (except: cells on which teachers differ, never asked)
+export function buildCells(form, n, rng = Math.random, except = []) {
+  const all = tableQuestions(form).filter((q) => !except.includes(q.id));
   return shuffle(all, rng).slice(0, n).map((q) => {
     const choices = [q.answer];
     const pool = [...shuffle(all.filter((o) => o.part === q.part), rng), ...shuffle(all, rng)];
@@ -81,10 +82,11 @@ export function buildCells(form, n, rng = Math.random) {
 export const isCellRight = (q, c) => same(q.answer, c);
 
 // the questions of one sitting: a lesson's own, its "cells" opened up
-export const buildPractice = (lesson, form, rng) => lesson.questions.flatMap((q) => (q.kind === "cells" ? buildCells(form, q.n, rng) : [q]));
+export const buildPractice = (lesson, form, rng) => lesson.questions.flatMap((q) => (q.kind === "cells" ? buildCells(form, q.n, rng, q.except) : [q]));
 
-// a missed question comes back once more at the end of the same sitting, until it is right
-export const afterAnswer = (queue, right) => (right ? queue.slice(1) : [...queue.slice(1), queue[0]]);
+// a missed question comes back at the end of the same sitting until it is right; an ordering,
+// where one slip among many pieces is easy, comes back once at most (again: it already has)
+export const afterAnswer = (queue, right, again) => (right || (again && queue[0].kind === "order") ? queue.slice(1) : [...queue.slice(1), queue[0]]);
 
 // ---- what the learner has done: { done: { "Z1.1": { day, missed } } }
 export function parseLearn(text) {

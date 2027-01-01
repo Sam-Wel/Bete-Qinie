@@ -37,11 +37,11 @@ function CourseCard({ course, done }) {
       </View>
       <View>
         {course.lessons.map((l, i) => (
-          <Pressable key={l.id} onPress={() => open(l.id)} accessibilityRole="button"
+          <Pressable key={l.id} onPress={() => open(l.id)} accessibilityRole="button" accessibilityLabel={`${num(i + 1)}. ${pick(l.goal, lang)}${done[l.id] ? `, ${t("learn.done")}` : ""}`}
             style={({ hovered }) => [styles.lessonRow, l === next && styles.lessonNext, hovered && styles.hover]}>
             <Text style={styles.lessonNum}>{num(i + 1)}</Text>
             <Text style={styles.lessonGoal}>{pick(l.goal, lang)}</Text>
-            {done[l.id] ? <Icon name="checkmark" size={20} color={colors.success} accessibilityLabel={t("learn.done")} /> : <Icon name="chevron-forward" size={18} color={colors.textSecondary} />}
+            {done[l.id] ? <Icon name="checkmark" size={20} color={colors.success} /> : <Icon name="chevron-forward" size={18} color={colors.textSecondary} />}
           </Pressable>
         ))}
       </View>
@@ -62,7 +62,7 @@ function LessonView({ course, lesson, n }) {
     setMissed(count);
     setStage("done");
     markLessonDone(lesson.id, count);
-    recordActivity("lesson");
+    recordActivity("learn");
   };
   return (
     <>

@@ -104,6 +104,8 @@ function Order({ q, form, again, onDone }) {
           <Button onPress={() => onDone(!missed)}>{t("learn.nextQuestion")}</Button>
         </>
       ) : (
+        <>
+        {wrong != null ? <Text accessibilityLiveRegion="polite" style={styles.why}>{t("learn.notYet", { w: answer[wrong] })}</Text> : null}
         <View style={styles.tiles}>
           {tiles.filter((i) => !placed.includes(i)).map((i) => (
             <Pressable key={i} onPress={() => tap(i)} accessibilityRole="button" style={({ hovered }) => [styles.tile, wrong === i && styles.choiceBad, hovered && styles.hover]}>
@@ -111,6 +113,7 @@ function Order({ q, form, again, onDone }) {
             </Pressable>
           ))}
         </View>
+        </>
       )}
     </>
   );
@@ -127,7 +130,7 @@ export function Practice({ lesson, form, onFinish }) {
   const again = missed.has(q?.id);
   const done = (right) => {
     const miss = right ? missed : new Set(missed).add(q.id);
-    const rest = afterAnswer(queue, right || (q.kind === "order" && again));
+    const rest = afterAnswer(queue, right, again);
     setMissed(miss);
     setQueue(rest);
     setTurn(turn + 1);

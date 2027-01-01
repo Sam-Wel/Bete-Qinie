@@ -32,9 +32,9 @@ function Verse({ block, form }) {
             const on = !block.only || block.only.includes(i);
             return (
               <View key={i} style={[styles.word, { flexGrow: word[2] }]}>
-                <Text style={[styles.geez, !on && styles.dim, block.recite && hidden && styles.gone]}>{word[0]}</Text>
+                <Text aria-hidden={Boolean(block.recite && hidden)} style={[styles.geez, !on && styles.dim, block.recite && hidden && styles.gone]}>{word[0]}</Text>
                 {(on ? block.show : []).map((kind) => (
-                  <Text key={kind} style={[styles.label, kind === "count" && styles.count, block.hide && hidden && styles.gone]}>{labelOf(kind, word, i)}</Text>
+                  <Text key={kind} aria-hidden={Boolean(block.hide && hidden)} style={[styles.label, kind === "count" && styles.count, block.hide && hidden && styles.gone]}>{labelOf(kind, word, i)}</Text>
                 ))}
               </View>
             );
