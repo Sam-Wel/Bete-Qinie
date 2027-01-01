@@ -85,18 +85,29 @@ export const isCellRight = (q, c) => same(q.answer, c);
 export const buildPractice = (lesson, form, rng) => lesson.questions.flatMap((q) => (q.kind === "cells" ? buildCells(form, q.n, rng, q.except) : [q]));
 
 // a missed question comes back at the end of the same sitting until it is right; an ordering,
-// where one slip among many pieces is easy, comes back once at most (again: it already has)
-export const afterAnswer = (queue, right, again) => (right || (again && queue[0].kind === "order") ? queue.slice(1) : [...queue.slice(1), queue[0]]);
+// or a matching, where one slip among many pieces is easy, comes back once at most (again: it already has)
+export const afterAnswer = (queue, right, again) => (right || (again && ["order", "match"].includes(queue[0].kind)) ? queue.slice(1) : [...queue.slice(1), queue[0]]);
 
-// ---- what the learner has done: { done: { "Z1.1": { day, missed } } }
+// May piece i be tapped next? orders: every accepted order of the pieces (ወይን ዮሐንስ or ዮሐንስ ወይን)
+export const mayPlace = (orders, placed, i) => orders.some((o) => placed.every((p, k) => o[k] === p) && o[placed.length] === i);
+
+// A line of the learner's own: each ሰም beside its ወርቅ, the ሰም's verb last. null until all five are there
+export const MAKE_FIELDS = ["goldWho", "waxWho", "waxWhat", "goldWhat", "waxVerb"];
+export function madeLine(fields) {
+  const words = MAKE_FIELDS.map((f) => (fields?.[f] || "").trim());
+  return words.every(Boolean) ? words.join(" ") : null;
+}
+
+// ---- what the learner has done: { done: { "Z1.1": { day, missed } }, made: { "Q1.11d": { goldWho, … } } }
 export function parseLearn(text) {
   try {
     const raw = JSON.parse(text);
-    return { done: { ...(raw?.done || {}) } };
+    return { done: { ...(raw?.done || {}) }, made: { ...(raw?.made || {}) } };
   } catch {
-    return { done: {} };
+    return { done: {}, made: {} };
   }
 }
 export const finishLesson = (state, id, missed, day) => ({ ...state, done: { ...state.done, [id]: { day, missed } } });
+export const keepMade = (state, id, fields) => ({ ...state, made: { ...state.made, [id]: fields } });
 export const nextLesson = (course, done) => course.lessons.find((l) => !done[l.id]) || null;
 export const doneCount = (course, done) => course.lessons.filter((l) => done[l.id]).length;

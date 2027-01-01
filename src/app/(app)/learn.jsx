@@ -24,7 +24,7 @@ function CourseCard({ course, done }) {
   const next = nextLesson(course, done);
   return (
     <Card style={styles.card}>
-      <Text style={styles.small}>{`${t("learn.level", { n: num(course.level) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
+      <Text style={styles.small}>{`${t("learn.level", { n: countLabel([].concat(course.level, course.level).slice(0, 2), lang) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
       <Text style={styles.courseName}>{course.name}</Text>
       <Text style={styles.body}>{pick(course.title, lang)}</Text>
       <View style={styles.needs}>
@@ -58,10 +58,10 @@ function LessonView({ course, lesson, n }) {
   const [missed, setMissed] = useState(0);
   const num = (x) => countLabel([x, x], lang);
   const next = course.lessons[n];
-  const finish = (count) => {
+  const finish = (count, later) => {
     setMissed(count);
-    setStage("done");
-    markLessonDone(lesson.id, count);
+    setStage(later ? "later" : "done");
+    if (!later) markLessonDone(lesson.id, count);
     recordActivity("learn");
   };
   return (
@@ -82,6 +82,13 @@ function LessonView({ course, lesson, n }) {
         </>
       ) : null}
       {stage === "practice" ? <Practice lesson={lesson} form={form} onFinish={finish} /> : null}
+      {stage === "later" ? (
+        <Card style={styles.card}>
+          <Text style={styles.body}>{t("learn.make.waiting")}</Text>
+          <Button onPress={() => setStage("read")}>{t("learn.restart")}</Button>
+          <Button variant="secondary" onPress={() => open(undefined)}>{t("learn.back")}</Button>
+        </Card>
+      ) : null}
       {stage === "done" ? (
         <Card style={styles.card}>
           <Text style={styles.courseName}>{t("learn.finished")}</Text>

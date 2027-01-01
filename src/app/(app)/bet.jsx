@@ -450,7 +450,7 @@ function TypeView({ type }) {
       {type.notes ? <Text style={styles.note}>{plain(pick(type.notes, lang))}</Text> : null}
 
       {COURSES.some((c) => c.form === type.id) ? (
-        <Pressable onPress={() => router.push("/learn")} accessibilityRole="link" style={({ hovered }) => [styles.like, hovered && styles.hover]}>
+        <Pressable onPress={() => router.push({ pathname: "/learn", params: { l: COURSES.find((c) => c.form === type.id).lessons[0].id } })} accessibilityRole="link" style={({ hovered }) => [styles.like, hovered && styles.hover]}>
           <Text style={styles.likeText}>{t("learn.fromForm")}</Text>
           <Icon name="chevron-forward" size={16} color={colors.primaryDark} />
         </Pressable>
