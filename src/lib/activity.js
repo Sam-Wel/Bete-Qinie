@@ -1,7 +1,7 @@
 // Which days the learner was at work: the days behind the ጧፍ streak and the "Your days"
 // map on the home page. A day is active if ANY ONE of these happened, in no set order:
 //   verbs   words studied or reviewed (ዮም, ቀጸላ, a word quiz)
-//   agebab  an አገባብ lesson opened or its quiz done
+//   agebab  an አገባብ lesson opened or its quiz done, or a lesson of ትምህርት finished ("learn")
 //   qine    a ቅኔ written (saved as one of the learner's own posts)
 // Two sources, never a guess:
 //  1. what the app already keeps with a date: word records (learned / moved / last answer),
@@ -14,7 +14,7 @@
 import { agebabDays, dayStart, qineDays, verbDays } from "./homeWeek";
 
 export const ACTIVITY_KEY = "bete-qinie:activity:v1";
-export const KINDS = ["verbs", "lesson", "quiz", "qine"]; // what the log can hold
+export const KINDS = ["verbs", "lesson", "quiz", "qine", "learn"]; // what the log can hold
 
 const pad = (n) => String(n).padStart(2, "0");
 export const dayKey = (time) => {
@@ -56,7 +56,7 @@ export function dayMarks(day, { stats, runs, progress, ownPosts, log, sets } = {
   const s = sets || sources({ stats, runs, progress, ownPosts });
   return {
     verbs: s.verbs.has(day) || logged(log, day, "verbs"),
-    agebab: s.agebab.has(day) || logged(log, day, "lesson", "quiz"),
+    agebab: s.agebab.has(day) || logged(log, day, "lesson", "quiz", "learn"),
     qine: Boolean(s.qine?.has(day)) || logged(log, day, "qine"),
   };
 }
