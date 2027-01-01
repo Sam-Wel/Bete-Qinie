@@ -17,16 +17,19 @@ import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 // ?l=Z1.1 opens a lesson.
 const open = (id) => router.setParams({ l: id });
 
-function CourseCard({ course, done }) {
+function CourseCard({ course, done, current }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const num = (n) => countLabel([n, n], lang);
   const next = nextLesson(course, done);
+  const [chosen, setChosen] = useState(null); // opened or closed by hand
+  const shown = chosen ?? current;
   return (
     <Card style={styles.card}>
       <Text style={styles.small}>{`${t("learn.level", { n: countLabel([].concat(course.level, course.level).slice(0, 2), lang) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
       <Text style={styles.courseName}>{course.name}</Text>
       <Text style={styles.body}>{pick(course.title, lang)}</Text>
+      {shown ? <>
       <View style={styles.needs}>
         <Text style={styles.small}>{t("learn.needs")}</Text>
         {course.needs.map((n) => (
@@ -45,6 +48,8 @@ function CourseCard({ course, done }) {
           </Pressable>
         ))}
       </View>
+      </> : null}
+      <Button variant="secondary" accessibilityState={{ expanded: shown }} aria-expanded={shown} onPress={() => setChosen(!shown)}>{shown ? t("learn.closeCourse") : t("learn.openCourse", { n: num(course.lessons.length) })}</Button>
     </Card>
   );
 }
@@ -112,7 +117,7 @@ export default function Learn() {
       {at ? <LessonView {...at} /> : (
         <>
           <Text style={styles.body}>{t("learn.intro")}</Text>
-          {COURSES.map((c) => <CourseCard key={c.id} course={c} done={done} />)}
+          {COURSES.map((c) => <CourseCard key={c.id} course={c} done={done} current={c === (COURSES.find((x) => nextLesson(x, done)) || COURSES[0])} />)}
           <Text style={styles.small}>{t("learn.more")}</Text>
         </>
       )}
