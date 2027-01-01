@@ -4,15 +4,16 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { Button, Card, Icon } from "../ui";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
+import { stripPageRefs } from "../../lib/bookRefs";
 import { toGeez } from "../../lib/geezNumerals";
 
 // a value in the app's language: {en, ti, am} or a string that is the same in all three
 export const pick = (value, lang) => (typeof value === "string" ? value : (value && (value[lang] || value.en)) || "");
 const num = (n, lang) => (lang === "en" ? String(n) : toGeez(n));
 
-// the text of one choice of a question, in the app's language
+// the text of one choice of a question, in the app's language, without the page it was taken from
 export function choiceText(q, key, lang) {
-  return pick(q.display[key], lang);
+  return stripPageRefs(pick(q.display[key], lang));
 }
 
 // what was asked, and (when `reveal`) the example with its labels
@@ -131,7 +132,7 @@ export function Quiz({ questions, review, renderExample, progress, lessonId, onB
           {!ok || q.detail ? (
             <>
               <Text style={styles.kicker}>{t("agebab.quiz.rightAnswer")}</Text>
-              <Text style={styles.choiceText}>{q.detail ? pick(q.detail[q.answer], lang) : choiceText(q, q.answer, lang)}</Text>
+              <Text style={styles.choiceText}>{q.detail ? stripPageRefs(pick(q.detail[q.answer], lang)) : choiceText(q, q.answer, lang)}</Text>
             </>
           ) : null}
           {q.kind === "label" || q.kind === "meaning" ? (

@@ -183,11 +183,12 @@ function BookQuote({ block }) {
 }
 
 function Table({ block }) {
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   const narrow = (i) => pick(block.columns[i], lang) === "";
   const cell = (value, i, head) => (
     <Text key={i} style={[styles.cell, narrow(i) && styles.cellNarrow, head ? styles.cellHead : typeof value === "string" ? styles.cellGeez : styles.cellText]}>
-      {pick(value, lang)}
+      {plain(pick(value, lang))}
     </Text>
   );
   return (
@@ -231,7 +232,7 @@ function Example({ item, labels, onWord, blockPage, highlight, askAt, bare }) {
       {item.am && !bare ? <Text style={styles.am}>{`/${item.am}/`}</Text> : null}
       {item.ti_book && !bare ? <Text style={styles.am}>{`/${item.ti_book}/`}</Text> : null}
       {bare ? null : <Text style={styles.en}>{plain(item.en)}</Text>}
-      {item.issue ? <Text style={styles.note}>{t("agebab.copyQuestion", { id: item.issue })}</Text> : null}
+      {item.issue && showRefs ? <Text style={styles.note}>{t("agebab.copyQuestion", { id: item.issue })}</Text> : null}
     </View>
   );
 }
@@ -241,10 +242,11 @@ function Note({ block }) {
   const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   const { isAdmin } = useAuth();
+  const showRefs = useShowRefs();
   // my open questions (what I'm not sure of) show only to admins, who review the page;
   // "ask your teacher" notes are for every learner (Samuel, Dec 24 2026)
   if (block.question && !isAdmin) return null;
-  const kicker = block.ask ? t("agebab.askTeacher") : block.mine ? t("agebab.notInBook") : block.question ? t("agebab.question", { id: block.question }) : null;
+  const kicker = block.ask ? t("agebab.askTeacher") : block.mine && showRefs ? t("agebab.notInBook") : block.question ? t("agebab.question", { id: block.question }) : null;
   return (
     <View style={[styles.noteBox, (block.question || block.ask) && styles.noteQuestion]}>
       {kicker ? <Text style={styles.noteKicker}>{kicker}</Text> : null}
@@ -271,6 +273,9 @@ function ReviewQuestions({ questions }) {
 function Block({ block, labels, onWord }) {
   const { lang } = useAppLanguage();
   const plain = usePlainRefs();
+  const showRefs = useShowRefs();
+  // "refs": true marks what is about the books themselves (misprints, one book against another)
+  if (block.refs && !showRefs) return null;
   switch (block.type) {
     case "book":
       return <BookQuote block={block} />;
@@ -290,6 +295,7 @@ function Block({ block, labels, onWord }) {
 // what a word's label says, part by part, in the app's language
 function LabelPart({ part }) {
   const t = useT();
+  const plain = usePlainRefs();
   const { lang } = useAppLanguage();
   if (part.m) {
     return (
@@ -320,7 +326,7 @@ function LabelPart({ part }) {
         <Text style={styles.partTerm}>{term.name}</Text>
         {whose ? <Text style={styles.partWhose}>{whose}</Text> : null}
       </View>
-      <Text style={styles.body}>{pick(term, lang)}</Text>
+      <Text style={styles.body}>{plain(pick(term, lang))}</Text>
       {term.unsure ? <Text style={styles.note}>{t("agebab.unsure")}</Text> : null}
     </View>
   );
@@ -450,7 +456,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
             </Pressable>
             <Text style={[styles.gloss, styles.flex]}>{t("agebab.labelsHint")}</Text>
           </View> : null}
-          {lesson.data.sections.map((s) => (
+          {lesson.data.sections.filter((s) => showRefs || !s.refs).map((s) => (
             <Card key={s.id} style={styles.card}>
               <View style={styles.sectionHead}>
                 <Text style={styles.sectionTitle}>{heading(s.title)}</Text>
@@ -461,7 +467,7 @@ function LessonView({ meta, onOpen, onBack, progress }) {
             </Card>
           ))}
           <ReviewQuestions questions={lesson.data.questions} />
-          <Printed pages={lesson.data.printed} />
+          <BookRef><Printed pages={lesson.data.printed} /></BookRef>
           {canQuiz ? (
             <Card style={[styles.card, styles.quizCta]}>
               <Text style={styles.sectionName}>{t("agebab.quiz.startHint")}</Text>

@@ -38,9 +38,9 @@
       "pages": [
         9
       ],
-      "en": "The binder: the word that ties the sentence together and completes what is said about the subject. Usually the main verb. Each sentence has one; the book counts 15 kinds of word that can be it (p9).",
-      "ti": "ማእሰርያ ነቲ ሓረግ ዝኣስር ቃል እዩ፤ ብዛዕባ ባለቤት ዝበሃል ዘማልእ። መብዛሕትኡ ግዜ ቀንዲ ግስ እዩ። ነፍሲ ወከፍ ሓረግ ሓደ ማእሰርያ ኣለዎ፤ እቲ መጽሓፍ ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ይቖጽር (ገጽ ፱)።",
-      "am": "ማእሰርያ ዓረፍተ ነገሩን የሚያስር ቃል ነው፤ ስለ ባለቤቱ የተባለውን ያሟላል። ብዙውን ጊዜ ዋናው ግስ ነው። እያንዳንዱ ዓረፍተ ነገር አንድ ማእሰርያ አለው፤ መጽሐፉ ማእሰርያ የሚሆኑ ፲፭ ዓይነት ቃላትን ይቆጥራል (ገጽ ፱)።"
+      "en": "The binder: the word that ties the sentence together and completes what is said about the subject. Usually the main verb. Each sentence has one, and 15 kinds of word can be it (p9).",
+      "ti": "ማእሰርያ ነቲ ሓረግ ዝኣስር ቃል እዩ፤ ብዛዕባ ባለቤት ዝበሃል ዘማልእ። መብዛሕትኡ ግዜ ቀንዲ ግስ እዩ። ነፍሲ ወከፍ ሓረግ ሓደ ማእሰርያ ኣለዎ፤ ማእሰርያ ክኾኑ ዝኽእሉ ፲፭ ዓይነት ቃላት ኣለዉ (ገጽ ፱)።",
+      "am": "ማእሰርያ ዓረፍተ ነገሩን የሚያስር ቃል ነው፤ ስለ ባለቤቱ የተባለውን ያሟላል። ብዙውን ጊዜ ዋናው ግስ ነው። እያንዳንዱ ዓረፍተ ነገር አንድ ማእሰርያ አለው፤ ማእሰርያ የሚሆኑ ፲፭ ዓይነት ቃላት አሉ (ገጽ ፱)።"
     },
     {
       "id": "memermeriya",
@@ -68,9 +68,9 @@
         31,
         32
       ],
-      "en": "A word that is not one of the 15 but closes the sentence all the same: a noun or adjective said of the subject with no ውእቱ, as in ጻድቅ መርቆሬዎስ 'Merkorewos is righteous' (p21). The book says any word can, except a ቦዝ አንቀጽ and ኣምጣነ (p9).",
-      "ti": "ካብቶም ፲፭ ዘይኮነ ግን ነቲ ሓረግ ዝዛዝም ቃል፤ ብዘይ ውእቱ ንባለቤት ዝግለጽ ስም ወይ ቅጽል፣ ከም 'ጻድቅ መርቆሬዎስ' (መርቆሬዎስ ጻድቅ እዩ፣ ገጽ ፳፩)። እቲ መጽሓፍ ብዘይካ ቦዝ ኣንቀጽን ኣምጣነን ኩሉ ቃል ክኸውን ይኽእል ይብል (ገጽ ፱)።",
-      "am": "ከ፲፭ቱ ያልሆነ ግን ዓረፍተ ነገሩን የሚዘጋ ቃል፤ ያለ ውእቱ ስለ ባለቤቱ የሚነገር ስም ወይም ቅጽል፣ እንደ 'ጻድቅ መርቆሬዎስ' (መርቆሬዎስ ጻድቅ ነው፣ ገጽ ፳፩)። መጽሐፉ ከቦዝ አንቀጽና ከኣምጣነ በቀር ሁሉም ቃል ሊሆን ይችላል ይላል (ገጽ ፱)።",
+      "en": "A word that is not one of the 15 but closes the sentence all the same: a noun or adjective said of the subject with no ውእቱ, as in ጻድቅ መርቆሬዎስ 'Merkorewos is righteous' (p21). Any word can do this, except a ቦዝ አንቀጽ and ኣምጣነ (p9).",
+      "ti": "ካብቶም ፲፭ ዘይኮነ ግን ነቲ ሓረግ ዝዛዝም ቃል፤ ብዘይ ውእቱ ንባለቤት ዝግለጽ ስም ወይ ቅጽል፣ ከም 'ጻድቅ መርቆሬዎስ' (መርቆሬዎስ ጻድቅ እዩ፣ ገጽ ፳፩)። ብዘይካ ቦዝ ኣንቀጽን ኣምጣነን ኩሉ ቃል ክኸውን ይኽእል (ገጽ ፱)።",
+      "am": "ከ፲፭ቱ ያልሆነ ግን ዓረፍተ ነገሩን የሚዘጋ ቃል፤ ያለ ውእቱ ስለ ባለቤቱ የሚነገር ስም ወይም ቅጽል፣ እንደ 'ጻድቅ መርቆሬዎስ' (መርቆሬዎስ ጻድቅ ነው፣ ገጽ ፳፩)። ከቦዝ አንቀጽና ከኣምጣነ በቀር ሁሉም ቃል ሊሆን ይችላል (ገጽ ፱)።",
       "unsure": true,
       "question": "p9: 'ሌሎች ግን ከ ቦዝ ኣንቀጽና ከ ኣምጣነ በስተቀር ሁላቸው መመርመሪያ ማእሰርያ ይሆናሉ፣ ለ ውእቱ ቦታ የለውም'. I read it as: any other word can close a sentence with no ውእቱ, and the labels write it መ.ማእ or መመ ማእ. Is that right?"
     },
@@ -183,9 +183,9 @@
         9,
         10
       ],
-      "en": "The one a ሳቢ ('puller', a word that governs) pulls: its object or what completes it. On p9 the words Abraham said are the ተሳቢ of ይቤ 'said'.",
-      "ti": "ሳቢ (ዝስሕብ ቃል) ዝስሕቦ፤ እቲ ሳቢ ዝደልዮ መማልኢ። ኣብ ገጽ ፱ ኣብርሃም ዝበሎ ቃል ናይ ይቤ ('በለ') ተሳቢ እዩ።",
-      "am": "ሳቢው (የሚስበው ቃል) የሚስበው፤ ሳቢው የሚፈልገው ማሟያ። በገጽ ፱ አብርሃም ያለው ቃል የይቤ ('አለ') ተሳቢ ነው።"
+      "en": "The one a ሳቢ ('puller', a word that governs) pulls: its object or what completes it. For example, the words Abraham said are the ተሳቢ of ይቤ 'said' (p9).",
+      "ti": "ሳቢ (ዝስሕብ ቃል) ዝስሕቦ፤ እቲ ሳቢ ዝደልዮ መማልኢ። ንኣብነት፣ ኣብርሃም ዝበሎ ቃል ናይ ይቤ ('በለ') ተሳቢ እዩ (ገጽ ፱)።",
+      "am": "ሳቢው (የሚስበው ቃል) የሚስበው፤ ሳቢው የሚፈልገው ማሟያ። ለምሳሌ፣ አብርሃም ያለው ቃል የይቤ ('አለ') ተሳቢ ነው (ገጽ ፱)።"
     },
     {
       "id": "telewach",
@@ -234,9 +234,9 @@
         10,
         11
       ],
-      "en": "A word that describes a noun: an adjective, a number, a participle, or ዘ / እለ / እንተ 'who …'. With 'የ' + a word it is that word's ቅጽል (የማርቅ: of ማርቆስ). p10–11 lists 7 kinds.",
-      "ti": "ንስም ዝገልጽ ቃል፤ ገላጺ፣ ቁጽሪ፣ ውስጠ ዘ፣ ወይ ዘ / እለ / እንተ ('ዝ…')። 'የ' + ቃል እንተ ኣቐዲሙ ናይቲ ቃል ቅጽል እዩ (የማርቅ፡ ናይ ማርቆስ)። ገጽ ፲–፲፩ ሸውዓተ ዓይነት ይዝርዝር።",
-      "am": "ስምን የሚገልጽ ቃል፤ ገላጭ፣ ቁጥር፣ ውስጠ ዘ፣ ወይም ዘ / እለ / እንተ ('የሚ…')። 'የ' + ቃል ቢቀድመው የዚያ ቃል ቅጽል ነው (የማርቅ፡ የማርቆስ)። ገጽ ፲–፲፩ ሰባት ዓይነት ይዘረዝራል።"
+      "en": "A word that describes a noun: an adjective, a number, a participle, or ዘ / እለ / እንተ 'who …'. With 'የ' + a word it is that word's ቅጽል (የማርቅ: of ማርቆስ). There are 7 kinds (p10–11).",
+      "ti": "ንስም ዝገልጽ ቃል፤ ገላጺ፣ ቁጽሪ፣ ውስጠ ዘ፣ ወይ ዘ / እለ / እንተ ('ዝ…')። 'የ' + ቃል እንተ ኣቐዲሙ ናይቲ ቃል ቅጽል እዩ (የማርቅ፡ ናይ ማርቆስ)። ሸውዓተ ዓይነት ኣለዎ (ገጽ ፲–፲፩)።",
+      "am": "ስምን የሚገልጽ ቃል፤ ገላጭ፣ ቁጥር፣ ውስጠ ዘ፣ ወይም ዘ / እለ / እንተ ('የሚ…')። 'የ' + ቃል ቢቀድመው የዚያ ቃል ቅጽል ነው (የማርቅ፡ የማርቆስ)። ሰባት ዓይነት አለው (ገጽ ፲–፲፩)።"
     },
     {
       "id": "semi",
@@ -248,9 +248,9 @@
       "pages": [
         14
       ],
-      "en": "The one spoken to: 'O …!' p14 lists the kinds by the word the call belongs to (the verb's, the subject's, a particle's, an adjective's, a ዘርፍ's, a pronoun's).",
-      "ti": "እቲ ዝዝረቦ፤ '… ኦ!'። ገጽ ፲፬ ከም እቲ ጻውዒት ዝተኣሳሰሮ ቃል ዓይነታቱ ይዝርዝር።",
-      "am": "የሚነገረው፤ '… ሆይ!'። ገጽ ፲፬ ጥሪው በሚያያዝበት ቃል ዓይነቶቹን ይዘረዝራል።"
+      "en": "The one spoken to: 'O …!' The kinds go by the word the call belongs to (the verb's, the subject's, a particle's, an adjective's, a ዘርፍ's, a pronoun's).",
+      "ti": "እቲ ዝዝረቦ፤ '… ኦ!'። ዓይነታቱ ከም እቲ ጻውዒት ዝተኣሳሰሮ ቃል ይፈላለ (ገጽ ፲፬)።",
+      "am": "የሚነገረው፤ '… ሆይ!'። ዓይነቶቹ ጥሪው በሚያያዝበት ቃል ይለያያሉ (ገጽ ፲፬)።"
     },
     {
       "id": "sem",
@@ -301,9 +301,9 @@
         9,
         23
       ],
-      "en": "A word outside the main parts that adds to the sentence: when, how or how much (ዮም 'today', ፍጡነ 'quickly', ጥቀ 'very'), calls such as ኦ, and the 'to me / to you' of ሊተ, ለከ, ለኪ. p23 lists them.",
-      "ti": "ካብቶም ቀንዲ ክፍልታት ወጻኢ ዝኾነ፣ ኣብ ሓረግ ዝውስኽ ቃል፤ መዓስ፣ ከመይ ወይ ክንደይ (ዮም 'ሎሚ'፣ ፍጡነ 'ቀልጢፉ'፣ ጥቀ 'ኣዝዩ')፣ ጻውዒት ከም ኦ፣ ከምኡ'ውን 'ንዓይ / ንዓኻ' ናይ ሊተ፣ ለከ፣ ለኪ። ገጽ ፳፫ ይዝርዝሮም።",
-      "am": "ከዋና ክፍሎች ውጭ ሆኖ በዓረፍተ ነገሩ ላይ የሚጨምር ቃል፤ መቼ፣ እንዴት ወይም ምን ያህል (ዮም 'ዛሬ'፣ ፍጡነ 'ፈጥኖ'፣ ጥቀ 'እጅግ')፣ እንደ ኦ ያሉ ጥሪዎች፣ እንዲሁም የሊተ፣ ለከ፣ ለኪ 'ለእኔ / ለአንተ'። ገጽ ፳፫ ይዘረዝራቸዋል።"
+      "en": "A word outside the main parts that adds to the sentence: when, how or how much (ዮም 'today', ፍጡነ 'quickly', ጥቀ 'very'), calls such as ኦ, and the 'to me / to you' of ሊተ, ለከ, ለኪ.",
+      "ti": "ካብቶም ቀንዲ ክፍልታት ወጻኢ ዝኾነ፣ ኣብ ሓረግ ዝውስኽ ቃል፤ መዓስ፣ ከመይ ወይ ክንደይ (ዮም 'ሎሚ'፣ ፍጡነ 'ቀልጢፉ'፣ ጥቀ 'ኣዝዩ')፣ ጻውዒት ከም ኦ፣ ከምኡ'ውን 'ንዓይ / ንዓኻ' ናይ ሊተ፣ ለከ፣ ለኪ።",
+      "am": "ከዋና ክፍሎች ውጭ ሆኖ በዓረፍተ ነገሩ ላይ የሚጨምር ቃል፤ መቼ፣ እንዴት ወይም ምን ያህል (ዮም 'ዛሬ'፣ ፍጡነ 'ፈጥኖ'፣ ጥቀ 'እጅግ')፣ እንደ ኦ ያሉ ጥሪዎች፣ እንዲሁም የሊተ፣ ለከ፣ ለኪ 'ለእኔ / ለአንተ'።"
     },
     {
       "id": "zirzir",
@@ -319,7 +319,7 @@
         22,
         29
       ],
-      "en": "A pronoun of person, standing alone (ዚኣከ 'yours') or as an ending. p15 names ብትን ዝርዝር and ዘመድ ዝርዝር."
+      "en": "A pronoun of person, standing alone (ዚኣከ 'yours') or as an ending. There are two kinds, ብትን ዝርዝር and ዘመድ ዝርዝር (p15)."
     },
     {
       "id": "atsefa",
@@ -398,7 +398,7 @@
         11,
         25
       ],
-      "en": "'Where X came out': the word gives the Amharic X with no Ge'ez particle, by its form alone. ልኂቀ ሥርዐት: ሥርዐት<sup>በ ወጣበ</sup> 'grown up in order' (p11, ሙሻ ዘርፍ); the ግዕዝ ending on p25."
+      "en": "'Where X came out': the word gives the Amharic X with no Ge'ez particle, by its form alone. ልኂቀ ሥርዐት: ሥርዐት<sup>በ ወጣበ</sup> 'grown up in order' (ሙሻ ዘርፍ, p11); also the ግዕዝ ending (p25)."
     },
     {
       "id": "asreji",
@@ -416,7 +416,7 @@
         14,
         15
       ],
-      "en": "On a particle: it opens a clause with its own verb (አንቀ), such as 'because …' or 'when …'. The subject of that clause is labelled የኣስ ባቤ. ኣስ is short for አስረጅ, which the book spells አስረጂ (p14). ኣስፊ stands in the same place (one sentence is ሳኣሰፊ on p18 and ሳኣስ on p28).",
+      "en": "On a particle: it opens a clause with its own verb (አንቀ), such as 'because …' or 'when …'. The subject of that clause is labelled የኣስ ባቤ. ኣስ is short for አስረጅ, also spelled አስረጂ (p14). ኣስፊ stands in the same place.",
       "question": "Is ኣስፊ the same word as ኣስ (አስረጅ), or a different one such as አስፈች?"
     },
     {
@@ -432,7 +432,7 @@
         16,
         26
       ],
-      "en": "On a particle: it governs a noun, not a clause (ኀበ<sup>ወደ መንጸ</sup> ፈርዖን 'to Pharaoh'). መንጸ is short for ማንጸርያ, which the book spells መንጸርያ and names as one use of በ (p26)."
+      "en": "On a particle: it governs a noun, not a clause (ኀበ<sup>ወደ መንጸ</sup> ፈርዖን 'to Pharaoh'). መንጸ is short for ማንጸርያ, also spelled መንጸርያ; it is one use of በ (p26)."
     },
     {
       "id": "menesha",
@@ -488,9 +488,9 @@
         15,
         26
       ],
-      "en": "Mostly on በ (also ለ, ኀበ, ዘ) when it brings a place, a time or a means to the verb: ይቀውሙ በ<sup>ማድ</sup> የማነ ክርስቶስ 'they will stand at Christ's right' (p15). p26 lists ማድረጃ among the uses of በ. On p9 it sits on ኣብ, the word ለ falls on.",
-      "ti": "መብዛሕትኡ ኣብ በ (ኣብ ለ፣ ኀበ፣ ዘ'ውን)፤ ቦታ፣ ግዜ ወይ መሳርሒ ናብቲ ግስ ዘብጽሕ። ይቀውሙ በ<sup>ማድ</sup> የማነ ክርስቶስ 'ኣብ የማን ክርስቶስ ደው ክብሉ እዮም' (ገጽ ፲፭)። ገጽ ፳፮ ማድረጃ ካብ ኣገልግሎታት በ ይቖጽሮ። ኣብ ገጽ ፱ ኣብ ኣብ (ለ ዝወደቐሉ) ይርከብ።",
-      "am": "በአብዛኛው በ ላይ (በለ፣ በኀበ፣ በዘም)፤ ቦታን፣ ጊዜን ወይም መሣሪያን ወደ ግሱ የሚያደርስ። ይቀውሙ በ<sup>ማድ</sup> የማነ ክርስቶስ 'በክርስቶስ ቀኝ ይቆማሉ' (ገጽ ፲፭)። ገጽ ፳፮ ማድረጃን ከበ ጥቅሞች ይቆጥረዋል። በገጽ ፱ ለ በወደቀበት በኣብ ላይ ይገኛል።",
+      "en": "Mostly on በ (also ለ, ኀበ, ዘ) when it brings a place, a time or a means to the verb: ይቀውሙ በ<sup>ማድ</sup> የማነ ክርስቶስ 'they will stand at Christ's right' (p15). ማድረጃ is one of the uses of በ (p26). It can also sit on the word ለ falls on.",
+      "ti": "መብዛሕትኡ ኣብ በ (ኣብ ለ፣ ኀበ፣ ዘ'ውን)፤ ቦታ፣ ግዜ ወይ መሳርሒ ናብቲ ግስ ዘብጽሕ። ይቀውሙ በ<sup>ማድ</sup> የማነ ክርስቶስ 'ኣብ የማን ክርስቶስ ደው ክብሉ እዮም' (ገጽ ፲፭)። ማድረጃ ሓደ ካብ ኣገልግሎታት በ እዩ (ገጽ ፳፮)። ኣብቲ ለ ዝወደቐሉ ቃል'ውን ይርከብ።",
+      "am": "በአብዛኛው በ ላይ (በለ፣ በኀበ፣ በዘም)፤ ቦታን፣ ጊዜን ወይም መሣሪያን ወደ ግሱ የሚያደርስ። ይቀውሙ በ<sup>ማድ</sup> የማነ ክርስቶስ 'በክርስቶስ ቀኝ ይቆማሉ' (ገጽ ፲፭)። ማድረጃ ከበ ጥቅሞች አንዱ ነው (ገጽ ፳፮)። ለ በወደቀበት ቃል ላይም ይገኛል።",
       "unsure": true,
       "question": "What does ማድረጃ mean, and why is it on ኣብ (not on ለ) in ስብሐት ለ ኣብ (p9)?"
     },
@@ -522,9 +522,9 @@
         9,
         28
       ],
-      "en": "The ለ before an object that the verb has already named with an ending: ትቀትሊዮሙ ለ<sup>ተጠ</sup> ነቢያት 'you kill them, the prophets' (p9). p28 lists ተጠቃሽ among the uses of ለ.",
-      "ti": "እቲ ግስ ብመወዳእታኡ ዝጠቐሶ ተደራጊ ዝቕድም ለ። ትቀትሊዮሙ ለ<sup>ተጠ</sup> ነቢያት 'ንነብያት ትቐትልዮም' (ገጽ ፱)። ገጽ ፳፰ ተጠቃሽ ካብ ኣገልግሎታት ለ ይቖጽሮ።",
-      "am": "ግሱ በመድረሻው የጠቀሰውን ተደራጊ የሚቀድም ለ። ትቀትሊዮሙ ለ<sup>ተጠ</sup> ነቢያት 'ነቢያትን ትገድያቸዋለሽ' (ገጽ ፱)። ገጽ ፳፰ ተጠቃሽን ከለ ጥቅሞች ይቆጥረዋል።"
+      "en": "The ለ before an object that the verb has already named with an ending: ትቀትሊዮሙ ለ<sup>ተጠ</sup> ነቢያት 'you kill them, the prophets' (p9). ተጠቃሽ is one of the uses of ለ (p28).",
+      "ti": "እቲ ግስ ብመወዳእታኡ ዝጠቐሶ ተደራጊ ዝቕድም ለ። ትቀትሊዮሙ ለ<sup>ተጠ</sup> ነቢያት 'ንነብያት ትቐትልዮም' (ገጽ ፱)። ተጠቃሽ ሓደ ካብ ኣገልግሎታት ለ እዩ (ገጽ ፳፰)።",
+      "am": "ግሱ በመድረሻው የጠቀሰውን ተደራጊ የሚቀድም ለ። ትቀትሊዮሙ ለ<sup>ተጠ</sup> ነቢያት 'ነቢያትን ትገድያቸዋለሽ' (ገጽ ፱)። ተጠቃሽ ከለ ጥቅሞች አንዱ ነው (ገጽ ፳፰)።"
     },
     {
       "id": "aqebay",
@@ -579,7 +579,7 @@
         30,
         32
       ],
-      "en": "The ለ, ዘ, እንተ or እለ that ties a noun to its ዘርፍ: ጻማሆሙ ለ<sup>ዘርፍ ኣያያዥ</sup> ሐናፅያን 'the labour of the builders' (p19, p26)."
+      "en": "The ለ, ዘ, እንተ or እለ that ties a noun to its ዘርፍ: ጻማሆሙ ለ<sup>ዘርፍ ኣያያዥ</sup> ሐናፅያን 'the labour of the builders' (p19)."
     },
     {
       "id": "boch",
@@ -629,7 +629,7 @@
         23,
         26
       ],
-      "en": "A helper: a particle that helps another (በ before ኣመ or ከመ: በ<sup>ተራዳ</sup> ኣመ ቆመ 'when he stood', p26). p23 also lists ተራዳኝ verbs: words that stand in for one another (ሣርሐ, አብርሀ = 'shone')."
+      "en": "A helper: a particle that helps another (በ before ኣመ or ከመ: በ<sup>ተራዳ</sup> ኣመ ቆመ 'when he stood', p26). There are also ተራዳኝ verbs: words that stand in for one another (ሣርሐ, አብርሀ = 'shone')."
     },
     {
       "id": "achafari",
@@ -734,7 +734,7 @@
         30,
         32
       ],
-      "en": "'Twister': ዘ, እንተ or እለ inside a ሰምና ወርቅ phrase that makes it read another way (p30: 'its twisting makes it read ኅብስተ ሃይማኖት ጴጥሮስ ኣብ')."
+      "en": "'Twister': ዘ, እንተ or እለ inside a ሰምና ወርቅ phrase that makes it read another way ('its twisting makes it read ኅብስተ ሃይማኖት ጴጥሮስ ኣብ', p30)."
     },
     {
       "id": "wech-werraj",
@@ -763,9 +763,9 @@
       "pages": [
         8
       ],
-      "en": "The seven vowel orders of a letter, which the book calls ቀለማት: ግዕዝ (1st, በ), ካዕብ (2nd, ቡ), ሣልስ (3rd, ቢ), ራብዕ (4th, ባ), ኃምስ (5th, ቤ), ሳድስ (6th, ብ), ሳብዕ (7th, ቦ).",
-      "ti": "ሸውዓተ ደረጃታት ፊደል፣ እቲ መጽሓፍ ቀለማት ዝብሎም፤ ግዕዝ (፩ይ፣ በ)፣ ካዕብ (፪ይ፣ ቡ)፣ ሣልስ (፫ይ፣ ቢ)፣ ራብዕ (፬ይ፣ ባ)፣ ኃምስ (፭ይ፣ ቤ)፣ ሳድስ (፮ይ፣ ብ)፣ ሳብዕ (፯ይ፣ ቦ)።",
-      "am": "መጽሐፉ ቀለማት የሚላቸው ሰባቱ የፊደል ደረጃዎች፤ ግዕዝ (፩ኛ፣ በ)፣ ካዕብ (፪ኛ፣ ቡ)፣ ሣልስ (፫ኛ፣ ቢ)፣ ራብዕ (፬ኛ፣ ባ)፣ ኃምስ (፭ኛ፣ ቤ)፣ ሳድስ (፮ኛ፣ ብ)፣ ሳብዕ (፯ኛ፣ ቦ)።"
+      "en": "The seven vowel orders of a letter, also called ቀለማት: ግዕዝ (1st, በ), ካዕብ (2nd, ቡ), ሣልስ (3rd, ቢ), ራብዕ (4th, ባ), ኃምስ (5th, ቤ), ሳድስ (6th, ብ), ሳብዕ (7th, ቦ).",
+      "ti": "ሸውዓተ ደረጃታት ፊደል፣ ቀለማት'ውን ይበሃሉ፤ ግዕዝ (፩ይ፣ በ)፣ ካዕብ (፪ይ፣ ቡ)፣ ሣልስ (፫ይ፣ ቢ)፣ ራብዕ (፬ይ፣ ባ)፣ ኃምስ (፭ይ፣ ቤ)፣ ሳድስ (፮ይ፣ ብ)፣ ሳብዕ (፯ይ፣ ቦ)።",
+      "am": "ቀለማትም የሚባሉት ሰባቱ የፊደል ደረጃዎች፤ ግዕዝ (፩ኛ፣ በ)፣ ካዕብ (፪ኛ፣ ቡ)፣ ሣልስ (፫ኛ፣ ቢ)፣ ራብዕ (፬ኛ፣ ባ)፣ ኃምስ (፭ኛ፣ ቤ)፣ ሳድስ (፮ኛ፣ ብ)፣ ሳብዕ (፯ኛ፣ ቦ)።"
     },
     {
       "id": "gebir",
@@ -1083,9 +1083,9 @@
       "pages": [
         20
       ],
-      "en": "አንቀ(ጽ) printed with a stray 1, on ትረሲ (p20; issues.md 32).",
-      "ti": "አንቀ(ጽ) ምስ ዝጠፍአ 1 ዝተሓትመ፣ ኣብ ትረሲ (ገጽ 20፤ issues.md 32)።",
-      "am": "አንቀ(ጽ) ከተሳሳተ 1 ጋር የታተመ፣ በትረሲ ላይ (ገጽ 20፤ issues.md 32)።",
+      "en": "Short for አንቀጽ, a verb, as on ትረሲ (p20).",
+      "ti": "ሓጺር ናይ አንቀጽ (ግስ)፣ ከምቲ ኣብ ትረሲ (ገጽ 20)።",
+      "am": "አጭር የአንቀጽ (የግስ) መጠሪያ፣ በትረሲ ላይ እንዳለው (ገጽ 20)።",
       "unsure": true,
       "question": "Label printed only in lesson ke-iye; it looks like a typist's slip for a known label. Which label was meant?"
     },
@@ -1148,9 +1148,9 @@
       "pages": [
         15
       ],
-      "en": "Label on the enclitic ሰ in ዝንቱ ሰ ይትርፍ 'let alone this' (p15), given as ዋዌ አደራ. Its exact sense is not explained in the book.",
-      "ti": "ኣብ ዝንቱ ሰ ይትርፍ ('እዚ'ሲ ይትረፍ') ዘሎ ሰ ዝተዋህበ ምልክት (ዋዌ አደራ፣ ገጽ 15)። ትርጉሙ ኣብቲ መጽሓፍ ኣይተገልጸን።",
-      "am": "በዝንቱ ሰ ይትርፍ ('ይህስ ይቅር') ውስጥ ላለው ሰ የተሰጠ ምልክት (ዋዌ አደራ፣ ገጽ 15)። ትርጉሙ በመጽሐፉ አልተገለጸም።",
+      "en": "Label on the enclitic ሰ in ዝንቱ ሰ ይትርፍ 'let alone this' (p15), given as ዋዌ አደራ. Its exact sense is still to be asked.",
+      "ti": "ኣብ ዝንቱ ሰ ይትርፍ ('እዚ'ሲ ይትረፍ') ዘሎ ሰ ዝተዋህበ ምልክት (ዋዌ አደራ፣ ገጽ 15)። ትርጉሙ ገና ክሕተት ኣለዎ።",
+      "am": "በዝንቱ ሰ ይትርፍ ('ይህስ ይቅር') ውስጥ ላለው ሰ የተሰጠ ምልክት (ዋዌ አደራ፣ ገጽ 15)። ትርጉሙ ገና የሚጠየቅ ነው።",
       "unsure": true
     },
     {
@@ -1164,9 +1164,9 @@
       "pages": [
         15
       ],
-      "en": "A particle carrying a pronoun ending: እምኔሃ 'from her' (እም + -ኔሃ), p15.",
-      "ti": "መወዳእታ ተውላጠ ስም ዝሓዘ ኣገባብ፤ እምኔሃ 'ካብኣ' (እም + -ኔሃ)፣ ገጽ 15።",
-      "am": "የተውላጠ ስም መድረሻ የያዘ አገባብ፤ እምኔሃ 'ከእርሷ' (እም + -ኔሃ)፣ ገጽ 15።",
+      "en": "A particle carrying a pronoun ending: እምኔሃ 'from her' (እም + -ኔሃ, p15).",
+      "ti": "መወዳእታ ተውላጠ ስም ዝሓዘ ኣገባብ፤ እምኔሃ 'ካብኣ' (እም + -ኔሃ፣ ገጽ 15)።",
+      "am": "የተውላጠ ስም መድረሻ የያዘ አገባብ፤ እምኔሃ 'ከእርሷ' (እም + -ኔሃ፣ ገጽ 15)።",
       "unsure": true
     },
     {
