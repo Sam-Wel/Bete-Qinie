@@ -24,7 +24,7 @@ function CourseCard({ course, done }) {
   const next = nextLesson(course, done);
   return (
     <Card style={styles.card}>
-      <Text style={styles.small}>{`${t("learn.level", { n: num(course.level) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
+      <Text style={styles.small}>{`${t("learn.level", { n: countLabel([].concat(course.level, course.level).slice(0, 2), lang) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
       <Text style={styles.courseName}>{course.name}</Text>
       <Text style={styles.body}>{pick(course.title, lang)}</Text>
       <View style={styles.needs}>

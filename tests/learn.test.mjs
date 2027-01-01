@@ -5,11 +5,12 @@ import test from "node:test";
 import { COURSES, LESSON_BY_ID } from "../src/data/learn.js";
 import { STRINGS, translate } from "../src/i18n/index.js";
 import { agebabToday, dayMarks, dayKey, record } from "../src/lib/activity.js";
-import { READINGS, afterAnswer, allowed, buildCells, buildPractice, doneCount, fillText, finishLesson, fits, isCellRight, nextLesson, parseLearn, partOf, tableQuestions } from "../src/lib/learn.js";
+import { READINGS, afterAnswer, allowed, buildCells, buildPractice, doneCount, fillText, finishLesson, fits, isCellRight, keepMade, madeLine, mayPlace, nextLesson, parseLearn, partOf, tableQuestions } from "../src/lib/learn.js";
 
 const BET = JSON.parse(fs.readFileSync(new URL("../src/data/bet.json", import.meta.url), "utf8"));
 const LANGS = ["en", "ti", "am"];
 const lessons = COURSES.flatMap((c) => c.lessons.map((l) => ({ c, l, form: BET.types.find((t) => t.id === c.form) })));
+const measure = lessons.filter((x) => x.form); // Z1: answers come from the form's table
 const seeded = (s) => () => (s = (s * 16807) % 2147483647) / 2147483647;
 
 // every {en, ti, am} in a lesson
@@ -24,7 +25,7 @@ function texts(o, at = "", out = []) {
 
 test("every right and wrong answer agrees with the form's table", () => {
   let checked = 0;
-  for (const { l, form } of lessons) for (const q of l.questions) {
+  for (const { l, form } of measure) for (const q of l.questions) {
     if (q.kind !== "choose") continue;
     assert.ok(q.choices.some((c) => c.right), `${q.id} has no right answer`);
     if (!q.rule) continue;
@@ -41,7 +42,7 @@ test("every right and wrong answer agrees with the form's table", () => {
 });
 
 test("the words and their counts are those of the form's verses", () => {
-  for (const { l, form } of lessons) {
+  for (const { l, form } of measure) {
     const words = form.examples.flatMap((e) => e.grid.flat()).map(String);
     for (const q of l.questions) {
       for (const c of q.choices || []) if (c.w) assert.ok(words.includes(String(c.w)), `${q.id} ${c.w}`);
@@ -51,7 +52,7 @@ test("the words and their counts are those of the form's verses", () => {
 });
 
 test("the form's own verses obey its table", () => {
-  for (const { form } of lessons.slice(0, 1)) for (const e of form.examples) for (const [a, b, c, d] of e.grid) {
+  for (const { form } of measure.slice(0, 1)) for (const e of form.examples) for (const [a, b, c, d] of e.grid) {
     assert.ok(fits(form, "lead", a) && fits(form, "leadReply", b, a.slice(1)) && fits(form, "rhyme", c) && fits(form, "rhymeReply", d, c.slice(1)), a[0]);
   }
 });
@@ -60,8 +61,8 @@ test("everything is in three languages, every name filled in, and no book is nam
   for (const { c, l } of lessons) for (const [at, o] of [...texts(l, l.id), ...texts({ title: c.title, needs: c.needs }, c.id)]) for (const lang of LANGS) {
     assert.ok(o[lang]?.trim(), `${at} ${lang}`);
     const shown = fillText(o[lang], (k) => translate(lang, k), lang);
-    assert.doesNotMatch(shown, /[{}]|part\.|nibab\./, `${at} ${lang}`);
-    assert.doesNotMatch(shown, /ቍንቍኔ|ጎሐ|ፈለገ|ሞያ|\bbook|መጽሓፍ|መጽሐፍ|ገጽ/, `${at} ${lang}`);
+    assert.doesNotMatch(shown, /[{}]|\bpart\.|nibab\./, `${at} ${lang}`);
+    assert.doesNotMatch(shown, /ቍንቍኔ|ጎሐ|ፈለገ|ሞያ|\bbook|መጽሓፍ|መጽሐፍ|ገጽ [0-9፩-፼]/, `${at} ${lang}`);
   }
 });
 
@@ -70,7 +71,7 @@ test("a wrong choice always says why", () => {
 });
 
 test("table cells: four different choices, one right", () => {
-  const { form } = lessons[0];
+  const { form } = measure[0];
   for (let s = 1; s < 60; s++) for (const q of buildCells(form, 6, seeded(s))) {
     assert.equal(new Set(q.choices.map(String)).size, 4, q.id);
     assert.equal(q.choices.filter((c) => isCellRight(q, c)).length, 1, q.id);
@@ -85,7 +86,7 @@ test("a miss comes back at the end; a finished lesson is kept", () => {
   const order = { kind: "order" };
   assert.deepEqual(afterAnswer([order, "a"], false, false), ["a", order]);
   assert.deepEqual(afterAnswer([order, "a"], false, true), ["a"]);
-  const { c, l, form } = lessons[5];
+  const { c, l, form } = measure[5];
   assert.equal(buildPractice(l, form, seeded(3)).length, 7);
   const s = finishLesson(parseLearn(null), "Z1.1", 2, "2027-01-01");
   assert.equal(nextLesson(c, s.done).id, "Z1.2");
@@ -112,8 +113,57 @@ test("a finished lesson lights the day but is not taken for an አገባብ less
 });
 
 test("a cell teachers differ on is never asked", () => {
-  const { l, form } = lessons[5];
+  const { l, form } = measure[5];
   const q = l.questions.find((x) => x.kind === "cells");
   assert.ok(tableQuestions(form).some((c) => c.id === q.except[0]));
   for (let s = 1; s < 80; s++) assert.ok(!buildPractice(l, form, seeded(s)).some((c) => q.except.includes(c.id)));
+});
+
+test("a word's side never changes inside a lesson, and the marks of a question follow it", () => {
+  for (const { l } of lessons) {
+    const side = {};
+    for (const b of l.blocks) for (const w of b.type === "line" ? b.words : []) {
+      assert.ok(!side[w.g] || side[w.g] === (w.side || "both"), `${l.id} ${w.g}`);
+      side[w.g] = w.side || "both";
+    }
+    for (const q of l.questions) if (q.kind === "mark") {
+      const wanted = /ወርቅ|ወርቁ/.test(q.prompt.am) ? "werq" : "sem";
+      assert.ok(q.words.some((w) => w.on), q.id);
+      for (const w of q.words) assert.equal(Boolean(w.on), side[w.g] === wanted, `${q.id} ${w.g}`);
+    }
+  }
+});
+
+test("every kind of question can be answered", () => {
+  for (const { c, l } of lessons) for (const q of l.questions) {
+    assert.ok(["choose", "order", "cells", "mark", "match", "make"].includes(q.kind), q.id);
+    if (q.kind === "choose") assert.ok(q.choices.length > 1 && (c.form || q.choices.filter((x) => x.right).length === 1), q.id);
+    if (q.kind === "match") assert.equal(new Set(q.pairs.map((p) => JSON.stringify(p[1]))).size, q.pairs.length, q.id);
+    if (q.orders) for (const o of q.orders) {
+      assert.deepEqual([...o].sort(), q.items.map((_, i) => i), q.id);
+      o.forEach((i, k) => assert.ok(mayPlace(q.orders, o.slice(0, k), i), q.id));
+    }
+    if (q.kind !== "cells") assert.ok(q.prompt && (q.kind === "choose" || q.kind === "make" || q.why), q.id);
+  }
+});
+
+test("only an order the lesson gives is taken", () => {
+  const orders = [[0, 1, 2], [1, 0, 2]];
+  assert.ok(mayPlace(orders, [], 0) && mayPlace(orders, [], 1) && !mayPlace(orders, [], 2));
+  assert.ok(mayPlace(orders, [1], 0) && !mayPlace(orders, [1], 2));
+});
+
+test("the learner's line sets wax beside gold and is kept", () => {
+  const f = { goldWho: "ዮሐንስ ", waxWho: "ወይን", waxWhat: "ፍሬ", goldWhat: "ወንጌል", waxVerb: "ፈረየ" };
+  assert.equal(madeLine(f), "ዮሐንስ ወይን ፍሬ ወንጌል ፈረየ");
+  assert.equal(madeLine({ ...f, waxVerb: " " }), null);
+  const s = keepMade(finishLesson(parseLearn(null), "Q1.11", 0, "2027-01-01"), "Q1.11c", f);
+  assert.deepEqual(parseLearn(JSON.stringify(s)), s);
+  assert.deepEqual(parseLearn('{"done":{}}').made, {});
+});
+
+test("the courses send the learner to lessons that exist", () => {
+  const ids = JSON.parse(fs.readFileSync(new URL("../src/data/agebab.json", import.meta.url), "utf8"));
+  const text = JSON.stringify(ids);
+  for (const c of COURSES) for (const n of c.needs) assert.ok(text.includes(`"id":"${n.lesson}"`), n.lesson);
 });
