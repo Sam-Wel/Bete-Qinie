@@ -1,0 +1,100 @@
+// The lessons of ትምህርት (src/data/learn.js): pure functions, no React and no storage.
+// Every count comes from the tables of ቅኔ ቤቶች (src/data/bet.json), so a lesson can never give
+// another number than the form's own page.
+import { toGeez } from "./geezNumerals.js";
+
+export const LEARN_KEY = "bete-qinie:learn:v1";
+export const PART_ORDER = ["lead", "leadReply", "rhyme", "rhymeReply"];
+export const READINGS = ["tenesh", "tetay", "seyaf", "wedaqi"];
+const PART_NAMES = { lead: "መነሻ መደብ", leadReply: "የመነሻ መደብ ተቀባይ", rhyme: "የቤት መምቻ መደብ", rhymeReply: "የቤት መምቻ መደብ ተቀባይ" };
+
+export const pick = (value, lang) => (typeof value === "string" ? value : (value && (value[lang] || value.en)) || "");
+export const countLabel = ([a, b], lang) => {
+  const n = (x) => (lang === "en" ? String(x) : toGeez(x));
+  return a === b ? n(a) : `${n(a)}–${n(b)}`;
+};
+
+// {lead} {rhymeReply} {wedaqi} → the app's own names of parts and readings (src/i18n/parts.js);
+// {3} {2-4} → numbers as the learner reads them
+export function fillText(text, t, lang) {
+  return String(text || "").replace(/\{(\w+(?:-\d+)?)\}/g, (whole, key) => {
+    const num = key.match(/^(\d+)(?:-(\d+))?$/);
+    if (num) return countLabel([Number(num[1]), Number(num[2] || num[1])], lang);
+    if (PART_ORDER.includes(key)) return t(`part.${key}`);
+    return READINGS.includes(key) ? t(`nibab.${key}`) : whole;
+  });
+}
+
+// the measure of one part of a form whose ቤት are all alike: {ranges: [{after?, r, n}], never?}
+export function partOf(form, part) {
+  return form.units_layout[0].parts.find((p) => p.name === PART_NAMES[part]);
+}
+
+// "tenesh5-seyaf6" → does it speak of a ተነሽ of 5?
+export function afterCovers(after, [reading, count]) {
+  return after.split("-").some((piece) => {
+    const m = piece.match(/^([a-z]+)(\d*)$/);
+    return m[1] === reading && (!m[2] || m[2].includes(String(count)));
+  });
+}
+
+// the counts a reading may have in a part (after: the word before it, [reading, count]), or null for never
+export function allowed(form, part, reading, after) {
+  const p = partOf(form, part);
+  const range = (p.ranges || []).find((x) => x.r.includes(reading) && (!x.after || (after && afterCovers(x.after, after))));
+  return p.never === reading || !range ? null : range.n;
+}
+export function fits(form, part, [, reading, count], after) {
+  const n = allowed(form, part, reading, after);
+  return Boolean(n && count >= n[0] && count <= n[1]);
+}
+
+// one question for every cell of the form's table: how many may this reading have here?
+export function tableQuestions(form) {
+  const out = [];
+  for (const part of PART_ORDER) {
+    const p = partOf(form, part);
+    for (const x of p.ranges) for (const r of x.r) out.push({ id: `cell:${part}:${x.after || ""}:${r}`, kind: "cell", part, after: x.after, reading: r, answer: x.n });
+    if (p.never) out.push({ id: `cell:${part}:never:${p.never}`, kind: "cell", part, reading: p.never, answer: null });
+  }
+  return out;
+}
+const same = (a, b) => (a && b ? a[0] === b[0] && a[1] === b[1] : a === b);
+export function shuffle(list, rng = Math.random) {
+  const a = list.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+// n cells to fill, each with the answer and three other counts of the same table (nearest first)
+export function buildCells(form, n, rng = Math.random) {
+  const all = tableQuestions(form);
+  return shuffle(all, rng).slice(0, n).map((q) => {
+    const choices = [q.answer];
+    const pool = [...shuffle(all.filter((o) => o.part === q.part), rng), ...shuffle(all, rng)];
+    for (const o of pool) if (choices.length < 4 && !choices.some((c) => same(c, o.answer))) choices.push(o.answer);
+    return { ...q, choices: shuffle(choices, rng) };
+  });
+}
+export const isCellRight = (q, c) => same(q.answer, c);
+
+// the questions of one sitting: a lesson's own, its "cells" opened up
+export const buildPractice = (lesson, form, rng) => lesson.questions.flatMap((q) => (q.kind === "cells" ? buildCells(form, q.n, rng) : [q]));
+
+// a missed question comes back once more at the end of the same sitting, until it is right
+export const afterAnswer = (queue, right) => (right ? queue.slice(1) : [...queue.slice(1), queue[0]]);
+
+// ---- what the learner has done: { done: { "Z1.1": { day, missed } } }
+export function parseLearn(text) {
+  try {
+    const raw = JSON.parse(text);
+    return { done: { ...(raw?.done || {}) } };
+  } catch {
+    return { done: {} };
+  }
+}
+export const finishLesson = (state, id, missed, day) => ({ ...state, done: { ...state.done, [id]: { day, missed } } });
+export const nextLesson = (course, done) => course.lessons.find((l) => !done[l.id]) || null;
+export const doneCount = (course, done) => course.lessons.filter((l) => done[l.id]).length;

@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { Card, Icon, ScreenContainer } from "../../components/ui";
 import BET from "../../data/bet.json";
+import { COURSES } from "../../data/learn";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { useAuth } from "../../context/AuthContext";
 import { BookRef, usePlainRefs, useShowRefs } from "../../components/BookRef";
@@ -447,6 +448,13 @@ function TypeView({ type }) {
         </Card>
       ) : null}
       {type.notes ? <Text style={styles.note}>{plain(pick(type.notes, lang))}</Text> : null}
+
+      {COURSES.some((c) => c.form === type.id) ? (
+        <Pressable onPress={() => router.push("/learn")} accessibilityRole="link" style={({ hovered }) => [styles.like, hovered && styles.hover]}>
+          <Text style={styles.likeText}>{t("learn.fromForm")}</Text>
+          <Icon name="chevron-forward" size={16} color={colors.primaryDark} />
+        </Pressable>
+      ) : null}
 
       <Heading>{t("bet.howBuilt")}</Heading>
       <Scale />

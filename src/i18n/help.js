@@ -239,6 +239,11 @@ export const HELP_TEXT = {
     ti: ["ኣብ ላዕሊ፡ እታ መዓልቲ ከም ቤተ ክርስቲያን እትሕዛ፦ በዓል እግዚእ፡ ጾም፡ ዓመታዊ በዓል መን ምዃኑን፤ ብባሕረ ሐሳብ ዝተቖጽረ።", "ድሕሪኡ ሎሚ ዝዝከሩ፦ ንነፍሲ ወከፍ ንቅኔ ዝንገርን ምስ መን ከም ዝወዳደሩን፤ ምሉእ ዛንታኡ ብሓደ ምጥዋቕ።", "ድሕሪኡ ካብ ሰምና ወርቅ ቃላት ወርቂ ናይቲ መዓልቲ ይመጽእ፤ ኣብ ጾምን ኣብ ዐቢይ ጾምን ናይቲ ወቕቲ እውን። መዓልቲ ንምቕያር ‹ › ተጠቐሙ።"],
     am: ["ከላይ ዕለቱ ቤተ ክርስቲያን እንደምትጠብቀው፤ የጌታ በዓል፣ ጾሙ እና የማን ዓመታዊ በዓል እንደሆነ፣ በባሕረ ሐሳብ የተቈጠረ።", "ከዚያ ዛሬ የሚታሰቡ፤ ለእያንዳንዳቸው ለቅኔ የሚነገረውና የሚነጻጸሩበት፣ ሙሉ ታሪካቸው በአንድ ንክኪ።", "ከዚያ ከሰምና ወርቅ የዕለቱ የወርቅ ቃላት ይከተላሉ፤ በጾምና በዐቢይ ጾም የወቅቱም። ቀን ለመቀየር ‹ › ይጠቀሙ።"],
   }),
+  ...guide("learn", { en: "ትምህርት · Lessons", ti: "ትምህርት · ትምህርቲ", am: "ትምህርት" }, {
+    en: ["Short lessons, one small idea each, then a few questions.", "A wrong answer tells you why, and the question comes back before you finish.", "Any lesson can be opened at any time. Finished lessons are kept on this device."],
+    ti: ["ሓጸርቲ ትምህርትታት፤ ነፍሲ ወከፍ ሓንቲ ንእሽቶ ሓሳብ፣ ደሓር ቁሩብ ሕቶታት።", "ጌጋ መልሲ ምኽንያቱ ይነግረኩም፣ እታ ሕቶ ድማ ቅድሚ ምውዳእኩም ትምለስ።", "ዝኾነ ትምህርቲ ኣብ ዝኾነ ግዜ ክትከፍቱ ትኽእሉ። ዝወዳእኩምዎም ትምህርትታት ኣብዚ መሳርሒ ይዕቀቡ።"],
+    am: ["አጫጭር ትምህርቶች፤ በእያንዳንዱ አንድ ትንሽ ሐሳብ፣ ከዚያ ጥቂት ጥያቄዎች።", "የተሳሳተ መልስ ምክንያቱን ይነግርዎታል፤ ጥያቄውም ከመጨረስዎ በፊት ይመለሳል።", "ማንኛውንም ትምህርት በማንኛውም ጊዜ መክፈት ይችላሉ። የጨረሷቸው ትምህርቶች በዚህ መሣሪያ ላይ ይቀመጣሉ።"],
+  }),
   ...guide("agebab", { en: "አገባብ · Grammar", ti: "አገባብ · ሰዋስው", am: "አገባብ · ሰዋስው" }, {
     en: ["The rules of ቅኔ grammar, one lesson at a time. Each explains a rule and reads its examples word by word.", "The small red words over an example are labels: each word's role. Turn Labels off to test yourself, and tap any word to see what its label means.", "Terms and labels lists every name used, with what it means."],
     ti: ["ሕግታት ሰዋስው ቅኔ፣ ሓደ ትምህርቲ በብሓደ። ነፍሲ ወከፍ ሓደ ሕጊ ይገልጽ፤ ኣብነታቱ ድማ ቃል ብቓል የንብብ።", "እተን ኣብ ልዕሊ ኣብነት ዘለዋ ንኣሽቱ ቀያሕ ቃላት ምልክታት እየን፤ ተራ ነፍሲ ወከፍ ቃል። ንርእስኹም ንምፍታን ምልክታት ኣጥፍኡ፣ ትርጉም ምልክት ሓደ ቃል ንምርኣይ ድማ ጠውቕዎ።", "ቃላትን ምልክታትን ኩሉ ዝጥቀመሉ ስም ምስ ትርጉሙ ይዝርዝር።"],
