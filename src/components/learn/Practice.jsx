@@ -142,6 +142,7 @@ function Mark({ q, onDone }) {
           <Pressable key={i} disabled={checked} onPress={() => tap(i)} accessibilityRole="checkbox" accessibilityState={{ checked: on.has(i) }} aria-checked={on.has(i)}
             style={({ hovered }) => [styles.tile, on.has(i) && styles.tileOn, !checked && hovered && styles.hover, checked && (w.on ? styles.choiceGood : on.has(i) && styles.choiceBad)]}>
             <Text style={styles.choiceText}>{w.g}</Text>
+            {checked && (w.on || on.has(i)) ? <Icon name={w.on ? "checkmark" : "close"} size={18} color={w.on ? colors.success : colors.dangerDark} /> : null}
           </Pressable>
         ))}
       </View>
@@ -217,6 +218,12 @@ function Make({ q, onDone }) {
   const [ticks, setTicks] = useState(() => new Set());
   const fields = { ...made[q.id], ...edits };
   const line = madeLine(fields);
+  // a line kept before stays kept; a half-typed one is saved for next time
+  const putOff = () => {
+    const kept = madeLine(made[q.id]);
+    if (!kept && Object.keys(edits).length) saveMade(q.id, fields);
+    onDone(true, !kept);
+  };
   const tick = (i) => {
     const next = new Set(ticks);
     if (!next.delete(i)) next.add(i);
@@ -227,7 +234,7 @@ function Make({ q, onDone }) {
       <Text style={styles.ask}>{fill(q.prompt)}</Text>
       {["goldWho", "goldWhat", "waxWho", "waxWhat", "waxVerb"].map((f) => (
         <TextField key={f} label={t(`learn.make.${f}`)} accessibilityLabel={t(`learn.make.${f}`)} value={fields[f] || ""} maxLength={40} autoCapitalize="none" autoComplete="off"
-          onChangeText={(v) => setEdits({ ...edits, [f]: v })} />
+          onChangeText={(v) => { setEdits({ ...edits, [f]: v }); setTicks(new Set()); }} />
       ))}
       {line ? (
         <>
@@ -249,7 +256,7 @@ function Make({ q, onDone }) {
           <Button onPress={() => { saveMade(q.id, Object.fromEntries(MAKE_FIELDS.map((f) => [f, fields[f].trim()]))); onDone(true); }}>{t("learn.make.keep")}</Button>
         </>
       ) : null}
-      <Button variant="secondary" onPress={() => onDone(true, true)}>{t("learn.make.later")}</Button>
+      <Button variant="secondary" onPress={putOff}>{t("learn.make.later")}</Button>
     </>
   );
 }
@@ -315,5 +322,5 @@ const styles = StyleSheet.create({
   made: { gap: 2, padding: spacing.md, borderRadius: radii.md, backgroundColor: colors.primaryLight },
   madeLine: { fontFamily: fontFamily.ethiopicBold, fontSize: 23, lineHeight: 38, color: colors.rubric },
   tiles: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm },
-  tile: { minHeight: 48, justifyContent: "center", paddingHorizontal: spacing.md, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surfaceMuted },
+  tile: { flexDirection: "row", alignItems: "center", gap: 6, minHeight: 48, justifyContent: "center", paddingHorizontal: spacing.md, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surfaceMuted },
 });

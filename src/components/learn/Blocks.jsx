@@ -170,7 +170,7 @@ const styles = StyleSheet.create({
   plain: { borderTopColor: colors.borderMuted },
   waxWord: { borderTopColor: colors.textMuted },
   goldWord: { borderTopColor: colors.primary, backgroundColor: colors.primaryLight, paddingHorizontal: 8, borderRadius: radii.sm },
-  goldLabel: { fontFamily: fontFamily.ethiopicBold, color: colors.primaryDark },
+  goldLabel: { fontFamily: fontFamily.ethiopicBold, color: colors.textSecondary },
   dim: { color: colors.textMuted },
   gone: { opacity: 0 },
   label: { fontFamily: fontFamily.ethiopicRegular, fontSize: 14, lineHeight: 21, color: colors.textSecondary, textAlign: "center" },
