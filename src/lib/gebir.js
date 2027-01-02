@@ -76,7 +76,8 @@ const ROLES = {
   gebir: T("only the ተሳቢ", "ተሳቢ ጥራይ", "ተሳቢ ብቻ"),
   both: T("either one", "ክልቲኡ ክኸውን ይኽእል", "ሁለቱንም መሆን ይችላል"),
 };
-// "ብእሴ stands beside a verb. What can it be?"
+// "ብእሲ, “man”. ብእሴ stands beside a verb. What can it be?" The plain form is shown, for ኃምስ alone
+// would also fit a word that never changes
 export function askRole(word, form) {
   const role = !changes(word) ? "both" : form === word ? "tegebro" : "gebir";
   const so = {
@@ -87,7 +88,7 @@ export function askRole(word, form) {
   const why = each((l) => `${ruleOf(word)[l]} ${so[l]}`);
   return {
     id: `role:${form}`, kind: "choose",
-    prompt: T(`${form} stands by itself beside a verb. Going by its ending, what can it be?`, `${form} በይኑ ኣብ ጐኒ ግሲ ቈይሙ ኣሎ። ብመወዳእታኡ እንታይ ክኸውን ይኽእል?`, `${form} ብቻውን በግስ አጠገብ ቆሟል። በመድረሻው ምን ሊሆን ይችላል?`),
+    prompt: T(`${named(word).en} ${form} stands by itself beside a verb. What can it be?`, `${named(word).ti} ${form} በይኑ ኣብ ጐኒ ግሲ ቈይሙ ኣሎ። እንታይ ክኸውን ይኽእል?`, `${named(word).am} ${form} ብቻውን በግስ አጠገብ ቆሟል። ምን ሊሆን ይችላል?`),
     choices: Object.keys(ROLES).map((r) => ({ text: ROLES[r], ...(r === role && { right: true }), why })),
   };
 }
