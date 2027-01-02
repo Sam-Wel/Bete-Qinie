@@ -244,6 +244,11 @@ export const HELP_TEXT = {
     ti: ["ሓጸርቲ ትምህርትታት፤ ነፍሲ ወከፍ ሓንቲ ንእሽቶ ሓሳብ፣ ደሓር ቁሩብ ሕቶታት።", "ጌጋ መልሲ ምኽንያቱ ይነግረኩም፣ እታ ሕቶ ድማ ቅድሚ ምውዳእኩም ትምለስ።", "ዝኾነ ትምህርቲ ኣብ ዝኾነ ግዜ ክትከፍቱ ትኽእሉ። ዝወዳእኩምዎም ትምህርትታትን ባዕልኹም ዝሰራሕኩምዎ መስመርን ኣብዚ መሳርሒ ይዕቀቡ።"],
     am: ["አጫጭር ትምህርቶች፤ በእያንዳንዱ አንድ ትንሽ ሐሳብ፣ ከዚያ ጥቂት ጥያቄዎች።", "የተሳሳተ መልስ ምክንያቱን ይነግርዎታል፤ ጥያቄውም ከመጨረስዎ በፊት ይመለሳል።", "ማንኛውንም ትምህርት በማንኛውም ጊዜ መክፈት ይችላሉ። የጨረሷቸው ትምህርቶችና ራስዎ የሠሩት መስመር በዚህ መሣሪያ ላይ ይቀመጣሉ።"],
   }),
+  ...guide("read", { en: "ንባበ ቅኔ · Read a ቅኔ", ti: "ንባበ ቅኔ · ቅኔ ምንባብ", am: "ንባበ ቅኔ · ቅኔ ማንበብ" }, {
+    en: ["Read the ቅኔ alone first and guess what it is about. The guess is never marked.", "Then open it a step at a time: the words, the ሙያ of each, the ሰም and ወርቅ, the ምስጢር and the measure. Tap a step to go to it.", "A ቅኔ that is not yet explained word by word opens with its meaning, ሰም and ወርቅ."],
+    ti: ["ቅድም ነቲ ቅኔ በይኑ ኣንብቡዎ እሞ ብዛዕባ እንታይ ምዃኑ ገምቱ። እቲ ግምት ነጥቢ ኣይወሃቦን።", "ደሓር ደረጃ ብደረጃ ክፈቱዎ፦ ቃላት፣ ሙያ ነፍሲ ወከፎም፣ ሰምና ወርቅ፣ ምስጢርን ልክን። ናብ ዝደለኹምዎ ደረጃ ንምኻድ ጠውቕዎ።", "ገና ቃል ብቓል ዘይተገልጸ ቅኔ ብትርጉሙ፣ ብሰሙን ብወርቁን ይኽፈት።"],
+    am: ["መጀመሪያ ቅኔውን ብቻውን ያንብቡና ስለ ምን እንደሆነ ይገምቱ። ግምቱ ነጥብ አይሰጠውም።", "ከዚያ ደረጃ በደረጃ ይክፈቱት፦ ቃላቱ፣ የእያንዳንዱ ሙያ፣ ሰምና ወርቅ፣ ምስጢሩና ልኩ። ወደሚፈልጉት ደረጃ ለመሄድ ይንኩት።", "ገና ቃል በቃል ያልተብራራ ቅኔ በትርጉሙ፣ በሰሙና በወርቁ ይከፈታል።"],
+  }),
   ...guide("agebab", { en: "አገባብ · Grammar", ti: "አገባብ · ሰዋስው", am: "አገባብ · ሰዋስው" }, {
     en: ["The rules of ቅኔ grammar, one lesson at a time. Each explains a rule and reads its examples word by word.", "The small red words over an example are labels: each word's role. Turn Labels off to test yourself, and tap any word to see what its label means.", "Terms and labels lists every name used, with what it means."],
     ti: ["ሕግታት ሰዋስው ቅኔ፣ ሓደ ትምህርቲ በብሓደ። ነፍሲ ወከፍ ሓደ ሕጊ ይገልጽ፤ ኣብነታቱ ድማ ቃል ብቓል የንብብ።", "እተን ኣብ ልዕሊ ኣብነት ዘለዋ ንኣሽቱ ቀያሕ ቃላት ምልክታት እየን፤ ተራ ነፍሲ ወከፍ ቃል። ንርእስኹም ንምፍታን ምልክታት ኣጥፍኡ፣ ትርጉም ምልክት ሓደ ቃል ንምርኣይ ድማ ጠውቕዎ።", "ቃላትን ምልክታትን ኩሉ ዝጥቀመሉ ስም ምስ ትርጉሙ ይዝርዝር።"],

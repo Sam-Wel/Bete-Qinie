@@ -13,6 +13,7 @@ import { PART_KEYS, BASIC_PARTS, nibabKey } from "../../lib/partNames";
 import { useMounted } from "../../hooks/useMounted";
 import { useElderPoems } from "../../hooks/useElderPoems";
 import { poemForExample } from "../../lib/poems";
+import { verseOf } from "../../lib/reader";
 import { blocksFor, readingOf, ruleFor, typeById, typesUsingBlock } from "../../lib/bet";
 import { toGeez } from "../../lib/geezNumerals";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
@@ -369,6 +370,12 @@ function Example({ ex, n, type, poem }) {
         <Text style={styles.body}>{plain(pick(ex.werq, lang))}</Text>
       </View>
       {ex.note ? <Text style={styles.note}>{plain(pick(ex.note, lang))}</Text> : null}
+      {verseOf(ex) ? (
+        <Pressable onPress={() => router.push({ pathname: "/read", params: { v: verseOf(ex).id } })} accessibilityRole="link" style={({ hovered }) => [styles.like, hovered && styles.hover]}>
+          <Text style={styles.likeText}>{t("read.open")}</Text>
+          <Icon name="chevron-forward" size={16} color={colors.primaryDark} />
+        </Pressable>
+      ) : null}
       {poem ? (
         <Pressable onPress={() => router.navigate({ pathname: "/blog/[id]", params: { id: String(poem.id) } })} accessibilityRole="link" style={({ hovered }) => [styles.like, hovered && styles.hover]}>
           <Text style={styles.likeText}>{t("bet.readPoem", { title: poem.title })}</Text>

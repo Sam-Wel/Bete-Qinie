@@ -53,6 +53,7 @@ export default function AppLayout() {
         <Drawer.Screen name="zema" options={{ title: "ዜማ" }} />
         <Drawer.Screen name="zikir" options={{ title: "ዝክረ ዕለት" }} />
         <Drawer.Screen name="learn" options={{ title: "ትምህርት" }} />
+        <Drawer.Screen name="read" options={{ title: "ንባበ ቅኔ" }} />
         <Drawer.Screen name="agebab" options={{ title: "አገባብ" }} />
         <Drawer.Screen name="bet" options={{ title: "የቅኔ ቤቶች" }} />
         <Drawer.Screen name="today" options={{ title: "ዮም" }} />

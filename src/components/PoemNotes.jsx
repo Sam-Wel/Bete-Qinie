@@ -2,6 +2,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { router } from "expo-router";
 import BET from "../data/bet.json";
 import { exampleForPoem } from "../lib/poems";
+import { verseOf } from "../lib/reader";
 import { toGeez } from "../lib/geezNumerals";
 import { useAppLanguage, useT } from "../hooks/useAppLanguage";
 import { usePlainRefs, useShowRefs } from "./BookRef";
@@ -20,8 +21,15 @@ export function PoemNotes({ content }) {
   const { type, example: ex } = found;
   const num = (n) => (lang === "en" ? String(n) : toGeez(n));
   const pages = [...new Set([].concat(ex.page || []))].map(num).join("–");
+  const verse = verseOf(ex);
   return (
     <View style={styles.wrap}>
+      {verse ? (
+        <Pressable onPress={() => router.push({ pathname: "/read", params: { v: verse.id } })} accessibilityRole="link" style={({ hovered }) => [styles.link, hovered && styles.hover]}>
+          <Text style={styles.linkText}>{t("read.open")}</Text>
+          <Icon name="chevron-forward" size={16} color={colors.primaryDark} />
+        </Pressable>
+      ) : null}
       {[["bet.translation", ex.tr], ["bet.sem", ex.sem], ["bet.werq", ex.werq]].map(([label, value]) =>
         value ? (
           <View key={label} style={styles.box}>
