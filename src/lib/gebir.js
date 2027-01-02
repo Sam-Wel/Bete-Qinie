@@ -31,7 +31,7 @@ export const NOUNS = {
   ቅዳሴ: T("the liturgy", "ቅዳሴ", "ቅዳሴ"),
   ዝማሬ: T("song", "ዝማሬ", "ዝማሬ"),
   ከበሮ: T("drum", "ከበሮ", "ከበሮ"),
-  መሰንቆ: T("lyre", "መሰንቆ", "መሰንቆ"),
+  መሰንቆ: T("masinqo, a one-string fiddle", "መሰንቆ", "መሰንቆ"),
 };
 export const gebir = (word) => (TO[lastOrder(word)] === undefined ? word : withLast(word, TO[lastOrder(word)]));
 export const changes = (word) => gebir(word) !== word;
@@ -79,17 +79,26 @@ const ROLES = {
 // "ብእሴ stands beside a verb. What can it be?"
 export function askRole(word, form) {
   const role = !changes(word) ? "both" : form === word ? "tegebro" : "gebir";
+  const so = {
+    tegebro: T(`Here ${word} is still plain, so it is the ባለቤት.`, `ኣብዚ ${word} ኣይተቐየረን፤ ስለዚ ባለቤት እዩ።`, `እዚህ ${word} አልተለወጠም፤ ስለዚህ ባለቤት ነው።`),
+    gebir: T(`So ${form} is the ገቢር, for the ተሳቢ.`, `ስለዚ ${form} ገቢር እዩ፣ ናይ ተሳቢ።`, `ስለዚህ ${form} ገቢር ነው፣ የተሳቢ።`),
+    both: T("So it can be either; the verb tells which.", "ስለዚ ክልቲኡ ክኸውን ይኽእል፤ ኣየናይ ምዃኑ እቲ ግሲ ይነግር።", "ስለዚህ ሁለቱንም መሆን ይችላል፤ የትኛው እንደሆነ ግሱ ይናገራል።"),
+  }[role];
+  const why = each((l) => `${ruleOf(word)[l]} ${so[l]}`);
   return {
     id: `role:${form}`, kind: "choose",
     prompt: T(`${form} stands by itself beside a verb. Going by its ending, what can it be?`, `${form} በይኑ ኣብ ጐኒ ግሲ ቈይሙ ኣሎ። ብመወዳእታኡ እንታይ ክኸውን ይኽእል?`, `${form} ብቻውን በግስ አጠገብ ቆሟል። በመድረሻው ምን ሊሆን ይችላል?`),
-    choices: Object.keys(ROLES).map((r) => (r === role ? { text: ROLES[r], right: true, why: ruleOf(word) } : { text: ROLES[r], why: ruleOf(word) })),
+    choices: Object.keys(ROLES).map((r) => ({ text: ROLES[r], ...(r === role && { right: true }), why })),
   };
 }
 
-// n questions, by turns: the ገቢር of a word, the work of a form. No word twice
-export function buildEndings({ words, n }, rng = Math.random, skip = []) {
-  return mix(words.filter((w) => !skip.includes(w)), rng).slice(0, n).map((w, i) =>
-    (i % 2 ? askRole(w, rng() < 0.5 ? w : gebir(w)) : askGebir(w, rng)));
+// n questions, by turns: the ገቢር of a word, the work of a form. No word twice; fixed: at least
+// so many words that do not change
+export function buildEndings({ words, n, fixed = 0 }, rng = Math.random, skip = []) {
+  const all = mix(words.filter((w) => !skip.includes(w)), rng);
+  const sure = all.filter((w) => !changes(w)).slice(0, fixed);
+  const some = mix([...sure, ...all.filter((w) => !sure.includes(w)).slice(0, n - sure.length)], rng);
+  return some.map((w, i) => (i % 2 ? askRole(w, rng() < 0.5 ? w : gebir(w)) : askGebir(w, rng)));
 }
 
 // Mend the ending: the line stands there without its last letter. want: "gebir" or "tegebro"
