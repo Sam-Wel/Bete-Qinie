@@ -7,7 +7,7 @@ import { buildPractice } from "../src/lib/learn.js";
 import { VERSES, VERSE_BY_ID, explained, layout, readKey, stepsOf, verseOf } from "../src/lib/reader.js";
 
 const LANGS = ["en", "ti", "am"];
-const BOOK = /ቍንቍኔ|ጎሐ|ፈለገ|ሞያ|\bbook|መጽሓፍ|መጽሐፍ|ገጽ [0-9፩-፼]/;
+const BOOK = /ቍንቍኔ|ጎሐ|ፈለገ ግ|ሞያ|\bbook|መጽሓፍ|መጽሐፍ|ገጽ [0-9፩-፼]/;
 function texts(o, at = "", out = []) {
   if (Array.isArray(o)) o.forEach((v, i) => texts(v, `${at}/${i}`, out));
   else if (o && typeof o === "object") {
