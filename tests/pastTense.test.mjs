@@ -57,6 +57,11 @@ test("every made question is whole, and right about itself", () => {
 test("a sitting never asks the same form twice and is as long as the lesson says", () => {
   for (let s = 1; s < 60; s++) for (const l of QETELE.lessons) {
     const qs = buildPractice(l, undefined, seeded(s));
+    const spelled = qs.filter((q) => q.kind === "spell").map((q) => q.given + q.answer.join(""));
+    for (const q of qs) {
+      assert.doesNotMatch(q.id, /^form:.*:ውእቱ$/, "the verb itself would be the answer");
+      if (/^(form|who):/.test(q.id)) assert.ok(!spelled.includes(q.id.startsWith("who") ? q.id.split(":")[2] : past(...q.id.split(":").slice(1))), q.id);
+    }
     assert.equal(qs.length, l.questions.reduce((n, q) => n + (q.kind === "forms" ? q.n : 1), 0), l.id);
     assert.equal(new Set(qs.map((q) => q.id)).size, qs.length, l.id);
   }

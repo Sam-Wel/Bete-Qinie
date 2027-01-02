@@ -41,7 +41,7 @@ export const LEARN = {
   "learn.showAnswers": { en: "Show the answers", ti: "መልስታት ኣርኢ", am: "መልሶቹን አሳይ" },
   "learn.hideAnswers": { en: "Hide the answers", ti: "መልስታት ሕባእ", am: "መልሶቹን ደብቅ" },
   "learn.undo": { en: "Take one letter back", ti: "ሓደ ፊደል ምለስ", am: "አንድ ፊደል መልስ" },
-  "learn.openCourse": { en: "Show its {n} lessons", ti: "እተን {n} ትምህርትታት ኣርኢ", am: "{n}ቱን ትምህርቶች አሳይ" },
+  "learn.openCourse": { en: "Show its {n} lessons", ti: "ነቶም {n} ትምህርትታት ኣርኢ", am: "ሁሉንም {n} ትምህርቶች አሳይ" },
   "learn.closeCourse": { en: "Close", ti: "ዕጸው", am: "ዝጋ" },
   "learn.check": { en: "Check", ti: "ኣረጋግጽ", am: "አረጋግጥ" },
   "learn.notPair": { en: "{w} goes with another one.", ti: "{w} ምስ ካልእ እዩ ዝኸይድ።", am: "{w} ከሌላው ጋር ነው የሚሄደው።" },

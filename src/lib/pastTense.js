@@ -37,6 +37,7 @@ export const VERBS = {
   ሐነጸ: T("he built", "ሃነጸ", "ሠራ"),
 };
 
+// (ቀ and ገ swallow too, but only the forms for አንተ are printed: do not add ኀደገ or አጥመቀ to VERBS as it is)
 // ባረከ for አንተ is ባረከ: a verb that ends in ከ and an ending that begins with it share one letter
 export function swallows(verb, person) {
   const { end } = PERSON[person];
@@ -57,8 +58,11 @@ const stop = (l) => (l === "en" ? "." : "።");
 const label = (id) => each((l) => (PERSON[id].name[l] === id ? id : `${id} (${PERSON[id].name[l]})`));
 const swallowed = T("; the verb already ends in that letter, so it is written once", "፤ እቲ ግሲ ድሮ በቲ ፊደል ስለ ዝውዳእ፣ ሓንሳብ ጥራይ ይጸሓፍ", "፤ ግሱ አስቀድሞ በዚያው ፊደል ስለሚጨርስ አንድ ጊዜ ብቻ ይጻፋል");
 export const ruleOf = (verb, id) => each((l) => `${label(id)[l]}${colon(l)}${PERSON[id].rule[l]}${swallows(verb, id) ? swallowed[l] : ""}${stop(l)}`);
-const AND = T(" and ", " ከምኡ'ውን ", " እና ");
-const join = (ids, l) => ids.map((id) => label(id)[l]).join(AND[l]);
+const isFor = (form, ids, l) => {
+  const names = ids.map((id) => label(id)[l]);
+  return l === "en" ? `${form} is for ${names.join(" and ")}.` : l === "ti" ? `${form} ${names.map((x) => `ናይ ${x}`).join(" ከምኡ'ውን ")} እዩ።` : `${form} ${names.map((x) => `ለ${x}`).join(" እና ")} ነው።`;
+};
+const named = (verb) => each((l) => (VERBS[verb][l] === verb ? `${verb}${stop(l)}` : l === "en" ? `${verb}, “${VERBS[verb].en}”.` : `${verb}፣ «${VERBS[verb][l]}»።`));
 
 function pickSome(list, n, rng) {
   const a = list.slice();
@@ -75,10 +79,10 @@ export function askForm(verb, id, persons, rng) {
   const others = [...new Set(persons.map((p) => past(verb, p)))].filter((f) => f !== answer);
   return {
     id: `form:${verb}:${id}`, kind: "choose",
-    prompt: T(`${verb}, “${VERBS[verb].en}”. Which form is for ${label(id).en}?`, `${verb}፣ «${VERBS[verb].ti}»። ናይ ${label(id).ti} ኣየናይ እዩ?`, `${verb}፣ «${VERBS[verb].am}»። ለ${label(id).am} የሚሆነው የትኛው ነው?`),
+    prompt: T(`${named(verb).en} Which form is for ${label(id).en}?`, `${named(verb).ti} ናይ ${label(id).ti} ኣየናይ እዩ?`, `${named(verb).am} ለ${label(id).am} የሚሆነው የትኛው ነው?`),
     choices: [{ text: answer, right: true, why: ruleOf(verb, id) }, ...pickSome(others, 3, rng).map((f) => ({
       text: f,
-      why: each((l) => `${f}${l === "en" ? " is for " : colon(l)}${join(whoDid(verb, f), l)}${stop(l)} ${ruleOf(verb, id)[l]}`),
+      why: each((l) => `${isFor(f, whoDid(verb, f), l)} ${ruleOf(verb, id)[l]}`),
     }))],
   };
 }
@@ -96,16 +100,17 @@ export function askWho(verb, id, persons, rng) {
   };
 }
 // n questions, by turns each way, no form asked twice
-export function buildForms({ verbs, persons = PERSONS.map((p) => p.id), n }, rng = Math.random) {
+// (skip: forms the lesson asks for elsewhere; ውእቱ is never "which form", the verb itself gives it away)
+export function buildForms({ verbs, persons = PERSONS.map((p) => p.id), n }, rng = Math.random, skip = []) {
   const pairs = pickSome(verbs.flatMap((v) => persons.map((p) => [v, p])), Infinity, rng);
-  const used = new Set();
+  const used = new Set(skip);
   const out = [];
   for (const [v, p] of pairs) {
     if (out.length === n) break;
     const form = past(v, p);
     if (used.has(form)) continue;
     used.add(form);
-    out.push((out.length % 2 ? askWho : askForm)(v, p, persons, rng));
+    out.push((out.length % 2 || p === "ውእቱ" ? askWho : askForm)(v, p, persons, rng));
   }
   return out;
 }
@@ -117,6 +122,6 @@ export function buildSpell({ id, verb, person }, rng = Math.random) {
   const tray = [...new Set([...answer, ...more])];
   return {
     id, kind: "spell", given: letters(verb).slice(0, -1).join(""), answer, tray: pickSome(tray, tray.length, rng), why: ruleOf(verb, person),
-    prompt: T(`${verb}, “${VERBS[verb].en}”. Make it for ${label(person).en}.`, `${verb}፣ «${VERBS[verb].ti}»። ናይ ${label(person).ti} ግበሮ።`, `${verb}፣ «${VERBS[verb].am}»። ለ${label(person).am} ሥራው።`),
+    prompt: T(`${named(verb).en} Make it for ${label(person).en}.`, `${named(verb).ti} ናይ ${label(person).ti} ግበሮ።`, `${named(verb).am} ለ${label(person).am} ሥራው።`),
   };
 }

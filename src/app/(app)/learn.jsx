@@ -26,6 +26,7 @@ function CourseCard({ course, done, current }) {
   const next = nextLesson(course, done);
   const [chosen, setChosen] = useState(byHand[course.id] ?? null);
   const shown = chosen ?? current;
+  const fold = shown ? t("learn.closeCourse") : t("learn.openCourse", { n: num(course.lessons.length) });
   return (
     <Card style={styles.card}>
       <Text style={styles.small}>{`${t("learn.level", { n: countLabel([].concat(course.level, course.level).slice(0, 2), lang) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
@@ -51,7 +52,7 @@ function CourseCard({ course, done, current }) {
         ))}
       </View>
       </> : null}
-      <Button variant="secondary" accessibilityState={{ expanded: shown }} aria-expanded={shown} onPress={() => { byHand[course.id] = !shown; setChosen(!shown); }}>{shown ? t("learn.closeCourse") : t("learn.openCourse", { n: num(course.lessons.length) })}</Button>
+      <Button variant="secondary" aria-expanded={shown} accessibilityLabel={`${fold}, ${course.name}`} onPress={() => { byHand[course.id] = !shown; setChosen(!shown); }}>{fold}</Button>
     </Card>
   );
 }

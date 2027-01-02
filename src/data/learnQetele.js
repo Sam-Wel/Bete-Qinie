@@ -31,7 +31,7 @@ export const QETELE = {
         { type: "rows", rows: [["ቀተለ", T("he killed", "ቀተለ", "ገደለ")], ["ቀደሰ", T("he praised", "ኣመስገነ", "አመሰገነ")], ["ጦመረ", T("he wrote", "ጸሓፈ", "ጻፈ")], ["ባረከ", T("he blessed", "ባረኸ", "ባረከ")], ["ሴሰየ", T("he fed", "መገበ", "መገበ")]] },
         text("Look at the last letters: ለ ሰ ረ ከ የ. Every one is ግእዝ, the first of a letter's seven orders. Four of the seven matter in this course:", "ነቶም ናይ መወዳእታ ፊደላት ርአ፦ ለ ሰ ረ ከ የ። ኵሎም ግእዝ እዮም፣ እቲ ቀዳማይ ካብቶም ሸውዓተ ድምጺ ፊደል። ኣብዚ ኮርስ ኣርባዕተ ካብቶም ሸውዓተ የድልዩና፦", "የመጨረሻዎቹን ፊደላት ተመልከት፦ ለ ሰ ረ ከ የ። ሁሉም ግእዝ ናቸው፣ ከፊደል ሰባት ድምፆች የመጀመሪያው። በዚህ ኮርስ ከሰባቱ አራቱ ያስፈልጉናል፦"),
         { type: "rows", rows: [["ለ", T("ግእዝ, the first", "ግእዝ፣ ቀዳማይ", "ግእዝ፣ አንደኛ")], ["ሉ", T("ካዕብ, the second", "ካዕብ፣ ካልኣይ", "ካዕብ፣ ሁለተኛ")], ["ላ", T("ራብዕ, the fourth", "ራብዕ፣ ራብዓይ", "ራብዕ፣ አራተኛ")], ["ል", T("ሳድስ, the sixth", "ሳድስ፣ ሻድሻይ", "ሳድስ፣ ስድስተኛ")]] },
-        note("Teachers use ቀተለ as the model verb, so its name stands for all of them. A few special words, such as ሀሎ (there is), go their own way.", "መምህራን ንቀተለ ከም ኣብነት ይጥቀምሉ፤ ስለዚ ስሙ ንኹሎም ይውክል። ቁሩባት ፍሉያት ቃላት፣ ከም ሀሎ (ኣሎ)፣ ናይ ገዛእ ርእሶም መንገዲ ኣለዎም።", "መምህራን ቀተለን እንደ አርአያ ይጠቀሙበታል፤ ስለዚህ ስሙ ለሁሉም ይቆማል። ጥቂት ልዩ ቃላት፣ እንደ ሀሎ (አለ)፣ የራሳቸው መንገድ አላቸው።"),
+        note("Teachers begin with ቀተለ, the first of the eight model verbs, so this course carries its name. A few special words, such as ሀሎ (there is), go their own way.", "መምህራን ብቀተለ ይጅምሩ፤ ንሱ ቀዳማይ ካብቶም ሸሞንተ ኣርእስተ ግስ እዩ፣ ስለዚ እዚ ኮርስ ብስሙ ይጽዋዕ። ቁሩባት ፍሉያት ቃላት፣ ከም ሀሎ (ኣሎ)፣ ናይ ገዛእ ርእሶም መንገዲ ኣለዎም።", "መምህራን በቀተለ ይጀምራሉ፤ እርሱ ከስምንቱ አርእስተ ግስ የመጀመሪያው ነው፤ ስለዚህ ይህ ኮርስ በስሙ ይጠራል። ጥቂት ልዩ ቃላት፣ እንደ ሀሎ (አለ)፣ የራሳቸው መንገድ አላቸው።"),
       ],
       questions: [
         { id: "G2.1a", kind: "mark", prompt: T("Tap the verbs that stand as a dictionary writes them.", "ነቶም ከም መዝገበ ቃላት ዝተጻሕፉ ግስታት ጠውቖም።", "በመዝገበ ቃላት እንደሚጻፉት ያሉትን ግሶች ተጫን።"), words: [{ g: "ቀደሰ", on: true }, { g: "ቀደሱ" }, { g: "ጦመረ", on: true }, { g: "ጦመረት" }, { g: "ቀተላ" }], why: T("ቀደሰ and ጦመረ end in ግእዝ. The others were done by someone else than ውእቱ.", "ቀደሰን ጦመረን ብግእዝ ይውድኡ። ነቶም ካልኦት ዝገበሮም ካልእ እዩ፣ ውእቱ ኣይኮነን።", "ቀደሰና ጦመረ በግእዝ ይጨርሳሉ። ሌሎቹን ያደረገው ሌላ ነው እንጂ ውእቱ አይደለም።") },
@@ -51,7 +51,7 @@ export const QETELE = {
       blocks: [
         text("The end of the verb tells who did it. Watch only the last letter.", "መወዳእታ ናይቲ ግሲ መን ከም ዝገበሮ ይነግር። ነቲ ናይ መወዳእታ ፊደል ጥራይ ርአ።", "የግሱ መጨረሻ ማን እንዳደረገው ይናገራል። የመጨረሻውን ፊደል ብቻ ተመልከት።"),
         { type: "forms", verbs: ["ቀተለ"], persons: FAR, rules: true },
-        text("The same four in sentences, with ሐነጸ, he built:", "እዞም ኣርባዕተ ብሓረግ፣ ምስ ሐነጸ፣ ሃነጸ፦", "እነዚሁ አራቱ በዐረፍተ ነገር፣ በሐነጸ፣ ሠራ፦"),
+        text("Three of them in sentences, with ሐነጸ, he built:", "ሰለስተ ካብኣቶም ኣብ ሓረግ፣ ምስ ሐነጸ (ሃነጸ)፦", "ከእነርሱ ሦስቱ በዐረፍተ ነገር፣ በሐነጸ (ሠራ)፦"),
         { type: "rows", rows: [["ሐነጹ ቤቶሙ", T("They (men) built their house.", "ንሳቶም ቤቶም ሃነጹ።", "እነሱ (ወንዶች) ቤታቸውን ሠሩ።")], ["ሐነጸት ቤታ", T("She built her house.", "ንሳ ቤታ ሃነጸት።", "እሷ ቤቷን ሠራች።")], ["ሐነጻ ቤቶን", T("They (women) built their house.", "ንሳተን ቤተን ሃነጻ።", "እነሱ (ሴቶች) ቤታቸውን ሠሩ።")]] },
       ],
       questions: [
@@ -76,17 +76,17 @@ export const QETELE = {
       goal: T("You: four kinds", "ንስኻ፣ ንስኺ፣ ንስኻትኩም፣ ንስኻትክን", "አንተ፣ አንቺ፣ እናንተ"),
       ref: "ፈለገ ግስ 637–638 (፭–፰) · ቅኔ ቍንቍኔ 42 (ይቤ መጻእከ …) · 32–33 (አፍቀርከ ጽድቀ)",
       blocks: [
-        text("For someone you speak to, two things happen. The last letter turns to ሳድስ, then an ending beginning with ከ is added.", "ንእትዛረቦ ሰብ ክልተ ነገር ይኸውን። እቲ ናይ መወዳእታ ፊደል ናብ ሳድስ ይቕየር፣ ደሓር ብ'ከ' ዝጅምር መወዳእታ ይውሰኽ።", "ለምታናግረው ሰው ሁለት ነገር ይሆናል። የመጨረሻው ፊደል ወደ ሳድስ ይለወጣል፤ ከዚያ በከ የሚጀምር መድረሻ ይጨመራል።"),
+        text("For someone you speak to, two things happen. The last letter turns to ሳድስ, then an ending beginning with ከ is added.", "ንእትዛረቦ ሰብ ክልተ ነገር ይኸውን። እቲ ናይ መወዳእታ ፊደል ናብ ሳድስ ይቕየር፣ ደሓር ብ'ከ' ዝጅምር መወዳእታ ይውሰኽ።", "ለምታናግረው ሰው ሁለት ነገር ይሆናል። የመጨረሻው ፊደል ወደ ሳድስ ይለወጣል፤ ከዚያ በ«ከ» የሚጀምር መድረሻ ይጨመራል።"),
         { type: "forms", verbs: ["ቀተለ"], persons: NEAR },
         text("ከ a man · ክሙ men · ኪ a woman · ክን women.", "ከ ንሓደ ሰብኣይ · ክሙ ንሰብኡት · ኪ ንሓንቲ ሰበይቲ · ክን ንኣንስቲ።", "ከ ለአንድ ወንድ · ክሙ ለወንዶች · ኪ ለአንዲት ሴት · ክን ለሴቶች።"),
-        text("Hear all four in one little set: “He said, ‘You came.’”", "ኣርባዕቲኦም ኣብ ሓንቲ ንእሽቶ ጕጅለ ስምዓዮም፦ «'መጺእካ' በለ።»", "አራቱንም በአንድ ትንሽ ስብስብ ስማ፦ «'መጣህ' አለ።»"),
+        text("Hear all four in one little set: “He said, ‘You came.’”", "ንኣርባዕቲኦም ኣብ ሓጺር ኣብነት ስምዓዮም፦ «'መጺእካ' በለ።»", "አራቱንም በአንድ አጭር ምሳሌ ስማ፦ «'መጣህ' አለ።»"),
         { type: "rows", rows: [["ይቤ መጻእከ", T("to a man", "ንሓደ ሰብኣይ", "ለአንድ ወንድ፦ መጣህ አለ")], ["ይቤ መጻእክሙ", T("to men", "ንሰብኡት", "ለወንዶች፦ መጣችሁ አለ")], ["ይቤ መጻእኪ", T("to a woman", "ንሓንቲ ሰበይቲ", "ለአንዲት ሴት፦ መጣሽ አለ")], ["ይቤ መጻእክን", T("to women", "ንኣንስቲ", "ለሴቶች፦ መጣችሁ አለ")]] },
         note("መጽአ, he came, also changes inside before these endings: ጽ becomes ጻ. That is for a later course; the ending is the same.", "መጽአ፣ 'መጸ'፣ ቅድሚ እዞም መወዳእታታት ኣብ ውሽጡ'ውን ይቕየር፦ ጽ ጻ ይኸውን። እዚ ንዝመጽእ ኮርስ እዩ፤ እቲ መወዳእታ ግን ሓደ እዩ።", "መጽአ፣ መጣ፣ ከእነዚህ መድረሻዎች በፊት በውስጡም ይለወጣል፦ ጽ ጻ ይሆናል። ይህ ለሚቀጥለው ኮርስ ነው፤ መድረሻው ግን አንድ ነው።"),
       ],
       questions: [
         { id: "G2.3a", kind: "match", prompt: T("To whom is it said?", "ንመን እዩ ዝበሃል?", "ለማን ነው የሚባለው?"), pairs: [["ቀተልከ", "አንተ"], ["ቀተልክሙ", "አንትሙ"], ["ቀተልኪ", "አንቲ"], ["ቀተልክን", "አንትን"]], why: T("ሙ at the end is for men, as in አንትሙ. ን is for women, as in አንትን.", "ኣብ መወዳእታ ሙ ንሰብኡት እዩ፣ ከም አንትሙ። ን ድማ ንኣንስቲ፣ ከም አንትን።", "በመጨረሻ ሙ ለወንዶች ነው፣ እንደ አንትሙ። ን ለሴቶች ነው፣ እንደ አንትን።") },
         { id: "G2.3b", kind: "choose", prompt: T("እግዚኦ ___ ጽድቀ. “Lord, you loved righteousness.”", "እግዚኦ ___ ጽድቀ። «ጐይታይ፣ ጽድቂ ኣፍቀርካ።»", "እግዚኦ ___ ጽድቀ። «አቤቱ፣ ጽድቅን ወደድህ።»"), choices: [
-          yes("አፍቀርከ", T("The Lord is spoken to: one, ከ.", "ንእግዚኣብሔር ይዝረቦ ኣሎ፦ ሓደ፣ ከ።", "የሚነገረው ለእግዚአብሔር ነው፦ አንድ፣ ከ።")),
+          yes("አፍቀርከ", T("The Lord is spoken to: one, ከ.", "እቲ ዝዝረቦ ዘሎ እግዚኣብሔር እዩ፦ ሓደ፣ ከ።", "የሚነገረው ለእግዚአብሔር ነው፦ አንድ፣ ከ።")),
           no("አፍቀረ", T("That is “he loved”. Here he is spoken to, not spoken about.", "እዚ «ንሱ ኣፍቀረ» ማለት እዩ። ኣብዚ ግን ንዕኡ ይዝረቦ ኣሎ፣ ብዛዕባኡ ኣይኮነን።", "ይህ «እሱ ወደደ» ነው። እዚህ ግን ለእርሱ ይነገራል እንጂ ስለ እርሱ አይደለም።")),
           no("አፍቀርክሙ", T("ክሙ is for many men.", "ክሙ ንብዙሓት ሰብኡት እዩ።", "ክሙ ለብዙ ወንዶች ነው።")),
           no("አፍቀርኪ", T("ኪ is for a woman.", "ኪ ንሓንቲ ሰበይቲ እዩ።", "ኪ ለአንዲት ሴት ነው።")),
@@ -109,7 +109,7 @@ export const QETELE = {
         { type: "forms", verbs: ["ቀተለ"], persons: ["አነ", "ንሕነ"] },
         { type: "line", words: [w("ሐነጽኩ", "I built", "ሃነጽኩ", "ሠራሁ"), w("ቤትየ", "my house", "ቤተይ", "ቤቴን")], tr: T("I built my house.", "ቤተይ ሃነጽኩ።", "ቤቴን ሠራሁ።") },
         { type: "line", words: [w("ኵሎ", "everything", "ኵሉ", "ሁሉን"), w("ኀደግነ", "we left", "ሓደግና", "ተውን")], tr: T("We left everything.", "ኵሉ ሓደግና።", "ሁሉን ተውን።") },
-        text("ኩ and ከ stand close: one is “I”, the other “you”. Say them together: ቀተልኩ, ቀተልከ.", "ኩን ከን ይቀራረባ፦ እታ ሓንቲ «ኣነ»፣ እታ ካልኣይቲ «ንስኻ» እያ። ብሓባር በለን፦ ቀተልኩ፣ ቀተልከ።", "ኩና ከ ይቀራረባሉ፦ አንዱ «እኔ»፣ ሌላው «አንተ» ነው። አብረህ በላቸው፦ ቀተልኩ፣ ቀተልከ።"),
+        text("ኩ and ከ stand close: one is “I”, the other “you”. Say them together: ቀተልኩ, ቀተልከ.", "«ኩ»ን «ከ»ን ይቀራረባ፦ እታ ሓንቲ «ኣነ»፣ እታ ካልኣይቲ «ንስኻ» እያ። ብሓባር በለን፦ ቀተልኩ፣ ቀተልከ።", "«ኩ» እና «ከ» ይቀራረባሉ፦ አንዱ «እኔ»፣ ሌላው «አንተ» ነው። አብረህ በላቸው፦ ቀተልኩ፣ ቀተልከ።"),
       ],
       questions: [
         { id: "G2.4a", kind: "choose", prompt: T("___ ቤትየ. “I built my house.”", "___ ቤትየ። «ቤተይ ሃነጽኩ።»", "___ ቤትየ። «ቤቴን ሠራሁ።»"), choices: [
@@ -135,7 +135,7 @@ export const QETELE = {
       blocks: [
         text("You know all ten now. They are the same on every verb. Cover the forms, say each one aloud, then look.", "ሕጂ ንዓሰርቲኦም ትፈልጦም ኢኻ። ንኹሉ ግሲ ሓደ እዮም። ነቶም ቃላት ሸፊንካ ነፍሲ ወከፎም ዓው ኢልካ በሎም፣ ደሓር ርአ።", "አሁን አሥሩንም ታውቃቸዋለህ። ለሁሉም ግስ አንድ ናቸው። ቃላቱን ሸፍነህ እያንዳንዱን ጮክ ብለህ በል፤ ከዚያ ተመልከት።"),
         { type: "forms", verbs: PLAIN, persons: ALL, hide: true },
-        text("Hold them in three groups. Far: ግእዝ, ካዕብ, ት, ራብዕ. Near: ከ, ክሙ, ኪ, ክን. Ourselves: ኩ, ነ. Near and ourselves always stand on a ሳድስ. The endings are the same on every verb; a few verbs, such as መጽአ, change inside as well.", "ብሰለስተ ጕጅለ ሓዞም። ርሑቕ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቀረባ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ንርእስና፦ ኩ፣ ነ። ቀረባን ርእስናን ኩሉ ግዜ ኣብ ሳድስ ይቖሙ። እቶም መወዳእታታት ንኹሉ ግሲ ሓደ እዮም፤ ቁሩባት ግስታት ግን፣ ከም መጽአ፣ ኣብ ውሽጦም'ውን ይቕየሩ።", "በሦስት ቡድን ያዛቸው። ሩቅ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቅርብ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ለራሳችን፦ ኩ፣ ነ። ቅርቦቹና የራሳችን ሁልጊዜ በሳድስ ላይ ይቆማሉ። መድረሻዎቹ ለሁሉም ግስ አንድ ናቸው፤ ጥቂት ግሶች ግን፣ እንደ መጽአ፣ በውስጣቸውም ይለወጣሉ።", { ours: true }),
+        text("Hold them in three groups. Far: ግእዝ, ካዕብ, ት, ራብዕ. Near: ከ, ክሙ, ኪ, ክን. Ourselves: ኩ, ነ. Near and ourselves stand on a ሳድስ; the next lesson shows what happens when the verb itself ends in ከ. The endings are the same on every verb; some verbs, such as መጽአ and ገብረ (ገበርከ), change inside as well.", "ብሰለስተ ጕጅለ ሓዞም። ርሑቕ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቀረባ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ንርእስና፦ ኩ፣ ነ። ቀረባን ርእስናን ኣብ ሳድስ ይቖሙ፤ እቲ ግሲ ባዕሉ ብ«ከ» ምስ ዝውድእ እንታይ ከም ዝኸውን ኣብ ዝቕጽል ትምህርቲ ክትርኢ ኢኻ። እቶም መወዳእታታት ንኹሉ ግሲ ሓደ እዮም፤ ገለ ግስታት ግን፣ ከም መጽአን ገብረን (ገበርከ)፣ ኣብ ውሽጦም'ውን ይቕየሩ።", "በሦስት ቡድን ያዛቸው። ሩቅ፦ ግእዝ፣ ካዕብ፣ ት፣ ራብዕ። ቅርብ፦ ከ፣ ክሙ፣ ኪ፣ ክን። ለራሳችን፦ ኩ፣ ነ። ቅርቦቹና የራሳችን በሳድስ ላይ ይቆማሉ፤ ግሱ ራሱ በ«ከ» ሲጨርስ ምን እንደሚሆን በሚቀጥለው ትምህርት ታያለህ። መድረሻዎቹ ለሁሉም ግስ አንድ ናቸው፤ አንዳንድ ግሶች ግን፣ እንደ መጽአና ገብረ (ገበርከ)፣ በውስጣቸውም ይለወጣሉ።", { ours: true }),
       ],
       questions: [
         { id: "G2.5f", kind: "forms", n: 6, persons: ALL, verbs: PLAIN },
@@ -148,22 +148,22 @@ export const QETELE = {
       goal: T("When the ending is swallowed", "እቲ መወዳእታ ክውሓጥ ከሎ", "መድረሻው ሲዋጥ"),
       ref: "ፈለገ ግስ 33–34, 637–638 (የታተመ ቍጥር) · ግስ ወሰዋስው 447–448 · ዘሰብክሙ፦ ኆኅተ ቅኔ",
       blocks: [
-        text("What if the verb already ends in ከ? ባረከ, he blessed. For “you” we would expect ባረክከ, but nobody writes that. The two ከ become one letter, said double: ባረከ.", "እቲ ግሲ ድሮ ብከ እንተ ዝውድእከ? ባረከ፣ ባረኸ። ን«ንስኻ» ባረክከ ምተጸበና፤ ግን ከምኡ ኣይጽሓፍን። እተን ክልተ ከ ሓንቲ ፊደል ይኾና፣ ጸቒጥካ ይንበባ፦ ባረከ።", "ግሱ አስቀድሞ በከ ቢጨርስስ? ባረከ። ለ«አንተ» ባረክከ ይጠበቅ ነበር፤ ግን እንዲህ አይጻፍም። ሁለቱ ከ አንድ ፊደል ይሆናሉ፣ ጠብቀውም ይነበባሉ፦ ባረከ።"),
+        text("What if the verb already ends in ከ? ባረከ, he blessed. For “you” we would expect ባረክከ, but nobody writes that. The two ከ become one letter, said double: ባረከ.", "እቲ ግሲ ድሮ ብከ እንተ ዝውድእከ? ባረከ፣ ባረኸ። ን«ንስኻ» ባረክከ ምተጸበና፤ ግን ከምኡ ኣይጽሓፍን። እተን ክልተ ከ ሓንቲ ፊደል ይኾና፣ ኣብ ንባብ ድማ ይጸብቓ፦ ባረከ።", "ግሱ አስቀድሞ በከ ቢጨርስስ? ባረከ። ለ«አንተ» ባረክከ ይጠበቅ ነበር፤ ግን እንዲህ አይጻፍም። ሁለቱ ከ አንድ ፊደል ይሆናሉ፣ ጠብቀውም ይነበባሉ፦ ባረከ።"),
         { type: "forms", verbs: ["ባረከ", "ማሕረከ"], persons: ["ውእቱ", "አንተ", "ውእቶሙ", "አነ", "አንትሙ", "ንሕነ"] },
         text("So two pairs look alike on paper. ባረከ is “he blessed” or “you blessed”; ባረኩ is “they blessed” or “I blessed”. The rest of the sentence tells you which.", "ስለዚ ክልተ ጽምዲ ብጽሕፈት ይመሳሰሉ። ባረከ «ንሱ ባረኸ» ወይ «ንስኻ ባረኽካ» እዩ፤ ባረኩ «ንሳቶም ባረኹ» ወይ «ኣነ ባረኽኩ» እዩ። ኣየናይ ምዃኑ እቲ ዝተረፈ ሓረግ ይነግረካ።", "ስለዚህ ሁለት ጥንዶች በጽሕፈት ይመሳሰላሉ። ባረከ «እሱ ባረከ» ወይም «አንተ ባረክህ» ነው፤ ባረኩ «እነሱ ባረኩ» ወይም «እኔ ባረክሁ» ነው። የትኛው እንደሆነ የቀረው ዐረፍተ ነገር ይነግርሃል።"),
-        text("Four letters swallow. ከ swallows the ከ of every ending; ቀ and ገ swallow the ከ of “you”; ነ swallows only the ነ of “we”.", "ዝውሕጡ ፊደላት ኣርባዕተ እዮም። ከ ነታ ከ ናይ ኵሉ መወዳእታ ትውሕጥ፤ ቀን ገን ነታ ከ ናይ «ንስኻ» ይውሕጣ፤ ነ ግን ነታ ነ ናይ «ንሕና» ጥራይ ትውሕጥ።", "የሚውጡ ፊደላት አራት ናቸው። ከ የመድረሻዎችን ሁሉ ከ ይውጣል፤ ቀና ገ የ«አንተ»ን ከ ይውጣሉ፤ ነ ግን የ«እኛ»ን ነ ብቻ ይውጣል።"),
-        { type: "rows", rows: [["ኀደገ ኵሎ መዓተከ", T("You left all your anger. (not ኀደግከ)", "ኵሉ ቍጥዓኻ ሓደግካ። (ኀደግከ ኣይበሃልን)", "ቍጣህን ሁሉ ተውህ። (ኀደግከ አይልም)")], ["ሰበከ ለነ ልደተ እግዚእ", T("You preached to us the birth of the Lord. (not ሰበክከ)", "ልደት ጐይታ ሰበኽካልና። (ሰበክከ ኣይበሃልን)", "የጌታን ልደት ሰበክህልን። (ሰበክከ አይልም)")], ["ንሕነሰ አመነ", T("As for us, we believed. (not አመንነ)", "ንሕናስ ኣመንና። (አመንነ ኣይበሃልን)", "እኛስ አመንን። (አመንነ አይልም)")]] },
+        text("With these endings, four letters swallow. ከ swallows the ከ of every ending; ቀ and ገ swallow the ከ of አንተ; ነ swallows only the ነ of “we”.", "ምስ እዞም መወዳእታታት ዝውሕጡ ፊደላት ኣርባዕተ እዮም። «ከ» ነታ ከ ናይ ኵሉ መወዳእታ ትውሕጥ፤ «ቀ»ን «ገ»ን ነታ ከ ናይ «ንስኻ» ይውሕጣ፤ «ነ» ግን ነታ ነ ናይ «ንሕና» ጥራይ ትውሕጥ።", "ከእነዚህ መድረሻዎች ጋር የሚውጡ ፊደላት አራት ናቸው። «ከ» የመድረሻዎችን ሁሉ ከ ይውጣል፤ «ቀ» እና «ገ» የ«አንተ»ን ከ ይውጣሉ፤ «ነ» ግን የ«እኛ»ን ነ ብቻ ይውጣል።"),
+        { type: "rows", rows: [["ኀደገ ኵሎ መዓተከ", T("You left all your anger. (not ኀደግከ)", "ኵሉ ቍጥዓኻ ሓደግካ። (ኀደግከ ኣይበሃልን)", "ቍጣህን ሁሉ ተውህ። (ኀደግከ አይልም)")], ["ሰበከ ለነ ልደተ እግዚእ", T("You preached to us the birth of the Lord. (not ሰበክከ; on its own it could also be “he preached”)", "ልደት ጐይታ ሰበኽካልና። (ሰበክከ ኣይበሃልን፤ በይኑ «ንሱ ሰበኸ» ክኸውን'ውን ይኽእል)", "የጌታን ልደት ሰበክህልን። (ሰበክከ አይልም፤ ብቻውን «እሱ ሰበከ» ሊሆንም ይችላል)")], ["ንሕነሰ አመነ", T("As for us, we believed. (not አመንነ)", "ንሕናስ ኣመንና። (አመንነ ኣይበሃልን)", "እኛስ አመንን። (አመንነ አይልም)")]] },
         note("አምነ, he believed, also changes inside before these endings, as መጽአ did: ም becomes መ, so “we believed” is አመነ.", "አምነ፣ ኣመነ፣ ከም መጽአ ቅድሚ እዞም መወዳእታታት ኣብ ውሽጡ'ውን ይቕየር፦ ም መ ትኸውን፤ ስለዚ «ንሕና ኣመንና» አመነ እዩ።", "አምነ፣ አመነ፣ እንደ መጽአ ከእነዚህ መድረሻዎች በፊት በውስጡም ይለወጣል፦ ም መ ይሆናል፤ ስለዚህ «እኛ አመንን» አመነ ነው።"),
       ],
       questions: [
         { id: "G2.6a", kind: "choose", prompt: T("ባረከ for አንተ. How is it written?", "ባረከ ንአንተ ብኸመይ ይጽሓፍ?", "ባረከ ለአንተ እንዴት ይጻፋል?"), choices: [
-          yes("ባረከ", T("One ከ on paper, double in the mouth.", "ኣብ ወረቐት ሓንቲ ከ፣ ኣብ ኣፍ ግን ጽቕጥቲ።", "በጽሕፈት አንድ ከ፣ በአፍ ግን ጠብቆ።")),
+          yes("ባረከ", T("One ከ on paper, double in the mouth.", "ኣብ ወረቐት ሓንቲ ከ፣ ኣብ ንባብ ግን ትጸብቕ።", "በጽሕፈት አንድ ከ፣ በአፍ ግን ጠብቆ።")),
           no("ባረክከ", T("The verb already ends in ከ and swallows the other.", "እቲ ግሲ ድሮ ብከ ይውድእ፣ ነታ ካልኣይቲ ይውሕጣ።", "ግሱ አስቀድሞ በከ ይጨርሳል፤ ሌላውን ይውጠዋል።")),
           no("ባረክሙ", T("That is for አንትሙ, many men.", "እዚ ንአንትሙ እዩ፣ ንብዙሓት ሰብኡት።", "ይህ ለአንትሙ፣ ለብዙ ወንዶች፣ ነው።")),
         ] },
         { id: "G2.6b", kind: "choose", prompt: T("ኀደገ ኵሎ መዓተከ. Who left the anger, and how do you know?", "ኀደገ ኵሎ መዓተከ። ነቲ ቍጥዓ ዝሓደገ መን እዩ፣ ብኸመይከ ትፈልጥ?", "ኀደገ ኵሎ መዓተከ። ቍጣውን የተወው ማን ነው፣ እንዴትስ ታውቃለህ?"), choices: [
-          yes(T("“you”: the line speaks of “your anger”, መዓተከ", "«ንስኻ»፦ እቲ ሓረግ 'ቍጥዓኻ'፣ መዓተከ፣ ይብል", "«አንተ»፦ ዐረፍተ ነገሩ 'ቍጣህን'፣ መዓተከ፣ ይላል"), T("ገ has swallowed the ከ; መዓተከ shows who is spoken to.", "ገ ነታ ከ ውሒጣታ፤ ንመን ከም ዝዝረብ መዓተከ ተርኢ።", "ገ ከን ውጦታል፤ ለማን እንደሚነገር መዓተከ ያሳያል።")),
-          no(T("“he”: ገ is ግእዝ, so it can only be “he”", "«ንሱ»፦ ገ ግእዝ ስለ ዝኾነ 'ንሱ' ጥራይ እዩ", "«እሱ»፦ ገ ግእዝ ስለሆነ 'እሱ' ብቻ ነው"), T("After ቀ, ከ or ገ it can also be “you”. Here መዓተከ, your anger, decides.", "ድሕሪ ቀ፣ ከ ወይ ገ 'ንስኻ'ውን ክኸውን ይኽእል። ኣብዚ መዓተከ፣ ቍጥዓኻ፣ ይውስኖ።", "ከቀ፣ ከከ ወይም ከገ በኋላ 'አንተ'ም ሊሆን ይችላል። እዚህ መዓተከ፣ ቍጣህን፣ ይወስነዋል።")),
+          yes(T("“you”: the line speaks of “your anger”, መዓተከ", "«ንስኻ»፦ እቲ ሓረግ 'ቍጥዓኻ'፣ መዓተከ፣ ይብል", "«አንተ»፦ ዐረፍተ ነገሩ 'ቍጣህን'፣ መዓተከ፣ ይላል"), T("ገ has swallowed the ከ; መዓተከ shows who is spoken to.", "ገ ነታ ከ ውሒጣታ፤ ንመን ከም ዝዝረብ መዓተከ ተርኢ።", "«ገ» ያንን «ከ» ውጦታል፤ ለማን እንደሚነገር መዓተከ ያሳያል።")),
+          no(T("“he”: ገ is ግእዝ, so it can only be “he”", "«ንሱ»፦ ገ ግእዝ ስለ ዝኾነ 'ንሱ' ጥራይ እዩ", "«እሱ»፦ ገ ግእዝ ስለሆነ 'እሱ' ብቻ ነው"), T("After ቀ, ከ or ገ it can also be “you”. Here መዓተከ, your anger, decides.", "ድሕሪ ቀ፣ ከ ወይ ገ 'ንስኻ'ውን ክኸውን ይኽእል። ኣብዚ መዓተከ፣ ቍጥዓኻ፣ ይውስኖ።", "ከ«ቀ»፣ ከ«ከ» ወይም ከ«ገ» በኋላ 'አንተ'ም ሊሆን ይችላል። እዚህ መዓተከ፣ ቍጣህን፣ ይወስነዋል።")),
         ] },
         { id: "G2.6c", kind: "choose", prompt: T("አምነ, he believed. “We believed” is:", "አምነ፣ ኣመነ። «ንሕና ኣመንና»፦", "አምነ፣ አመነ። «እኛ አመንን»፦"), choices: [
           yes("አመነ", T("ነ swallows the ነ of “we”, and ም opens to መ inside.", "ነ ነታ ነ ናይ «ንሕና» ትውሕጣ፤ ኣብ ውሽጢ ድማ ም መ ትኸውን።", "ነ የ«እኛ»ን ነ ይውጣል፤ በውስጥም ም መ ይሆናል።")),
@@ -183,10 +183,10 @@ export const QETELE = {
         { type: "line", words: [w("አብርሃም", "Abraham", "ኣብርሃም", "አብርሃም"), w("ተወክፈ", "received", "ተቐበለ", "ተቀበለ"), w("ነግደ", "a guest", "ጋሻ", "እንግዳን")], tr: T("Abraham received a guest. One man: ፈ, ግእዝ.", "ኣብርሃም ጋሻ ተቐበለ። ሓደ ሰብኣይ፦ ፈ፣ ግእዝ።", "አብርሃም እንግዳን ተቀበለ። አንድ ወንድ፦ ፈ፣ ግእዝ።") },
         { type: "line", words: [w("ሐና", "Hanna", "ሃና", "ሐና"), w("ወለደት", "bore", "ወለደት", "ወለደች"), w("ማርያምሀ", "Mary", "ንማርያም", "ማርያምን")], tr: T("Hanna bore Mary. One woman: ት.", "ሃና ንማርያም ወለደታ። ሓንቲ ሰበይቲ፦ ት።", "ሐና ማርያምን ወለደች። አንዲት ሴት፦ ት።") },
         { type: "line", words: [w("፲ወ፪ ሐዋርያት", "the twelve apostles", "፲፪ ሃዋርያት", "፲፪ቱ ሐዋርያት"), w("ሰበኩ", "taught", "ሰበኹ", "አስተማሩ"), w("ወንጌለ", "the Gospel", "ወንጌል", "ወንጌልን")], tr: T("The twelve apostles taught the Gospel. Many men: ኩ, ካዕብ.", "፲፪ ሃዋርያት ወንጌል ሰበኹ። ብዙሓት ሰብኡት፦ ኩ፣ ካዕብ።", "፲፪ቱ ሐዋርያት ወንጌልን አስተማሩ። ብዙ ወንዶች፦ ኩ፣ ካዕብ።") },
-        text("To find the doer in any ቅኔ, go to the verb first and ask it “who?” Who received? Abraham. For a thing, ask “what?”", "ኣብ ዝኾነ ቅኔ ነቲ ገባሪ ንምርካብ፣ ቅድም ናብቲ ግሲ ኪድ እሞ «መን?» ኢልካ ሕተቶ። መን ተቐበለ? ኣብርሃም። ንነገር ግን «እንታይ?» በል።", "በማንኛውም ቅኔ ባለቤቱን ለማግኘት መጀመሪያ ወደ ግሱ ሂድና «ማን?» ብለህ ጠይቀው። ማን ተቀበለ? አብርሃም። ለነገር ግን «ምን?» በል።"),
+        text("To find the doer (ባለቤት) of a ቅኔ, go first to its ማሰሪያ, the verb that binds it, and ask it “who?” Who received? Abraham. For a thing, ask “what?”", "ባለቤት (ገባሪ) ናይ ቅኔ ንምርካብ፣ ቅድም ናብቲ ማእሰርያ፣ ነቲ ቅኔ ዝኣስር ግሲ፣ ኪድ እሞ «መን?» ኢልካ ሕተቶ። መን ተቐበለ? ኣብርሃም። ንነገር ግን «እንታይ?» በል።", "የቅኔን ባለቤት ለማግኘት መጀመሪያ ወደ ማሰሪያው፣ ቅኔውን ወደሚያስረው ግስ፣ ሂድና «ማን?» ብለህ ጠይቀው። ማን ተቀበለ? አብርሃም። ለነገር ግን «ምን?» በል።"),
       ],
       questions: [
-        { id: "G2.7a", kind: "mark", prompt: T("አብርሃም ተወክፈ ነግደ. Ask the verb “who?” and tap the doer.", "አብርሃም ተወክፈ ነግደ። ነቲ ግሲ «መን?» ኢልካ ሕተቶ እሞ ነቲ ገባሪ ጠውቖ።", "አብርሃም ተወክፈ ነግደ። ግሱን «ማን?» ብለህ ጠይቅና ባለቤቱን ተጫን።"), words: [{ g: "አብርሃም", on: true }, { g: "ተወክፈ" }, { g: "ነግደ" }], why: T("Who received? Abraham. The guest is the one received.", "መን ተቐበለ? ኣብርሃም። እቲ ጋሻ እቲ ዝተቐበሎ እዩ።", "ማን ተቀበለ? አብርሃም። እንግዳው የተቀበለው ነው።") },
+        { id: "G2.7a", kind: "mark", prompt: T("አብርሃም ተወክፈ ነግደ. Ask the verb “who?” and tap the doer.", "አብርሃም ተወክፈ ነግደ። ነቲ ግሲ «መን?» ኢልካ ሕተቶ እሞ ነቲ ገባሪ ጠውቖ።", "አብርሃም ተወክፈ ነግደ። ግሱን «ማን?» ብለህ ጠይቅና ባለቤቱን ተጫን።"), words: [{ g: "አብርሃም", on: true }, { g: "ተወክፈ" }, { g: "ነግደ" }], why: T("Who received? Abraham. The guest is the one received.", "መን ተቐበለ? ኣብርሃም። እቲ ጋሻ እቲ ዝተቐበሎ እዩ።", "ማን ተቀበለ? አብርሃም። እንግዳው አብርሃም የተቀበለው ሰው ነው።") },
         { id: "G2.7b", kind: "choose", prompt: T("ሐና ___ ማርያምሀ. “Hanna bore Mary.”", "ሐና ___ ማርያምሀ። «ሃና ንማርያም ወለደታ።»", "ሐና ___ ማርያምሀ። «ሐና ማርያምን ወለደች።»"), choices: [
           yes("ወለደት", T("Hanna is one woman: ት.", "ሃና ሓንቲ ሰበይቲ እያ፦ ት።", "ሐና አንዲት ሴት ናት፦ ት።")),
           no("ወለደ", T("That is for one man.", "እዚ ንሓደ ሰብኣይ እዩ።", "ይህ ለአንድ ወንድ ነው።")),
@@ -210,15 +210,16 @@ export const QETELE = {
       goal: T("ኢ undoes the verb", "ኢ ንግሲ ተፍርሶ", "ኢ ግስን ታፈርሳለች"),
       ref: "ቅኔ ቍንቍኔ 24–25 (ኢ አሉታ) · ኢያፍቀረ፣ ኢአምነ፦ በብዙ መጻሕፍት · ፴፫ አገባብ፣ ፊት–ኋላ (አዳም ወሔዋን …)",
       blocks: [
-        text("To say that it did not happen, put ኢ in front. The ending stays as it was, and still tells who.", "ከም ዘይኮነ ንምዝራብ፣ ቅድሚኡ ኢ ግበር። እቲ መወዳእታ ከምዘለዎ ይተርፍ፣ መን ምዃኑ ድማ ይነግር።", "እንዳልሆነ ለመናገር ከፊቱ ኢ አድርግ። መድረሻው እንዳለ ይቀራል፤ ማን እንደሆነም ይናገራል።"),
+        text("To say that it did not happen, put ኢ in front. The ending stays as it was, and still tells who. In the last line below, a man and a woman together take ውእቶሙ.", "ከም ዘይኮነ ንምዝራብ፣ ቅድሚኡ ኢ ግበር። እቲ መወዳእታ ከምዘለዎ ይተርፍ፣ መን ምዃኑ ድማ ይነግር። ኣብ ታሕቲ ኣብ ዘሎ ሓረግ፣ ሰብኣይን ሰበይትን ብሓባር ከም ውእቶሙ ይቝጸሩ።", "እንዳልሆነ ለመናገር ከፊቱ ኢ አድርግ። መድረሻው እንዳለ ይቀራል፤ ማን እንደሆነም ይናገራል። ከታች ባለው ዐረፍተ ነገር ወንድና ሴት አብረው እንደ ውእቶሙ ይቆጠራሉ።"),
         { type: "rows", rows: [["ቀደሰ → ኢቀደሰ", T("he praised → he did not praise", "ኣመስገነ → ኣየመስገነን", "አመሰገነ → አላመሰገነም")], ["ነበረ → ኢነበረ", T("he sat → he did not sit", "ተቐመጠ → ኣይተቐመጠን", "ተቀመጠ → አልተቀመጠም")], ["ከሠተ → ኢከሠተ", T("he revealed → he did not reveal", "ገለጸ → ኣይገለጸን", "ገለጠ → አልገለጠም")], ["አእመረ → ኢያእመረ", T("he knew → he did not know", "ፈለጠ → ኣይፈለጠን", "ዐወቀ → አላወቀም")]] },
-        text("Look at the last one. After ኢ the አ of አእመረ turns into ያ: ኢያእመረ. So does አፍቀረ, he loved: ኢያፍቀረ. But አምነ, he believed, keeps its አ: ኢአምነ. Learn such verbs as you meet them.", "ነቲ ናይ መወዳእታ ርአዮ። ድሕሪ ኢ እታ አ ናይ አእመረ ያ ትኸውን፦ ኢያእመረ። አፍቀረ'ውን ከምኡ፦ ኢያፍቀረ። አምነ፣ ኣመነ፣ ግን አኡ ኣይቅይርን፦ ኢአምነ። ከምዚኦም ዝኣመሰሉ ግስታት ክትረኽቦም ከለኻ ተማሃሮም።", "የመጨረሻውን ተመልከት። ከኢ በኋላ የአእመረ አ ያ ይሆናል፦ ኢያእመረ። አፍቀረ፣ ወደደ፣ም እንዲሁ፦ ኢያፍቀረ። አምነ፣ አመነ፣ ግን አውን አይለውጥም፦ ኢአምነ። እንዲህ ያሉትን ግሶች ስታገኛቸው ተማራቸው።"),
+        text("Look at the last one. After ኢ the አ of አእመረ turns into ያ: ኢያእመረ. So does አፍቀረ, he loved: ኢያፍቀረ. But አምነ, he believed, keeps its አ: ኢአምነ. Learn such verbs as you meet them.", "ነቲ ናይ መወዳእታ ርአዮ። ድሕሪ ኢ እታ አ ናይ አእመረ ያ ትኸውን፦ ኢያእመረ። አፍቀረ'ውን ከምኡ፦ ኢያፍቀረ። ኣብ አምነ (ኣመነ) ግን እታ «አ» ኣይትቕየርን፦ ኢአምነ። ከምዚኦም ዝኣመሰሉ ግስታት ክትረኽቦም ከለኻ ተማሃሮም።", "የመጨረሻውን ተመልከት። ከኢ በኋላ የአእመረ አ ያ ይሆናል፦ ኢያእመረ። አፍቀረም (ወደደ) እንዲሁ፦ ኢያፍቀረ። በአምነ (አመነ) ግን «አ» አይለወጥም፦ ኢአምነ። እንዲህ ያሉትን ግሶች ስታገኛቸው ተማራቸው።"),
         { type: "line", words: [w("አዳም ወሔዋን", "Adam and Eve", "ኣዳምን ሄዋንን", "አዳምና ሔዋን"), w("ኢረከቡ", "did not find", "ኣይረኸቡን", "አላገኙም"), w("ግዕዛነ", "freedom", "ነጻነት", "ነጻነትን"), w("እስከ አመ ተሰቅለ", "until he was crucified", "ክሳብ ዝስቀል", "እስኪሰቀል ድረስ"), w("እግዚእነ", "our Lord", "ጐይታና", "ጌታችን")], tr: T("Adam and Eve did not find freedom until our Lord was crucified.", "ኣዳምን ሄዋንን ጐይታና ክሳብ ዝስቀል ነጻነት ኣይረኸቡን።", "አዳምና ሔዋን ጌታችን እስኪሰቀል ድረስ ነጻነትን አላገኙም።") },
         text("When you give the ሙያ, this ኢ is not taken apart from its verb. ኢቀደሰ is one piece, just as ቀደሰ is.", "ሙያ ክትህብ ከለኻ፣ እዛ ኢ ካብ ግሳ ኣይትፍለን። ኢቀደሰ ከም ቀደሰ ሓደ ቃል እዩ።", "ሙያ ስትሰጥ ይህች ኢ ከግሷ አትለይም። ኢቀደሰ እንደ ቀደሰ አንድ ቃል ነው።"),
       ],
       questions: [
         { id: "G2.8a", kind: "choose", prompt: T("ነበረ, he sat. “He did not sit” is:", "ነበረ፣ ተቐመጠ። «ኣይተቐመጠን»፦", "ነበረ፣ ተቀመጠ። «አልተቀመጠም»፦"), choices: [
           yes("ኢነበረ"),
+          no("ኢነበረት", T("The ኢ is right, but ት makes it “she did not sit”.", "እታ ኢ ልክዕ እያ፤ ት ግን «ንሳ ኣይተቐመጠትን» ትገብሮ።", "ኢ ትክክል ናት፤ ት ግን «እሷ አልተቀመጠችም» ያደርገዋል።")),
           no("ነበረት", T("That is “she sat”. ት tells who; ኢ tells not.", "እዚ «ንሳ ተቐመጠት» እዩ። ት መን ምዃኑ ይነግር፤ 'ኣይ' እትብል ግን ኢ እያ።", "ይህ «እሷ ተቀመጠች» ነው። ት ማን እንደሆነ ይናገራል፤ 'አል-' የምትለው ግን ኢ ናት።")),
           no("ነበሩ", T("That is “they sat”.", "እዚ «ንሳቶም ተቐመጡ» እዩ።", "ይህ «እነሱ ተቀመጡ» ነው።")),
         ] },
@@ -230,10 +231,10 @@ export const QETELE = {
         { id: "G2.8c", kind: "choose", prompt: T("አዳም ወሔዋን ኢረከቡ ግዕዛነ እስከ አመ ተሰቅለ እግዚእነ. What does it say?", "አዳም ወሔዋን ኢረከቡ ግዕዛነ እስከ አመ ተሰቅለ እግዚእነ። እንታይ ይብል?", "አዳም ወሔዋን ኢረከቡ ግዕዛነ እስከ አመ ተሰቅለ እግዚእነ። ምን ይላል?"), choices: [
           yes(T("They did not find freedom until our Lord was crucified.", "ጐይታና ክሳብ ዝስቀል ነጻነት ኣይረኸቡን።", "ጌታችን እስኪሰቀል ድረስ ነጻነትን አላገኙም።")),
           no(T("They found freedom until our Lord was crucified.", "ጐይታና ክሳብ ዝስቀል ነጻነት ረኸቡ።", "ጌታችን እስኪሰቀል ድረስ ነጻነትን አገኙ።"), T("You passed over the ኢ.", "ነታ ኢ ሓሊፍካያ።", "ኢን አልፈሃታል።")),
-          no(T("Adam did not find Eve.", "ኣዳም ንሄዋን ኣይረኸባን።", "አዳም ሔዋንን አላገኛትም።"), T("ቡ is ካዕብ: two or more did it. Both are the doers.", "ቡ ካዕብ እዩ፦ ክልተ ወይ ልዕሊኡ ገይሮምዎ። ክልቲኦም ገበርቲ እዮም።", "ቡ ካዕብ ነው፦ ሁለት ወይም ከዚያ በላይ አድርገውታል። ሁለቱም ባለቤቶች ናቸው።")),
+          no(T("Adam did not find Eve.", "ኣዳም ንሄዋን ኣይረኸባን።", "አዳም ሔዋንን አላገኛትም።"), T("ቡ is ካዕብ: two or more did it. Both are the doers. A man and a woman together take ውእቶሙ.", "ቡ ካዕብ እዩ፦ ክልተ ወይ ልዕሊኡ ገይሮምዎ። ክልቲኦም ገበርቲ እዮም። ሰብኣይን ሰበይትን ብሓባር ከም ውእቶሙ ይቝጸሩ።", "ቡ ካዕብ ነው፦ ሁለት ወይም ከዚያ በላይ አድርገውታል። ሁለቱም ባለቤቶች ናቸው። ወንድና ሴት አብረው እንደ ውእቶሙ ይቆጠራሉ።")),
         ] },
         { id: "G2.8d", kind: "choose", prompt: T("ኢቀደስኩ. Who, and what?", "ኢቀደስኩ። መን፣ እንታይ?", "ኢቀደስኩ። ማን፣ ምን?"), choices: [
-          yes(T("I did not praise", "ኣነ ኣየመስገንኩን", "እኔ አላመሰገንሁም"), T("ኩ says who, ኢ says not.", "ኩ መን ምዃኑ፣ ኢ ድማ 'ኣይ' ትብል።", "ኩ ማን እንደሆነ፣ ኢ ደግሞ 'አል-' ይላል።")),
+          yes(T("I did not praise", "ኣነ ኣየመስገንኩን", "እኔ አላመሰገንሁም"), T("ኩ says who, ኢ says not.", "ኩ መን ምዃኑ ይነግር፤ ኢ ድማ «ኣይ» ማለት እያ።", "ኩ ማን እንደሆነ ይናገራል፤ ኢ ደግሞ «አል-» ማለት ነው።")),
           no(T("you did not praise", "ንስኻ ኣየመስገንካን", "አንተ አላመሰገንህም"), T("“You” ends in ከ: ኢቀደስከ.", "«ንስኻ» ብከ ይውድእ፦ ኢቀደስከ።", "«አንተ» በከ ይጨርሳል፦ ኢቀደስከ።")),
           no(T("I praised", "ኣነ ኣመስገንኩ", "እኔ አመሰገንሁ"), T("That is ቀደስኩ, without ኢ.", "እዚ ቀደስኩ እዩ፣ ብዘይ ኢ።", "ይህ ቀደስኩ ነው፣ ያለ ኢ።")),
         ] },
