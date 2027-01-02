@@ -33,6 +33,8 @@ export function Button({
   onPress,
   children,
   style,
+  accessibilityLabel,
+  "aria-expanded": expanded, // for a button that opens and closes something
 }) {
   const { bg, hoverBg, text, border, gradient } = VARIANTS[variant] ?? VARIANTS.primary;
   const isDisabled = disabled || loading;
@@ -95,6 +97,8 @@ export function Button({
     onHoverIn: handleHoverIn,
     onHoverOut: handleHoverOut,
     disabled: isDisabled,
+    ...(accessibilityLabel ? { accessibilityLabel } : null),
+    ...(expanded === undefined ? null : { accessibilityRole: "button", "aria-expanded": expanded }),
   };
 
   return (

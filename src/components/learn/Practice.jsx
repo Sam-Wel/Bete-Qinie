@@ -261,7 +261,46 @@ function Make({ q, onDone }) {
   );
 }
 
-const KINDS = { order: Order, mark: Mark, match: Match, make: Make };
+// Make a form: the letters that never change stand there, the rest is tapped in order, then checked
+function Spell({ q, onDone }) {
+  const t = useT();
+  const fill = useFill();
+  const [put, setPut] = useState([]);
+  const [checked, setChecked] = useState(false);
+  const right = put.join("") === q.answer.join("");
+  return (
+    <>
+      <Text style={styles.ask}>{fill(q.prompt)}</Text>
+      <View style={[styles.made, checked && (right ? styles.good : styles.bad)]}>
+        <Text accessibilityLiveRegion="polite" style={styles.spelled}>{`${q.given}${put.join("")}${checked ? "" : "…"}`}</Text>
+      </View>
+      {checked ? (
+        <>
+          <Verdict right={right}>
+            {right ? null : <Text style={styles.why}>{t("learn.answer", { list: q.given + q.answer.join("") })}</Text>}
+            <Text style={styles.why}>{fill(q.why)}</Text>
+            {right ? null : <Text style={styles.small}>{t("learn.comesBack")}</Text>}
+          </Verdict>
+          <Button onPress={() => onDone(right)}>{t("learn.nextQuestion")}</Button>
+        </>
+      ) : (
+        <>
+          <View style={styles.tiles}>
+            {q.tray.map((ch) => (
+              <Pressable key={ch} disabled={put.length > 2} onPress={() => setPut([...put, ch])} accessibilityRole="button" style={({ hovered }) => [styles.tile, hovered && styles.hover]}>
+                <Text style={styles.choiceText}>{ch}</Text>
+              </Pressable>
+            ))}
+          </View>
+          <Button variant="secondary" disabled={!put.length} onPress={() => setPut(put.slice(0, -1))}>{t("learn.undo")}</Button>
+          <Button disabled={!put.length} onPress={() => setChecked(true)}>{t("learn.check")}</Button>
+        </>
+      )}
+    </>
+  );
+}
+
+const KINDS = { spell: Spell, order: Order, mark: Mark, match: Match, make: Make };
 
 // One sitting: every question until it has been answered rightly once (an ordering, two rounds at most).
 export function Practice({ lesson, form, onFinish }) {
@@ -320,6 +359,7 @@ const styles = StyleSheet.create({
   pairNow: { borderColor: colors.primary, backgroundColor: colors.primaryLight },
   pairSide: { flex: 1 },
   made: { gap: 2, padding: spacing.md, borderRadius: radii.md, backgroundColor: colors.primaryLight },
+  spelled: { fontFamily: fontFamily.ethiopicBold, fontSize: 30, lineHeight: 48, color: colors.textPrimary, textAlign: "center" },
   madeLine: { fontFamily: fontFamily.ethiopicBold, fontSize: 23, lineHeight: 38, color: colors.rubric },
   tiles: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm },
   tile: { flexDirection: "row", alignItems: "center", gap: 6, minHeight: 48, justifyContent: "center", paddingHorizontal: spacing.md, borderRadius: radii.md, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surfaceMuted },

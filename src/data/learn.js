@@ -4,6 +4,7 @@
 // wrong choice that carries a `rule` from there.
 // {lead} {tetay} {2-4}… are filled in by fillText (src/lib/learn.js). A word is [word, reading, count].
 // ref: where it comes from, for admins and editors only. ours: made for the app.
+import { QETELE } from "./learnQetele.js";
 import { SEM_WERQ } from "./learnSemWerq.js";
 
 const W = {
@@ -27,6 +28,7 @@ const no = (w, en, ti, am) => ({ w, why: { en, ti, am } });
 
 export const COURSES = [
   SEM_WERQ,
+  QETELE,
   {
     id: "Z1",
     level: 2,

@@ -10,23 +10,29 @@ import { recordActivity } from "../../hooks/useActivity";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
 import { markLessonDone, useLearn } from "../../hooks/useLearn";
 import { useMounted } from "../../hooks/useMounted";
-import { countLabel, doneCount, nextLesson, pick } from "../../lib/learn";
+import { countLabel, doneCount, nextLesson, openCourses, pick } from "../../lib/learn";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
 // ትምህርት: short lessons of one idea, each ending in practice (src/data/learn.js).
 // ?l=Z1.1 opens a lesson.
 const open = (id) => router.setParams({ l: id });
 
-function CourseCard({ course, done }) {
+const byHand = {}; // courses the learner opened or closed, kept while a lesson is open
+
+function CourseCard({ course, done, current }) {
   const t = useT();
   const { lang } = useAppLanguage();
   const num = (n) => countLabel([n, n], lang);
   const next = nextLesson(course, done);
+  const [chosen, setChosen] = useState(byHand[course.id] ?? null);
+  const shown = chosen ?? current;
+  const fold = shown ? t("learn.closeCourse") : t("learn.openCourse", { n: num(course.lessons.length) });
   return (
     <Card style={styles.card}>
       <Text style={styles.small}>{`${t("learn.level", { n: countLabel([].concat(course.level, course.level).slice(0, 2), lang) })} · ${t("learn.progress", { d: num(doneCount(course, done)), n: num(course.lessons.length) })}`}</Text>
       <Text style={styles.courseName}>{course.name}</Text>
       <Text style={styles.body}>{pick(course.title, lang)}</Text>
+      {shown ? <>
       <View style={styles.needs}>
         <Text style={styles.small}>{t("learn.needs")}</Text>
         {course.needs.map((n) => (
@@ -45,6 +51,8 @@ function CourseCard({ course, done }) {
           </Pressable>
         ))}
       </View>
+      </> : null}
+      <Button variant="secondary" aria-expanded={shown} accessibilityLabel={`${fold}, ${course.name}`} onPress={() => { byHand[course.id] = !shown; setChosen(!shown); }}>{fold}</Button>
     </Card>
   );
 }
@@ -112,7 +120,7 @@ export default function Learn() {
       {at ? <LessonView {...at} /> : (
         <>
           <Text style={styles.body}>{t("learn.intro")}</Text>
-          {COURSES.map((c) => <CourseCard key={c.id} course={c} done={done} />)}
+          {COURSES.map((c) => <CourseCard key={c.id} course={c} done={done} current={openCourses(COURSES, done).includes(c)} />)}
           <Text style={styles.small}>{t("learn.more")}</Text>
         </>
       )}

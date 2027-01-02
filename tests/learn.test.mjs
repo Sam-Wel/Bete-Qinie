@@ -5,7 +5,7 @@ import test from "node:test";
 import { COURSES, LESSON_BY_ID } from "../src/data/learn.js";
 import { STRINGS, translate } from "../src/i18n/index.js";
 import { agebabToday, dayMarks, dayKey, record } from "../src/lib/activity.js";
-import { READINGS, afterAnswer, allowed, buildCells, buildPractice, doneCount, fillText, finishLesson, fits, isCellRight, keepMade, madeLine, mayPlace, nextLesson, parseLearn, partOf, tableQuestions } from "../src/lib/learn.js";
+import { READINGS, afterAnswer, allowed, buildCells, buildPractice, doneCount, fillText, finishLesson, fits, isCellRight, keepMade, madeLine, mayPlace, nextLesson, openCourses, parseLearn, partOf, tableQuestions } from "../src/lib/learn.js";
 
 const BET = JSON.parse(fs.readFileSync(new URL("../src/data/bet.json", import.meta.url), "utf8"));
 const LANGS = ["en", "ti", "am"];
@@ -120,13 +120,13 @@ test("a cell teachers differ on is never asked", () => {
 });
 
 test("a word's side never changes inside a lesson, and the marks of a question follow it", () => {
-  for (const { l } of lessons) {
+  for (const { c, l } of lessons) {
     const side = {};
     for (const b of l.blocks) for (const w of b.type === "line" ? b.words : []) {
       assert.ok(!side[w.g] || side[w.g] === (w.side || "both"), `${l.id} ${w.g}`);
       side[w.g] = w.side || "both";
     }
-    for (const q of l.questions) if (q.kind === "mark") {
+    for (const q of l.questions) if (q.kind === "mark" && c.id === "Q1") {
       const wanted = /ወርቅ|ወርቁ/.test(q.prompt.am) ? "werq" : "sem";
       assert.ok(q.words.some((w) => w.on), q.id);
       for (const w of q.words) assert.equal(Boolean(w.on), side[w.g] === wanted, `${q.id} ${w.g}`);
@@ -136,14 +136,14 @@ test("a word's side never changes inside a lesson, and the marks of a question f
 
 test("every kind of question can be answered", () => {
   for (const { c, l } of lessons) for (const q of l.questions) {
-    assert.ok(["choose", "order", "cells", "mark", "match", "make"].includes(q.kind), q.id);
+    assert.ok(["choose", "order", "cells", "mark", "match", "make", "forms", "spell"].includes(q.kind), q.id);
     if (q.kind === "choose") assert.ok(q.choices.length > 1 && (c.form || q.choices.filter((x) => x.right).length === 1), q.id);
     if (q.kind === "match") assert.equal(new Set(q.pairs.map((p) => JSON.stringify(p[1]))).size, q.pairs.length, q.id);
     if (q.orders) for (const o of q.orders) {
       assert.deepEqual([...o].sort(), q.items.map((_, i) => i), q.id);
       o.forEach((i, k) => assert.ok(mayPlace(q.orders, o.slice(0, k), i), q.id));
     }
-    if (q.kind !== "cells") assert.ok(q.prompt && (q.kind === "choose" || q.kind === "make" || q.why), q.id);
+    if (!["cells", "forms", "spell"].includes(q.kind)) assert.ok(q.prompt && (q.kind === "choose" || q.kind === "make" || q.why), q.id);
   }
 });
 
@@ -166,4 +166,14 @@ test("the courses send the learner to lessons that exist", () => {
   const ids = JSON.parse(fs.readFileSync(new URL("../src/data/agebab.json", import.meta.url), "utf8"));
   const text = JSON.stringify(ids);
   for (const c of COURSES) for (const n of c.needs) assert.ok(text.includes(`"id":"${n.lesson}"`), n.lesson);
+});
+
+test("the list opens the courses in hand, or the first one left", () => {
+  const ids = (done) => openCourses(COURSES, done).map((c) => c.id);
+  const all = (c) => Object.fromEntries(c.lessons.map((l) => [l.id, {}]));
+  assert.deepEqual(ids({}), ["Q1"]);
+  assert.deepEqual(ids({ "Z1.1": {} }), ["Z1"]);
+  assert.deepEqual(ids({ "Z1.1": {}, "Q1.1": {} }), ["Q1", "Z1"]);
+  assert.deepEqual(ids(all(COURSES[0])), ["G2"]);
+  assert.deepEqual(ids(Object.assign({}, ...COURSES.map(all))), ["Q1"]);
 });

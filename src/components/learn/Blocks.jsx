@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import BET from "../../data/bet.json";
 import { useAppLanguage, useT } from "../../hooks/useAppLanguage";
+import { letters } from "../../lib/kal";
+import { PERSON, VERBS, past, tailStart } from "../../lib/pastTense";
 import { PART_ORDER, READINGS, countLabel, fillText, partOf, pick } from "../../lib/learn";
 import { colors, fontFamily, radii, spacing, typography } from "../../theme";
 
@@ -100,6 +102,43 @@ function Rows({ block }) {
   );
 }
 
+// A verb for some of the ten መራሕያን, the part that changes in colour. Several verbs: the learner picks one
+function Forms({ block }) {
+  const t = useT();
+  const { lang } = useAppLanguage();
+  const [hidden, setHidden] = useState(Boolean(block.hide));
+  const [verb, setVerb] = useState(block.verbs[0]);
+  const at = tailStart(verb);
+  return (
+    <View style={styles.rows}>
+      {block.verbs.length > 1 ? (
+        <View style={styles.chips}>
+          {block.verbs.map((v) => (
+            <Pressable key={v} onPress={() => setVerb(v)} accessibilityRole="button" accessibilityState={{ selected: v === verb }} aria-pressed={v === verb} style={({ hovered }) => [styles.toggle, v === verb && styles.chipOn, hovered && styles.hover]}>
+              <Text style={styles.chipText}>{v}</Text>
+            </Pressable>
+          ))}
+        </View>
+      ) : null}
+      {pick(VERBS[verb], lang) !== verb ? <Text style={styles.label2}>{`${verb}: ${pick(VERBS[verb], lang)}`}</Text> : null}
+      {block.persons.map((p) => {
+        const all = letters(past(verb, p));
+        return (
+          <View key={p} style={[styles.row, styles.formRow]}>
+            <View style={styles.who}>
+              <Text style={styles.name}>{p}</Text>
+              {pick(PERSON[p].name, lang) !== p ? <Text style={styles.gloss}>{pick(PERSON[p].name, lang)}</Text> : null}
+              {block.rules ? <Text style={styles.gloss}>{pick(PERSON[p].rule, lang)}</Text> : null}
+            </View>
+            <Text aria-hidden={hidden} style={[styles.form, hidden && styles.gone]}>{all.slice(0, at).join("")}<Text style={styles.tail}>{all.slice(at).join("")}</Text></Text>
+          </View>
+        );
+      })}
+      {block.hide ? <Cover hidden={hidden} onPress={() => setHidden((h) => !h)} labels={["learn.showAnswers", "learn.hideAnswers"]} /> : null}
+    </View>
+  );
+}
+
 // the four parts, each with what it does
 function Parts() {
   const t = useT();
@@ -149,6 +188,7 @@ export function LessonBlock({ block, form }) {
   const fill = useFill();
   if (block.type === "verse") return <Verse block={block} form={form} />;
   if (block.type === "line") return <Line block={block} />;
+  if (block.type === "forms") return <Forms block={block} />;
   if (block.type === "rows") return <Rows block={block} />;
   if (block.type === "parts") return <Parts />;
   if (block.type === "table") return <Measure block={block} form={form} />;
@@ -167,6 +207,14 @@ const styles = StyleSheet.create({
   line: { flexDirection: "row", flexWrap: "wrap", columnGap: 10, rowGap: spacing.md },
   word: { alignItems: "center", borderTopWidth: 2, borderTopColor: colors.primary, paddingTop: 4, minWidth: 60, maxWidth: "100%" },
   geez: { fontFamily: fontFamily.ethiopicBold, fontSize: 23, lineHeight: 38, color: colors.rubric, textAlign: "center" },
+  chips: { flexDirection: "row", flexWrap: "wrap", gap: spacing.sm },
+  chipOn: { backgroundColor: colors.primaryLight, borderColor: colors.primary },
+  chipText: { fontFamily: fontFamily.ethiopicBold, fontSize: 17, lineHeight: 27, color: colors.textPrimary },
+  label2: { fontFamily: fontFamily.ethiopicRegular, fontSize: 15, lineHeight: 24, color: colors.textSecondary },
+  formRow: { flexDirection: "row", alignItems: "center", gap: spacing.md },
+  who: { flex: 1 },
+  form: { flex: 1, fontFamily: fontFamily.ethiopicBold, fontSize: 24, lineHeight: 38, color: colors.textPrimary },
+  tail: { color: colors.rubric },
   plain: { borderTopColor: colors.borderMuted },
   waxWord: { borderTopColor: colors.textMuted },
   goldWord: { borderTopColor: colors.primary, backgroundColor: colors.primaryLight, paddingHorizontal: 8, borderRadius: radii.sm },
