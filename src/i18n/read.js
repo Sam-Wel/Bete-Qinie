@@ -51,7 +51,7 @@ export const READ = {
   "read.measureHow": {
     en: "Each line has four parts. The number is its count of ቀለም; the color is how the last letter is read.",
     ti: "ነፍሲ ወከፍ መስመር ኣርባዕተ ክፍሊ ኣለዎ። እቲ ቍጽሪ ብዝሒ ቀለሙ እዩ፤ እቲ ሕብሪ ድማ ኣነባብባ ናይታ ናይ መወዳእታ ፊደል።",
-    am: "እያንዳንዱ መስመር አራት ክፍል አለው። ቍጥሩ የፊደላቱ ብዛት ነው፤ ቀለሙ ደግሞ የመጨረሻዋ ፊደል አነባበብ።",
+    am: "እያንዳንዱ መስመር አራት ክፍል አለው። ቍጥሩ የሚቈጠሩት ፊደላት ብዛት ነው (የማይቈጠር ሳድስ አለ)፤ ቀለሙ ደግሞ የመጨረሻዋ ፊደል አነባበብ።",
   },
   "read.rhyme": { en: "Both lines end in {l}: that is the ቤት.", ti: "ክልቲኡ መስመር ብ«{l}» ይውድእ፦ ቤቱ ንሱ እዩ።", am: "ሁለቱም መስመሮች በ«{l}» ይጨርሳሉ፦ ቤቱ እርሱ ነው።" },
   "read.form": { en: "How this form is built: {name}", ti: "እዚ ቤት ብኸመይ ይህነጽ፦ {name}", am: "ይህ ቤት እንዴት ይሠራል፦ {name}" },

@@ -74,6 +74,7 @@ function Meaning({ verse }) {
   return (
     <View>
       <Text style={styles.body}>{plain(pick(verse.ex.tr, lang))}</Text>
+      {verse.caveat?.meaning ? <Text style={styles.soft}>{pick(verse.caveat, lang)}</Text> : null}
       {lang !== "am" ? <Text style={styles.label2}>{t("bet.draft")}</Text> : null}
     </View>
   );
@@ -151,13 +152,13 @@ function Story({ verse, guess }) {
     </View>
   );
   return (
-    <View style={styles.part}>
+    <Card style={styles.card}>
       {guess != null ? <Text style={styles.soft}>{t("read.yourGuess", { text: pick(notes.guesses[guess], lang) })}</Text> : null}
       {tell(t("read.saysSem"), pick(ex.sem, lang), SIDE_COLOR.sem)}
       {tell(t("read.saysWerq"), pick(ex.werq, lang), SIDE_COLOR.werq)}
-      {verse.caveat ? <Text style={styles.soft}>{pick(verse.caveat, lang)}</Text> : null}
+      {verse.caveat && !verse.caveat.meaning ? <Text style={styles.soft}>{pick(verse.caveat, lang)}</Text> : null}
       {notes ? tell(t(notes.why.title), pick(notes.why.text, lang)) : null}
-    </View>
+    </Card>
   );
 }
 
@@ -165,7 +166,7 @@ function Measure({ verse }) {
   const t = useT();
   const { lang } = useAppLanguage();
   return (
-    <View style={styles.part}>
+    <Card style={styles.card}>
       <Text style={styles.body}>{t("read.measureHow")}</Text>
       {verse.ex.grid.map((line, i) => (
         <View key={i} style={styles.bars}>
@@ -178,7 +179,7 @@ function Measure({ verse }) {
         </View>
       ))}
       <Text style={styles.soft}>{t("read.rhyme", { l: verse.ex.bet })}</Text>
-    </View>
+    </Card>
   );
 }
 
@@ -221,7 +222,7 @@ export function Reader({ verse, onOpen }) {
         ) : null}
       </View>
       <BookRef><Text style={styles.soft}>{notes?.ref || `ቅኔ ቍንቍኔ ${[].concat(ex.page || []).join("–")}`}</Text></BookRef>
-      <Card style={styles.verseCard}><Verse verse={verse} step={step} at={at} hidden={hidden} onWord={setAt} /></Card>
+      <Card style={styles.verseCard}><Verse verse={verse} step={step} at={step === "words" ? at ?? 0 : at} hidden={hidden} onWord={setAt} /></Card>
 
       {n >= 0 ? (
         <View style={styles.tabs}>
@@ -302,6 +303,6 @@ const styles = StyleSheet.create({
   bars: { flexDirection: "row", gap: 3 },
   barCell: { flexBasis: 0, minWidth: 46, gap: 2 },
   bar: { height: 36, borderRadius: radii.sm, alignItems: "center", justifyContent: "center" },
-  barText: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, lineHeight: 28, color: colors.background },
+  barText: { fontFamily: fontFamily.ethiopicBold, fontSize: 18, lineHeight: 28, color: colors.surface },
   nav: { flexDirection: "row", gap: spacing.md },
 });

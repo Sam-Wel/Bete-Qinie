@@ -83,7 +83,7 @@ export const NOTES = {
         m("መልአክ", of("ባለቤት", "ኀደጋ"), T("The one who left it.", "እቲ ዝገደፋ።", "የተዋት።")),
         m("ሰማይ", of("ዘርፍ", "መልአክ"), T("Which angel? The one of heaven.", "ኣየናይ መልኣኽ? ናይ ሰማይ።", "የትኛው መልአክ? የሰማይ።")),
       ]),
-      word("ኀደጋ", T("he left it", "ገደፋ", "ተዋት"), T("ኀደገ, he left; the last letter says what he left: it. It looks like “they (women) left”, but here one did it: መልአክ.", "ኀደገ፣ ገደፈ፤ እታ ናይ መወዳእታ ፊደል ንመን ከም ዝገደፈ ትነግር። «ንሳተን ገደፋ» ዝብል እውን ከምዚ ይመስል፤ ኣብዚ ግን ዝገደፈ ሓደ እዩ፦ መልአክ።", "ኀደገ፣ ተወ፤ የመጨረሻዋ ፊደል ምንን እንደተወ ትናገራለች። «እነሱ (ሴቶች) ተዉ» የሚለውም እንዲህ ይመስላል፤ እዚህ ግን የተወው አንድ ነው፦ መልአክ።"), BINDS_SHORT, [m("ኀደጋ", BINDS, WHOLE)]),
+      word("ኀደጋ", T("he left it", "ገደፋ", "ተዋት"), T("ኀደገ, he left; the last letter says what he left: it. It looks like “they (women) left”, but here one did it: መልአክ.", "ኀደገ፣ ገደፈ፤ እታ ናይ መወዳእታ ፊደል እንታይ ከም ዝገደፈ ትነግር። «ንሳተን ገደፋ» ዝብል እውን ከምዚ ይመስል፤ ኣብዚ ግን ዝገደፈ ሓደ እዩ፦ መልአክ።", "ኀደገ፣ ተወ፤ የመጨረሻዋ ፊደል ምንን እንደተወ ትናገራለች። «እነሱ (ሴቶች) ተዉ» የሚለውም እንዲህ ይመስላል፤ እዚህ ግን የተወው አንድ ነው፦ መልአክ።"), BINDS_SHORT, [m("ኀደጋ", BINDS, WHOLE)]),
       word("ፀብሕ", T("the stew", "ጸብሒ", "ወጥ"), T("The same word, now in its plain form.", "እታ ቃል፣ ሕጂ ብዘይ «ለ»።", "ያው ቃል፣ አሁን ያለ «ለ»።"), "ምሳሌ", [m("ፀብሕ", sideAnd("ሰም", "አስረጂ"), T("With ሞት, the subject of the reason: what was made.", "ምስ ሞት ባለቤት ናይቲ ምኽንያት እያ፦ እታ ዝተሰርሐት።", "ከሞት ጋር የምክንያቱ ባለቤት ናት፦ የተሠራችው።"))], "sem"),
       word("ሞት", T("death", "ሞት", "ሞት"), T("The same stew, by its real name.", "እታ ጸብሒ ብናይ ሓቂ ስማ።", "ያችው ወጥ በእውነተኛ ስሟ።"), "ምሳሌ", [m("ሞት", sideAnd("ወርቅ", "አስረጂ"), T("With ፀብሕ, the subject of the reason.", "ምስ ፀብሕ ባለቤት ናይቲ ምኽንያት።", "ከፀብሕ ጋር የምክንያቱ ባለቤት።"))], "werq"),
       word("እስመ ተሠርዐት", T("for it was made", "ተሰሪሓ እያ እሞ", "ተሠርታለችና"), T("እስመ, for + ተሠርዐት, it was made.", "እስመ፣ እሞ + ተሠርዐት፣ ተሰርሐት።", "እስመ፣ «ና» + ተሠርዐት፣ ተሠራች።"), "አስረጂ", [
@@ -100,7 +100,7 @@ export const NOTES = {
       T("An angel does not die", "መልኣኽ ኣይመውትን", "መልአክ አይሞትም"),
       T("It is about fasting", "ብዛዕባ ጾም እዩ", "ስለ ጾም ነው"),
     ],
-    waxHow: T("ፀብሕ ሞት: two words side by side. The stew is the ሰም, death is the ወርቅ. Death is spoken of as if it were a stew. The words without a color serve both.", "ፀብሕ ሞት፦ ክልተ ቃላት ጐኒ ንጐኒ። እታ ጸብሒ ሰም እያ፣ ሞት ድማ ወርቅ። ብዛዕባ ሞት ከም ጸብሒ ይዝረብ። ሕብሪ ዘይብሎም ቃላት ንኽልቲኡ የገልግሉ።", "ፀብሕ ሞት፦ ሁለት ቃላት ጎን ለጎን። ወጧ ሰም ናት፣ ሞት ደግሞ ወርቅ። ስለ ሞት እንደ ወጥ ይነገራል። ቀለም የሌላቸው ቃላት ለሁለቱም ያገለግላሉ።"),
+    waxHow: T("ፀብሕ ሞት: two words side by side. The stew is the ሰም, death is the ወርቅ. Death is spoken of as if it were a stew. The other words are said openly, and the angel has no ሰም beside him: the one who is fasting belongs to the ሰም story, not to the words of the verse. ሥጋ serves both stories: meat in the stew, flesh in the body.", "ፀብሕ ሞት፦ ክልተ ቃላት ጐኒ ንጐኒ። እታ ጸብሒ ሰም እያ፣ ሞት ድማ ወርቅ። ብዛዕባ ሞት ከም ጸብሒ ይዝረብ። እቶም ካልኦት ቃላት ብግልጺ ዝተባህሉ እዮም፤ እቲ መልኣኽ ኣብ ጐኑ ሰም የብሉን፦ እቲ ዝጸውም ኣብ ታሪኽ ሰም እምበር ኣብ ቃላት እቲ ቅኔ የለን። ሥጋ ንኽልቲኡ ታሪኽ የገልግል፦ ኣብ ጸብሒ ዝኣቱ ሥጋ፣ ከምኡ'ውን ሥጋ ናይ ሰብ።", "ፀብሕ ሞት፦ ሁለት ቃላት ጎን ለጎን። ወጧ ሰም ናት፣ ሞት ደግሞ ወርቅ። ስለ ሞት እንደ ወጥ ይነገራል። ሌሎቹ ቃላት በግልጽ የተነገሩ ናቸው፤ መልአኩም ከጎኑ ሰም የለውም፦ የሚጾመው ሰው በሰሙ ታሪክ እንጂ በቅኔው ቃላት ውስጥ የለም። ሥጋ ለሁለቱም ታሪኮች ያገለግላል፦ የወጧ ሥጋ፣ እንዲሁም የሰው ሥጋ።"),
     pairs: [
       [T("the stew", "እታ ጸብሒ", "ወጧ"), T("death", "ሞት", "ሞት")],
       [T("the one who is fasting", "እቲ ዝጸውም", "የሚጾመው"), T("the angel", "እቲ መልኣኽ", "መልአኩ")],
@@ -169,7 +169,9 @@ export const NOTES = {
 };
 
 // What a learner must be told about an explanation that is not whole, or is ours
+// (meaning: said under the meaning instead of under the ምስጢር)
 export const CAVEATS = {
+  "mewedes-kulkemu.0": { meaning: true, ...T("«ለዓለም» and «መልስ» mark the parts of the form. They are not part of what the ቅኔ says.", "«ለዓለም»ን «መልስ»ን ክፍልታት እቲ ቤት ዘርእዩ ምልክታት እዮም፤ ካብቲ ቅኔ ዝብሎ ኣይኮኑን።", "«ለዓለም» እና «መልስ» የቤቱን ክፍሎች የሚያሳዩ ምልክቶች ናቸው፤ ቅኔው ከሚለው አይደሉም።") },
   "geez-itane-moger.0": T("We drew this ሰም and ወርቅ from the ሙያ of its words. No teacher's own explanation of it has been found yet.", "እዚ ሰምን ወርቅን ካብ ሙያ ቃላቱ ዘውጻእናዮ እዩ። ናይ መምህር መብርሂ ክሳብ ሕጂ ኣይተረኽበን።", "ይህን ሰምና ወርቅ ያወጣነው ከቃላቱ ሙያ ነው። የመምህር ማብራሪያ እስካሁን አልተገኘም።"),
   "ezl-itane-moger.0": T("This explains only the first six lines.", "እዚ ንቐዳሞት ሽዱሽተ መስመራት ጥራይ ይገልጽ።", "ይህ የሚያብራራው የመጀመሪያዎቹን ስድስት መስመሮች ብቻ ነው።"),
 };
