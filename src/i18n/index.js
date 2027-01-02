@@ -13,6 +13,7 @@ import { HOME } from "./home";
 import { DAYNOTE } from "./daynote";
 import { PARTS } from "./parts";
 import { LEARN } from "./learn";
+import { READ } from "./read";
 
 // The app's own words (labels, buttons, guides, messages) in ትግርኛ, አማርኛ and English.
 // Each area keeps its strings in one file, the three languages side by side:
@@ -21,7 +22,7 @@ import { LEARN } from "./learn";
 // function of the values (for counts, where word order differs). Anything missing in
 // ትግርኛ or አማርኛ falls back to English. ግዕዝ terms (ዛሬ, ክለሳ, ርባታ…) and the
 // dictionary's own data are the same in every language and are not listed here.
-export const STRINGS = { ...FRAME, ...HELP_TEXT, ...DICTIONARY, ...STUDY, ...GAMES, ...QUIZ, ...READING, ...ABOUT, ...CALENDAR, ...AGEBAB, ...BET, ...HOME, ...DAYNOTE, ...PARTS, ...LEARN };
+export const STRINGS = { ...FRAME, ...HELP_TEXT, ...DICTIONARY, ...STUDY, ...GAMES, ...QUIZ, ...READING, ...ABOUT, ...CALENDAR, ...AGEBAB, ...BET, ...HOME, ...DAYNOTE, ...PARTS, ...LEARN, ...READ };
 
 export const APP_LANGUAGES = [
   { code: "ti", name: "ትግርኛ" },

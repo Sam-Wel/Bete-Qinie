@@ -13,6 +13,7 @@ export const NAV_GROUPS = [
     labelKey: "nav.group.learn",
     items: [
       { route: "learn", href: "/learn", title: "ትምህርት", englishKey: "nav.learn", icon: "school-outline" },
+      { route: "read", href: "/read", title: "ንባበ ቅኔ", englishKey: "nav.read", icon: "book-open-text" },
       { route: "verb-roots", href: "/verb-roots", title: "ግሲ", englishKey: "nav.verbs", icon: "list-outline" },
       { route: "agebab", href: "/agebab", title: "አገባብ", englishKey: "nav.agebab", icon: "school-outline" },
       { route: "bet", href: "/bet", title: "የቅኔ ቤቶች", englishKey: "nav.bet", icon: "layers" },
