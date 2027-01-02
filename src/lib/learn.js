@@ -2,6 +2,7 @@
 // Every count comes from the tables of ቅኔ ቤቶች (src/data/bet.json), so a lesson can never give
 // another number than the form's own page.
 import { toGeez } from "./geezNumerals.js";
+import { buildEndings, buildMend } from "./gebir.js";
 import { buildForms, buildSpell, past } from "./pastTense.js";
 
 export const LEARN_KEY = "bete-qinie:learn:v1";
@@ -83,9 +84,10 @@ export function buildCells(form, n, rng = Math.random, except = []) {
 export const isCellRight = (q, c) => same(q.answer, c);
 
 // the questions of one sitting: a lesson's own, its "cells" opened up
-// and its "forms" and "spell" made from the verb's own rules
+// and its "forms" and "spell" (verbs), "endings" and "mend" (nouns) made from the rules
 export const buildPractice = (lesson, form, rng) => lesson.questions.flatMap((q) =>
-  q.kind === "cells" ? buildCells(form, q.n, rng, q.except) : q.kind === "forms" ? buildForms(q, rng, lesson.questions.filter((x) => x.kind === "spell").map((x) => past(x.verb, x.person))) : q.kind === "spell" ? [buildSpell(q, rng)] : [q]);
+  q.kind === "cells" ? buildCells(form, q.n, rng, q.except) : q.kind === "forms" ? buildForms(q, rng, lesson.questions.filter((x) => x.kind === "spell").map((x) => past(x.verb, x.person))) : q.kind === "spell" ? [buildSpell(q, rng)]
+  : q.kind === "endings" ? buildEndings(q, rng, lesson.questions.filter((x) => x.kind === "mend").map((x) => x.word)) : q.kind === "mend" ? [buildMend(q, rng)] : [q]);
 
 // a missed question comes back at the end of the same sitting until it is right; an ordering,
 // or a matching, where one slip among many pieces is easy, comes back once at most (again: it already has)

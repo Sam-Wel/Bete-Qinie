@@ -136,14 +136,14 @@ test("a word's side never changes inside a lesson, and the marks of a question f
 
 test("every kind of question can be answered", () => {
   for (const { c, l } of lessons) for (const q of l.questions) {
-    assert.ok(["choose", "order", "cells", "mark", "match", "make", "forms", "spell"].includes(q.kind), q.id);
+    assert.ok(["choose", "order", "cells", "mark", "match", "make", "forms", "spell", "endings", "mend"].includes(q.kind), q.id);
     if (q.kind === "choose") assert.ok(q.choices.length > 1 && (c.form || q.choices.filter((x) => x.right).length === 1), q.id);
     if (q.kind === "match") assert.equal(new Set(q.pairs.map((p) => JSON.stringify(p[1]))).size, q.pairs.length, q.id);
     if (q.orders) for (const o of q.orders) {
       assert.deepEqual([...o].sort(), q.items.map((_, i) => i), q.id);
       o.forEach((i, k) => assert.ok(mayPlace(q.orders, o.slice(0, k), i), q.id));
     }
-    if (!["cells", "forms", "spell"].includes(q.kind)) assert.ok(q.prompt && (q.kind === "choose" || q.kind === "make" || q.why), q.id);
+    if (!["cells", "forms", "spell", "endings", "mend"].includes(q.kind)) assert.ok(q.prompt && (q.kind === "choose" || q.kind === "make" || q.why), q.id);
   }
 });
 
