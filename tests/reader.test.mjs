@@ -1,12 +1,13 @@
 // ንባበ ቅኔ: the notes agree with the verses, and nothing is shown that nothing stands behind.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { NOTES } from "../src/data/reader.js";
+import { CAVEATS, NOTES } from "../src/data/reader.js";
 import { translate } from "../src/i18n/index.js";
 import { buildPractice } from "../src/lib/learn.js";
 import { VERSES, VERSE_BY_ID, explained, layout, readKey, stepsOf, verseOf } from "../src/lib/reader.js";
 
 const LANGS = ["en", "ti", "am"];
+const BOOK = /ቍንቍኔ|ጎሐ|ፈለገ|ሞያ|\bbook|መጽሓፍ|መጽሐፍ|ገጽ [0-9፩-፼]/;
 function texts(o, at = "", out = []) {
   if (Array.isArray(o)) o.forEach((v, i) => texts(v, `${at}/${i}`, out));
   else if (o && typeof o === "object") {
@@ -33,9 +34,14 @@ test("the words of the notes are the words of the verse, in order", () => {
 test("everything is in three languages and no book is named", () => {
   for (const [id, n] of Object.entries(NOTES)) for (const [at, o] of texts({ ...n, ref: undefined, zema: undefined }, id)) for (const l of LANGS) {
     assert.ok(o[l]?.trim(), `${at} ${l}`);
-    assert.doesNotMatch(o[l], /ቍንቍኔ|ጎሐ|ፈለገ|ሞያ|\bbook|መጽሓፍ|መጽሐፍ|ገጽ [0-9፩-፼]/, `${at} ${l}`);
+    assert.doesNotMatch(o[l], BOOK, `${at} ${l}`);
     if (l === "am") assert.doesNotMatch(o[l], /[ለበከየ]የ(ቤት|መነሻ|[፩-፼])|የከ/, at);
   }
+  for (const v of VERSES) for (const [at, o] of texts({ tr: v.ex.tr, sem: v.ex.sem, werq: v.ex.werq, caveat: v.caveat || {} }, v.id)) for (const l of LANGS) {
+    assert.ok(o[l]?.trim(), `${at} ${l}`);
+    assert.doesNotMatch(o[l], BOOK, `${at} ${l}`);
+  }
+  for (const id of Object.keys(CAVEATS)) assert.ok(VERSE_BY_ID[id], id);
   for (const n of Object.values(NOTES)) for (const l of LANGS) assert.notEqual(translate(l, n.why.title), n.why.title);
 });
 

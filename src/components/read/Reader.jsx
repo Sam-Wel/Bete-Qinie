@@ -66,6 +66,19 @@ function Guess({ verse, onGuess }) {
   );
 }
 
+// what the verse says (ትግርኛ and English are our drafts)
+function Meaning({ verse }) {
+  const t = useT();
+  const { lang } = useAppLanguage();
+  const plain = usePlainRefs();
+  return (
+    <View>
+      <Text style={styles.body}>{plain(pick(verse.ex.tr, lang))}</Text>
+      {lang !== "am" ? <Text style={styles.label2}>{t("bet.draft")}</Text> : null}
+    </View>
+  );
+}
+
 function Words({ verse, word }) {
   const t = useT();
   const { lang } = useAppLanguage();
@@ -79,7 +92,7 @@ function Words({ verse, word }) {
         <Text style={styles.soft}>{pick(word.form, lang)}</Text>
       </Card>
       <Button variant="secondary" onPress={() => setWhole((x) => !x)}>{t(whole ? "read.hideWhole" : "read.showWhole")}</Button>
-      {whole ? <Text style={styles.body}>{pick(verse.ex.tr, lang)}</Text> : null}
+      {whole ? <Meaning verse={verse} /> : null}
     </View>
   );
 }
@@ -90,14 +103,14 @@ function Muya({ word, hidden, onHide }) {
   return (
     <View style={styles.part}>
       <Text style={styles.soft}>{t("read.muyaHow")}</Text>
-      <Card style={styles.card}>
+      {word ? <Card style={styles.card}>
         {word.muya.map((x, i) => (
           <View key={i}>
             <Text style={styles.strong}><Text style={styles.red}>{x.g}</Text>{` · ${pick(x.name, lang)}`}</Text>
             <Text style={styles.soft}>{pick(x.what, lang)}</Text>
           </View>
         ))}
-      </Card>
+      </Card> : null}
       <Button variant="secondary" onPress={onHide}>{t(hidden ? "read.showMuya" : "read.hideMuya")}</Button>
     </View>
   );
@@ -142,6 +155,7 @@ function Story({ verse, guess }) {
       {guess != null ? <Text style={styles.soft}>{t("read.yourGuess", { text: pick(notes.guesses[guess], lang) })}</Text> : null}
       {tell(t("read.saysSem"), pick(ex.sem, lang), SIDE_COLOR.sem)}
       {tell(t("read.saysWerq"), pick(ex.werq, lang), SIDE_COLOR.werq)}
+      {verse.caveat ? <Text style={styles.soft}>{pick(verse.caveat, lang)}</Text> : null}
       {notes ? tell(t(notes.why.title), pick(notes.why.text, lang)) : null}
     </View>
   );
@@ -196,7 +210,7 @@ export function Reader({ verse, onOpen }) {
     <>
       <View style={styles.head}>
         <View style={styles.flex}>
-          <Text style={styles.soft}>{`${type.name} · ${ex.author ? t("read.by", { name: ex.author }) : t("read.noAuthor")}`}</Text>
+          <Text style={styles.soft}>{`${type.name} · ${verse.author ? t("read.by", { name: verse.author }) : t("read.noAuthor")}`}</Text>
           <Text style={styles.title} accessibilityRole="header">{verse.title}</Text>
         </View>
         {notes?.zema ? (
@@ -220,9 +234,9 @@ export function Reader({ verse, onOpen }) {
       ) : null}
 
       {step === "guess" ? <Guess verse={verse} onGuess={(g) => { setGuess(g); setStep(steps[0]); }} /> : null}
-      {step === "words" ? <Words verse={verse} word={notes.words[at]} /> : null}
-      {step === "meaning" ? <View style={styles.part}><Text style={styles.body}>{pick(ex.tr, lang)}</Text>{explained(verse) ? null : <Text style={styles.soft}>{t("read.notYet")}</Text>}</View> : null}
-      {step === "muya" ? <Muya word={notes.words[at]} hidden={hidden} onHide={() => setHidden((h) => !h)} /> : null}
+      {step === "words" ? <Words verse={verse} word={notes.words[at ?? 0]} /> : null}
+      {step === "meaning" ? <View style={styles.part}><Meaning verse={verse} />{explained(verse) ? null : <Text style={styles.soft}>{t("read.notYet")}</Text>}</View> : null}
+      {step === "muya" ? <Muya word={notes.words[at]} hidden={hidden} onHide={() => { setHidden(!hidden); setAt(hidden ? 0 : null); }} /> : null}
       {step === "wax" ? <Wax notes={notes} /> : null}
       {step === "story" ? <Story verse={verse} guess={guess} /> : null}
       {step === "measure" ? <Measure verse={verse} /> : null}
@@ -265,6 +279,7 @@ const styles = StyleSheet.create({
   geez: { fontFamily: fontFamily.ethiopicBold, fontSize: 24, lineHeight: 38 },
   line: { fontFamily: fontFamily.ethiopicBold, fontSize: 20, lineHeight: 35, color: colors.textPrimary, textAlign: "center" },
   label: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, lineHeight: 20, color: colors.textSecondary, textAlign: "center" },
+  label2: { fontFamily: fontFamily.ethiopicRegular, fontSize: 13, lineHeight: 20, color: colors.textSecondary },
   tabs: { flexDirection: "row", gap: 4 },
   tab: { flex: 1, minHeight: 48, alignItems: "center", justifyContent: "center", borderBottomWidth: 3, borderBottomColor: colors.border },
   tabOn: { borderBottomColor: colors.primary },

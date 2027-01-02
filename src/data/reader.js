@@ -12,6 +12,9 @@ const yes = (text) => ({ text, right: true });
 const no = (text, why) => ({ text, why });
 const ask = (id, prompt, ...choices) => ({ id, kind: "choose", prompt, choices });
 
+// a word of a ምሳሌ: its side, and the part the pair plays together
+const sideAnd = (side, x) => T(`${side} · የ${x} ባለቤት`, `${side} · ባለቤት ናይ ${x}`, `${side} · የ${x} ባለቤት`);
+
 const BINDS = T("ማሰሪያ አንቀጽ", "ማእሰርያ", "ማሰሪያ አንቀጽ");
 const BINDS_SHORT = T("ማሰሪያ", "ማእሰርያ", "ማሰሪያ");
 const KEPT = T("አያስርም", "ኣይኣስርን", "አያስርም");
@@ -71,18 +74,18 @@ export const NOTES = {
     ref: "ቅኔ ቍንቍኔ 195–196",
     rows: [[2, 2], [2, 2]],
     words: [
-      word("ለፀብሕ", T("the stew", "ነቲ ጸብሒ", "ወጥን"), T("ለ here points to what was left + ፀብሕ, stew.", "«ለ» ኣብዚ ነቲ ዝተገድፈ ነገር ተመልክት + ፀብሕ፣ ጸብሒ።", "«ለ» እዚህ የተተወውን ነገር ያመለክታል + ፀብሕ፣ ወጥ።"), "ተጠቃሽ", [
-        m("ለ", "ተጠቃሽ", T("Points to what the angel left.", "እቲ መልኣኽ ዝገደፎ ነገር ተመልክት።", "መልአኩ የተወውን ያመለክታል።")),
-        m("ፀብሕ", "ሰም", T("Stew and death stand side by side as one ምሳሌ.", "ጸብሕን ሞትን ጐኒ ንጐኒ ሓደ ምሳሌ ይኾኑ።", "ወጥና ሞት ጎን ለጎን አንድ ምሳሌ ይሆናሉ።")),
+      word("ለፀብሕ", T("the stew", "ነታ ጸብሒ", "ወጥን"), T("ለ here points to what was left + ፀብሕ, stew.", "«ለ» ኣብዚ ነታ ዝተገድፈት ተመልክት + ፀብሕ፣ ጸብሒ።", "«ለ» እዚህ የተተወችውን ያመለክታል + ፀብሕ፣ ወጥ።"), "ተጠቃሽ", [
+        m("ለ", "ተጠቃሽ", T("Points to what the angel left.", "ነታ መልኣኽ ዝገደፋ ተመልክት።", "መልአኩ የተዋትን ያመለክታል።")),
+        m("ፀብሕ", sideAnd("ሰም", "ተጠቃሽ"), T("Stew and death stand side by side as one ምሳሌ.", "ጸብሕን ሞትን ጐኒ ንጐኒ ሓደ ምሳሌ ይኾኑ።", "ወጥና ሞት ጎን ለጎን አንድ ምሳሌ ይሆናሉ።")),
       ], "sem"),
-      word("ሞት", T("death", "ሞት", "ሞት"), T("The same stew, by its real name.", "እቲ ጸብሒ ብናይ ሓቂ ስሙ።", "ያው ወጥ በእውነተኛ ስሙ።"), "ምሳሌ", [m("ሞት", "ወርቅ", T("With ፀብሕ: what the angel left.", "ምስ ፀብሕ፦ እቲ መልኣኽ ዝገደፎ።", "ከፀብሕ ጋር፦ መልአኩ የተወው።"))], "werq"),
+      word("ሞት", T("death", "ሞት", "ሞት"), T("The same stew, by its real name.", "እታ ጸብሒ ብናይ ሓቂ ስማ።", "ያችው ወጥ በእውነተኛ ስሟ።"), "ምሳሌ", [m("ሞት", sideAnd("ወርቅ", "ተጠቃሽ"), T("With ፀብሕ: what the angel left.", "ምስ ፀብሕ፦ እታ መልኣኽ ዝገደፋ።", "ከፀብሕ ጋር፦ መልአኩ የተዋት።"))], "werq"),
       word("መልአከ ሰማይ", T("the angel of heaven", "መልኣኽ ሰማይ", "የሰማይ መልአክ"), T("መልአክ, angel + ሰማይ, heaven, read as one.", "መልአክ + ሰማይ፣ ተናቢቦም።", "መልአክ + ሰማይ፣ ተናበው።"), "ባለቤት", [
         m("መልአክ", of("ባለቤት", "ኀደጋ"), T("The one who left it.", "እቲ ዝገደፋ።", "የተዋት።")),
         m("ሰማይ", of("ዘርፍ", "መልአክ"), T("Which angel? The one of heaven.", "ኣየናይ መልኣኽ? ናይ ሰማይ።", "የትኛው መልአክ? የሰማይ።")),
       ]),
-      word("ኀደጋ", T("he left it", "ገደፋ", "ተዋት"), T("ኀደገ, he left; the last letter says what he left: it.", "ኀደገ፣ ገደፈ፤ እታ ናይ መወዳእታ ፊደል ንመን ከም ዝገደፈ ትነግር።", "ኀደገ፣ ተወ፤ የመጨረሻዋ ፊደል ምንን እንደተወ ትናገራለች።"), BINDS_SHORT, [m("ኀደጋ", BINDS, WHOLE)]),
-      word("ፀብሕ", T("the stew", "ጸብሒ", "ወጥ"), T("The same word, now in its plain form.", "እታ ቃል፣ ሕጂ ብዘይ «ለ»።", "ያው ቃል፣ አሁን ያለ «ለ»።"), "ምሳሌ", [m("ፀብሕ", "ሰም", T("With ሞት, the subject of the reason: what was made.", "ምስ ሞት ባለቤት ናይቲ ምኽንያት እያ፦ እታ ዝተሰርሐት።", "ከሞት ጋር የምክንያቱ ባለቤት ናት፦ የተሠራችው።"))], "sem"),
-      word("ሞት", T("death", "ሞት", "ሞት"), T("The same stew, by its real name.", "እቲ ጸብሒ ብናይ ሓቂ ስሙ።", "ያው ወጥ በእውነተኛ ስሙ።"), "ምሳሌ", [m("ሞት", "ወርቅ", T("With ፀብሕ, the subject of the reason.", "ምስ ፀብሕ ባለቤት ናይቲ ምኽንያት።", "ከፀብሕ ጋር የምክንያቱ ባለቤት።"))], "werq"),
+      word("ኀደጋ", T("he left it", "ገደፋ", "ተዋት"), T("ኀደገ, he left; the last letter says what he left: it. It looks like “they (women) left”, but here one did it: መልአክ.", "ኀደገ፣ ገደፈ፤ እታ ናይ መወዳእታ ፊደል ንመን ከም ዝገደፈ ትነግር። «ንሳተን ገደፋ» ዝብል እውን ከምዚ ይመስል፤ ኣብዚ ግን ዝገደፈ ሓደ እዩ፦ መልአክ።", "ኀደገ፣ ተወ፤ የመጨረሻዋ ፊደል ምንን እንደተወ ትናገራለች። «እነሱ (ሴቶች) ተዉ» የሚለውም እንዲህ ይመስላል፤ እዚህ ግን የተወው አንድ ነው፦ መልአክ።"), BINDS_SHORT, [m("ኀደጋ", BINDS, WHOLE)]),
+      word("ፀብሕ", T("the stew", "ጸብሒ", "ወጥ"), T("The same word, now in its plain form.", "እታ ቃል፣ ሕጂ ብዘይ «ለ»።", "ያው ቃል፣ አሁን ያለ «ለ»።"), "ምሳሌ", [m("ፀብሕ", sideAnd("ሰም", "አስረጂ"), T("With ሞት, the subject of the reason: what was made.", "ምስ ሞት ባለቤት ናይቲ ምኽንያት እያ፦ እታ ዝተሰርሐት።", "ከሞት ጋር የምክንያቱ ባለቤት ናት፦ የተሠራችው።"))], "sem"),
+      word("ሞት", T("death", "ሞት", "ሞት"), T("The same stew, by its real name.", "እታ ጸብሒ ብናይ ሓቂ ስማ።", "ያችው ወጥ በእውነተኛ ስሟ።"), "ምሳሌ", [m("ሞት", sideAnd("ወርቅ", "አስረጂ"), T("With ፀብሕ, the subject of the reason.", "ምስ ፀብሕ ባለቤት ናይቲ ምኽንያት።", "ከፀብሕ ጋር የምክንያቱ ባለቤት።"))], "werq"),
       word("እስመ ተሠርዐት", T("for it was made", "ተሰሪሓ እያ እሞ", "ተሠርታለችና"), T("እስመ, for + ተሠርዐት, it was made.", "እስመ፣ እሞ + ተሠርዐት፣ ተሰርሐት።", "እስመ፣ «ና» + ተሠርዐት፣ ተሠራች።"), "አስረጂ", [
         m("እስመ", "አስረጂ", T("Explains ኀደጋ: why did he leave it?", "ንኀደጋ የረድእ፦ ስለምንታይ ገደፋ?", "ኀደጋን ያስረዳል፦ ለምን ተዋት?")),
         m("ተሠርዐት", KEPT, keeps("እስመ")),
@@ -97,14 +100,14 @@ export const NOTES = {
       T("An angel does not die", "መልኣኽ ኣይመውትን", "መልአክ አይሞትም"),
       T("It is about fasting", "ብዛዕባ ጾም እዩ", "ስለ ጾም ነው"),
     ],
-    waxHow: T("ፀብሕ ሞት: two words side by side. The stew is the ሰም, death is the ወርቅ. Death is spoken of as if it were a stew. The words without a color serve both.", "ፀብሕ ሞት፦ ክልተ ቃላት ጐኒ ንጐኒ። እቲ ጸብሒ ሰም እዩ፣ ሞት ድማ ወርቅ። ብዛዕባ ሞት ከም ጸብሒ ይዝረብ። ሕብሪ ዘይብሎም ቃላት ንኽልቲኡ የገልግሉ።", "ፀብሕ ሞት፦ ሁለት ቃላት ጎን ለጎን። ወጡ ሰም ነው፣ ሞት ደግሞ ወርቅ። ስለ ሞት እንደ ወጥ ይነገራል። ቀለም የሌላቸው ቃላት ለሁለቱም ያገለግላሉ።"),
+    waxHow: T("ፀብሕ ሞት: two words side by side. The stew is the ሰም, death is the ወርቅ. Death is spoken of as if it were a stew. The words without a color serve both.", "ፀብሕ ሞት፦ ክልተ ቃላት ጐኒ ንጐኒ። እታ ጸብሒ ሰም እያ፣ ሞት ድማ ወርቅ። ብዛዕባ ሞት ከም ጸብሒ ይዝረብ። ሕብሪ ዘይብሎም ቃላት ንኽልቲኡ የገልግሉ።", "ፀብሕ ሞት፦ ሁለት ቃላት ጎን ለጎን። ወጧ ሰም ናት፣ ሞት ደግሞ ወርቅ። ስለ ሞት እንደ ወጥ ይነገራል። ቀለም የሌላቸው ቃላት ለሁለቱም ያገለግላሉ።"),
     pairs: [
-      [T("the stew", "እቲ ጸብሒ", "ወጡ"), T("death", "ሞት", "ሞት")],
+      [T("the stew", "እታ ጸብሒ", "ወጧ"), T("death", "ሞት", "ሞት")],
       [T("the one who is fasting", "እቲ ዝጸውም", "የሚጾመው"), T("the angel", "እቲ መልኣኽ", "መልአኩ")],
     ],
-    why: { title: "read.joins", text: T("The word ሥጋ: in the stew it is meat, which one who fasts leaves. In a person it is the body, and whoever has no body cannot die.", "«ሥጋ» ዝብል ቃል፦ ኣብ ጸብሒ እቲ ዝጸውም ዝገድፎ ሥጋ እዩ። ኣብ ሰብ ድማ ኣካሉ እዩ፤ ኣካል ሥጋ ዘይብሉ ኣይመውትን።", "«ሥጋ» የሚለው ቃል፦ በወጡ ውስጥ የሚጾም ሰው የሚተወው ሥጋ ነው። በሰው ደግሞ አካሉ ነው፤ ሥጋ ያልለበሰ አይሞትም።") },
+    why: { title: "read.joins", text: T("The word ሥጋ: in the stew it is meat, which one who fasts leaves. In a person it is the body, and whoever has no body cannot die.", "«ሥጋ» ዝብል ቃል፦ ኣብ ጸብሒ እቲ ዝጸውም ዝገድፎ ሥጋ እዩ። ኣብ ሰብ ድማ ኣካሉ እዩ፤ ኣካል ሥጋ ዘይብሉ ኣይመውትን።", "«ሥጋ» የሚለው ቃል፦ በወጧ ውስጥ የሚጾም ሰው የሚተወው ሥጋ ነው። በሰው ደግሞ አካሉ ነው፤ ሥጋ ያልለበሰ አይሞትም።") },
     questions: [
-      ask("R2a", T("What is the stew a picture of?", "እቲ ጸብሒ ንምንታይ ይምስል?", "ወጡ ምንን ይመስላል?"),
+      ask("R2a", T("What is the stew a picture of?", "እታ ጸብሒ ንምንታይ ትምስል?", "ወጧ ምንን ትመስላለች?"),
         yes(T("death", "ንሞት", "ሞትን")),
         no(T("the angel", "ንመልኣኽ", "መልአክን"), T("The angel is the one who left it. The word beside ፀብሕ is its ወርቅ: ሞት.", "እቲ መልኣኽ እቲ ዝገደፋ እዩ። ጐኒ ፀብሕ ዘሎ ቃል ወርቁ እዩ፦ ሞት።", "መልአኩ የተዋት ነው። ከፀብሕ አጠገብ ያለው ቃል ወርቁ ነው፦ ሞት።")),
         no(T("heaven", "ንሰማይ", "ሰማይን"), T("ሰማይ only tells which angel. The word beside ፀብሕ is its ወርቅ: ሞት.", "ሰማይ ኣየናይ መልኣኽ ምዃኑ ጥራይ ይነግር። ጐኒ ፀብሕ ዘሎ ቃል ወርቁ እዩ፦ ሞት።", "ሰማይ የትኛው መልአክ እንደሆነ ብቻ ይናገራል። ከፀብሕ አጠገብ ያለው ቃል ወርቁ ነው፦ ሞት።"))),
@@ -135,7 +138,7 @@ export const NOTES = {
       ]),
       word("ድንግል", T("Virgin", "ድንግል", "ድንግል"), T("Describes the name before it.", "ነቲ ቅድሚኡ ዘሎ ስም ይገልጽ።", "ከፊቱ ያለውን ስም ይገልጻል።"), "ቅጽል", [m("ድንግል", of("ቅጽል", "ማርያም"), T("Which Mary? The Virgin.", "ኣየነይቲ ማርያም? ድንግል።", "የትኛዋ ማርያም? ድንግል።"))]),
       word("ወላዲተ አምላክ", T("Mother of God", "ወላዲተ ኣምላኽ", "አምላክን የወለደች"), T("ወላዲት, she who bore + አምላክ, God.", "ወላዲት፣ እታ ዝወለደት + አምላክ።", "ወላዲት፣ የወለደች + አምላክ።"), "ቸልታ", [
-        m("ወላዲት", "ቸልታ", T("Read with “being”: Mary, being the one who bore God.", "«ክትከውን ከላ» ተባሂሉ ይንበብ፦ ኣምላኽ ዝወለደት ክትከውን ከላ።", "«ስትሆን» ተብሎ ይነበባል፦ አምላክን የወለደች ስትሆን።")),
+        m("ወላዲት", "ቸልታ", T("Read with “being”: Mary, being the one who bore God.", "«ከም ዝኾነት» ተባሂሉ ይንበብ፦ ኣምላኽ ዝወለደት ከም ዝኾነት።", "«እንደሆነች» ተብሎ ይነበባል፦ አምላክን የወለደች እንደሆነች።")),
         m("አምላክ", of("ተሳቢ ዘርፍ", "ወላዲት"), T("Whom did she bear? God.", "ንመን ወለደት? ንኣምላኽ።", "ማንን ወለደች? አምላክን።")),
       ]),
       word("ኢአምኑ", T("they did not believe", "ኣይኣመኑን", "አላመኑም"), T("ኢ, not + አምኑ, they believed.", "ኢ፣ ኣይ- + አምኑ፣ ኣመኑ።", "ኢ፣ አል- + አምኑ፣ አመኑ።"), KEPT, [m("ኢአምኑ", KEPT, keeps("እስመ"))]),
@@ -163,4 +166,10 @@ export const NOTES = {
         no(T("who Mary is", "ማርያም መን ምዃና", "ማርያም ማን እንደሆነች"), T("That is told by ድንግል and ወላዲተ አምላክ. እስመ gives the reason for ኮኑ.", "እዚ ድንግልን ወላዲተ አምላክን ይነግርዎ። እስመ ናይ ኮኑ ምኽንያት ይህብ።", "ይህን ድንግልና ወላዲተ አምላክ ይናገራሉ። እስመ የኮኑን ምክንያት ይሰጣል።"))),
     ],
   },
+};
+
+// What a learner must be told about an explanation that is not whole, or is ours
+export const CAVEATS = {
+  "geez-itane-moger.0": T("We drew this ሰም and ወርቅ from the ሙያ of its words. No teacher's own explanation of it has been found yet.", "እዚ ሰምን ወርቅን ካብ ሙያ ቃላቱ ዘውጻእናዮ እዩ። ናይ መምህር መብርሂ ክሳብ ሕጂ ኣይተረኽበን።", "ይህን ሰምና ወርቅ ያወጣነው ከቃላቱ ሙያ ነው። የመምህር ማብራሪያ እስካሁን አልተገኘም።"),
+  "ezl-itane-moger.0": T("This explains only the first six lines.", "እዚ ንቐዳሞት ሽዱሽተ መስመራት ጥራይ ይገልጽ።", "ይህ የሚያብራራው የመጀመሪያዎቹን ስድስት መስመሮች ብቻ ነው።"),
 };

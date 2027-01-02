@@ -24,7 +24,7 @@ function Group({ title, what, verses, done }) {
           <Pressable key={v.id} onPress={() => open(v.id)} accessibilityRole="button" style={({ hovered }) => [styles.row, hovered && styles.hover]}>
             <View style={styles.flex}>
               <Text style={styles.verse}>{v.title}</Text>
-              <Text style={styles.soft}>{v.ex.author ? `${v.type.name} · ${v.ex.author}` : v.type.name}</Text>
+              <Text style={styles.soft}>{v.author ? `${v.type.name} · ${v.author}` : v.type.name}</Text>
             </View>
             {done[readKey(v)] ? <View accessible accessibilityRole="image" accessibilityLabel={t("learn.done")}><Icon name="checkmark" size={20} color={colors.success} /></View> : <Icon name="chevron-forward" size={18} color={colors.textSecondary} />}
           </Pressable>

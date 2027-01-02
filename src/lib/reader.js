@@ -2,7 +2,7 @@
 // A step is there only when something stands behind it: nothing is made up for a ቅኔ that has
 // no explanation.
 import BET from "../data/bet.json";
-import { NOTES } from "../data/reader.js";
+import { CAVEATS, NOTES } from "../data/reader.js";
 import { exampleLines } from "./poems.js";
 
 // pieces of a longer verse that is itself in the list
@@ -14,7 +14,8 @@ export const VERSES = BET.types.flatMap((type) => (CUT.includes(type.id) ? [] : 
   const notes = NOTES[id] || null;
   const lines = exampleLines(ex).map(clean);
   // the opening words name a ቅኔ
-  return { id, type, ex, notes, lines, title: notes ? notes.words.slice(0, 2).map((w) => w.g).join(" ") : lines[0].split(/\s+/).slice(0, 3).join(" ").replace(/[!?፡፣]+$/, "") };
+  // "አንድ ሊቅ" is "a scholar", not a name
+  return { id, type, ex, notes, lines, caveat: CAVEATS[id] || null, author: ex.author === "አንድ ሊቅ" ? null : ex.author, title: notes ? notes.words.slice(0, 2).map((w) => w.g).join(" ") : lines[0].split(/\s+/).slice(0, 3).join(" ").replace(/[!?፡፣]+$/, "") };
 })));
 export const VERSE_BY_ID = Object.fromEntries(VERSES.map((v) => [v.id, v]));
 export const verseOf = (ex) => VERSES.find((v) => v.ex === ex) || null;

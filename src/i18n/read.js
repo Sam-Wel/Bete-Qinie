@@ -12,7 +12,7 @@ export const READ = {
   "read.shortWhat": { en: "The meaning, the ሰም and the ወርቅ. Word by word comes later.", ti: "ትርጉም፣ ሰምን ወርቅን። ቃል ብቓል ድማ ጸኒሑ ክመጽእ እዩ።", am: "ትርጉም፣ ሰምና ወርቅ። ቃል በቃል በኋላ ይመጣል።" },
   "read.back": { en: "All ቅኔ", ti: "ኵሎም ቅኔታት", am: "ሁሉም ቅኔዎች" },
   "read.by": { en: "by {name}", ti: "ናይ {name}", am: "የ{name}" },
-  "read.noAuthor": { en: "author unknown", ti: "ደራሲኡ ኣይፍለጥን", am: "ደራሲው አይታወቅም" },
+  "read.noAuthor": { en: "author not named", ti: "ደራሲኡ ኣይተጠቕሰን", am: "ደራሲው አልተጠቀሰም" },
   "read.hear": { en: "Hear it", ti: "ስምዓዮ", am: "ስማው" },
   "read.guessAsk": { en: "What could this be about?", ti: "እዚ ቅኔ ብዛዕባ እንታይ ይመስለካ?", am: "ይህ ቅኔ ስለ ምን ይመስልሃል?" },
   "read.guessHow": {
